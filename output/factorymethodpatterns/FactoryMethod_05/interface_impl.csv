@@ -1,0 +1,3 @@
+interface,implementation
+Pizza,factorymethodpatterns5.VegPizza
+Pizza,factorymethodpatterns5.NonVegPizza

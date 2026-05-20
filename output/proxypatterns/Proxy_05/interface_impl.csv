@@ -1,0 +1,3 @@
+interface,implementation
+Reader,proxypatterns5.RealFileReader
+Reader,proxypatterns5.FileReaderProxy

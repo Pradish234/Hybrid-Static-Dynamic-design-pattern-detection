@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns4.DocumentCreator:1,DocumentCreator:1,<void>,1
+factorymethodpatterns4.PdfCreator:1,PdfCreator:1,<void>,1
+factorymethodpatterns4.DocumentCreator:2,DocumentCreator:2,<void>,1
+factorymethodpatterns4.WordCreator:1,WordCreator:1,<void>,1
+factorymethodpatterns4.PdfDocument:1,PdfDocument:1,<void>,1
+factorymethodpatterns4.PdfDocument:1,open:1,<void>,1
+factorymethodpatterns4.PdfCreator:1,createDocument:1,factorymethodpatterns4.PdfDocument:1,1
+factorymethodpatterns4.PdfDocument:1,open:2,<void>,1
+factorymethodpatterns4.DocumentCreator:1,openDocument:1,<void>,1
+factorymethodpatterns4.WordDocument:1,WordDocument:1,<void>,1
+factorymethodpatterns4.WordDocument:1,open:1,<void>,1
+factorymethodpatterns4.WordCreator:1,createDocument:1,factorymethodpatterns4.WordDocument:1,1
+factorymethodpatterns4.WordDocument:1,open:2,<void>,1
+factorymethodpatterns4.DocumentCreator:2,openDocument:2,<void>,1
+factorymethodpatterns4.FactoryMethodDemo4,main:1,<void>,1

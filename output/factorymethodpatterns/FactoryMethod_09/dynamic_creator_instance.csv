@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns9.ReportCreator:1,ReportCreator:1,<void>,1
+factorymethodpatterns9.SummaryReportCreator:1,SummaryReportCreator:1,<void>,1
+factorymethodpatterns9.ReportCreator:2,ReportCreator:2,<void>,1
+factorymethodpatterns9.DetailedReportCreator:1,DetailedReportCreator:1,<void>,1
+factorymethodpatterns9.SummaryReport:1,SummaryReport:1,<void>,1
+factorymethodpatterns9.SummaryReport:1,print:1,<void>,1
+factorymethodpatterns9.SummaryReportCreator:1,createReport:1,factorymethodpatterns9.SummaryReport:1,1
+factorymethodpatterns9.SummaryReport:1,print:2,<void>,1
+factorymethodpatterns9.ReportCreator:1,showReport:1,<void>,1
+factorymethodpatterns9.DetailedReport:1,DetailedReport:1,<void>,1
+factorymethodpatterns9.DetailedReport:1,print:1,<void>,1
+factorymethodpatterns9.DetailedReportCreator:1,createReport:1,factorymethodpatterns9.DetailedReport:1,1
+factorymethodpatterns9.DetailedReport:1,print:2,<void>,1
+factorymethodpatterns9.ReportCreator:2,showReport:2,<void>,1
+factorymethodpatterns9.FactoryMethodDemo9,main:1,<void>,1

@@ -1,0 +1,347 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "X"
+    },
+    {
+      "parent": "V",
+      "child": "A"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns3.FactoryMethodDemo3"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CircleFactory:1",
+      "callee_meth": "CircleFactory:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.FactoryMethodDemo3",
+        "callee_obj_raw": "factorymethodpatterns3.CircleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.CircleFactory:1",
+      "caller_meth": "CircleFactory:1",
+      "callee_obj": "v.ShapeFactory:1",
+      "callee_meth": "ShapeFactory:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.CircleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.RectangleFactory:1",
+      "callee_meth": "RectangleFactory:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.FactoryMethodDemo3",
+        "callee_obj_raw": "factorymethodpatterns3.RectangleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "w.RectangleFactory:1",
+      "caller_meth": "RectangleFactory:1",
+      "callee_obj": "x.ShapeFactory:2",
+      "callee_meth": "ShapeFactory:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.RectangleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.ShapeFactory:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.FactoryMethodDemo3",
+        "callee_obj_raw": "factorymethodpatterns3.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "v.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "u.createShape:1",
+      "callee_meth": "createShape:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.ShapeFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.CircleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createShape:1",
+      "caller_meth": "createShape:1",
+      "callee_obj": "y.Circle:1",
+      "callee_meth": "Circle:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.CircleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "u.createShape:1",
+      "caller_meth": "createShape:1",
+      "callee_obj": "y.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.CircleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "v.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "y.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.ShapeFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.render:2",
+      "callee_meth": "render:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.FactoryMethodDemo3",
+        "callee_obj_raw": "factorymethodpatterns3.ShapeFactory:2"
+      }
+    },
+    {
+      "caller_obj": "x.render:2",
+      "caller_meth": "render:2",
+      "callee_obj": "w.createShape:1",
+      "callee_meth": "createShape:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.ShapeFactory:2",
+        "callee_obj_raw": "factorymethodpatterns3.RectangleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "w.createShape:1",
+      "caller_meth": "createShape:1",
+      "callee_obj": "z.Rectangle:1",
+      "callee_meth": "Rectangle:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.RectangleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.Rectangle:1"
+      }
+    },
+    {
+      "caller_obj": "w.createShape:1",
+      "caller_meth": "createShape:1",
+      "callee_obj": "z.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.RectangleFactory:1",
+        "callee_obj_raw": "factorymethodpatterns3.Rectangle:1"
+      }
+    },
+    {
+      "caller_obj": "x.render:2",
+      "caller_meth": "render:2",
+      "callee_obj": "z.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns3.ShapeFactory:2",
+        "callee_obj_raw": "factorymethodpatterns3.Rectangle:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.ShapeFactory:1",
+      "creator_meth": "ShapeFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.ShapeFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.CircleFactory:1",
+      "creator_meth": "CircleFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.CircleFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.ShapeFactory:2",
+      "creator_meth": "ShapeFactory:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.ShapeFactory:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.RectangleFactory:1",
+      "creator_meth": "RectangleFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.RectangleFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.Circle:1",
+      "creator_meth": "Circle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createShape:1",
+      "creator_meth": "createShape:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.CircleFactory:1",
+        "instance_raw": "factorymethodpatterns3.Circle:1"
+      }
+    },
+    {
+      "creator_obj": "y.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.ShapeFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.Rectangle:1",
+      "creator_meth": "Rectangle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Rectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Rectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createShape:1",
+      "creator_meth": "createShape:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.RectangleFactory:1",
+        "instance_raw": "factorymethodpatterns3.Rectangle:1"
+      }
+    },
+    {
+      "creator_obj": "z.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.Rectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.render:2",
+      "creator_meth": "render:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.ShapeFactory:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns3.FactoryMethodDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_super:ShapeFactory"
+    },
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Shape"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_03\\relations.json"
+}

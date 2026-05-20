@@ -1,0 +1,75 @@
+{
+  "parent_child": [
+    {"parent": "ErrorHandler", "child": "chainpatterns9.NotFoundHandler"},
+    {"parent": "ErrorHandler", "child": "chainpatterns9.ServerErrorHandler"},
+    {"parent": "ErrorHandler", "child": "chainpatterns9.DefaultErrorHandler"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns9.ChainDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns9.ChainDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.NotFoundHandler:1", "callee_meth": "NotFoundHandler:1"},
+    {"caller_obj": "chainpatterns9.NotFoundHandler:1", "caller_meth": "NotFoundHandler:1", "callee_obj": "chainpatterns9.ErrorHandler:1", "callee_meth": "ErrorHandler:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ServerErrorHandler:1", "callee_meth": "ServerErrorHandler:1"},
+    {"caller_obj": "chainpatterns9.ServerErrorHandler:1", "caller_meth": "ServerErrorHandler:1", "callee_obj": "chainpatterns9.ErrorHandler:2", "callee_meth": "ErrorHandler:2"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.DefaultErrorHandler:1", "callee_meth": "DefaultErrorHandler:1"},
+    {"caller_obj": "chainpatterns9.DefaultErrorHandler:1", "caller_meth": "DefaultErrorHandler:1", "callee_obj": "chainpatterns9.ErrorHandler:3", "callee_meth": "ErrorHandler:3"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorHandler:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorHandler:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorContext:1", "callee_meth": "chainpatterns9.ErrorContext:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorHandler:1", "callee_meth": "handle:1"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:1", "caller_meth": "handle:1", "callee_obj": "chainpatterns9.NotFoundHandler:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorContext:2", "callee_meth": "chainpatterns9.ErrorContext:2"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorHandler:1", "callee_meth": "handle:2"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns9.NotFoundHandler:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns9.ErrorHandler:2", "callee_meth": "handle:3"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:2", "caller_meth": "handle:3", "callee_obj": "chainpatterns9.ServerErrorHandler:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorContext:3", "callee_meth": "chainpatterns9.ErrorContext:3"},
+    {"caller_obj": "chainpatterns9.ChainDemo9", "caller_meth": "main:1", "callee_obj": "chainpatterns9.ErrorHandler:1", "callee_meth": "handle:4"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns9.NotFoundHandler:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns9.ErrorHandler:2", "callee_meth": "handle:5"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns9.ServerErrorHandler:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns9.ErrorHandler:3", "callee_meth": "handle:6"},
+    {"caller_obj": "chainpatterns9.ErrorHandler:3", "caller_meth": "handle:6", "callee_obj": "chainpatterns9.DefaultErrorHandler:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns9.ErrorHandler:1", "contained_obj": "chainpatterns9.ServerErrorHandler:1"},
+    {"container_obj": "chainpatterns9.ErrorHandler:2", "contained_obj": "chainpatterns9.DefaultErrorHandler:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns9.ErrorHandler:1", "creator_meth": "ErrorHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.NotFoundHandler:1", "creator_meth": "NotFoundHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:2", "creator_meth": "ErrorHandler:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ServerErrorHandler:1", "creator_meth": "ServerErrorHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:3", "creator_meth": "ErrorHandler:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.DefaultErrorHandler:1", "creator_meth": "DefaultErrorHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorContext:1", "creator_meth": "chainpatterns9.ErrorContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.NotFoundHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:1", "creator_meth": "handle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorContext:2", "creator_meth": "chainpatterns9.ErrorContext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.NotFoundHandler:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ServerErrorHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:2", "creator_meth": "handle:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:1", "creator_meth": "handle:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorContext:3", "creator_meth": "chainpatterns9.ErrorContext:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.NotFoundHandler:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ServerErrorHandler:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.DefaultErrorHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:3", "creator_meth": "handle:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:2", "creator_meth": "handle:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ErrorHandler:1", "creator_meth": "handle:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns9.ChainDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns9.DefaultErrorHandler", "right": "chainpatterns9.NotFoundHandler", "reason": "share_super:ErrorHandler"},
+    {"left": "chainpatterns9.DefaultErrorHandler", "right": "chainpatterns9.ServerErrorHandler", "reason": "share_super:ErrorHandler"},
+    {"left": "chainpatterns9.NotFoundHandler", "right": "chainpatterns9.ServerErrorHandler", "reason": "share_super:ErrorHandler"}
+  ]
+}

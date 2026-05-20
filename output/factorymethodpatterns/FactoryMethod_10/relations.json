@@ -1,0 +1,51 @@
+{
+  "parent_child": [
+    {"parent": "FormatterCreator", "child": "factorymethodpatterns10.JsonFormatterCreator"},
+    {"parent": "FormatterCreator", "child": "factorymethodpatterns10.XmlFormatterCreator"}
+  ],
+  "interface_implementation": [
+    {"interface": "MessageFormatter", "implementation": "factorymethodpatterns10.JsonFormatter"},
+    {"interface": "MessageFormatter", "implementation": "factorymethodpatterns10.XmlFormatter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns10.FactoryMethodDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns10.FactoryMethodDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns10.FactoryMethodDemo10", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "callee_meth": "JsonFormatterCreator:1"},
+    {"caller_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "caller_meth": "JsonFormatterCreator:1", "callee_obj": "factorymethodpatterns10.FormatterCreator:1", "callee_meth": "FormatterCreator:1"},
+    {"caller_obj": "factorymethodpatterns10.FactoryMethodDemo10", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "callee_meth": "XmlFormatterCreator:1"},
+    {"caller_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "caller_meth": "XmlFormatterCreator:1", "callee_obj": "factorymethodpatterns10.FormatterCreator:2", "callee_meth": "FormatterCreator:2"},
+    {"caller_obj": "factorymethodpatterns10.FactoryMethodDemo10", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns10.FormatterCreator:1", "callee_meth": "sendFormatted:1"},
+    {"caller_obj": "factorymethodpatterns10.FormatterCreator:1", "caller_meth": "sendFormatted:1", "callee_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "callee_meth": "createFormatter:1"},
+    {"caller_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "caller_meth": "createFormatter:1", "callee_obj": "factorymethodpatterns10.JsonFormatter:1", "callee_meth": "JsonFormatter:1"},
+    {"caller_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "caller_meth": "createFormatter:1", "callee_obj": "factorymethodpatterns10.JsonFormatter:1", "callee_meth": "format:1"},
+    {"caller_obj": "factorymethodpatterns10.FormatterCreator:1", "caller_meth": "sendFormatted:1", "callee_obj": "factorymethodpatterns10.JsonFormatter:1", "callee_meth": "format:2"},
+    {"caller_obj": "factorymethodpatterns10.FactoryMethodDemo10", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns10.FormatterCreator:2", "callee_meth": "sendFormatted:2"},
+    {"caller_obj": "factorymethodpatterns10.FormatterCreator:2", "caller_meth": "sendFormatted:2", "callee_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "callee_meth": "createFormatter:1"},
+    {"caller_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "caller_meth": "createFormatter:1", "callee_obj": "factorymethodpatterns10.XmlFormatter:1", "callee_meth": "XmlFormatter:1"},
+    {"caller_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "caller_meth": "createFormatter:1", "callee_obj": "factorymethodpatterns10.XmlFormatter:1", "callee_meth": "format:1"},
+    {"caller_obj": "factorymethodpatterns10.FormatterCreator:2", "caller_meth": "sendFormatted:2", "callee_obj": "factorymethodpatterns10.XmlFormatter:1", "callee_meth": "format:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns10.FormatterCreator:1", "creator_meth": "FormatterCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "creator_meth": "JsonFormatterCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.FormatterCreator:2", "creator_meth": "FormatterCreator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "creator_meth": "XmlFormatterCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.JsonFormatter:1", "creator_meth": "JsonFormatter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.JsonFormatterCreator:1", "creator_meth": "createFormatter:1", "instance_obj": "factorymethodpatterns10.JsonFormatter:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.FormatterCreator:1", "creator_meth": "sendFormatted:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.XmlFormatter:1", "creator_meth": "XmlFormatter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.XmlFormatterCreator:1", "creator_meth": "createFormatter:1", "instance_obj": "factorymethodpatterns10.XmlFormatter:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.FormatterCreator:2", "creator_meth": "sendFormatted:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns10.FactoryMethodDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns10.JsonFormatterCreator", "right": "factorymethodpatterns10.XmlFormatterCreator", "reason": "share_super:FormatterCreator"},
+    {"left": "factorymethodpatterns10.JsonFormatter", "right": "factorymethodpatterns10.XmlFormatter", "reason": "share_interface:MessageFormatter"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "User": "V",
+    "java.util.ArrayList (id=31)": "W",
+    "mediatorpatterns5.GameLobbyMediator": "X",
+    "mediatorpatterns5.MediatorDemo5": "Y",
+    "mediatorpatterns5.PlayerUser": "Z",
+    "mediatorpatterns5.User": "A"
+  },
+  "interfaces": {
+    "ChatMediator": "∧B"
+  },
+  "objects": {
+    "mediatorpatterns5.GameLobbyMediator:1": "u",
+    "mediatorpatterns5.PlayerUser:1": "v",
+    "mediatorpatterns5.User:1": "w",
+    "mediatorpatterns5.PlayerUser:2": "x",
+    "mediatorpatterns5.User:2": "y",
+    "mediatorpatterns5.PlayerUser:3": "z",
+    "mediatorpatterns5.User:3": "a"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

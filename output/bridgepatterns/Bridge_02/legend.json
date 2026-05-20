@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Shape": "V",
+    "bridgepatterns2.BlueColor": "W",
+    "bridgepatterns2.Circle": "X",
+    "bridgepatterns2.Rectangle": "Y",
+    "bridgepatterns2.RedColor": "Z",
+    "bridgepatterns2.Shape": "A",
+    "bridgepatterns2.ShapeDemo": "B"
+  },
+  "interfaces": {
+    "Color": "∧C"
+  },
+  "objects": {
+    "bridgepatterns2.RedColor:1": "u",
+    "bridgepatterns2.Circle:1": "v",
+    "bridgepatterns2.Shape:1": "w",
+    "bridgepatterns2.BlueColor:1": "x",
+    "bridgepatterns2.Rectangle:1": "y",
+    "bridgepatterns2.Shape:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

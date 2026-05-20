@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns6.MenuCollection
+MyIterator,iteratorpatterns6.MenuIterator

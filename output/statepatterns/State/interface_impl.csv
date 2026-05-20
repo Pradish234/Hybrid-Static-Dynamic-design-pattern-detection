@@ -1,0 +1,4 @@
+interface,implementation
+DocumentState,statepatterns.DraftState
+DocumentState,statepatterns.ModerationState
+DocumentState,statepatterns.PublishedState

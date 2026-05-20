@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "Payment", "child": "bridgepatterns8.OnlinePayment"}
+  ],
+  "interface_implementation": [
+    {"interface": "PaymentGateway", "implementation": "bridgepatterns8.PaypalGateway"},
+    {"interface": "PaymentGateway", "implementation": "bridgepatterns8.StripeGateway"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns8.PaymentDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns8.PaymentDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.StripeGateway:1", "callee_meth": "StripeGateway:1"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.OnlinePayment:1", "callee_meth": "bridgepatterns8.OnlinePayment:1"},
+    {"caller_obj": "bridgepatterns8.OnlinePayment:1", "caller_meth": "bridgepatterns8.OnlinePayment:1", "callee_obj": "bridgepatterns8.Payment:1", "callee_meth": "bridgepatterns8.Payment:1"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.OnlinePayment:1", "callee_meth": "make:1"},
+    {"caller_obj": "bridgepatterns8.OnlinePayment:1", "caller_meth": "make:1", "callee_obj": "bridgepatterns8.StripeGateway:1", "callee_meth": "process:1"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.PaypalGateway:1", "callee_meth": "PaypalGateway:1"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.OnlinePayment:2", "callee_meth": "bridgepatterns8.OnlinePayment:2"},
+    {"caller_obj": "bridgepatterns8.OnlinePayment:2", "caller_meth": "bridgepatterns8.OnlinePayment:2", "callee_obj": "bridgepatterns8.Payment:2", "callee_meth": "bridgepatterns8.Payment:2"},
+    {"caller_obj": "bridgepatterns8.PaymentDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns8.OnlinePayment:2", "callee_meth": "make:2"},
+    {"caller_obj": "bridgepatterns8.OnlinePayment:2", "caller_meth": "make:2", "callee_obj": "bridgepatterns8.PaypalGateway:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns8.Payment:1", "contained_obj": "bridgepatterns8.StripeGateway:1"},
+    {"container_obj": "bridgepatterns8.Payment:2", "contained_obj": "bridgepatterns8.PaypalGateway:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns8.StripeGateway:1", "creator_meth": "StripeGateway:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.Payment:1", "creator_meth": "bridgepatterns8.Payment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.OnlinePayment:1", "creator_meth": "bridgepatterns8.OnlinePayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.StripeGateway:1", "creator_meth": "process:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.OnlinePayment:1", "creator_meth": "make:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.PaypalGateway:1", "creator_meth": "PaypalGateway:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.Payment:2", "creator_meth": "bridgepatterns8.Payment:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.OnlinePayment:2", "creator_meth": "bridgepatterns8.OnlinePayment:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.PaypalGateway:1", "creator_meth": "process:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.OnlinePayment:2", "creator_meth": "make:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns8.PaymentDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns8.PaypalGateway", "right": "bridgepatterns8.StripeGateway", "reason": "share_interface:PaymentGateway"}
+  ]
+}

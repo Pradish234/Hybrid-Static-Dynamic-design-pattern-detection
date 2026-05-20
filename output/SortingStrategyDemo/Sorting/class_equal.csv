@@ -1,0 +1,4 @@
+left,right,reason
+SortingStrategyDemo.MergeSortStrategy,SortingStrategyDemo.QuickSortStrategy,share_interface:SortStrategy
+SortingStrategyDemo.BubbleSortStrategy,SortingStrategyDemo.MergeSortStrategy,share_interface:SortStrategy
+SortingStrategyDemo.BubbleSortStrategy,SortingStrategyDemo.QuickSortStrategy,share_interface:SortStrategy

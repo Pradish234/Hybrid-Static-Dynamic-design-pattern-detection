@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns2.ProxyDemo2": "V",
+    "proxypatterns2.ProxyVideo": "W",
+    "proxypatterns2.RealVideo": "X"
+  },
+  "interfaces": {
+    "Video": "∧Y"
+  },
+  "objects": {
+    "proxypatterns2.ProxyVideo:1": "u",
+    "proxypatterns2.RealVideo:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

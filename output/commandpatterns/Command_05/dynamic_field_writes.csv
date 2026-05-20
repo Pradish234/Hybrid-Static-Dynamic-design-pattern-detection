@@ -1,0 +1,11 @@
+container_obj,contained_obj
+commandpatterns5.BankAccount:1,0
+commandpatterns5.DepositCommand:1,commandpatterns5.BankAccount:1
+commandpatterns5.DepositCommand:1,100
+commandpatterns5.BankAccount:1,100
+commandpatterns5.WithdrawCommand:1,commandpatterns5.BankAccount:1
+commandpatterns5.WithdrawCommand:1,40
+commandpatterns5.BankAccount:1,60
+commandpatterns5.DepositCommand:2,commandpatterns5.BankAccount:1
+commandpatterns5.DepositCommand:2,60
+commandpatterns5.BankAccount:1,120

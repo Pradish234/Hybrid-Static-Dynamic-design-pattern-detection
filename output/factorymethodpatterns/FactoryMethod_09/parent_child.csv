@@ -1,0 +1,3 @@
+parent,child
+ReportCreator,factorymethodpatterns9.SummaryReportCreator
+ReportCreator,factorymethodpatterns9.DetailedReportCreator

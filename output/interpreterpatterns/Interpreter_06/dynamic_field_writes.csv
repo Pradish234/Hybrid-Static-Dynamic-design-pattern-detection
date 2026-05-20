@@ -1,0 +1,4 @@
+container_obj,contained_obj
+interpreterpatterns6.NotExpr:1,interpreterpatterns6.LogicVar:2
+interpreterpatterns6.OrExpr:1,interpreterpatterns6.LogicVar:1
+interpreterpatterns6.OrExpr:1,interpreterpatterns6.NotExpr:1

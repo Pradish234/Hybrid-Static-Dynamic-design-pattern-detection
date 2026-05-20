@@ -1,0 +1,65 @@
+{
+  "parent_child": [
+    {"parent": "User", "child": "mediatorpatterns.ConcreteUser"}
+  ],
+  "interface_implementation": [
+    {"interface": "ChatMediator", "implementation": "mediatorpatterns.ChatRoomMediator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "mediatorpatterns.MediatorDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "mediatorpatterns.MediatorDemo", "callee_meth": "main:1"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "ChatRoomMediator:1"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ConcreteUser:1", "callee_meth": "mediatorpatterns.ConcreteUser:1"},
+    {"caller_obj": "mediatorpatterns.ConcreteUser:1", "caller_meth": "mediatorpatterns.ConcreteUser:1", "callee_obj": "mediatorpatterns.User:1", "callee_meth": "mediatorpatterns.User:1"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ConcreteUser:2", "callee_meth": "mediatorpatterns.ConcreteUser:2"},
+    {"caller_obj": "mediatorpatterns.ConcreteUser:2", "caller_meth": "mediatorpatterns.ConcreteUser:2", "callee_obj": "mediatorpatterns.User:2", "callee_meth": "mediatorpatterns.User:2"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ConcreteUser:3", "callee_meth": "mediatorpatterns.ConcreteUser:3"},
+    {"caller_obj": "mediatorpatterns.ConcreteUser:3", "caller_meth": "mediatorpatterns.ConcreteUser:3", "callee_obj": "mediatorpatterns.User:3", "callee_meth": "mediatorpatterns.User:3"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "registerUser:1"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "registerUser:2"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "registerUser:3"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ConcreteUser:1", "callee_meth": "send:1"},
+    {"caller_obj": "mediatorpatterns.ConcreteUser:1", "caller_meth": "send:1", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "sendMessage:1"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns.User:1", "callee_meth": "getName:1"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns.ConcreteUser:2", "callee_meth": "receive:1"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns.User:1", "callee_meth": "getName:2"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns.ConcreteUser:3", "callee_meth": "receive:2"},
+    {"caller_obj": "mediatorpatterns.MediatorDemo", "caller_meth": "main:1", "callee_obj": "mediatorpatterns.ConcreteUser:2", "callee_meth": "send:2"},
+    {"caller_obj": "mediatorpatterns.ConcreteUser:2", "caller_meth": "send:2", "callee_obj": "mediatorpatterns.ChatRoomMediator:1", "callee_meth": "sendMessage:2"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns.User:2", "callee_meth": "getName:3"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns.ConcreteUser:1", "callee_meth": "receive:3"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns.User:2", "callee_meth": "getName:4"},
+    {"caller_obj": "mediatorpatterns.ChatRoomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns.ConcreteUser:3", "callee_meth": "receive:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "mediatorpatterns.ChatRoomMediator:1", "contained_obj": "java.util.ArrayList (id=31)"},
+    {"container_obj": "mediatorpatterns.User:1", "contained_obj": "mediatorpatterns.ChatRoomMediator:1"},
+    {"container_obj": "mediatorpatterns.User:2", "contained_obj": "mediatorpatterns.ChatRoomMediator:1"},
+    {"container_obj": "mediatorpatterns.User:3", "contained_obj": "mediatorpatterns.ChatRoomMediator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "ChatRoomMediator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.User:1", "creator_meth": "mediatorpatterns.User:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:1", "creator_meth": "mediatorpatterns.ConcreteUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.User:2", "creator_meth": "mediatorpatterns.User:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:2", "creator_meth": "mediatorpatterns.ConcreteUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.User:3", "creator_meth": "mediatorpatterns.User:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:3", "creator_meth": "mediatorpatterns.ConcreteUser:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "registerUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "registerUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "registerUser:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:2", "creator_meth": "receive:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:3", "creator_meth": "receive:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:1", "creator_meth": "receive:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:3", "creator_meth": "receive:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ChatRoomMediator:1", "creator_meth": "sendMessage:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.ConcreteUser:2", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns.MediatorDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

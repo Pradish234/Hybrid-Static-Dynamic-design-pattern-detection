@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns3.FacadeDemo3,main:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.AccountService:1,AccountService:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.LedgerService:1,LedgerService:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.NotificationService:1,NotificationService:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.BankFacade:1,facadepatterns3.BankFacade:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.BankFacade:1,deposit:1
+facadepatterns3.BankFacade:1,deposit:1,facadepatterns3.AccountService:1,validateAccount:1
+facadepatterns3.BankFacade:1,deposit:1,facadepatterns3.LedgerService:1,credit:1
+facadepatterns3.BankFacade:1,deposit:1,facadepatterns3.NotificationService:1,sendNotification:1
+facadepatterns3.FacadeDemo3,main:1,facadepatterns3.BankFacade:1,withdraw:1
+facadepatterns3.BankFacade:1,withdraw:1,facadepatterns3.AccountService:1,validateAccount:2
+facadepatterns3.BankFacade:1,withdraw:1,facadepatterns3.LedgerService:1,debit:1
+facadepatterns3.BankFacade:1,withdraw:1,facadepatterns3.NotificationService:1,sendNotification:2

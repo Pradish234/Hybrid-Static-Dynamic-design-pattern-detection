@@ -1,0 +1,3 @@
+left,right,reason
+decoratorpatterns9.BasePriceCalculator,decoratorpatterns9.PriceDecorator,share_interface:PriceCalculator
+decoratorpatterns9.CouponDiscountDecorator,decoratorpatterns9.SeasonalDiscountDecorator,share_super:PriceDecorator

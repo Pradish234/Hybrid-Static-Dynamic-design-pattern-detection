@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+facadepatterns3.AccountService:1,AccountService:1,<void>,1
+facadepatterns3.LedgerService:1,LedgerService:1,<void>,1
+facadepatterns3.NotificationService:1,NotificationService:1,<void>,1
+facadepatterns3.BankFacade:1,facadepatterns3.BankFacade:1,<void>,1
+facadepatterns3.AccountService:1,validateAccount:1,true,1
+facadepatterns3.LedgerService:1,credit:1,<void>,1
+facadepatterns3.NotificationService:1,sendNotification:1,<void>,1
+facadepatterns3.BankFacade:1,deposit:1,<void>,1
+facadepatterns3.AccountService:1,validateAccount:2,true,1
+facadepatterns3.LedgerService:1,debit:1,<void>,1
+facadepatterns3.NotificationService:1,sendNotification:2,<void>,1
+facadepatterns3.BankFacade:1,withdraw:1,<void>,1
+facadepatterns3.FacadeDemo3,main:1,<void>,1

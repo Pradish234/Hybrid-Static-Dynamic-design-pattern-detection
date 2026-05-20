@@ -1,0 +1,2 @@
+left,right,reason
+statepatterns9.ClosedState,statepatterns9.OpenState,share_interface:DoorState

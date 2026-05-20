@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns3.ProxyDemo3": "V",
+    "proxypatterns3.RealService": "W",
+    "proxypatterns3.SecureProxy": "X"
+  },
+  "interfaces": {
+    "Service": "∧Y"
+  },
+  "objects": {
+    "proxypatterns3.SecureProxy:1": "u",
+    "proxypatterns3.RealService:1": "v",
+    "proxypatterns3.SecureProxy:2": "w",
+    "proxypatterns3.RealService:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

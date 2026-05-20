@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo6.ConsoleLogStrategy,SortingStrategyDemo6.FileLogStrategy,share_interface:LogStrategy

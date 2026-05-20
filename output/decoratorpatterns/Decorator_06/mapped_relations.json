@@ -1,0 +1,284 @@
+{
+  "parent_child": [
+    {
+      "parent": "Y",
+      "child": "B"
+    },
+    {
+      "parent": "Y",
+      "child": "C"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧E",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "D"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "decoratorpatterns6.DecoratorDemo6"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BasicTicket:1",
+      "callee_meth": "BasicTicket:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.DecoratorDemo6",
+        "callee_obj_raw": "decoratorpatterns6.BasicTicket:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.decoratorpatterns6.MealDecorator:1",
+      "callee_meth": "decoratorpatterns6.MealDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.DecoratorDemo6",
+        "callee_obj_raw": "decoratorpatterns6.MealDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.decoratorpatterns6.MealDecorator:1",
+      "caller_meth": "decoratorpatterns6.MealDecorator:1",
+      "callee_obj": "w.decoratorpatterns6.TicketDecorator:1",
+      "callee_meth": "decoratorpatterns6.TicketDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.MealDecorator:1",
+        "callee_obj_raw": "decoratorpatterns6.TicketDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.decoratorpatterns6.SeatUpgradeDecorator:1",
+      "callee_meth": "decoratorpatterns6.SeatUpgradeDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.DecoratorDemo6",
+        "callee_obj_raw": "decoratorpatterns6.SeatUpgradeDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.decoratorpatterns6.SeatUpgradeDecorator:1",
+      "caller_meth": "decoratorpatterns6.SeatUpgradeDecorator:1",
+      "callee_obj": "y.decoratorpatterns6.TicketDecorator:2",
+      "callee_meth": "decoratorpatterns6.TicketDecorator:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.SeatUpgradeDecorator:1",
+        "callee_obj_raw": "decoratorpatterns6.TicketDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.DecoratorDemo6",
+        "callee_obj_raw": "decoratorpatterns6.SeatUpgradeDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.price:1",
+      "caller_meth": "price:1",
+      "callee_obj": "y.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.SeatUpgradeDecorator:1",
+        "callee_obj_raw": "decoratorpatterns6.TicketDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "y.price:1",
+      "caller_meth": "price:1",
+      "callee_obj": "v.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.TicketDecorator:2",
+        "callee_obj_raw": "decoratorpatterns6.MealDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.price:1",
+      "caller_meth": "price:1",
+      "callee_obj": "w.price:2",
+      "callee_meth": "price:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.MealDecorator:1",
+        "callee_obj_raw": "decoratorpatterns6.TicketDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "w.price:2",
+      "caller_meth": "price:2",
+      "callee_obj": "u.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns6.TicketDecorator:1",
+        "callee_obj_raw": "decoratorpatterns6.BasicTicket:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "decoratorpatterns6.TicketDecorator:1",
+        "contained_raw": "decoratorpatterns6.BasicTicket:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "decoratorpatterns6.TicketDecorator:2",
+        "contained_raw": "decoratorpatterns6.MealDecorator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BasicTicket:1",
+      "creator_meth": "BasicTicket:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.BasicTicket:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.decoratorpatterns6.TicketDecorator:1",
+      "creator_meth": "decoratorpatterns6.TicketDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.TicketDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decoratorpatterns6.MealDecorator:1",
+      "creator_meth": "decoratorpatterns6.MealDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.MealDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.decoratorpatterns6.TicketDecorator:2",
+      "creator_meth": "decoratorpatterns6.TicketDecorator:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.TicketDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.decoratorpatterns6.SeatUpgradeDecorator:1",
+      "creator_meth": "decoratorpatterns6.SeatUpgradeDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.SeatUpgradeDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.BasicTicket:1",
+        "instance_raw": "100.0"
+      }
+    },
+    {
+      "creator_obj": "w.price:2",
+      "creator_meth": "price:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.TicketDecorator:1",
+        "instance_raw": "100.0"
+      }
+    },
+    {
+      "creator_obj": "v.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.MealDecorator:1",
+        "instance_raw": "130.0"
+      }
+    },
+    {
+      "creator_obj": "y.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.TicketDecorator:2",
+        "instance_raw": "130.0"
+      }
+    },
+    {
+      "creator_obj": "x.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.SeatUpgradeDecorator:1",
+        "instance_raw": "180.0"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns6.DecoratorDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "D",
+      "reason": "share_interface:Ticket"
+    },
+    {
+      "left": "B",
+      "right": "C",
+      "reason": "share_super:TicketDecorator"
+    }
+  ],
+  "_source_file": "output\\decoratorpatterns\\Decorator_06\\relations.json"
+}

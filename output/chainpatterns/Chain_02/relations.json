@@ -1,0 +1,66 @@
+{
+  "parent_child": [
+    {"parent": "Logger", "child": "chainpatterns2.InfoLogger"},
+    {"parent": "Logger", "child": "chainpatterns2.WarnLogger"},
+    {"parent": "Logger", "child": "chainpatterns2.ErrorLogger"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns2.ChainDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns2.ChainDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.InfoLogger:1", "callee_meth": "chainpatterns2.InfoLogger:1"},
+    {"caller_obj": "chainpatterns2.InfoLogger:1", "caller_meth": "chainpatterns2.InfoLogger:1", "callee_obj": "chainpatterns2.Logger:1", "callee_meth": "chainpatterns2.Logger:1"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.WarnLogger:1", "callee_meth": "chainpatterns2.WarnLogger:1"},
+    {"caller_obj": "chainpatterns2.WarnLogger:1", "caller_meth": "chainpatterns2.WarnLogger:1", "callee_obj": "chainpatterns2.Logger:2", "callee_meth": "chainpatterns2.Logger:2"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.ErrorLogger:1", "callee_meth": "chainpatterns2.ErrorLogger:1"},
+    {"caller_obj": "chainpatterns2.ErrorLogger:1", "caller_meth": "chainpatterns2.ErrorLogger:1", "callee_obj": "chainpatterns2.Logger:3", "callee_meth": "chainpatterns2.Logger:3"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.Logger:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.Logger:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.Logger:1", "callee_meth": "log:1"},
+    {"caller_obj": "chainpatterns2.Logger:1", "caller_meth": "log:1", "callee_obj": "chainpatterns2.InfoLogger:1", "callee_meth": "write:1"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.Logger:1", "callee_meth": "log:2"},
+    {"caller_obj": "chainpatterns2.Logger:1", "caller_meth": "log:2", "callee_obj": "chainpatterns2.Logger:2", "callee_meth": "log:3"},
+    {"caller_obj": "chainpatterns2.Logger:2", "caller_meth": "log:3", "callee_obj": "chainpatterns2.WarnLogger:1", "callee_meth": "write:1"},
+    {"caller_obj": "chainpatterns2.ChainDemo2", "caller_meth": "main:1", "callee_obj": "chainpatterns2.Logger:1", "callee_meth": "log:4"},
+    {"caller_obj": "chainpatterns2.Logger:1", "caller_meth": "log:4", "callee_obj": "chainpatterns2.Logger:2", "callee_meth": "log:5"},
+    {"caller_obj": "chainpatterns2.Logger:2", "caller_meth": "log:5", "callee_obj": "chainpatterns2.Logger:3", "callee_meth": "log:6"},
+    {"caller_obj": "chainpatterns2.Logger:3", "caller_meth": "log:6", "callee_obj": "chainpatterns2.ErrorLogger:1", "callee_meth": "write:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns2.Logger:1", "contained_obj": "1"},
+    {"container_obj": "chainpatterns2.Logger:2", "contained_obj": "2"},
+    {"container_obj": "chainpatterns2.Logger:3", "contained_obj": "3"},
+    {"container_obj": "chainpatterns2.Logger:1", "contained_obj": "chainpatterns2.WarnLogger:1"},
+    {"container_obj": "chainpatterns2.Logger:2", "contained_obj": "chainpatterns2.ErrorLogger:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns2.Logger:1", "creator_meth": "chainpatterns2.Logger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.InfoLogger:1", "creator_meth": "chainpatterns2.InfoLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:2", "creator_meth": "chainpatterns2.Logger:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.WarnLogger:1", "creator_meth": "chainpatterns2.WarnLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:3", "creator_meth": "chainpatterns2.Logger:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.ErrorLogger:1", "creator_meth": "chainpatterns2.ErrorLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.InfoLogger:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.WarnLogger:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:2", "creator_meth": "log:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.ErrorLogger:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:3", "creator_meth": "log:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:2", "creator_meth": "log:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.Logger:1", "creator_meth": "log:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns2.ChainDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns2.ErrorLogger", "right": "chainpatterns2.InfoLogger", "reason": "share_super:Logger"},
+    {"left": "chainpatterns2.ErrorLogger", "right": "chainpatterns2.WarnLogger", "reason": "share_super:Logger"},
+    {"left": "chainpatterns2.InfoLogger", "right": "chainpatterns2.WarnLogger", "reason": "share_super:Logger"}
+  ]
+}

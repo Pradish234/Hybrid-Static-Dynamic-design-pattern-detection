@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns3.DarkButton": "V",
+    "abstractfactorypatterns3.DarkPanel": "W",
+    "abstractfactorypatterns3.DarkThemeFactory": "X",
+    "abstractfactorypatterns3.LightButton": "Y",
+    "abstractfactorypatterns3.LightPanel": "Z",
+    "abstractfactorypatterns3.LightThemeFactory": "A",
+    "abstractfactorypatterns3.ThemeDemo": "B"
+  },
+  "interfaces": {
+    "ThemeButton": "∧C",
+    "ThemeFactory": "∧D",
+    "ThemePanel": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns3.DarkThemeFactory:1": "u",
+    "abstractfactorypatterns3.DarkButton:1": "v",
+    "abstractfactorypatterns3.DarkPanel:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

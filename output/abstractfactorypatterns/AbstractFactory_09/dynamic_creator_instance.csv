@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns9.ForestWorldFactory:1,ForestWorldFactory:1,<void>,1
+abstractfactorypatterns9.ForestTerrain:1,ForestTerrain:1,<void>,1
+abstractfactorypatterns9.ForestWorldFactory:1,createTerrain:1,abstractfactorypatterns9.ForestTerrain:1,1
+abstractfactorypatterns9.ForestEnemy:1,ForestEnemy:1,<void>,1
+abstractfactorypatterns9.ForestWorldFactory:1,createEnemy:1,abstractfactorypatterns9.ForestEnemy:1,1
+abstractfactorypatterns9.ForestTerrain:1,describe:1,<void>,1
+abstractfactorypatterns9.ForestEnemy:1,attack:1,<void>,1
+abstractfactorypatterns9.WorldDemo,main:1,<void>,1

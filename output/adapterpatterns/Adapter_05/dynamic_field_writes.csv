@@ -1,0 +1,2 @@
+container_obj,contained_obj
+adapterpatterns5.SlackAdapter:1,adapterpatterns5.LegacySlackClient:1

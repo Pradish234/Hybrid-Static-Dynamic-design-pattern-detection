@@ -1,0 +1,64 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns3.WriteCommand"},
+    {"interface": "Command", "implementation": "commandpatterns3.ClearCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns3.CommandDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns3.CommandDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.TextEditor:1", "callee_meth": "TextEditor:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "EditorInvoker:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.WriteCommand:1", "callee_meth": "commandpatterns3.WriteCommand:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "setCommand:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "click:1"},
+    {"caller_obj": "commandpatterns3.EditorInvoker:1", "caller_meth": "click:1", "callee_obj": "commandpatterns3.WriteCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns3.WriteCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns3.TextEditor:1", "callee_meth": "write:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.WriteCommand:2", "callee_meth": "commandpatterns3.WriteCommand:2"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "setCommand:2"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "click:2"},
+    {"caller_obj": "commandpatterns3.EditorInvoker:1", "caller_meth": "click:2", "callee_obj": "commandpatterns3.WriteCommand:2", "callee_meth": "execute:2"},
+    {"caller_obj": "commandpatterns3.WriteCommand:2", "caller_meth": "execute:2", "callee_obj": "commandpatterns3.TextEditor:1", "callee_meth": "write:2"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.ClearCommand:1", "callee_meth": "commandpatterns3.ClearCommand:1"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "setCommand:3"},
+    {"caller_obj": "commandpatterns3.CommandDemo3", "caller_meth": "main:1", "callee_obj": "commandpatterns3.EditorInvoker:1", "callee_meth": "click:3"},
+    {"caller_obj": "commandpatterns3.EditorInvoker:1", "caller_meth": "click:3", "callee_obj": "commandpatterns3.ClearCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns3.ClearCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns3.TextEditor:1", "callee_meth": "clear:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns3.WriteCommand:1", "contained_obj": "commandpatterns3.TextEditor:1"},
+    {"container_obj": "commandpatterns3.EditorInvoker:1", "contained_obj": "commandpatterns3.WriteCommand:1"},
+    {"container_obj": "commandpatterns3.WriteCommand:2", "contained_obj": "commandpatterns3.TextEditor:1"},
+    {"container_obj": "commandpatterns3.EditorInvoker:1", "contained_obj": "commandpatterns3.WriteCommand:2"},
+    {"container_obj": "commandpatterns3.ClearCommand:1", "contained_obj": "commandpatterns3.TextEditor:1"},
+    {"container_obj": "commandpatterns3.EditorInvoker:1", "contained_obj": "commandpatterns3.ClearCommand:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns3.TextEditor:1", "creator_meth": "TextEditor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "EditorInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.WriteCommand:1", "creator_meth": "commandpatterns3.WriteCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "setCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.TextEditor:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.WriteCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "click:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.WriteCommand:2", "creator_meth": "commandpatterns3.WriteCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "setCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.TextEditor:1", "creator_meth": "write:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.WriteCommand:2", "creator_meth": "execute:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "click:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.ClearCommand:1", "creator_meth": "commandpatterns3.ClearCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "setCommand:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.TextEditor:1", "creator_meth": "clear:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.ClearCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.EditorInvoker:1", "creator_meth": "click:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns3.CommandDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns3.ClearCommand", "right": "commandpatterns3.WriteCommand", "reason": "share_interface:Command"}
+  ]
+}

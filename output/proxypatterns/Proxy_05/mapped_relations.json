@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Y",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns5.ProxyDemo5"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.proxypatterns5.FileReaderProxy:1",
+      "callee_meth": "proxypatterns5.FileReaderProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.ProxyDemo5",
+        "callee_obj_raw": "proxypatterns5.FileReaderProxy:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.read:1",
+      "callee_meth": "read:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.ProxyDemo5",
+        "callee_obj_raw": "proxypatterns5.FileReaderProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.read:1",
+      "caller_meth": "read:1",
+      "callee_obj": "v.proxypatterns5.RealFileReader:1",
+      "callee_meth": "proxypatterns5.RealFileReader:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.FileReaderProxy:1",
+        "callee_obj_raw": "proxypatterns5.RealFileReader:1"
+      }
+    },
+    {
+      "caller_obj": "u.read:1",
+      "caller_meth": "read:1",
+      "callee_obj": "v.read:1",
+      "callee_meth": "read:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.FileReaderProxy:1",
+        "callee_obj_raw": "proxypatterns5.RealFileReader:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.read:2",
+      "callee_meth": "read:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.ProxyDemo5",
+        "callee_obj_raw": "proxypatterns5.FileReaderProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.read:2",
+      "caller_meth": "read:2",
+      "callee_obj": "v.read:2",
+      "callee_meth": "read:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns5.FileReaderProxy:1",
+        "callee_obj_raw": "proxypatterns5.RealFileReader:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns5.FileReaderProxy:1",
+        "contained_raw": "proxypatterns5.RealFileReader:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.proxypatterns5.FileReaderProxy:1",
+      "creator_meth": "proxypatterns5.FileReaderProxy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.FileReaderProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.proxypatterns5.RealFileReader:1",
+      "creator_meth": "proxypatterns5.RealFileReader:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.RealFileReader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.read:1",
+      "creator_meth": "read:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.RealFileReader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.read:1",
+      "creator_meth": "read:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.FileReaderProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.read:2",
+      "creator_meth": "read:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.RealFileReader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.read:2",
+      "creator_meth": "read:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.FileReaderProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns5.ProxyDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:Reader"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_05\\relations.json"
+}

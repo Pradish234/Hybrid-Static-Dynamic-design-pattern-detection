@@ -1,0 +1,544 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "A"
+    },
+    {
+      "parent": "V",
+      "child": "B"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "chainpatterns6.ChainDemo6"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.KeywordFilter:1",
+      "callee_meth": "KeywordFilter:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.KeywordFilter:1"
+      }
+    },
+    {
+      "caller_obj": "u.KeywordFilter:1",
+      "caller_meth": "KeywordFilter:1",
+      "callee_obj": "v.EmailFilter:1",
+      "callee_meth": "EmailFilter:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.KeywordFilter:1",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.LinkFilter:1",
+      "callee_meth": "LinkFilter:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.LinkFilter:1"
+      }
+    },
+    {
+      "caller_obj": "w.LinkFilter:1",
+      "caller_meth": "LinkFilter:1",
+      "callee_obj": "x.EmailFilter:2",
+      "callee_meth": "EmailFilter:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.LinkFilter:1",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.DefaultInbox:1",
+      "callee_meth": "DefaultInbox:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.DefaultInbox:1"
+      }
+    },
+    {
+      "caller_obj": "y.DefaultInbox:1",
+      "caller_meth": "DefaultInbox:1",
+      "callee_obj": "z.EmailFilter:3",
+      "callee_meth": "EmailFilter:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.DefaultInbox:1",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setNext:1",
+      "callee_meth": "setNext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.setNext:2",
+      "callee_meth": "setNext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.chainpatterns6.Email:1",
+      "callee_meth": "chainpatterns6.Email:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.Email:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.filter:1",
+      "callee_meth": "filter:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:1"
+      }
+    },
+    {
+      "caller_obj": "v.filter:1",
+      "caller_meth": "filter:1",
+      "callee_obj": "u.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:1",
+        "callee_obj_raw": "chainpatterns6.KeywordFilter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "b.chainpatterns6.Email:2",
+      "callee_meth": "chainpatterns6.Email:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.Email:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.filter:2",
+      "callee_meth": "filter:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:1"
+      }
+    },
+    {
+      "caller_obj": "v.filter:2",
+      "caller_meth": "filter:2",
+      "callee_obj": "u.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:1",
+        "callee_obj_raw": "chainpatterns6.KeywordFilter:1"
+      }
+    },
+    {
+      "caller_obj": "v.filter:2",
+      "caller_meth": "filter:2",
+      "callee_obj": "x.filter:3",
+      "callee_meth": "filter:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:1",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:2"
+      }
+    },
+    {
+      "caller_obj": "x.filter:3",
+      "caller_meth": "filter:3",
+      "callee_obj": "w.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:2",
+        "callee_obj_raw": "chainpatterns6.LinkFilter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "c.chainpatterns6.Email:3",
+      "callee_meth": "chainpatterns6.Email:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.Email:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.filter:4",
+      "callee_meth": "filter:4",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.ChainDemo6",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:1"
+      }
+    },
+    {
+      "caller_obj": "v.filter:4",
+      "caller_meth": "filter:4",
+      "callee_obj": "u.process:3",
+      "callee_meth": "process:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:1",
+        "callee_obj_raw": "chainpatterns6.KeywordFilter:1"
+      }
+    },
+    {
+      "caller_obj": "v.filter:4",
+      "caller_meth": "filter:4",
+      "callee_obj": "x.filter:5",
+      "callee_meth": "filter:5",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:1",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:2"
+      }
+    },
+    {
+      "caller_obj": "x.filter:5",
+      "caller_meth": "filter:5",
+      "callee_obj": "w.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:2",
+        "callee_obj_raw": "chainpatterns6.LinkFilter:1"
+      }
+    },
+    {
+      "caller_obj": "x.filter:5",
+      "caller_meth": "filter:5",
+      "callee_obj": "z.filter:6",
+      "callee_meth": "filter:6",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:2",
+        "callee_obj_raw": "chainpatterns6.EmailFilter:3"
+      }
+    },
+    {
+      "caller_obj": "z.filter:6",
+      "caller_meth": "filter:6",
+      "callee_obj": "y.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns6.EmailFilter:3",
+        "callee_obj_raw": "chainpatterns6.DefaultInbox:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "chainpatterns6.EmailFilter:1",
+        "contained_raw": "chainpatterns6.LinkFilter:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "chainpatterns6.EmailFilter:2",
+        "contained_raw": "chainpatterns6.DefaultInbox:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.EmailFilter:1",
+      "creator_meth": "EmailFilter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.KeywordFilter:1",
+      "creator_meth": "KeywordFilter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.KeywordFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.EmailFilter:2",
+      "creator_meth": "EmailFilter:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.LinkFilter:1",
+      "creator_meth": "LinkFilter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.LinkFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.EmailFilter:3",
+      "creator_meth": "EmailFilter:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.DefaultInbox:1",
+      "creator_meth": "DefaultInbox:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.DefaultInbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setNext:1",
+      "creator_meth": "setNext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.setNext:2",
+      "creator_meth": "setNext:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.chainpatterns6.Email:1",
+      "creator_meth": "chainpatterns6.Email:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.Email:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.KeywordFilter:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.filter:1",
+      "creator_meth": "filter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.chainpatterns6.Email:2",
+      "creator_meth": "chainpatterns6.Email:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.Email:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.KeywordFilter:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.LinkFilter:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "x.filter:3",
+      "creator_meth": "filter:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.filter:2",
+      "creator_meth": "filter:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "c.chainpatterns6.Email:3",
+      "creator_meth": "chainpatterns6.Email:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.Email:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:3",
+      "creator_meth": "process:3",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.KeywordFilter:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.LinkFilter:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "y.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.DefaultInbox:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "z.filter:6",
+      "creator_meth": "filter:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.filter:5",
+      "creator_meth": "filter:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.filter:4",
+      "creator_meth": "filter:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.EmailFilter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns6.ChainDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_super:EmailFilter"
+    },
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_super:EmailFilter"
+    },
+    {
+      "left": "X",
+      "right": "B",
+      "reason": "share_super:EmailFilter"
+    }
+  ],
+  "_source_file": "output\\chainpatterns\\Chain_06\\relations.json"
+}

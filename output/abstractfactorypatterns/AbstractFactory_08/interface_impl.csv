@@ -1,0 +1,7 @@
+interface,implementation
+Body,abstractfactorypatterns8.HtmlBody
+ReportFactory,abstractfactorypatterns8.HtmlReportFactory
+Title,abstractfactorypatterns8.HtmlTitle
+Body,abstractfactorypatterns8.TextBody
+ReportFactory,abstractfactorypatterns8.TextReportFactory
+Title,abstractfactorypatterns8.TextTitle

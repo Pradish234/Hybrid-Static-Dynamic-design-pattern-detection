@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns5.ConcreteSubject
+IObserver,observerpatterns5.DesktopClientObserver
+IObserver,observerpatterns5.TabletClientObserver

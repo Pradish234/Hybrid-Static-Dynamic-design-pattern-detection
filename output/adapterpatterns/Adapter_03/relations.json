@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Logger", "implementation": "adapterpatterns3.ConsoleLogger"},
+    {"interface": "Logger", "implementation": "adapterpatterns3.FileLoggerAdapter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns3.LoggingDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns3.LoggingDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns3.LoggingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns3.ConsoleLogger:1", "callee_meth": "ConsoleLogger:1"},
+    {"caller_obj": "adapterpatterns3.LoggingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns3.ConsoleLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "adapterpatterns3.LoggingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns3.LegacyFileWriter:1", "callee_meth": "LegacyFileWriter:1"},
+    {"caller_obj": "adapterpatterns3.LoggingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns3.FileLoggerAdapter:1", "callee_meth": "adapterpatterns3.FileLoggerAdapter:1"},
+    {"caller_obj": "adapterpatterns3.LoggingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns3.FileLoggerAdapter:1", "callee_meth": "log:1"},
+    {"caller_obj": "adapterpatterns3.FileLoggerAdapter:1", "caller_meth": "log:1", "callee_obj": "adapterpatterns3.LegacyFileWriter:1", "callee_meth": "writeLine:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns3.FileLoggerAdapter:1", "contained_obj": "adapterpatterns3.LegacyFileWriter:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns3.ConsoleLogger:1", "creator_meth": "ConsoleLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.ConsoleLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.LegacyFileWriter:1", "creator_meth": "LegacyFileWriter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.FileLoggerAdapter:1", "creator_meth": "adapterpatterns3.FileLoggerAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.LegacyFileWriter:1", "creator_meth": "writeLine:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.FileLoggerAdapter:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns3.LoggingDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns3.ConsoleLogger", "right": "adapterpatterns3.FileLoggerAdapter", "reason": "share_interface:Logger"}
+  ]
+}

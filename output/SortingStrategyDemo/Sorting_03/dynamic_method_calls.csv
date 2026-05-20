@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo3.SortingStrategyDemo3,main:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.CardPaymentStrategy:1,CardPaymentStrategy:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.CheckoutContext:1,SortingStrategyDemo3.CheckoutContext:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.CheckoutContext:1,checkout:1
+SortingStrategyDemo3.CheckoutContext:1,checkout:1,SortingStrategyDemo3.CardPaymentStrategy:1,pay:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.UpiPaymentStrategy:1,UpiPaymentStrategy:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.CheckoutContext:1,setStrategy:1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,SortingStrategyDemo3.CheckoutContext:1,checkout:2
+SortingStrategyDemo3.CheckoutContext:1,checkout:2,SortingStrategyDemo3.UpiPaymentStrategy:1,pay:1

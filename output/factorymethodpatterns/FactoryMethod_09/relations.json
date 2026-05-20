@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "ReportCreator", "child": "factorymethodpatterns9.SummaryReportCreator"},
+    {"parent": "ReportCreator", "child": "factorymethodpatterns9.DetailedReportCreator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Report", "implementation": "factorymethodpatterns9.SummaryReport"},
+    {"interface": "Report", "implementation": "factorymethodpatterns9.DetailedReport"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns9.FactoryMethodDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns9.FactoryMethodDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns9.FactoryMethodDemo9", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns9.SummaryReportCreator:1", "callee_meth": "SummaryReportCreator:1"},
+    {"caller_obj": "factorymethodpatterns9.SummaryReportCreator:1", "caller_meth": "SummaryReportCreator:1", "callee_obj": "factorymethodpatterns9.ReportCreator:1", "callee_meth": "ReportCreator:1"},
+    {"caller_obj": "factorymethodpatterns9.FactoryMethodDemo9", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns9.DetailedReportCreator:1", "callee_meth": "DetailedReportCreator:1"},
+    {"caller_obj": "factorymethodpatterns9.DetailedReportCreator:1", "caller_meth": "DetailedReportCreator:1", "callee_obj": "factorymethodpatterns9.ReportCreator:2", "callee_meth": "ReportCreator:2"},
+    {"caller_obj": "factorymethodpatterns9.FactoryMethodDemo9", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns9.ReportCreator:1", "callee_meth": "showReport:1"},
+    {"caller_obj": "factorymethodpatterns9.ReportCreator:1", "caller_meth": "showReport:1", "callee_obj": "factorymethodpatterns9.SummaryReportCreator:1", "callee_meth": "createReport:1"},
+    {"caller_obj": "factorymethodpatterns9.SummaryReportCreator:1", "caller_meth": "createReport:1", "callee_obj": "factorymethodpatterns9.SummaryReport:1", "callee_meth": "SummaryReport:1"},
+    {"caller_obj": "factorymethodpatterns9.SummaryReportCreator:1", "caller_meth": "createReport:1", "callee_obj": "factorymethodpatterns9.SummaryReport:1", "callee_meth": "print:1"},
+    {"caller_obj": "factorymethodpatterns9.ReportCreator:1", "caller_meth": "showReport:1", "callee_obj": "factorymethodpatterns9.SummaryReport:1", "callee_meth": "print:2"},
+    {"caller_obj": "factorymethodpatterns9.FactoryMethodDemo9", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns9.ReportCreator:2", "callee_meth": "showReport:2"},
+    {"caller_obj": "factorymethodpatterns9.ReportCreator:2", "caller_meth": "showReport:2", "callee_obj": "factorymethodpatterns9.DetailedReportCreator:1", "callee_meth": "createReport:1"},
+    {"caller_obj": "factorymethodpatterns9.DetailedReportCreator:1", "caller_meth": "createReport:1", "callee_obj": "factorymethodpatterns9.DetailedReport:1", "callee_meth": "DetailedReport:1"},
+    {"caller_obj": "factorymethodpatterns9.DetailedReportCreator:1", "caller_meth": "createReport:1", "callee_obj": "factorymethodpatterns9.DetailedReport:1", "callee_meth": "print:1"},
+    {"caller_obj": "factorymethodpatterns9.ReportCreator:2", "caller_meth": "showReport:2", "callee_obj": "factorymethodpatterns9.DetailedReport:1", "callee_meth": "print:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns9.ReportCreator:1", "creator_meth": "ReportCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.SummaryReportCreator:1", "creator_meth": "SummaryReportCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.ReportCreator:2", "creator_meth": "ReportCreator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.DetailedReportCreator:1", "creator_meth": "DetailedReportCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.SummaryReport:1", "creator_meth": "SummaryReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.SummaryReport:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.SummaryReportCreator:1", "creator_meth": "createReport:1", "instance_obj": "factorymethodpatterns9.SummaryReport:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.SummaryReport:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.ReportCreator:1", "creator_meth": "showReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.DetailedReport:1", "creator_meth": "DetailedReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.DetailedReport:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.DetailedReportCreator:1", "creator_meth": "createReport:1", "instance_obj": "factorymethodpatterns9.DetailedReport:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.DetailedReport:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.ReportCreator:2", "creator_meth": "showReport:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns9.FactoryMethodDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns9.DetailedReportCreator", "right": "factorymethodpatterns9.SummaryReportCreator", "reason": "share_super:ReportCreator"},
+    {"left": "factorymethodpatterns9.DetailedReport", "right": "factorymethodpatterns9.SummaryReport", "reason": "share_interface:Report"}
+  ]
+}

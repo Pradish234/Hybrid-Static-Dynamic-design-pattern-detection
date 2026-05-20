@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PercentageDiscountStrategy:1",
+      "callee_meth": "PercentageDiscountStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.PercentageDiscountStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo7.BillingContext:1",
+      "callee_meth": "SortingStrategyDemo7.BillingContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.BillingContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.printBill:1",
+      "callee_meth": "printBill:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.BillingContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.printBill:1",
+      "caller_meth": "printBill:1",
+      "callee_obj": "u.applyDiscount:1",
+      "callee_meth": "applyDiscount:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.BillingContext:1",
+        "callee_obj_raw": "SortingStrategyDemo7.PercentageDiscountStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.FlatDiscountStrategy:1",
+      "callee_meth": "FlatDiscountStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.FlatDiscountStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.BillingContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.printBill:2",
+      "callee_meth": "printBill:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "callee_obj_raw": "SortingStrategyDemo7.BillingContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.printBill:2",
+      "caller_meth": "printBill:2",
+      "callee_obj": "w.applyDiscount:1",
+      "callee_meth": "applyDiscount:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo7.BillingContext:1",
+        "callee_obj_raw": "SortingStrategyDemo7.FlatDiscountStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo7.BillingContext:1",
+        "contained_raw": "SortingStrategyDemo7.PercentageDiscountStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo7.BillingContext:1",
+        "contained_raw": "SortingStrategyDemo7.FlatDiscountStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PercentageDiscountStrategy:1",
+      "creator_meth": "PercentageDiscountStrategy:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.PercentageDiscountStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo7.BillingContext:1",
+      "creator_meth": "SortingStrategyDemo7.BillingContext:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.BillingContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.applyDiscount:1",
+      "creator_meth": "applyDiscount:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.PercentageDiscountStrategy:1",
+        "instance_raw": "900.0"
+      }
+    },
+    {
+      "creator_obj": "v.printBill:1",
+      "creator_meth": "printBill:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.BillingContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.FlatDiscountStrategy:1",
+      "creator_meth": "FlatDiscountStrategy:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.FlatDiscountStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.BillingContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.applyDiscount:1",
+      "creator_meth": "applyDiscount:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.FlatDiscountStrategy:1",
+        "instance_raw": "900.0"
+      }
+    },
+    {
+      "creator_obj": "v.printBill:2",
+      "creator_meth": "printBill:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.BillingContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo7.SortingStrategyDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:DiscountStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_07\\relations.json"
+}

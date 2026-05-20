@@ -1,0 +1,4 @@
+interface,implementation
+ValueExpression,interpreterpatterns5.ValNumber
+ValueExpression,interpreterpatterns5.ValVariable
+BoolCond,interpreterpatterns5.EqualsCond

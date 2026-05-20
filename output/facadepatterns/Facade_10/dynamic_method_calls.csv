@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns10.FacadeDemo10,main:1
+facadepatterns10.FacadeDemo10,main:1,facadepatterns10.AudioDecoder:1,AudioDecoder:1
+facadepatterns10.FacadeDemo10,main:1,facadepatterns10.VideoDecoder:1,VideoDecoder:1
+facadepatterns10.FacadeDemo10,main:1,facadepatterns10.Encoder:1,Encoder:1
+facadepatterns10.FacadeDemo10,main:1,facadepatterns10.MediaConverterFacade:1,facadepatterns10.MediaConverterFacade:1
+facadepatterns10.FacadeDemo10,main:1,facadepatterns10.MediaConverterFacade:1,convertToMp4:1
+facadepatterns10.MediaConverterFacade:1,convertToMp4:1,facadepatterns10.AudioDecoder:1,decodeAudio:1
+facadepatterns10.MediaConverterFacade:1,convertToMp4:1,facadepatterns10.VideoDecoder:1,decodeVideo:1
+facadepatterns10.MediaConverterFacade:1,convertToMp4:1,facadepatterns10.Encoder:1,encodeToFormat:1

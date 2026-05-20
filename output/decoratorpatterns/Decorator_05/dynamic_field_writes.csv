@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns5.LoggerDecorator:1,decoratorpatterns5.ConsoleLogger:1
+decoratorpatterns5.LoggerDecorator:2,decoratorpatterns5.TimestampLogger:1

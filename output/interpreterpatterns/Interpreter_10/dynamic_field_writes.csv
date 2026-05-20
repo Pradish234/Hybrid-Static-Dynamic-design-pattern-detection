@@ -1,0 +1,6 @@
+container_obj,contained_obj
+interpreterpatterns10.ScoreAdd:1,interpreterpatterns10.ScoreVar:1
+interpreterpatterns10.ScoreAdd:1,interpreterpatterns10.ScoreVar:2
+interpreterpatterns10.ScoreConst:1,50
+interpreterpatterns10.ScoreGreaterThan:1,interpreterpatterns10.ScoreAdd:1
+interpreterpatterns10.ScoreGreaterThan:1,interpreterpatterns10.ScoreConst:1

@@ -1,0 +1,3 @@
+interface,implementation
+Exporter,bridgepatterns9.PdfExporter
+Exporter,bridgepatterns9.WordExporter

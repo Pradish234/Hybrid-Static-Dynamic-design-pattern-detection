@@ -1,0 +1,150 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "getInstance"
+    },
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "singletonpatterns10.SingletonDemo10"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "V.getInstance:1",
+      "callee_meth": "getInstance:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns10.SingletonDemo10",
+        "callee_obj_raw": "singletonpatterns10.SimpleCache"
+      }
+    },
+    {
+      "caller_obj": "V.getInstance:1",
+      "caller_meth": "getInstance:1",
+      "callee_obj": "u.singletonpatterns10.SimpleCache:1",
+      "callee_meth": "singletonpatterns10.SimpleCache:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns10.SimpleCache",
+        "callee_obj_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.put:1",
+      "callee_meth": "put:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns10.SingletonDemo10",
+        "callee_obj_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "V.getInstance:2",
+      "callee_meth": "getInstance:2",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns10.SingletonDemo10",
+        "callee_obj_raw": "singletonpatterns10.SimpleCache"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.printCache:1",
+      "callee_meth": "printCache:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns10.SingletonDemo10",
+        "callee_obj_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "V",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "singletonpatterns10.SimpleCache",
+        "contained_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.singletonpatterns10.SimpleCache:1",
+      "creator_meth": "singletonpatterns10.SimpleCache:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SimpleCache:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.getInstance:1",
+      "creator_meth": "getInstance:1",
+      "instance_obj": "u",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SimpleCache",
+        "instance_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    },
+    {
+      "creator_obj": "u.put:1",
+      "creator_meth": "put:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SimpleCache:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.getInstance:2",
+      "creator_meth": "getInstance:2",
+      "instance_obj": "u",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SimpleCache",
+        "instance_raw": "singletonpatterns10.SimpleCache:1"
+      }
+    },
+    {
+      "creator_obj": "u.printCache:1",
+      "creator_meth": "printCache:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SimpleCache:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns10.SingletonDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\singletonpatterns\\Singleton_10\\relations.json"
+}

@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns1.WinFactory:1,WinFactory:1,<void>,1
+abstractfactorypatterns1.WinButton:1,WinButton:1,<void>,1
+abstractfactorypatterns1.WinFactory:1,createButton:1,abstractfactorypatterns1.WinButton:1,1
+abstractfactorypatterns1.WinCheckbox:1,WinCheckbox:1,<void>,1
+abstractfactorypatterns1.WinFactory:1,createCheckbox:1,abstractfactorypatterns1.WinCheckbox:1,1
+abstractfactorypatterns1.WinButton:1,click:1,<void>,1
+abstractfactorypatterns1.WinCheckbox:1,check:1,<void>,1
+abstractfactorypatterns1.AbstractFactoryDemo1,renderUI:1,<void>,1
+abstractfactorypatterns1.AbstractFactoryDemo1,main:1,<void>,1

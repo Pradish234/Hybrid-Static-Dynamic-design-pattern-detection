@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns3.Report:1,bridgepatterns3.PlainTextFormatter:1
+bridgepatterns3.Report:2,bridgepatterns3.HtmlFormatter:1

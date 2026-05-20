@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,factorymethodpatterns3.FactoryMethodDemo3,main:1
+factorymethodpatterns3.FactoryMethodDemo3,main:1,factorymethodpatterns3.CircleFactory:1,CircleFactory:1
+factorymethodpatterns3.CircleFactory:1,CircleFactory:1,factorymethodpatterns3.ShapeFactory:1,ShapeFactory:1
+factorymethodpatterns3.FactoryMethodDemo3,main:1,factorymethodpatterns3.RectangleFactory:1,RectangleFactory:1
+factorymethodpatterns3.RectangleFactory:1,RectangleFactory:1,factorymethodpatterns3.ShapeFactory:2,ShapeFactory:2
+factorymethodpatterns3.FactoryMethodDemo3,main:1,factorymethodpatterns3.ShapeFactory:1,render:1
+factorymethodpatterns3.ShapeFactory:1,render:1,factorymethodpatterns3.CircleFactory:1,createShape:1
+factorymethodpatterns3.CircleFactory:1,createShape:1,factorymethodpatterns3.Circle:1,Circle:1
+factorymethodpatterns3.CircleFactory:1,createShape:1,factorymethodpatterns3.Circle:1,draw:1
+factorymethodpatterns3.ShapeFactory:1,render:1,factorymethodpatterns3.Circle:1,draw:2
+factorymethodpatterns3.FactoryMethodDemo3,main:1,factorymethodpatterns3.ShapeFactory:2,render:2
+factorymethodpatterns3.ShapeFactory:2,render:2,factorymethodpatterns3.RectangleFactory:1,createShape:1
+factorymethodpatterns3.RectangleFactory:1,createShape:1,factorymethodpatterns3.Rectangle:1,Rectangle:1
+factorymethodpatterns3.RectangleFactory:1,createShape:1,factorymethodpatterns3.Rectangle:1,draw:1
+factorymethodpatterns3.ShapeFactory:2,render:2,factorymethodpatterns3.Rectangle:1,draw:2

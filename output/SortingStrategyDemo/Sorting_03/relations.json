@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "PaymentStrategy", "implementation": "SortingStrategyDemo3.CardPaymentStrategy"},
+    {"interface": "PaymentStrategy", "implementation": "SortingStrategyDemo3.UpiPaymentStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo3.SortingStrategyDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.CardPaymentStrategy:1", "callee_meth": "CardPaymentStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.CheckoutContext:1", "callee_meth": "SortingStrategyDemo3.CheckoutContext:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.CheckoutContext:1", "callee_meth": "checkout:1"},
+    {"caller_obj": "SortingStrategyDemo3.CheckoutContext:1", "caller_meth": "checkout:1", "callee_obj": "SortingStrategyDemo3.CardPaymentStrategy:1", "callee_meth": "pay:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.UpiPaymentStrategy:1", "callee_meth": "UpiPaymentStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.CheckoutContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo3.CheckoutContext:1", "callee_meth": "checkout:2"},
+    {"caller_obj": "SortingStrategyDemo3.CheckoutContext:1", "caller_meth": "checkout:2", "callee_obj": "SortingStrategyDemo3.UpiPaymentStrategy:1", "callee_meth": "pay:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo3.CheckoutContext:1", "contained_obj": "SortingStrategyDemo3.CardPaymentStrategy:1"},
+    {"container_obj": "SortingStrategyDemo3.CheckoutContext:1", "contained_obj": "SortingStrategyDemo3.UpiPaymentStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo3.CardPaymentStrategy:1", "creator_meth": "CardPaymentStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.CheckoutContext:1", "creator_meth": "SortingStrategyDemo3.CheckoutContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.CardPaymentStrategy:1", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.CheckoutContext:1", "creator_meth": "checkout:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.UpiPaymentStrategy:1", "creator_meth": "UpiPaymentStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.CheckoutContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.UpiPaymentStrategy:1", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.CheckoutContext:1", "creator_meth": "checkout:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo3.SortingStrategyDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo3.CardPaymentStrategy", "right": "SortingStrategyDemo3.UpiPaymentStrategy", "reason": "share_interface:PaymentStrategy"}
+  ]
+}

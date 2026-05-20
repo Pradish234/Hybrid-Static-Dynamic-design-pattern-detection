@@ -1,0 +1,17 @@
+{
+  "classes": {
+    "30": "U",
+    "<void>": "V",
+    "proxypatterns9.CalculatorProxy": "W",
+    "proxypatterns9.ProxyDemo9": "X",
+    "proxypatterns9.RealCalculator": "Y"
+  },
+  "interfaces": {
+    "Calculator": "∧Z"
+  },
+  "objects": {
+    "proxypatterns9.CalculatorProxy:1": "u",
+    "proxypatterns9.RealCalculator:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

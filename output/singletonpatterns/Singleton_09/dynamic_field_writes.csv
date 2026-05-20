@@ -1,0 +1,6 @@
+container_obj,contained_obj
+singletonpatterns9.AuditTrail:1,0
+singletonpatterns9.AuditTrail,singletonpatterns9.AuditTrail:1
+singletonpatterns9.AuditTrail:1,1
+singletonpatterns9.AuditTrail:1,2
+singletonpatterns9.AuditTrail:1,3

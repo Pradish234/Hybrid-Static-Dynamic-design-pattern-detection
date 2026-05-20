@@ -1,0 +1,1250 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧U27",
+      "implementation": "L"
+    },
+    {
+      "interface": "∧U27",
+      "implementation": "N"
+    },
+    {
+      "interface": "∧U27",
+      "implementation": "M"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "O",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "T.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "sortingstrategy.SortingStrategyDemo"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BubbleSortStrategy:1",
+      "callee_meth": "BubbleSortStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.sortingstrategy.SortContext:1",
+      "callee_meth": "sortingstrategy.SortContext:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeStrategy:1",
+      "callee_meth": "executeStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeStrategy:1",
+      "caller_meth": "executeStrategy:1",
+      "callee_obj": "u.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortContext:1",
+        "callee_obj_raw": "sortingstrategy.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.QuickSortStrategy:1",
+      "callee_meth": "QuickSortStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeStrategy:2",
+      "callee_meth": "executeStrategy:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeStrategy:2",
+      "caller_meth": "executeStrategy:2",
+      "callee_obj": "w.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortContext:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.sort:1",
+      "caller_meth": "sort:1",
+      "callee_obj": "w.quickSort:1",
+      "callee_meth": "quickSort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:1",
+      "caller_meth": "quickSort:1",
+      "callee_obj": "w.partition:1",
+      "callee_meth": "partition:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:1",
+      "caller_meth": "quickSort:1",
+      "callee_obj": "w.quickSort:2",
+      "callee_meth": "quickSort:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:1",
+      "caller_meth": "quickSort:1",
+      "callee_obj": "w.quickSort:3",
+      "callee_meth": "quickSort:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:3",
+      "caller_meth": "quickSort:3",
+      "callee_obj": "w.partition:2",
+      "callee_meth": "partition:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:3",
+      "caller_meth": "quickSort:3",
+      "callee_obj": "w.quickSort:4",
+      "callee_meth": "quickSort:4",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:3",
+      "caller_meth": "quickSort:3",
+      "callee_obj": "w.quickSort:5",
+      "callee_meth": "quickSort:5",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:5",
+      "caller_meth": "quickSort:5",
+      "callee_obj": "w.partition:3",
+      "callee_meth": "partition:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:5",
+      "caller_meth": "quickSort:5",
+      "callee_obj": "w.quickSort:6",
+      "callee_meth": "quickSort:6",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:5",
+      "caller_meth": "quickSort:5",
+      "callee_obj": "w.quickSort:7",
+      "callee_meth": "quickSort:7",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:7",
+      "caller_meth": "quickSort:7",
+      "callee_obj": "w.partition:4",
+      "callee_meth": "partition:4",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:7",
+      "caller_meth": "quickSort:7",
+      "callee_obj": "w.quickSort:8",
+      "callee_meth": "quickSort:8",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "w.quickSort:7",
+      "caller_meth": "quickSort:7",
+      "callee_obj": "w.quickSort:9",
+      "callee_meth": "quickSort:9",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.QuickSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.MergeSortStrategy:1",
+      "callee_meth": "MergeSortStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:2",
+      "callee_meth": "setStrategy:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeStrategy:3",
+      "callee_meth": "executeStrategy:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeStrategy:3",
+      "caller_meth": "executeStrategy:3",
+      "callee_obj": "x.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortContext:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.sort:1",
+      "caller_meth": "sort:1",
+      "callee_obj": "x.mergeSort:1",
+      "callee_meth": "mergeSort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:1",
+      "caller_meth": "mergeSort:1",
+      "callee_obj": "x.mergeSort:2",
+      "callee_meth": "mergeSort:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:2",
+      "caller_meth": "mergeSort:2",
+      "callee_obj": "x.mergeSort:3",
+      "callee_meth": "mergeSort:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:3",
+      "caller_meth": "mergeSort:3",
+      "callee_obj": "x.mergeSort:4",
+      "callee_meth": "mergeSort:4",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:3",
+      "caller_meth": "mergeSort:3",
+      "callee_obj": "x.mergeSort:5",
+      "callee_meth": "mergeSort:5",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:3",
+      "caller_meth": "mergeSort:3",
+      "callee_obj": "x.merge:1",
+      "callee_meth": "merge:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:2",
+      "caller_meth": "mergeSort:2",
+      "callee_obj": "x.mergeSort:6",
+      "callee_meth": "mergeSort:6",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:2",
+      "caller_meth": "mergeSort:2",
+      "callee_obj": "x.merge:2",
+      "callee_meth": "merge:2",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:1",
+      "caller_meth": "mergeSort:1",
+      "callee_obj": "x.mergeSort:7",
+      "callee_meth": "mergeSort:7",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:7",
+      "caller_meth": "mergeSort:7",
+      "callee_obj": "x.mergeSort:8",
+      "callee_meth": "mergeSort:8",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:8",
+      "caller_meth": "mergeSort:8",
+      "callee_obj": "x.mergeSort:9",
+      "callee_meth": "mergeSort:9",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:8",
+      "caller_meth": "mergeSort:8",
+      "callee_obj": "x.mergeSort:10",
+      "callee_meth": "mergeSort:10",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:8",
+      "caller_meth": "mergeSort:8",
+      "callee_obj": "x.merge:3",
+      "callee_meth": "merge:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:7",
+      "caller_meth": "mergeSort:7",
+      "callee_obj": "x.mergeSort:11",
+      "callee_meth": "mergeSort:11",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:7",
+      "caller_meth": "mergeSort:7",
+      "callee_obj": "x.merge:4",
+      "callee_meth": "merge:4",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "x.mergeSort:1",
+      "caller_meth": "mergeSort:1",
+      "callee_obj": "x.merge:5",
+      "callee_meth": "merge:5",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.MergeSortStrategy:1",
+        "callee_obj_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "F",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "F",
+      "caller_meth": "",
+      "callee_obj": "F",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)",
+        "callee_obj_raw": "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "F",
+      "caller_meth": "",
+      "callee_obj": "Z",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)",
+        "callee_obj_raw": "Ljava/lang/invoke/CallSite;.makeSite(Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;Ljava/lang/Class;)"
+      }
+    },
+    {
+      "caller_obj": "Z",
+      "caller_meth": "",
+      "callee_obj": "D",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/CallSite;.makeSite(Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;Ljava/lang/Class;)",
+        "callee_obj_raw": "Ljava/lang/invoke/LambdaForm$MH/1761061602;.invoke_MT(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "D",
+      "caller_meth": "",
+      "callee_obj": "B",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/LambdaForm$MH/1761061602;.invoke_MT(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "callee_obj_raw": "Ljava/lang/invoke/LambdaForm$BMH/705265961;.reinvoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "B",
+      "caller_meth": "",
+      "callee_obj": "C",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/LambdaForm$BMH/705265961;.reinvoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "callee_obj_raw": "Ljava/lang/invoke/LambdaForm$DMH/991505714;.invokeStatic_L6_L(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "C",
+      "caller_meth": "",
+      "callee_obj": "E",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/LambdaForm$DMH/991505714;.invokeStatic_L6_L(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "callee_obj_raw": "Ljava/lang/invoke/LambdaMetafactory;.metafactory(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)"
+      }
+    },
+    {
+      "caller_obj": "E",
+      "caller_meth": "",
+      "callee_obj": "A",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/LambdaMetafactory;.metafactory(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)",
+        "callee_obj_raw": "Ljava/lang/invoke/InnerClassLambdaMetafactory;.buildCallSite()"
+      }
+    },
+    {
+      "caller_obj": "A",
+      "caller_meth": "",
+      "callee_obj": "G",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/invoke/InnerClassLambdaMetafactory;.buildCallSite()",
+        "callee_obj_raw": "Ljava/lang/reflect/Constructor;.newInstance([Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "G",
+      "caller_meth": "",
+      "callee_obj": "I",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/lang/reflect/Constructor;.newInstance([Ljava/lang/Object;)",
+        "callee_obj_raw": "Lsun/reflect/DelegatingConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "I",
+      "caller_meth": "",
+      "callee_obj": "J",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/reflect/DelegatingConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)",
+        "callee_obj_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "J",
+      "caller_meth": "",
+      "callee_obj": "K",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)",
+        "callee_obj_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance0(Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)"
+      }
+    },
+    {
+      "caller_obj": "K",
+      "caller_meth": "",
+      "callee_obj": "y.1.1590550415:1",
+      "callee_meth": "1.1590550415:1",
+      "_raw": {
+        "caller_obj_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance0(Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)",
+        "callee_obj_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:3",
+      "callee_meth": "setStrategy:3",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "T.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeStrategy:4",
+      "callee_meth": "executeStrategy:4",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo",
+        "callee_obj_raw": "sortingstrategy.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeStrategy:4",
+      "caller_meth": "executeStrategy:4",
+      "callee_obj": "y.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortContext:1",
+        "callee_obj_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1"
+      }
+    },
+    {
+      "caller_obj": "y.sort:1",
+      "caller_meth": "sort:1",
+      "callee_obj": "H",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1",
+        "callee_obj_raw": "Lsortingstrategy/SortingStrategyDemo;.lambda$0([I) <SYNTHETIC>"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "sortingstrategy.SortContext:1",
+        "contained_raw": "sortingstrategy.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "sortingstrategy.SortContext:1",
+        "contained_raw": "sortingstrategy.QuickSortStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "sortingstrategy.SortContext:1",
+        "contained_raw": "sortingstrategy.MergeSortStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "sortingstrategy.SortContext:1",
+        "contained_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BubbleSortStrategy:1",
+      "creator_meth": "BubbleSortStrategy:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.BubbleSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.sortingstrategy.SortContext:1",
+      "creator_meth": "sortingstrategy.SortContext:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.BubbleSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeStrategy:1",
+      "creator_meth": "executeStrategy:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.QuickSortStrategy:1",
+      "creator_meth": "QuickSortStrategy:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.partition:1",
+      "creator_meth": "partition:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "1"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:2",
+      "creator_meth": "quickSort:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.partition:2",
+      "creator_meth": "partition:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "2"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:4",
+      "creator_meth": "quickSort:4",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.partition:3",
+      "creator_meth": "partition:3",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "3"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:6",
+      "creator_meth": "quickSort:6",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.partition:4",
+      "creator_meth": "partition:4",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "5"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:8",
+      "creator_meth": "quickSort:8",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:9",
+      "creator_meth": "quickSort:9",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:7",
+      "creator_meth": "quickSort:7",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:5",
+      "creator_meth": "quickSort:5",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:3",
+      "creator_meth": "quickSort:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.quickSort:1",
+      "creator_meth": "quickSort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeStrategy:2",
+      "creator_meth": "executeStrategy:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.MergeSortStrategy:1",
+      "creator_meth": "MergeSortStrategy:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:2",
+      "creator_meth": "setStrategy:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:4",
+      "creator_meth": "mergeSort:4",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:5",
+      "creator_meth": "mergeSort:5",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.merge:1",
+      "creator_meth": "merge:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:3",
+      "creator_meth": "mergeSort:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:6",
+      "creator_meth": "mergeSort:6",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.merge:2",
+      "creator_meth": "merge:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:2",
+      "creator_meth": "mergeSort:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:9",
+      "creator_meth": "mergeSort:9",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:10",
+      "creator_meth": "mergeSort:10",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.merge:3",
+      "creator_meth": "merge:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:8",
+      "creator_meth": "mergeSort:8",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:11",
+      "creator_meth": "mergeSort:11",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.merge:4",
+      "creator_meth": "merge:4",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:7",
+      "creator_meth": "mergeSort:7",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.merge:5",
+      "creator_meth": "merge:5",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mergeSort:1",
+      "creator_meth": "mergeSort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.MergeSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeStrategy:3",
+      "creator_meth": "executeStrategy:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.1.1590550415:1",
+      "creator_meth": "1.1590550415:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "K",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance0(Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "J",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "I",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/reflect/DelegatingConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "G",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/reflect/Constructor;.newInstance([Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/InnerClassLambdaMetafactory;.buildCallSite()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "E",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/LambdaMetafactory;.metafactory(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "C",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/LambdaForm$DMH/991505714;.invokeStatic_L6_L(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/LambdaForm$BMH/705265961;.reinvoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "D",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/LambdaForm$MH/1761061602;.invoke_MT(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/CallSite;.makeSite(Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;Ljava/lang/Class;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "F",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:3",
+      "creator_meth": "setStrategy:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "H",
+      "creator_meth": "",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsortingstrategy/SortingStrategyDemo;.lambda$0([I) <SYNTHETIC>",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeStrategy:4",
+      "creator_meth": "executeStrategy:4",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "T.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "sortingstrategy.SortingStrategyDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "M",
+      "right": "N",
+      "reason": "share_interface:SortStrategy"
+    },
+    {
+      "left": "L",
+      "right": "M",
+      "reason": "share_interface:SortStrategy"
+    },
+    {
+      "left": "L",
+      "right": "N",
+      "reason": "share_interface:SortStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting\\relations.json"
+}

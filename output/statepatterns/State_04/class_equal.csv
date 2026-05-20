@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns4.PausedState,statepatterns4.StoppedState,share_interface:PlayerState
+statepatterns4.PlayingState,statepatterns4.StoppedState,share_interface:PlayerState
+statepatterns4.PausedState,statepatterns4.PlayingState,share_interface:PlayerState

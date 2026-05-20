@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns4.CommandDemo4": "V",
+    "commandpatterns4.Fan": "W",
+    "commandpatterns4.FanOffCommand": "X",
+    "commandpatterns4.FanOnCommand": "Y",
+    "commandpatterns4.Switch": "Z"
+  },
+  "interfaces": {
+    "Command": "∧A"
+  },
+  "objects": {
+    "commandpatterns4.Fan:1": "u",
+    "commandpatterns4.Switch:1": "v",
+    "commandpatterns4.FanOnCommand:1": "w",
+    "commandpatterns4.FanOffCommand:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

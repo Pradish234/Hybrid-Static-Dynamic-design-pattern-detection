@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns10.LogCollection
+MyIterator,iteratorpatterns10.LogIterator

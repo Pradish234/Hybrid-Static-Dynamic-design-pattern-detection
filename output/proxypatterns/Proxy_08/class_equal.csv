@@ -1,0 +1,2 @@
+left,right,reason
+proxypatterns8.PaymentProxy,proxypatterns8.RealPayment,share_interface:Payment

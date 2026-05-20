@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+statepatterns6.LoggedOutState:1,LoggedOutState:1,<void>,1
+statepatterns6.SessionContext:1,statepatterns6.SessionContext:1,<void>,1
+statepatterns6.LoggedOutState:1,logout:1,<void>,1
+statepatterns6.SessionContext:1,logout:1,<void>,1
+statepatterns6.LoggedInState:1,LoggedInState:1,<void>,1
+statepatterns6.SessionContext:1,setState:1,<void>,1
+statepatterns6.LoggedOutState:1,login:1,<void>,1
+statepatterns6.SessionContext:1,login:1,<void>,1
+statepatterns6.LoggedInState:1,login:1,<void>,1
+statepatterns6.SessionContext:1,login:2,<void>,1
+statepatterns6.LoggedOutState:2,LoggedOutState:2,<void>,1
+statepatterns6.SessionContext:1,setState:2,<void>,1
+statepatterns6.LoggedInState:1,logout:1,<void>,1
+statepatterns6.SessionContext:1,logout:2,<void>,1
+statepatterns6.StateDemo6,main:1,<void>,1

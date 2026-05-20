@@ -1,0 +1,10 @@
+container_obj,contained_obj
+iteratorpatterns4.EvenNumberCollection:1,int[6] (id=30)
+iteratorpatterns4.EvenNumberIterator:1,0
+iteratorpatterns4.EvenNumberIterator:1,int[6] (id=30)
+iteratorpatterns4.EvenNumberIterator:1,1
+iteratorpatterns4.EvenNumberIterator:1,2
+iteratorpatterns4.EvenNumberIterator:1,3
+iteratorpatterns4.EvenNumberIterator:1,4
+iteratorpatterns4.EvenNumberIterator:1,5
+iteratorpatterns4.EvenNumberIterator:1,6

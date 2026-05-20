@@ -1,0 +1,3 @@
+interface,implementation
+Prototype,prototypepatterns1.ConcretePrototypeA
+Prototype,prototypepatterns1.ConcretePrototypeB

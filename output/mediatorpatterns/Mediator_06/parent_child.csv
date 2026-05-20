@@ -1,0 +1,3 @@
+parent,child
+User,mediatorpatterns6.MobileUser
+User,mediatorpatterns6.WebUser

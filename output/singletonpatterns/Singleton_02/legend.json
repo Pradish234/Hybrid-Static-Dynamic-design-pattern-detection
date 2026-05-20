@@ -1,0 +1,12 @@
+{
+  "classes": {
+    "<void>": "U",
+    "singletonpatterns2.LazyLogger": "V",
+    "singletonpatterns2.SingletonDemo2": "W"
+  },
+  "interfaces": {},
+  "objects": {
+    "singletonpatterns2.LazyLogger:1": "u"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

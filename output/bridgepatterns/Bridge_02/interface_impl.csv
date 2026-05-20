@@ -1,0 +1,3 @@
+interface,implementation
+Color,bridgepatterns2.BlueColor
+Color,bridgepatterns2.RedColor

@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "false": "V",
+    "proxypatterns8.PaymentProxy": "W",
+    "proxypatterns8.ProxyDemo8": "X",
+    "proxypatterns8.RealPayment": "Y",
+    "true": "Z"
+  },
+  "interfaces": {
+    "Payment": "∧A"
+  },
+  "objects": {
+    "proxypatterns8.PaymentProxy:1": "u",
+    "proxypatterns8.RealPayment:1": "v",
+    "proxypatterns8.PaymentProxy:2": "w",
+    "proxypatterns8.RealPayment:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

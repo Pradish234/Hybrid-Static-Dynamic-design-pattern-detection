@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns6.BikeFactory,abstractfactorypatterns6.CarFactory,share_interface:VehicleFactory
+abstractfactorypatterns6.BikeEngine,abstractfactorypatterns6.CarEngine,share_interface:Engine
+abstractfactorypatterns6.BikeTire,abstractfactorypatterns6.CarTire,share_interface:Tire

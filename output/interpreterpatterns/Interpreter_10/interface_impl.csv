@@ -1,0 +1,5 @@
+interface,implementation
+ScoreExpr,interpreterpatterns10.ScoreVar
+ScoreExpr,interpreterpatterns10.ScoreConst
+ScoreExpr,interpreterpatterns10.ScoreAdd
+ScoreCond,interpreterpatterns10.ScoreGreaterThan

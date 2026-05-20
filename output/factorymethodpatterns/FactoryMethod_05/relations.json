@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "PizzaStore", "child": "factorymethodpatterns5.VegPizzaStore"},
+    {"parent": "PizzaStore", "child": "factorymethodpatterns5.NonVegPizzaStore"}
+  ],
+  "interface_implementation": [
+    {"interface": "Pizza", "implementation": "factorymethodpatterns5.VegPizza"},
+    {"interface": "Pizza", "implementation": "factorymethodpatterns5.NonVegPizza"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns5.FactoryMethodDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns5.FactoryMethodDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns5.FactoryMethodDemo5", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns5.VegPizzaStore:1", "callee_meth": "VegPizzaStore:1"},
+    {"caller_obj": "factorymethodpatterns5.VegPizzaStore:1", "caller_meth": "VegPizzaStore:1", "callee_obj": "factorymethodpatterns5.PizzaStore:1", "callee_meth": "PizzaStore:1"},
+    {"caller_obj": "factorymethodpatterns5.FactoryMethodDemo5", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "callee_meth": "NonVegPizzaStore:1"},
+    {"caller_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "caller_meth": "NonVegPizzaStore:1", "callee_obj": "factorymethodpatterns5.PizzaStore:2", "callee_meth": "PizzaStore:2"},
+    {"caller_obj": "factorymethodpatterns5.FactoryMethodDemo5", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns5.PizzaStore:1", "callee_meth": "orderPizza:1"},
+    {"caller_obj": "factorymethodpatterns5.PizzaStore:1", "caller_meth": "orderPizza:1", "callee_obj": "factorymethodpatterns5.VegPizzaStore:1", "callee_meth": "createPizza:1"},
+    {"caller_obj": "factorymethodpatterns5.VegPizzaStore:1", "caller_meth": "createPizza:1", "callee_obj": "factorymethodpatterns5.VegPizza:1", "callee_meth": "VegPizza:1"},
+    {"caller_obj": "factorymethodpatterns5.VegPizzaStore:1", "caller_meth": "createPizza:1", "callee_obj": "factorymethodpatterns5.VegPizza:1", "callee_meth": "bake:1"},
+    {"caller_obj": "factorymethodpatterns5.PizzaStore:1", "caller_meth": "orderPizza:1", "callee_obj": "factorymethodpatterns5.VegPizza:1", "callee_meth": "bake:2"},
+    {"caller_obj": "factorymethodpatterns5.FactoryMethodDemo5", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns5.PizzaStore:2", "callee_meth": "orderPizza:2"},
+    {"caller_obj": "factorymethodpatterns5.PizzaStore:2", "caller_meth": "orderPizza:2", "callee_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "callee_meth": "createPizza:1"},
+    {"caller_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "caller_meth": "createPizza:1", "callee_obj": "factorymethodpatterns5.NonVegPizza:1", "callee_meth": "NonVegPizza:1"},
+    {"caller_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "caller_meth": "createPizza:1", "callee_obj": "factorymethodpatterns5.NonVegPizza:1", "callee_meth": "bake:1"},
+    {"caller_obj": "factorymethodpatterns5.PizzaStore:2", "caller_meth": "orderPizza:2", "callee_obj": "factorymethodpatterns5.NonVegPizza:1", "callee_meth": "bake:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns5.PizzaStore:1", "creator_meth": "PizzaStore:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.VegPizzaStore:1", "creator_meth": "VegPizzaStore:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.PizzaStore:2", "creator_meth": "PizzaStore:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "creator_meth": "NonVegPizzaStore:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.VegPizza:1", "creator_meth": "VegPizza:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.VegPizza:1", "creator_meth": "bake:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.VegPizzaStore:1", "creator_meth": "createPizza:1", "instance_obj": "factorymethodpatterns5.VegPizza:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.VegPizza:1", "creator_meth": "bake:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.PizzaStore:1", "creator_meth": "orderPizza:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.NonVegPizza:1", "creator_meth": "NonVegPizza:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.NonVegPizza:1", "creator_meth": "bake:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.NonVegPizzaStore:1", "creator_meth": "createPizza:1", "instance_obj": "factorymethodpatterns5.NonVegPizza:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.NonVegPizza:1", "creator_meth": "bake:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.PizzaStore:2", "creator_meth": "orderPizza:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns5.FactoryMethodDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns5.NonVegPizza", "right": "factorymethodpatterns5.VegPizza", "reason": "share_interface:Pizza"},
+    {"left": "factorymethodpatterns5.NonVegPizzaStore", "right": "factorymethodpatterns5.VegPizzaStore", "reason": "share_super:PizzaStore"}
+  ]
+}

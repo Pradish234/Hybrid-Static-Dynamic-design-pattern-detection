@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "LogicExpr", "implementation": "interpreterpatterns6.LogicVar"},
+    {"interface": "LogicExpr", "implementation": "interpreterpatterns6.NotExpr"},
+    {"interface": "LogicExpr", "implementation": "interpreterpatterns6.OrExpr"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns6.InterpreterDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns6.InterpreterDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns6.InterpreterDemo6", "caller_meth": "main:1", "callee_obj": "interpreterpatterns6.LogicVar:1", "callee_meth": "interpreterpatterns6.LogicVar:1"},
+    {"caller_obj": "interpreterpatterns6.InterpreterDemo6", "caller_meth": "main:1", "callee_obj": "interpreterpatterns6.LogicVar:2", "callee_meth": "interpreterpatterns6.LogicVar:2"},
+    {"caller_obj": "interpreterpatterns6.InterpreterDemo6", "caller_meth": "main:1", "callee_obj": "interpreterpatterns6.NotExpr:1", "callee_meth": "interpreterpatterns6.NotExpr:1"},
+    {"caller_obj": "interpreterpatterns6.InterpreterDemo6", "caller_meth": "main:1", "callee_obj": "interpreterpatterns6.OrExpr:1", "callee_meth": "interpreterpatterns6.OrExpr:1"},
+    {"caller_obj": "interpreterpatterns6.InterpreterDemo6", "caller_meth": "main:1", "callee_obj": "interpreterpatterns6.OrExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns6.OrExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns6.LogicVar:1", "callee_meth": "interpret:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns6.NotExpr:1", "contained_obj": "interpreterpatterns6.LogicVar:2"},
+    {"container_obj": "interpreterpatterns6.OrExpr:1", "contained_obj": "interpreterpatterns6.LogicVar:1"},
+    {"container_obj": "interpreterpatterns6.OrExpr:1", "contained_obj": "interpreterpatterns6.NotExpr:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns6.LogicVar:1", "creator_meth": "interpreterpatterns6.LogicVar:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.LogicVar:2", "creator_meth": "interpreterpatterns6.LogicVar:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.NotExpr:1", "creator_meth": "interpreterpatterns6.NotExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.OrExpr:1", "creator_meth": "interpreterpatterns6.OrExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.LogicVar:1", "creator_meth": "interpret:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.OrExpr:1", "creator_meth": "interpret:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns6.InterpreterDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns6.LogicVar", "right": "interpreterpatterns6.OrExpr", "reason": "share_interface:LogicExpr"},
+    {"left": "interpreterpatterns6.LogicVar", "right": "interpreterpatterns6.NotExpr", "reason": "share_interface:LogicExpr"},
+    {"left": "interpreterpatterns6.NotExpr", "right": "interpreterpatterns6.OrExpr", "reason": "share_interface:LogicExpr"}
+  ]
+}

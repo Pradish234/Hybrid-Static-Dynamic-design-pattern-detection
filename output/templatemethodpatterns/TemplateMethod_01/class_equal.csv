@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns1.ChessGame,templatemethodpatterns1.FootballGame,share_super:Game

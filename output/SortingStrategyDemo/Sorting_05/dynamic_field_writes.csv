@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo5.TravelContext:1,SortingStrategyDemo5.BusTravelStrategy:1
+SortingStrategyDemo5.TravelContext:1,SortingStrategyDemo5.TrainTravelStrategy:1

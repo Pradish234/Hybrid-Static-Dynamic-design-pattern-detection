@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns3.BankFacade:1,facadepatterns3.AccountService:1
+facadepatterns3.BankFacade:1,facadepatterns3.LedgerService:1
+facadepatterns3.BankFacade:1,facadepatterns3.NotificationService:1

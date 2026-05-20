@@ -1,0 +1,2 @@
+interface,implementation
+Card,flyweightpatterns6.SuitCard

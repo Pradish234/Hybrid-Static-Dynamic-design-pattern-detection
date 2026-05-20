@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns9.PriceDecorator:1,decoratorpatterns9.BasePriceCalculator:1
+decoratorpatterns9.PriceDecorator:2,decoratorpatterns9.SeasonalDiscountDecorator:1

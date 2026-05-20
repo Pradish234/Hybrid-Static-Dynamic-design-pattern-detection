@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns4.GlyphFactory:1,GlyphFactory:1,<void>,1
+flyweightpatterns4.CharacterGlyph:1,flyweightpatterns4.CharacterGlyph:1,<void>,1
+flyweightpatterns4.GlyphFactory:1,getGlyph:1,flyweightpatterns4.CharacterGlyph:1,1
+flyweightpatterns4.GlyphFactory:1,getGlyph:2,flyweightpatterns4.CharacterGlyph:1,1
+flyweightpatterns4.CharacterGlyph:2,flyweightpatterns4.CharacterGlyph:2,<void>,1
+flyweightpatterns4.GlyphFactory:1,getGlyph:3,flyweightpatterns4.CharacterGlyph:2,1
+flyweightpatterns4.CharacterGlyph:1,draw:1,<void>,1
+flyweightpatterns4.CharacterGlyph:1,draw:2,<void>,1
+flyweightpatterns4.CharacterGlyph:2,draw:3,<void>,1
+flyweightpatterns4.FlyweightDemo4,main:1,<void>,1

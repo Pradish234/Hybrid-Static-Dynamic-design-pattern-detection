@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns9.EmailServiceAdapter": "V",
+    "adapterpatterns9.HttpReportSender": "W",
+    "adapterpatterns9.LegacyEmailService": "X",
+    "adapterpatterns9.ReportDemo": "Y"
+  },
+  "interfaces": {
+    "ReportSender": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns9.HttpReportSender:1": "u",
+    "adapterpatterns9.LegacyEmailService:1": "v",
+    "adapterpatterns9.EmailServiceAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

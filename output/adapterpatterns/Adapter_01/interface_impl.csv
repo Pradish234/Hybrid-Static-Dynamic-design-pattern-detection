@@ -1,0 +1,3 @@
+interface,implementation
+PaymentProcessor,adapterpatterns1.BankApiAdapter
+PaymentProcessor,adapterpatterns1.CardPaymentProcessor

@@ -1,0 +1,642 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "calculateService"
+    },
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns4.VisitorDemo4"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns4.Engine:1",
+      "callee_meth": "visitorpatterns4.Engine:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Engine:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns4.Tire:1",
+      "callee_meth": "visitorpatterns4.Tire:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns4.Tire:2",
+      "callee_meth": "visitorpatterns4.Tire:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:2"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.visitorpatterns4.Tire:3",
+      "callee_meth": "visitorpatterns4.Tire:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:3"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.visitorpatterns4.Tire:4",
+      "callee_meth": "visitorpatterns4.Tire:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:4"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.ServiceCostVisitor:1",
+      "callee_meth": "ServiceCostVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "B.calculateService:1",
+      "callee_meth": "calculateService:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.VisitorDemo4"
+      }
+    },
+    {
+      "caller_obj": "B.calculateService:1",
+      "caller_meth": "calculateService:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Engine:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "z.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.Engine:1",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getServiceCost:1",
+      "callee_meth": "getServiceCost:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Engine:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getServiceCost:2",
+      "callee_meth": "getServiceCost:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Engine:1"
+      }
+    },
+    {
+      "caller_obj": "B.calculateService:1",
+      "caller_meth": "calculateService:1",
+      "callee_obj": "v.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:1"
+      }
+    },
+    {
+      "caller_obj": "v.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "z.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.Tire:1",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getServiceCost:1",
+      "callee_meth": "getServiceCost:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getServiceCost:2",
+      "callee_meth": "getServiceCost:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:1"
+      }
+    },
+    {
+      "caller_obj": "B.calculateService:1",
+      "caller_meth": "calculateService:1",
+      "callee_obj": "w.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:2"
+      }
+    },
+    {
+      "caller_obj": "w.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "z.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.Tire:2",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getServiceCost:3",
+      "callee_meth": "getServiceCost:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:2"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getServiceCost:4",
+      "callee_meth": "getServiceCost:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:2"
+      }
+    },
+    {
+      "caller_obj": "B.calculateService:1",
+      "caller_meth": "calculateService:1",
+      "callee_obj": "x.accept:3",
+      "callee_meth": "accept:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:3"
+      }
+    },
+    {
+      "caller_obj": "x.accept:3",
+      "caller_meth": "accept:3",
+      "callee_obj": "z.visit:3",
+      "callee_meth": "visit:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.Tire:3",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:3",
+      "caller_meth": "visit:3",
+      "callee_obj": "x.getServiceCost:5",
+      "callee_meth": "getServiceCost:5",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:3"
+      }
+    },
+    {
+      "caller_obj": "z.visit:3",
+      "caller_meth": "visit:3",
+      "callee_obj": "x.getServiceCost:6",
+      "callee_meth": "getServiceCost:6",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:3"
+      }
+    },
+    {
+      "caller_obj": "B.calculateService:1",
+      "caller_meth": "calculateService:1",
+      "callee_obj": "y.accept:4",
+      "callee_meth": "accept:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.VisitorDemo4",
+        "callee_obj_raw": "visitorpatterns4.Tire:4"
+      }
+    },
+    {
+      "caller_obj": "y.accept:4",
+      "caller_meth": "accept:4",
+      "callee_obj": "z.visit:4",
+      "callee_meth": "visit:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.Tire:4",
+        "callee_obj_raw": "visitorpatterns4.ServiceCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:4",
+      "caller_meth": "visit:4",
+      "callee_obj": "y.getServiceCost:7",
+      "callee_meth": "getServiceCost:7",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:4"
+      }
+    },
+    {
+      "caller_obj": "z.visit:4",
+      "caller_meth": "visit:4",
+      "callee_obj": "y.getServiceCost:8",
+      "callee_meth": "getServiceCost:8",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns4.Tire:4"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns4.Engine:1",
+        "contained_raw": "5000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns4.Tire:1",
+        "contained_raw": "800"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns4.Tire:2",
+        "contained_raw": "800"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns4.Tire:3",
+        "contained_raw": "800"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns4.Tire:4",
+        "contained_raw": "800"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns4.Engine:1",
+      "creator_meth": "visitorpatterns4.Engine:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Engine:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns4.Tire:1",
+      "creator_meth": "visitorpatterns4.Tire:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns4.Tire:2",
+      "creator_meth": "visitorpatterns4.Tire:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.visitorpatterns4.Tire:3",
+      "creator_meth": "visitorpatterns4.Tire:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.visitorpatterns4.Tire:4",
+      "creator_meth": "visitorpatterns4.Tire:4",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:4",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.ServiceCostVisitor:1",
+      "creator_meth": "ServiceCostVisitor:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getServiceCost:1",
+      "creator_meth": "getServiceCost:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Engine:1",
+        "instance_raw": "5000"
+      }
+    },
+    {
+      "creator_obj": "u.getServiceCost:2",
+      "creator_meth": "getServiceCost:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Engine:1",
+        "instance_raw": "5000"
+      }
+    },
+    {
+      "creator_obj": "z.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "5000"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Engine:1",
+        "instance_raw": "5000"
+      }
+    },
+    {
+      "creator_obj": "v.getServiceCost:1",
+      "creator_meth": "getServiceCost:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "v.getServiceCost:2",
+      "creator_meth": "getServiceCost:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "z.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "v.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "w.getServiceCost:3",
+      "creator_meth": "getServiceCost:3",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "w.getServiceCost:4",
+      "creator_meth": "getServiceCost:4",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "z.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "w.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "x.getServiceCost:5",
+      "creator_meth": "getServiceCost:5",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:3",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "x.getServiceCost:6",
+      "creator_meth": "getServiceCost:6",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:3",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "z.visit:3",
+      "creator_meth": "visit:3",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "x.accept:3",
+      "creator_meth": "accept:3",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:3",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "y.getServiceCost:7",
+      "creator_meth": "getServiceCost:7",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:4",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "y.getServiceCost:8",
+      "creator_meth": "getServiceCost:8",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:4",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "z.visit:4",
+      "creator_meth": "visit:4",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.ServiceCostVisitor:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "y.accept:4",
+      "creator_meth": "accept:4",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.Tire:4",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "B.calculateService:1",
+      "creator_meth": "calculateService:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.VisitorDemo4",
+        "instance_raw": "8200"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns4.VisitorDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_04\\relations.json"
+}

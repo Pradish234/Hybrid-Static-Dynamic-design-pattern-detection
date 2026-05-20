@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns5.DesktopClientObserver,observerpatterns5.TabletClientObserver,share_interface:IObserver

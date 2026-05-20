@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Printer", "implementation": "proxypatterns6.RealPrinter"},
+    {"interface": "Printer", "implementation": "proxypatterns6.PrinterProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns6.ProxyDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns6.ProxyDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns6.ProxyDemo6", "caller_meth": "main:1", "callee_obj": "proxypatterns6.PrinterProxy:1", "callee_meth": "PrinterProxy:1"},
+    {"caller_obj": "proxypatterns6.ProxyDemo6", "caller_meth": "main:1", "callee_obj": "proxypatterns6.PrinterProxy:1", "callee_meth": "print:1"},
+    {"caller_obj": "proxypatterns6.PrinterProxy:1", "caller_meth": "print:1", "callee_obj": "proxypatterns6.RealPrinter:1", "callee_meth": "proxypatterns6.RealPrinter:1"},
+    {"caller_obj": "proxypatterns6.PrinterProxy:1", "caller_meth": "print:1", "callee_obj": "proxypatterns6.RealPrinter:1", "callee_meth": "print:1"},
+    {"caller_obj": "proxypatterns6.ProxyDemo6", "caller_meth": "main:1", "callee_obj": "proxypatterns6.PrinterProxy:1", "callee_meth": "print:2"},
+    {"caller_obj": "proxypatterns6.PrinterProxy:1", "caller_meth": "print:2", "callee_obj": "proxypatterns6.RealPrinter:1", "callee_meth": "print:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns6.PrinterProxy:1", "contained_obj": "proxypatterns6.RealPrinter:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns6.PrinterProxy:1", "creator_meth": "PrinterProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.RealPrinter:1", "creator_meth": "proxypatterns6.RealPrinter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.RealPrinter:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.PrinterProxy:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.RealPrinter:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.PrinterProxy:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns6.ProxyDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns6.PrinterProxy", "right": "proxypatterns6.RealPrinter", "reason": "share_interface:Printer"}
+  ]
+}

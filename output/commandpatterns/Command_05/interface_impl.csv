@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns5.DepositCommand
+Command,commandpatterns5.WithdrawCommand

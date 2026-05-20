@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns8.ImageDemo": "V",
+    "adapterpatterns8.JpegViewer": "W",
+    "adapterpatterns8.LegacyPngLibrary": "X",
+    "adapterpatterns8.PngViewerAdapter": "Y"
+  },
+  "interfaces": {
+    "ImageViewer": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns8.JpegViewer:1": "u",
+    "adapterpatterns8.LegacyPngLibrary:1": "v",
+    "adapterpatterns8.PngViewerAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

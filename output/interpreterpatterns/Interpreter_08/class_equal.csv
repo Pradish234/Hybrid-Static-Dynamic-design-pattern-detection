@@ -1,0 +1,2 @@
+left,right,reason
+interpreterpatterns8.BasePrice,interpreterpatterns8.PercentageDiscount,share_interface:PriceExpr

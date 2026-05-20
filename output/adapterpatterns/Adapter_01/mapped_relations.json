@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns1.PaymentDemo"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CardPaymentProcessor:1",
+      "callee_meth": "CardPaymentProcessor:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.PaymentDemo",
+        "callee_obj_raw": "adapterpatterns1.CardPaymentProcessor:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.PaymentDemo",
+        "callee_obj_raw": "adapterpatterns1.CardPaymentProcessor:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LegacyBankApi:1",
+      "callee_meth": "LegacyBankApi:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.PaymentDemo",
+        "callee_obj_raw": "adapterpatterns1.LegacyBankApi:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.adapterpatterns1.BankApiAdapter:1",
+      "callee_meth": "adapterpatterns1.BankApiAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.PaymentDemo",
+        "callee_obj_raw": "adapterpatterns1.BankApiAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.PaymentDemo",
+        "callee_obj_raw": "adapterpatterns1.BankApiAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "w.pay:1",
+      "caller_meth": "pay:1",
+      "callee_obj": "v.makeTransfer:1",
+      "callee_meth": "makeTransfer:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns1.BankApiAdapter:1",
+        "callee_obj_raw": "adapterpatterns1.LegacyBankApi:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "adapterpatterns1.BankApiAdapter:1",
+        "contained_raw": "adapterpatterns1.LegacyBankApi:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.CardPaymentProcessor:1",
+      "creator_meth": "CardPaymentProcessor:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.CardPaymentProcessor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.CardPaymentProcessor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LegacyBankApi:1",
+      "creator_meth": "LegacyBankApi:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.LegacyBankApi:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.adapterpatterns1.BankApiAdapter:1",
+      "creator_meth": "adapterpatterns1.BankApiAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.BankApiAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.makeTransfer:1",
+      "creator_meth": "makeTransfer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.LegacyBankApi:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.BankApiAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns1.PaymentDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:PaymentProcessor"
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter_01\\relations.json"
+}

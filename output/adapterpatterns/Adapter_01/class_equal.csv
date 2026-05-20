@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns1.BankApiAdapter,adapterpatterns1.CardPaymentProcessor,share_interface:PaymentProcessor

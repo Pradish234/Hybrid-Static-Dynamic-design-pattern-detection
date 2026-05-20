@@ -1,0 +1,3 @@
+interface,implementation
+Component,compositepatterns3.Leaf
+Component,compositepatterns3.CompositeNode

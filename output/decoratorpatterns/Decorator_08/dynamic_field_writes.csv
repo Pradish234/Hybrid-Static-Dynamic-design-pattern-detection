@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns8.StreamDecorator:1,decoratorpatterns8.MemoryStream:1
+decoratorpatterns8.StreamDecorator:2,decoratorpatterns8.ChecksumStream:1

@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns8.SmartTv:1,SmartTv:1,<void>,1
+commandpatterns8.TvRemote:1,TvRemote:1,<void>,1
+commandpatterns8.TvOnCommand:1,commandpatterns8.TvOnCommand:1,<void>,1
+commandpatterns8.SmartTv:1,turnOn:1,<void>,1
+commandpatterns8.TvOnCommand:1,execute:1,<void>,1
+commandpatterns8.TvRemote:1,press:1,<void>,1
+commandpatterns8.TvMuteCommand:1,commandpatterns8.TvMuteCommand:1,<void>,1
+commandpatterns8.SmartTv:1,mute:1,<void>,1
+commandpatterns8.TvMuteCommand:1,execute:1,<void>,1
+commandpatterns8.TvRemote:1,press:2,<void>,1
+commandpatterns8.TvOffCommand:1,commandpatterns8.TvOffCommand:1,<void>,1
+commandpatterns8.SmartTv:1,turnOff:1,<void>,1
+commandpatterns8.TvOffCommand:1,execute:1,<void>,1
+commandpatterns8.TvRemote:1,press:3,<void>,1
+commandpatterns8.CommandDemo8,main:1,<void>,1

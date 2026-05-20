@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "30.0": "U",
+    "32.0": "V",
+    "<void>": "W",
+    "interpreterpatterns9.CelsiusConstant": "X",
+    "interpreterpatterns9.CelsiusVar": "Y",
+    "interpreterpatterns9.GreaterThanCond": "Z",
+    "interpreterpatterns9.InterpreterDemo9": "A",
+    "true": "B"
+  },
+  "interfaces": {
+    "TempCond": "∧C",
+    "TempExpr": "∧D"
+  },
+  "objects": {
+    "interpreterpatterns9.CelsiusVar:1": "u",
+    "interpreterpatterns9.CelsiusConstant:1": "v",
+    "interpreterpatterns9.GreaterThanCond:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

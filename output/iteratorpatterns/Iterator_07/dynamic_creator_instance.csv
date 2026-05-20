@@ -1,0 +1,30 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+iteratorpatterns7.CharCollection:1,iteratorpatterns7.CharCollection:1,<void>,1
+iteratorpatterns7.CharIterator:1,iteratorpatterns7.CharIterator:1,<void>,1
+iteratorpatterns7.CharCollection:1,createIterator:1,iteratorpatterns7.CharIterator:1,1
+iteratorpatterns7.CharIterator:1,hasNext:1,true,1
+iteratorpatterns7.CharIterator:1,hasNext:2,true,1
+iteratorpatterns7.CharIterator:1,next:1,I (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:3,true,1
+iteratorpatterns7.CharIterator:1,hasNext:4,true,1
+iteratorpatterns7.CharIterator:1,next:2,t (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:5,true,1
+iteratorpatterns7.CharIterator:1,hasNext:6,true,1
+iteratorpatterns7.CharIterator:1,next:3,e (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:7,true,1
+iteratorpatterns7.CharIterator:1,hasNext:8,true,1
+iteratorpatterns7.CharIterator:1,next:4,r (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:9,true,1
+iteratorpatterns7.CharIterator:1,hasNext:10,true,1
+iteratorpatterns7.CharIterator:1,next:5,a (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:11,true,1
+iteratorpatterns7.CharIterator:1,hasNext:12,true,1
+iteratorpatterns7.CharIterator:1,next:6,t (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:13,true,1
+iteratorpatterns7.CharIterator:1,hasNext:14,true,1
+iteratorpatterns7.CharIterator:1,next:7,o (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:15,true,1
+iteratorpatterns7.CharIterator:1,hasNext:16,true,1
+iteratorpatterns7.CharIterator:1,next:8,r (Character),1
+iteratorpatterns7.CharIterator:1,hasNext:17,false,1
+iteratorpatterns7.IteratorDemo7,main:1,<void>,1

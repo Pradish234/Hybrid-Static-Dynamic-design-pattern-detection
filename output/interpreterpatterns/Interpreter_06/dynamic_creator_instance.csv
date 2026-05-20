@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+interpreterpatterns6.LogicVar:1,interpreterpatterns6.LogicVar:1,<void>,1
+interpreterpatterns6.LogicVar:2,interpreterpatterns6.LogicVar:2,<void>,1
+interpreterpatterns6.NotExpr:1,interpreterpatterns6.NotExpr:1,<void>,1
+interpreterpatterns6.OrExpr:1,interpreterpatterns6.OrExpr:1,<void>,1
+interpreterpatterns6.LogicVar:1,interpret:1,true,1
+interpreterpatterns6.OrExpr:1,interpret:1,true,1
+interpreterpatterns6.InterpreterDemo6,main:1,<void>,1

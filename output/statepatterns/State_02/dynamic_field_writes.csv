@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns2.OrderContext:1,statepatterns2.NewOrderState:1
+statepatterns2.OrderContext:1,statepatterns2.ProcessingState:1
+statepatterns2.OrderContext:1,statepatterns2.ShippedState:1

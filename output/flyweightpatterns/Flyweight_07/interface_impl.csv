@@ -1,0 +1,3 @@
+interface,implementation
+ParticleType,flyweightpatterns7.SmokeParticle
+ParticleType,flyweightpatterns7.FireParticle

@@ -1,0 +1,3 @@
+interface,implementation
+Document,factorymethodpatterns4.PdfDocument
+Document,factorymethodpatterns4.WordDocument

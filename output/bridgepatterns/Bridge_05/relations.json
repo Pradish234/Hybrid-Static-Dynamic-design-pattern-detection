@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "View", "child": "bridgepatterns5.SimpleView"}
+  ],
+  "interface_implementation": [
+    {"interface": "Resource", "implementation": "bridgepatterns5.AuthorResource"},
+    {"interface": "Resource", "implementation": "bridgepatterns5.BookResource"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns5.ViewDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns5.ViewDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.BookResource:1", "callee_meth": "BookResource:1"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.SimpleView:1", "callee_meth": "bridgepatterns5.SimpleView:1"},
+    {"caller_obj": "bridgepatterns5.SimpleView:1", "caller_meth": "bridgepatterns5.SimpleView:1", "callee_obj": "bridgepatterns5.View:1", "callee_meth": "bridgepatterns5.View:1"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.SimpleView:1", "callee_meth": "show:1"},
+    {"caller_obj": "bridgepatterns5.SimpleView:1", "caller_meth": "show:1", "callee_obj": "bridgepatterns5.BookResource:1", "callee_meth": "title:1"},
+    {"caller_obj": "bridgepatterns5.SimpleView:1", "caller_meth": "show:1", "callee_obj": "bridgepatterns5.BookResource:1", "callee_meth": "snippet:1"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.AuthorResource:1", "callee_meth": "AuthorResource:1"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.SimpleView:2", "callee_meth": "bridgepatterns5.SimpleView:2"},
+    {"caller_obj": "bridgepatterns5.SimpleView:2", "caller_meth": "bridgepatterns5.SimpleView:2", "callee_obj": "bridgepatterns5.View:2", "callee_meth": "bridgepatterns5.View:2"},
+    {"caller_obj": "bridgepatterns5.ViewDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns5.SimpleView:2", "callee_meth": "show:2"},
+    {"caller_obj": "bridgepatterns5.SimpleView:2", "caller_meth": "show:2", "callee_obj": "bridgepatterns5.AuthorResource:1", "callee_meth": "title:1"},
+    {"caller_obj": "bridgepatterns5.SimpleView:2", "caller_meth": "show:2", "callee_obj": "bridgepatterns5.AuthorResource:1", "callee_meth": "snippet:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns5.View:1", "contained_obj": "bridgepatterns5.BookResource:1"},
+    {"container_obj": "bridgepatterns5.View:2", "contained_obj": "bridgepatterns5.AuthorResource:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns5.BookResource:1", "creator_meth": "BookResource:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.View:1", "creator_meth": "bridgepatterns5.View:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.SimpleView:1", "creator_meth": "bridgepatterns5.SimpleView:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.SimpleView:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.AuthorResource:1", "creator_meth": "AuthorResource:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.View:2", "creator_meth": "bridgepatterns5.View:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.SimpleView:2", "creator_meth": "bridgepatterns5.SimpleView:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.SimpleView:2", "creator_meth": "show:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns5.ViewDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns5.AuthorResource", "right": "bridgepatterns5.BookResource", "reason": "share_interface:Resource"}
+  ]
+}

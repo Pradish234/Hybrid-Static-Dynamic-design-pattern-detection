@@ -1,0 +1,3 @@
+container_obj,contained_obj
+commandpatterns9.EmailCommand:1,commandpatterns9.Notifier:1
+commandpatterns9.SmsCommand:1,commandpatterns9.Notifier:1

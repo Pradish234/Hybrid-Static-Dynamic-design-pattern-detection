@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Report": "V",
+    "bridgepatterns3.HtmlFormatter": "W",
+    "bridgepatterns3.PlainTextFormatter": "X",
+    "bridgepatterns3.Report": "Y",
+    "bridgepatterns3.ReportDemo": "Z",
+    "bridgepatterns3.SalesReport": "A"
+  },
+  "interfaces": {
+    "Formatter": "∧B"
+  },
+  "objects": {
+    "bridgepatterns3.PlainTextFormatter:1": "u",
+    "bridgepatterns3.SalesReport:1": "v",
+    "bridgepatterns3.Report:1": "w",
+    "bridgepatterns3.HtmlFormatter:1": "x",
+    "bridgepatterns3.SalesReport:2": "y",
+    "bridgepatterns3.Report:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

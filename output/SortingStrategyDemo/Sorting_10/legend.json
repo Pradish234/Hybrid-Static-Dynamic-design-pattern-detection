@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "100000.0": "U",
+    "50000.0": "V",
+    "<void>": "W",
+    "SortingStrategyDemo10.NormalTaxStrategy": "X",
+    "SortingStrategyDemo10.ReducedTaxStrategy": "Y",
+    "SortingStrategyDemo10.SortingStrategyDemo10": "Z",
+    "SortingStrategyDemo10.TaxCalculatorContext": "A"
+  },
+  "interfaces": {
+    "TaxStrategy": "∧B"
+  },
+  "objects": {
+    "SortingStrategyDemo10.NormalTaxStrategy:1": "u",
+    "SortingStrategyDemo10.TaxCalculatorContext:1": "v",
+    "SortingStrategyDemo10.ReducedTaxStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

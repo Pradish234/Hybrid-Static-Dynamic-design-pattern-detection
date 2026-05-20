@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns7.CreditCardPayment,templatemethodpatterns7.UpiPayment,share_super:PaymentProcess

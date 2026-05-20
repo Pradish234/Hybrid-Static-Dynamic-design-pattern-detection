@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "SessionState", "implementation": "statepatterns6.LoggedOutState"},
+    {"interface": "SessionState", "implementation": "statepatterns6.LoggedInState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns6.StateDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns6.StateDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns6.StateDemo6", "caller_meth": "main:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "statepatterns6.SessionContext:1"},
+    {"caller_obj": "statepatterns6.SessionContext:1", "caller_meth": "statepatterns6.SessionContext:1", "callee_obj": "statepatterns6.LoggedOutState:1", "callee_meth": "LoggedOutState:1"},
+    {"caller_obj": "statepatterns6.StateDemo6", "caller_meth": "main:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "logout:1"},
+    {"caller_obj": "statepatterns6.SessionContext:1", "caller_meth": "logout:1", "callee_obj": "statepatterns6.LoggedOutState:1", "callee_meth": "logout:1"},
+    {"caller_obj": "statepatterns6.StateDemo6", "caller_meth": "main:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "login:1"},
+    {"caller_obj": "statepatterns6.SessionContext:1", "caller_meth": "login:1", "callee_obj": "statepatterns6.LoggedOutState:1", "callee_meth": "login:1"},
+    {"caller_obj": "statepatterns6.LoggedOutState:1", "caller_meth": "login:1", "callee_obj": "statepatterns6.LoggedInState:1", "callee_meth": "LoggedInState:1"},
+    {"caller_obj": "statepatterns6.LoggedOutState:1", "caller_meth": "login:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns6.StateDemo6", "caller_meth": "main:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "login:2"},
+    {"caller_obj": "statepatterns6.SessionContext:1", "caller_meth": "login:2", "callee_obj": "statepatterns6.LoggedInState:1", "callee_meth": "login:1"},
+    {"caller_obj": "statepatterns6.StateDemo6", "caller_meth": "main:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "logout:2"},
+    {"caller_obj": "statepatterns6.SessionContext:1", "caller_meth": "logout:2", "callee_obj": "statepatterns6.LoggedInState:1", "callee_meth": "logout:1"},
+    {"caller_obj": "statepatterns6.LoggedInState:1", "caller_meth": "logout:1", "callee_obj": "statepatterns6.LoggedOutState:2", "callee_meth": "LoggedOutState:2"},
+    {"caller_obj": "statepatterns6.LoggedInState:1", "caller_meth": "logout:1", "callee_obj": "statepatterns6.SessionContext:1", "callee_meth": "setState:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns6.SessionContext:1", "contained_obj": "statepatterns6.LoggedOutState:1"},
+    {"container_obj": "statepatterns6.SessionContext:1", "contained_obj": "statepatterns6.LoggedInState:1"},
+    {"container_obj": "statepatterns6.SessionContext:1", "contained_obj": "statepatterns6.LoggedOutState:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns6.LoggedOutState:1", "creator_meth": "LoggedOutState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "statepatterns6.SessionContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedOutState:1", "creator_meth": "logout:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "logout:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedInState:1", "creator_meth": "LoggedInState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedOutState:1", "creator_meth": "login:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "login:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedInState:1", "creator_meth": "login:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "login:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedOutState:2", "creator_meth": "LoggedOutState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.LoggedInState:1", "creator_meth": "logout:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.SessionContext:1", "creator_meth": "logout:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns6.StateDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns6.LoggedInState", "right": "statepatterns6.LoggedOutState", "reason": "share_interface:SessionState"}
+  ]
+}

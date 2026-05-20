@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ThemeButton", "implementation": "abstractfactorypatterns3.DarkButton"},
+    {"interface": "ThemePanel", "implementation": "abstractfactorypatterns3.DarkPanel"},
+    {"interface": "ThemeFactory", "implementation": "abstractfactorypatterns3.DarkThemeFactory"},
+    {"interface": "ThemeButton", "implementation": "abstractfactorypatterns3.LightButton"},
+    {"interface": "ThemePanel", "implementation": "abstractfactorypatterns3.LightPanel"},
+    {"interface": "ThemeFactory", "implementation": "abstractfactorypatterns3.LightThemeFactory"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns3.ThemeDemo", "method": "showUI"},
+    {"class": "abstractfactorypatterns3.ThemeDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns3.ThemeDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "callee_meth": "DarkThemeFactory:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns3.ThemeDemo", "callee_meth": "showUI:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "showUI:1", "callee_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "callee_meth": "createButton:1"},
+    {"caller_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "caller_meth": "createButton:1", "callee_obj": "abstractfactorypatterns3.DarkButton:1", "callee_meth": "DarkButton:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "showUI:1", "callee_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "callee_meth": "createPanel:1"},
+    {"caller_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "caller_meth": "createPanel:1", "callee_obj": "abstractfactorypatterns3.DarkPanel:1", "callee_meth": "DarkPanel:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "showUI:1", "callee_obj": "abstractfactorypatterns3.DarkPanel:1", "callee_meth": "show:1"},
+    {"caller_obj": "abstractfactorypatterns3.ThemeDemo", "caller_meth": "showUI:1", "callee_obj": "abstractfactorypatterns3.DarkButton:1", "callee_meth": "render:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "creator_meth": "DarkThemeFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkButton:1", "creator_meth": "DarkButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "creator_meth": "createButton:1", "instance_obj": "abstractfactorypatterns3.DarkButton:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkPanel:1", "creator_meth": "DarkPanel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkThemeFactory:1", "creator_meth": "createPanel:1", "instance_obj": "abstractfactorypatterns3.DarkPanel:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkPanel:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.DarkButton:1", "creator_meth": "render:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.ThemeDemo", "creator_meth": "showUI:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns3.ThemeDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns3.DarkPanel", "right": "abstractfactorypatterns3.LightPanel", "reason": "share_interface:ThemePanel"},
+    {"left": "abstractfactorypatterns3.DarkThemeFactory", "right": "abstractfactorypatterns3.LightThemeFactory", "reason": "share_interface:ThemeFactory"},
+    {"left": "abstractfactorypatterns3.DarkButton", "right": "abstractfactorypatterns3.LightButton", "reason": "share_interface:ThemeButton"}
+  ]
+}

@@ -1,0 +1,4 @@
+interface,implementation
+LevelState,statepatterns10.EasyLevel
+LevelState,statepatterns10.MediumLevel
+LevelState,statepatterns10.HardLevel

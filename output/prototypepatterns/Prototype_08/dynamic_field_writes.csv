@@ -1,0 +1,6 @@
+container_obj,contained_obj
+prototypepatterns8.PrototypeRegistry:1,java.util.HashMap (id=28)
+prototypepatterns8.ConcretePrototypeA:1,10
+prototypepatterns8.ConcretePrototypeB:1,5
+prototypepatterns8.ConcretePrototypeA:2,10
+prototypepatterns8.ConcretePrototypeB:2,5

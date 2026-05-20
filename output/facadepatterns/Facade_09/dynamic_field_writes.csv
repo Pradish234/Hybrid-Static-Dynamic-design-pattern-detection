@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns9.ReportFacade:1,facadepatterns9.DataFetcher:1
+facadepatterns9.ReportFacade:1,facadepatterns9.DataFormatter:1
+facadepatterns9.ReportFacade:1,facadepatterns9.PdfExporter:1

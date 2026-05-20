@@ -1,0 +1,3 @@
+interface,implementation
+ImageExportStrategy,SortingStrategyDemo9.PngExportStrategy
+ImageExportStrategy,SortingStrategyDemo9.JpegExportStrategy

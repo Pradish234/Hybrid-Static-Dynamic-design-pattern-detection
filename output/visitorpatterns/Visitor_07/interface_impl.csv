@@ -1,0 +1,4 @@
+interface,implementation
+ItemElement,visitorpatterns7.VideoCourse
+ItemElement,visitorpatterns7.Ebook
+ShoppingCartVisitor,visitorpatterns7.LearningValueVisitor

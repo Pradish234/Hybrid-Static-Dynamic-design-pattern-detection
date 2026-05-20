@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns6.CsvExporterAdapter,adapterpatterns6.JsonExporter,share_interface:DataExporter

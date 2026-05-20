@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Y"
+    },
+    {
+      "parent": "V",
+      "child": "W"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns9.TemplateDemo9"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.JavaCompiler:1",
+      "callee_meth": "JavaCompiler:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.TemplateDemo9",
+        "callee_obj_raw": "templatemethodpatterns9.JavaCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "u.JavaCompiler:1",
+      "caller_meth": "JavaCompiler:1",
+      "callee_obj": "v.Compiler:1",
+      "callee_meth": "Compiler:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.JavaCompiler:1",
+        "callee_obj_raw": "templatemethodpatterns9.Compiler:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.compileProgram:1",
+      "callee_meth": "compileProgram:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.TemplateDemo9",
+        "callee_obj_raw": "templatemethodpatterns9.Compiler:1"
+      }
+    },
+    {
+      "caller_obj": "v.compileProgram:1",
+      "caller_meth": "compileProgram:1",
+      "callee_obj": "u.parseSource:1",
+      "callee_meth": "parseSource:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:1",
+        "callee_obj_raw": "templatemethodpatterns9.JavaCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "v.compileProgram:1",
+      "caller_meth": "compileProgram:1",
+      "callee_obj": "u.optimizeCode:1",
+      "callee_meth": "optimizeCode:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:1",
+        "callee_obj_raw": "templatemethodpatterns9.JavaCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "v.compileProgram:1",
+      "caller_meth": "compileProgram:1",
+      "callee_obj": "u.generateBinary:1",
+      "callee_meth": "generateBinary:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:1",
+        "callee_obj_raw": "templatemethodpatterns9.JavaCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.CCompiler:1",
+      "callee_meth": "CCompiler:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.TemplateDemo9",
+        "callee_obj_raw": "templatemethodpatterns9.CCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "w.CCompiler:1",
+      "caller_meth": "CCompiler:1",
+      "callee_obj": "x.Compiler:2",
+      "callee_meth": "Compiler:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.CCompiler:1",
+        "callee_obj_raw": "templatemethodpatterns9.Compiler:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.compileProgram:2",
+      "callee_meth": "compileProgram:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.TemplateDemo9",
+        "callee_obj_raw": "templatemethodpatterns9.Compiler:2"
+      }
+    },
+    {
+      "caller_obj": "x.compileProgram:2",
+      "caller_meth": "compileProgram:2",
+      "callee_obj": "w.parseSource:1",
+      "callee_meth": "parseSource:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:2",
+        "callee_obj_raw": "templatemethodpatterns9.CCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "x.compileProgram:2",
+      "caller_meth": "compileProgram:2",
+      "callee_obj": "w.optimizeCode:1",
+      "callee_meth": "optimizeCode:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:2",
+        "callee_obj_raw": "templatemethodpatterns9.CCompiler:1"
+      }
+    },
+    {
+      "caller_obj": "x.compileProgram:2",
+      "caller_meth": "compileProgram:2",
+      "callee_obj": "w.generateBinary:1",
+      "callee_meth": "generateBinary:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns9.Compiler:2",
+        "callee_obj_raw": "templatemethodpatterns9.CCompiler:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Compiler:1",
+      "creator_meth": "Compiler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.Compiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.JavaCompiler:1",
+      "creator_meth": "JavaCompiler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.JavaCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.parseSource:1",
+      "creator_meth": "parseSource:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.JavaCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.optimizeCode:1",
+      "creator_meth": "optimizeCode:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.JavaCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.generateBinary:1",
+      "creator_meth": "generateBinary:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.JavaCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.compileProgram:1",
+      "creator_meth": "compileProgram:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.Compiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Compiler:2",
+      "creator_meth": "Compiler:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.Compiler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.CCompiler:1",
+      "creator_meth": "CCompiler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.CCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.parseSource:1",
+      "creator_meth": "parseSource:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.CCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.optimizeCode:1",
+      "creator_meth": "optimizeCode:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.CCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.generateBinary:1",
+      "creator_meth": "generateBinary:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.CCompiler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.compileProgram:2",
+      "creator_meth": "compileProgram:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.Compiler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns9.TemplateDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_super:Compiler"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_09\\relations.json"
+}

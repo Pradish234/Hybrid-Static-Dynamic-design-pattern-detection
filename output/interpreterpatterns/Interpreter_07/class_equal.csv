@@ -1,0 +1,4 @@
+left,right,reason
+interpreterpatterns7.LiteralString,interpreterpatterns7.StringVar,share_interface:StringExpr
+interpreterpatterns7.AddLengthExpr,interpreterpatterns7.StringVar,share_interface:StringExpr
+interpreterpatterns7.AddLengthExpr,interpreterpatterns7.LiteralString,share_interface:StringExpr

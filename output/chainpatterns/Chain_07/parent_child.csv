@@ -1,0 +1,4 @@
+parent,child
+Validator,chainpatterns7.UsernameValidator
+Validator,chainpatterns7.PasswordValidator
+Validator,chainpatterns7.FinalValidator

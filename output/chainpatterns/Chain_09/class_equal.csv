@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns9.DefaultErrorHandler,chainpatterns9.NotFoundHandler,share_super:ErrorHandler
+chainpatterns9.DefaultErrorHandler,chainpatterns9.ServerErrorHandler,share_super:ErrorHandler
+chainpatterns9.NotFoundHandler,chainpatterns9.ServerErrorHandler,share_super:ErrorHandler

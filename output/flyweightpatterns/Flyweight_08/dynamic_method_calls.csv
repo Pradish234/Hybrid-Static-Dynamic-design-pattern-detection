@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns8.FlyweightDemo8,main:1
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.EmojiFactory:1,EmojiFactory:1
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.EmojiFactory:1,getEmoji:1
+flyweightpatterns8.EmojiFactory:1,getEmoji:1,flyweightpatterns8.HappyEmoji:1,HappyEmoji:1
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.EmojiFactory:1,getEmoji:2
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.EmojiFactory:1,getEmoji:3
+flyweightpatterns8.EmojiFactory:1,getEmoji:3,flyweightpatterns8.SadEmoji:1,SadEmoji:1
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.HappyEmoji:1,print:1
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.HappyEmoji:1,print:2
+flyweightpatterns8.FlyweightDemo8,main:1,flyweightpatterns8.SadEmoji:1,print:1

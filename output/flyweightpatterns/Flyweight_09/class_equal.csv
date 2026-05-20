@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns9.BoldFont,flyweightpatterns9.ItalicFont,share_interface:Font

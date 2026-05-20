@@ -1,0 +1,5 @@
+container_obj,contained_obj
+commandpatterns1.LightOnCommand:1,commandpatterns1.Light:1
+commandpatterns1.RemoteControl:1,commandpatterns1.LightOnCommand:1
+commandpatterns1.LightOffCommand:1,commandpatterns1.Light:1
+commandpatterns1.RemoteControl:1,commandpatterns1.LightOffCommand:1

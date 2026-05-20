@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns7.Validator:1,chainpatterns7.PasswordValidator:1
+chainpatterns7.Validator:2,chainpatterns7.FinalValidator:1

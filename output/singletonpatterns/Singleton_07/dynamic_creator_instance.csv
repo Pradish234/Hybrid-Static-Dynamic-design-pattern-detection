@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns7.SettingsSingleton:1,singletonpatterns7.SettingsSingleton:1,<void>,1
+singletonpatterns7.SettingsSingleton,getInstance:1,singletonpatterns7.SettingsSingleton:1,1
+singletonpatterns7.SettingsSingleton:1,printStatus:1,<void>,1
+singletonpatterns7.SettingsSingleton:1,enableDarkMode:1,<void>,1
+singletonpatterns7.SettingsSingleton,getInstance:2,singletonpatterns7.SettingsSingleton:1,1
+singletonpatterns7.SettingsSingleton:1,printStatus:2,<void>,1
+singletonpatterns7.SingletonDemo7,main:1,<void>,1

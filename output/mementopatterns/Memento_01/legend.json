@@ -1,0 +1,8 @@
+{
+  "classes": {
+    "mementopatterns1.MementoDemo1": "U"
+  },
+  "interfaces": {},
+  "objects": {},
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

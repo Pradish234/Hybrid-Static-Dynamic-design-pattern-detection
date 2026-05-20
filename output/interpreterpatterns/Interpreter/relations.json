@@ -1,0 +1,71 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Expression", "implementation": "interpreterpatterns.AddExpression"},
+    {"interface": "Expression", "implementation": "interpreterpatterns.NumberExpression"},
+    {"interface": "Expression", "implementation": "interpreterpatterns.SubtractExpression"},
+    {"interface": "Expression", "implementation": "interpreterpatterns.VariableExpression"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns.InterpreterDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns.InterpreterDemo", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.VariableExpression:1", "callee_meth": "interpreterpatterns.VariableExpression:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.NumberExpression:1", "callee_meth": "interpreterpatterns.NumberExpression:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.AddExpression:1", "callee_meth": "interpreterpatterns.AddExpression:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.VariableExpression:2", "callee_meth": "interpreterpatterns.VariableExpression:2"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.VariableExpression:3", "callee_meth": "interpreterpatterns.VariableExpression:3"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.AddExpression:2", "callee_meth": "interpreterpatterns.AddExpression:2"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.NumberExpression:2", "callee_meth": "interpreterpatterns.NumberExpression:2"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.SubtractExpression:1", "callee_meth": "interpreterpatterns.SubtractExpression:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.AddExpression:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns.AddExpression:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns.VariableExpression:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns.AddExpression:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns.NumberExpression:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns.InterpreterDemo", "caller_meth": "main:1", "callee_obj": "interpreterpatterns.SubtractExpression:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns.SubtractExpression:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns.AddExpression:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns.AddExpression:2", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns.VariableExpression:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns.AddExpression:2", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns.VariableExpression:3", "callee_meth": "interpret:3"},
+    {"caller_obj": "interpreterpatterns.SubtractExpression:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns.NumberExpression:2", "callee_meth": "interpret:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns.NumberExpression:1", "contained_obj": "5"},
+    {"container_obj": "interpreterpatterns.AddExpression:1", "contained_obj": "interpreterpatterns.VariableExpression:1"},
+    {"container_obj": "interpreterpatterns.AddExpression:1", "contained_obj": "interpreterpatterns.NumberExpression:1"},
+    {"container_obj": "interpreterpatterns.AddExpression:2", "contained_obj": "interpreterpatterns.VariableExpression:2"},
+    {"container_obj": "interpreterpatterns.AddExpression:2", "contained_obj": "interpreterpatterns.VariableExpression:3"},
+    {"container_obj": "interpreterpatterns.NumberExpression:2", "contained_obj": "3"},
+    {"container_obj": "interpreterpatterns.SubtractExpression:1", "contained_obj": "interpreterpatterns.AddExpression:2"},
+    {"container_obj": "interpreterpatterns.SubtractExpression:1", "contained_obj": "interpreterpatterns.NumberExpression:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns.VariableExpression:1", "creator_meth": "interpreterpatterns.VariableExpression:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.NumberExpression:1", "creator_meth": "interpreterpatterns.NumberExpression:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.AddExpression:1", "creator_meth": "interpreterpatterns.AddExpression:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.VariableExpression:2", "creator_meth": "interpreterpatterns.VariableExpression:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.VariableExpression:3", "creator_meth": "interpreterpatterns.VariableExpression:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.AddExpression:2", "creator_meth": "interpreterpatterns.AddExpression:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.NumberExpression:2", "creator_meth": "interpreterpatterns.NumberExpression:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.SubtractExpression:1", "creator_meth": "interpreterpatterns.SubtractExpression:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.VariableExpression:1", "creator_meth": "interpret:1", "instance_obj": "10", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.NumberExpression:1", "creator_meth": "interpret:1", "instance_obj": "5", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.AddExpression:1", "creator_meth": "interpret:1", "instance_obj": "15", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.VariableExpression:2", "creator_meth": "interpret:2", "instance_obj": "10", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.VariableExpression:3", "creator_meth": "interpret:3", "instance_obj": "4", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.AddExpression:2", "creator_meth": "interpret:2", "instance_obj": "14", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.NumberExpression:2", "creator_meth": "interpret:2", "instance_obj": "3", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.SubtractExpression:1", "creator_meth": "interpret:1", "instance_obj": "11", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns.InterpreterDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns.NumberExpression", "right": "interpreterpatterns.SubtractExpression", "reason": "share_interface:Expression"},
+    {"left": "interpreterpatterns.AddExpression", "right": "interpreterpatterns.VariableExpression", "reason": "share_interface:Expression"},
+    {"left": "interpreterpatterns.NumberExpression", "right": "interpreterpatterns.VariableExpression", "reason": "share_interface:Expression"},
+    {"left": "interpreterpatterns.SubtractExpression", "right": "interpreterpatterns.VariableExpression", "reason": "share_interface:Expression"},
+    {"left": "interpreterpatterns.AddExpression", "right": "interpreterpatterns.NumberExpression", "reason": "share_interface:Expression"},
+    {"left": "interpreterpatterns.AddExpression", "right": "interpreterpatterns.SubtractExpression", "reason": "share_interface:Expression"}
+  ]
+}

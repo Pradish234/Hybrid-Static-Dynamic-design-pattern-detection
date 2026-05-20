@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns3.BuilderDemo3": "V",
+    "builderpatterns3.Computer": "W",
+    "builderpatterns3.ComputerDirector": "X",
+    "builderpatterns3.GamingComputerBuilder": "Y"
+  },
+  "interfaces": {
+    "ComputerBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns3.GamingComputerBuilder:1": "u",
+    "builderpatterns3.Computer:1": "v",
+    "builderpatterns3.ComputerDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

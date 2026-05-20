@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns8.EmojiFactory": "V",
+    "flyweightpatterns8.FlyweightDemo8": "W",
+    "flyweightpatterns8.HappyEmoji": "X",
+    "flyweightpatterns8.SadEmoji": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "Emoji": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns8.EmojiFactory:1": "u",
+    "flyweightpatterns8.HappyEmoji:1": "v",
+    "flyweightpatterns8.SadEmoji:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

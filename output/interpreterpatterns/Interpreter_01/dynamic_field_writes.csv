@@ -1,0 +1,6 @@
+container_obj,contained_obj
+interpreterpatterns1.NumberExpression:1,5
+interpreterpatterns1.AddExpression:1,interpreterpatterns1.VariableExpression:1
+interpreterpatterns1.AddExpression:1,interpreterpatterns1.NumberExpression:1
+interpreterpatterns1.SubtractExpression:1,interpreterpatterns1.VariableExpression:2
+interpreterpatterns1.SubtractExpression:1,interpreterpatterns1.VariableExpression:3

@@ -1,0 +1,3 @@
+interface,implementation
+ColorSwatch,flyweightpatterns10.RedSwatch
+ColorSwatch,flyweightpatterns10.GreenSwatch

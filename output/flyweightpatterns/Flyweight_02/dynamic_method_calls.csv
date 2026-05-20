@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns2.FlyweightDemo2,main:1
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.IconFactory:1,IconFactory:1
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.IconFactory:1,getIcon:1
+flyweightpatterns2.IconFactory:1,getIcon:1,flyweightpatterns2.SaveIcon:1,SaveIcon:1
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.IconFactory:1,getIcon:2
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.IconFactory:1,getIcon:3
+flyweightpatterns2.IconFactory:1,getIcon:3,flyweightpatterns2.OpenIcon:1,OpenIcon:1
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.SaveIcon:1,render:1
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.SaveIcon:1,render:2
+flyweightpatterns2.FlyweightDemo2,main:1,flyweightpatterns2.OpenIcon:1,render:1

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo9.ImageEditorContext": "V",
+    "SortingStrategyDemo9.JpegExportStrategy": "W",
+    "SortingStrategyDemo9.PngExportStrategy": "X",
+    "SortingStrategyDemo9.SortingStrategyDemo9": "Y"
+  },
+  "interfaces": {
+    "ImageExportStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo9.PngExportStrategy:1": "u",
+    "SortingStrategyDemo9.ImageEditorContext:1": "v",
+    "SortingStrategyDemo9.JpegExportStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

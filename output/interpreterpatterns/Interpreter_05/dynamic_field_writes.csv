@@ -1,0 +1,7 @@
+container_obj,contained_obj
+interpreterpatterns5.ValNumber:1,1234
+interpreterpatterns5.EqualsCond:1,interpreterpatterns5.ValVariable:1
+interpreterpatterns5.EqualsCond:1,interpreterpatterns5.ValNumber:1
+interpreterpatterns5.ValNumber:2,9999
+interpreterpatterns5.EqualsCond:2,interpreterpatterns5.ValVariable:2
+interpreterpatterns5.EqualsCond:2,interpreterpatterns5.ValNumber:2

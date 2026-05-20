@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo8.SortingStrategyDemo8,main:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.EmailNotificationStrategy:1,EmailNotificationStrategy:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.NotifierContext:1,SortingStrategyDemo8.NotifierContext:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.NotifierContext:1,notifyUser:1
+SortingStrategyDemo8.NotifierContext:1,notifyUser:1,SortingStrategyDemo8.EmailNotificationStrategy:1,send:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.SmsNotificationStrategy:1,SmsNotificationStrategy:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.NotifierContext:1,setStrategy:1
+SortingStrategyDemo8.SortingStrategyDemo8,main:1,SortingStrategyDemo8.NotifierContext:1,notifyUser:2
+SortingStrategyDemo8.NotifierContext:1,notifyUser:2,SortingStrategyDemo8.SmsNotificationStrategy:1,send:1

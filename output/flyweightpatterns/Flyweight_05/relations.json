@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Brush", "implementation": "flyweightpatterns5.ThickBrush"},
+    {"interface": "Brush", "implementation": "flyweightpatterns5.ThinBrush"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns5.FlyweightDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns5.FlyweightDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.BrushFactory:1", "callee_meth": "BrushFactory:1"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.BrushFactory:1", "callee_meth": "getBrush:1"},
+    {"caller_obj": "flyweightpatterns5.BrushFactory:1", "caller_meth": "getBrush:1", "callee_obj": "flyweightpatterns5.ThickBrush:1", "callee_meth": "flyweightpatterns5.ThickBrush:1"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.BrushFactory:1", "callee_meth": "getBrush:2"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.BrushFactory:1", "callee_meth": "getBrush:3"},
+    {"caller_obj": "flyweightpatterns5.BrushFactory:1", "caller_meth": "getBrush:3", "callee_obj": "flyweightpatterns5.ThinBrush:1", "callee_meth": "flyweightpatterns5.ThinBrush:1"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.ThickBrush:1", "callee_meth": "paint:1"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.ThickBrush:1", "callee_meth": "paint:2"},
+    {"caller_obj": "flyweightpatterns5.FlyweightDemo5", "caller_meth": "main:1", "callee_obj": "flyweightpatterns5.ThinBrush:1", "callee_meth": "paint:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns5.BrushFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns5.BrushFactory:1", "creator_meth": "BrushFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.ThickBrush:1", "creator_meth": "flyweightpatterns5.ThickBrush:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.BrushFactory:1", "creator_meth": "getBrush:1", "instance_obj": "flyweightpatterns5.ThickBrush:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.BrushFactory:1", "creator_meth": "getBrush:2", "instance_obj": "flyweightpatterns5.ThickBrush:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.ThinBrush:1", "creator_meth": "flyweightpatterns5.ThinBrush:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.BrushFactory:1", "creator_meth": "getBrush:3", "instance_obj": "flyweightpatterns5.ThinBrush:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.ThickBrush:1", "creator_meth": "paint:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.ThickBrush:1", "creator_meth": "paint:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.ThinBrush:1", "creator_meth": "paint:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns5.FlyweightDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns5.ThickBrush", "right": "flyweightpatterns5.ThinBrush", "reason": "share_interface:Brush"}
+  ]
+}

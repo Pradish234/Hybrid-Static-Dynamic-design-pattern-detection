@@ -1,0 +1,209 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "B"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns5.NotificationDemo"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.EmailNotificationFactory:1",
+      "callee_meth": "EmailNotificationFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.NotificationDemo",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailNotificationFactory:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createBody:1",
+      "callee_meth": "createBody:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.NotificationDemo",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailNotificationFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createBody:1",
+      "caller_meth": "createBody:1",
+      "callee_obj": "v.EmailBody:1",
+      "callee_meth": "EmailBody:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.EmailNotificationFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailBody:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createSender:1",
+      "callee_meth": "createSender:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.NotificationDemo",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailNotificationFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createSender:1",
+      "caller_meth": "createSender:1",
+      "callee_obj": "w.EmailSender:1",
+      "callee_meth": "EmailSender:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.EmailNotificationFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailSender:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.NotificationDemo",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailBody:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns5.NotificationDemo",
+        "callee_obj_raw": "abstractfactorypatterns5.EmailSender:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.EmailNotificationFactory:1",
+      "creator_meth": "EmailNotificationFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailNotificationFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.EmailBody:1",
+      "creator_meth": "EmailBody:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailBody:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createBody:1",
+      "creator_meth": "createBody:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailNotificationFactory:1",
+        "instance_raw": "abstractfactorypatterns5.EmailBody:1"
+      }
+    },
+    {
+      "creator_obj": "w.EmailSender:1",
+      "creator_meth": "EmailSender:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailSender:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createSender:1",
+      "creator_meth": "createSender:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailNotificationFactory:1",
+        "instance_raw": "abstractfactorypatterns5.EmailSender:1"
+      }
+    },
+    {
+      "creator_obj": "w.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.EmailSender:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns5.NotificationDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "A",
+      "reason": "share_interface:NotificationFactory"
+    },
+    {
+      "left": "X",
+      "right": "B",
+      "reason": "share_interface:MessageSender"
+    },
+    {
+      "left": "V",
+      "right": "Z",
+      "reason": "share_interface:MessageBody"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_05\\relations.json"
+}

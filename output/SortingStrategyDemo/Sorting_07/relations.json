@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DiscountStrategy", "implementation": "SortingStrategyDemo7.PercentageDiscountStrategy"},
+    {"interface": "DiscountStrategy", "implementation": "SortingStrategyDemo7.FlatDiscountStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo7.SortingStrategyDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.PercentageDiscountStrategy:1", "callee_meth": "PercentageDiscountStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.BillingContext:1", "callee_meth": "SortingStrategyDemo7.BillingContext:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.BillingContext:1", "callee_meth": "printBill:1"},
+    {"caller_obj": "SortingStrategyDemo7.BillingContext:1", "caller_meth": "printBill:1", "callee_obj": "SortingStrategyDemo7.PercentageDiscountStrategy:1", "callee_meth": "applyDiscount:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.FlatDiscountStrategy:1", "callee_meth": "FlatDiscountStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.BillingContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo7.BillingContext:1", "callee_meth": "printBill:2"},
+    {"caller_obj": "SortingStrategyDemo7.BillingContext:1", "caller_meth": "printBill:2", "callee_obj": "SortingStrategyDemo7.FlatDiscountStrategy:1", "callee_meth": "applyDiscount:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo7.BillingContext:1", "contained_obj": "SortingStrategyDemo7.PercentageDiscountStrategy:1"},
+    {"container_obj": "SortingStrategyDemo7.BillingContext:1", "contained_obj": "SortingStrategyDemo7.FlatDiscountStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo7.PercentageDiscountStrategy:1", "creator_meth": "PercentageDiscountStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.BillingContext:1", "creator_meth": "SortingStrategyDemo7.BillingContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.PercentageDiscountStrategy:1", "creator_meth": "applyDiscount:1", "instance_obj": "900.0", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.BillingContext:1", "creator_meth": "printBill:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.FlatDiscountStrategy:1", "creator_meth": "FlatDiscountStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.BillingContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.FlatDiscountStrategy:1", "creator_meth": "applyDiscount:1", "instance_obj": "900.0", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.BillingContext:1", "creator_meth": "printBill:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo7.SortingStrategyDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo7.FlatDiscountStrategy", "right": "SortingStrategyDemo7.PercentageDiscountStrategy", "reason": "share_interface:DiscountStrategy"}
+  ]
+}

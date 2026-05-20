@@ -1,0 +1,3 @@
+interface,implementation
+Storage,bridgepatterns7.CloudStorage
+Storage,bridgepatterns7.DiskStorage

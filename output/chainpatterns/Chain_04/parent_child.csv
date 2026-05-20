@@ -1,0 +1,4 @@
+parent,child
+TicketHandler,chainpatterns4.NetworkHandler
+TicketHandler,chainpatterns4.DatabaseHandler
+TicketHandler,chainpatterns4.GeneralHandler

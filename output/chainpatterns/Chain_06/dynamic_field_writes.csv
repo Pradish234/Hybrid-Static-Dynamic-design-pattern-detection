@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns6.EmailFilter:1,chainpatterns6.LinkFilter:1
+chainpatterns6.EmailFilter:2,chainpatterns6.DefaultInbox:1

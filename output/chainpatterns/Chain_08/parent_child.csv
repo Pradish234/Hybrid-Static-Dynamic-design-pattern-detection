@@ -1,0 +1,4 @@
+parent,child
+AuthStep,chainpatterns8.TokenCheck
+AuthStep,chainpatterns8.RoleCheck
+AuthStep,chainpatterns8.AccessGranted

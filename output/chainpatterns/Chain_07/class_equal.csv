@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns7.PasswordValidator,chainpatterns7.UsernameValidator,share_super:Validator
+chainpatterns7.FinalValidator,chainpatterns7.UsernameValidator,share_super:Validator
+chainpatterns7.FinalValidator,chainpatterns7.PasswordValidator,share_super:Validator

@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns3.DataSourceDecorator:1,decoratorpatterns3.FileDataSource:1
+decoratorpatterns3.DataSourceDecorator:2,decoratorpatterns3.EncryptionDecorator:1

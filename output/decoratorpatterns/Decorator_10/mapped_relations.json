@@ -1,0 +1,284 @@
+{
+  "parent_child": [
+    {
+      "parent": "Y",
+      "child": "D"
+    },
+    {
+      "parent": "Y",
+      "child": "C"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧E",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "decoratorpatterns10.DecoratorDemo10"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BasicWarrior:1",
+      "callee_meth": "BasicWarrior:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.DecoratorDemo10",
+        "callee_obj_raw": "decoratorpatterns10.BasicWarrior:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.decoratorpatterns10.SwordDecorator:1",
+      "callee_meth": "decoratorpatterns10.SwordDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.DecoratorDemo10",
+        "callee_obj_raw": "decoratorpatterns10.SwordDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.decoratorpatterns10.SwordDecorator:1",
+      "caller_meth": "decoratorpatterns10.SwordDecorator:1",
+      "callee_obj": "w.decoratorpatterns10.CharacterDecorator:1",
+      "callee_meth": "decoratorpatterns10.CharacterDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.SwordDecorator:1",
+        "callee_obj_raw": "decoratorpatterns10.CharacterDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.decoratorpatterns10.RageDecorator:1",
+      "callee_meth": "decoratorpatterns10.RageDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.DecoratorDemo10",
+        "callee_obj_raw": "decoratorpatterns10.RageDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.decoratorpatterns10.RageDecorator:1",
+      "caller_meth": "decoratorpatterns10.RageDecorator:1",
+      "callee_obj": "y.decoratorpatterns10.CharacterDecorator:2",
+      "callee_meth": "decoratorpatterns10.CharacterDecorator:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.RageDecorator:1",
+        "callee_obj_raw": "decoratorpatterns10.CharacterDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.getAttack:1",
+      "callee_meth": "getAttack:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.DecoratorDemo10",
+        "callee_obj_raw": "decoratorpatterns10.RageDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.getAttack:1",
+      "caller_meth": "getAttack:1",
+      "callee_obj": "y.getAttack:1",
+      "callee_meth": "getAttack:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.RageDecorator:1",
+        "callee_obj_raw": "decoratorpatterns10.CharacterDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "y.getAttack:1",
+      "caller_meth": "getAttack:1",
+      "callee_obj": "v.getAttack:1",
+      "callee_meth": "getAttack:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.CharacterDecorator:2",
+        "callee_obj_raw": "decoratorpatterns10.SwordDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.getAttack:1",
+      "caller_meth": "getAttack:1",
+      "callee_obj": "w.getAttack:2",
+      "callee_meth": "getAttack:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.SwordDecorator:1",
+        "callee_obj_raw": "decoratorpatterns10.CharacterDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "w.getAttack:2",
+      "caller_meth": "getAttack:2",
+      "callee_obj": "u.getAttack:1",
+      "callee_meth": "getAttack:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns10.CharacterDecorator:1",
+        "callee_obj_raw": "decoratorpatterns10.BasicWarrior:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "decoratorpatterns10.CharacterDecorator:1",
+        "contained_raw": "decoratorpatterns10.BasicWarrior:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "decoratorpatterns10.CharacterDecorator:2",
+        "contained_raw": "decoratorpatterns10.SwordDecorator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BasicWarrior:1",
+      "creator_meth": "BasicWarrior:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.BasicWarrior:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.decoratorpatterns10.CharacterDecorator:1",
+      "creator_meth": "decoratorpatterns10.CharacterDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.CharacterDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decoratorpatterns10.SwordDecorator:1",
+      "creator_meth": "decoratorpatterns10.SwordDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.SwordDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.decoratorpatterns10.CharacterDecorator:2",
+      "creator_meth": "decoratorpatterns10.CharacterDecorator:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.CharacterDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.decoratorpatterns10.RageDecorator:1",
+      "creator_meth": "decoratorpatterns10.RageDecorator:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.RageDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getAttack:1",
+      "creator_meth": "getAttack:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.BasicWarrior:1",
+        "instance_raw": "10"
+      }
+    },
+    {
+      "creator_obj": "w.getAttack:2",
+      "creator_meth": "getAttack:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.CharacterDecorator:1",
+        "instance_raw": "10"
+      }
+    },
+    {
+      "creator_obj": "v.getAttack:1",
+      "creator_meth": "getAttack:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.SwordDecorator:1",
+        "instance_raw": "15"
+      }
+    },
+    {
+      "creator_obj": "y.getAttack:1",
+      "creator_meth": "getAttack:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.CharacterDecorator:2",
+        "instance_raw": "15"
+      }
+    },
+    {
+      "creator_obj": "x.getAttack:1",
+      "creator_meth": "getAttack:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.RageDecorator:1",
+        "instance_raw": "22"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns10.DecoratorDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "C",
+      "right": "D",
+      "reason": "share_super:CharacterDecorator"
+    },
+    {
+      "left": "Z",
+      "right": "A",
+      "reason": "share_interface:Character"
+    }
+  ],
+  "_source_file": "output\\decoratorpatterns\\Decorator_10\\relations.json"
+}

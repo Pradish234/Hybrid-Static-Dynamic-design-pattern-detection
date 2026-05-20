@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns10.FormatterCreator:1,FormatterCreator:1,<void>,1
+factorymethodpatterns10.JsonFormatterCreator:1,JsonFormatterCreator:1,<void>,1
+factorymethodpatterns10.FormatterCreator:2,FormatterCreator:2,<void>,1
+factorymethodpatterns10.XmlFormatterCreator:1,XmlFormatterCreator:1,<void>,1
+factorymethodpatterns10.JsonFormatter:1,JsonFormatter:1,<void>,1
+factorymethodpatterns10.JsonFormatterCreator:1,createFormatter:1,factorymethodpatterns10.JsonFormatter:1,1
+factorymethodpatterns10.FormatterCreator:1,sendFormatted:1,<void>,1
+factorymethodpatterns10.XmlFormatter:1,XmlFormatter:1,<void>,1
+factorymethodpatterns10.XmlFormatterCreator:1,createFormatter:1,factorymethodpatterns10.XmlFormatter:1,1
+factorymethodpatterns10.FormatterCreator:2,sendFormatted:2,<void>,1
+factorymethodpatterns10.FactoryMethodDemo10,main:1,<void>,1

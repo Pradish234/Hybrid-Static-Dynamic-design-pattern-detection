@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "PaymentProcessor", "implementation": "adapterpatterns1.BankApiAdapter"},
+    {"interface": "PaymentProcessor", "implementation": "adapterpatterns1.CardPaymentProcessor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns1.PaymentDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns1.PaymentDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns1.PaymentDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns1.CardPaymentProcessor:1", "callee_meth": "CardPaymentProcessor:1"},
+    {"caller_obj": "adapterpatterns1.PaymentDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns1.CardPaymentProcessor:1", "callee_meth": "pay:1"},
+    {"caller_obj": "adapterpatterns1.PaymentDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns1.LegacyBankApi:1", "callee_meth": "LegacyBankApi:1"},
+    {"caller_obj": "adapterpatterns1.PaymentDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns1.BankApiAdapter:1", "callee_meth": "adapterpatterns1.BankApiAdapter:1"},
+    {"caller_obj": "adapterpatterns1.PaymentDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns1.BankApiAdapter:1", "callee_meth": "pay:1"},
+    {"caller_obj": "adapterpatterns1.BankApiAdapter:1", "caller_meth": "pay:1", "callee_obj": "adapterpatterns1.LegacyBankApi:1", "callee_meth": "makeTransfer:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns1.BankApiAdapter:1", "contained_obj": "adapterpatterns1.LegacyBankApi:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns1.CardPaymentProcessor:1", "creator_meth": "CardPaymentProcessor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.CardPaymentProcessor:1", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.LegacyBankApi:1", "creator_meth": "LegacyBankApi:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.BankApiAdapter:1", "creator_meth": "adapterpatterns1.BankApiAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.LegacyBankApi:1", "creator_meth": "makeTransfer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.BankApiAdapter:1", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns1.PaymentDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns1.BankApiAdapter", "right": "adapterpatterns1.CardPaymentProcessor", "reason": "share_interface:PaymentProcessor"}
+  ]
+}

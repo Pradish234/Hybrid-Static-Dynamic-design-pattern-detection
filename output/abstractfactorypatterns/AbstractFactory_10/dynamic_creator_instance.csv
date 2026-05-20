@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns10.AwsCloudFactory:1,AwsCloudFactory:1,<void>,1
+abstractfactorypatterns10.AwsBlobStorage:1,AwsBlobStorage:1,<void>,1
+abstractfactorypatterns10.AwsCloudFactory:1,createBlobStorage:1,abstractfactorypatterns10.AwsBlobStorage:1,1
+abstractfactorypatterns10.AwsQueueService:1,AwsQueueService:1,<void>,1
+abstractfactorypatterns10.AwsCloudFactory:1,createQueueService:1,abstractfactorypatterns10.AwsQueueService:1,1
+abstractfactorypatterns10.AwsBlobStorage:1,upload:1,<void>,1
+abstractfactorypatterns10.AwsQueueService:1,send:1,<void>,1
+abstractfactorypatterns10.CloudDemo,main:1,<void>,1

@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns4.TicketHandler:1,chainpatterns4.DatabaseHandler:1
+chainpatterns4.TicketHandler:2,chainpatterns4.GeneralHandler:1

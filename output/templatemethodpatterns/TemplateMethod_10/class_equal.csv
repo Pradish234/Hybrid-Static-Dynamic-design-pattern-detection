@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns10.LinuxInstaller,templatemethodpatterns10.WindowsInstaller,share_super:InstallerWizard

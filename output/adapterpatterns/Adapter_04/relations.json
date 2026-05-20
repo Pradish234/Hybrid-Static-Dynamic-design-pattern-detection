@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ShapeDrawer", "implementation": "adapterpatterns4.RectangleDrawer"},
+    {"interface": "ShapeDrawer", "implementation": "adapterpatterns4.SquareAdapter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns4.DrawingDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns4.DrawingDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns4.DrawingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns4.RectangleDrawer:1", "callee_meth": "RectangleDrawer:1"},
+    {"caller_obj": "adapterpatterns4.DrawingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns4.RectangleDrawer:1", "callee_meth": "draw:1"},
+    {"caller_obj": "adapterpatterns4.DrawingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns4.LegacySquare:1", "callee_meth": "LegacySquare:1"},
+    {"caller_obj": "adapterpatterns4.DrawingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns4.SquareAdapter:1", "callee_meth": "adapterpatterns4.SquareAdapter:1"},
+    {"caller_obj": "adapterpatterns4.DrawingDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns4.SquareAdapter:1", "callee_meth": "draw:1"},
+    {"caller_obj": "adapterpatterns4.SquareAdapter:1", "caller_meth": "draw:1", "callee_obj": "adapterpatterns4.LegacySquare:1", "callee_meth": "drawSquare:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns4.SquareAdapter:1", "contained_obj": "adapterpatterns4.LegacySquare:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns4.RectangleDrawer:1", "creator_meth": "RectangleDrawer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.RectangleDrawer:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.LegacySquare:1", "creator_meth": "LegacySquare:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.SquareAdapter:1", "creator_meth": "adapterpatterns4.SquareAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.LegacySquare:1", "creator_meth": "drawSquare:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.SquareAdapter:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns4.DrawingDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns4.RectangleDrawer", "right": "adapterpatterns4.SquareAdapter", "reason": "share_interface:ShapeDrawer"}
+  ]
+}

@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns3.Manager,chainpatterns3.SalesRep,share_super:Approver
+chainpatterns3.Director,chainpatterns3.Manager,share_super:Approver
+chainpatterns3.Director,chainpatterns3.SalesRep,share_super:Approver

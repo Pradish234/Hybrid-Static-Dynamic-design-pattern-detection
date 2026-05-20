@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns.LoggerSingleton:1,singletonpatterns.LoggerSingleton:1,<void>,1
+singletonpatterns.LoggerSingleton,<clinit>:1,<void>,1
+singletonpatterns.LoggerSingleton,getInstance:1,singletonpatterns.LoggerSingleton:1,1
+singletonpatterns.LoggerSingleton:1,log:1,<void>,1
+singletonpatterns.LoggerSingleton,getInstance:2,singletonpatterns.LoggerSingleton:1,1
+singletonpatterns.LoggerSingleton:1,log:2,<void>,1
+singletonpatterns.SingletonDemo,main:1,<void>,1

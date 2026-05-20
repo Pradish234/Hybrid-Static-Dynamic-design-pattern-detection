@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns1.BuilderDemo1,main:1
+builderpatterns1.BuilderDemo1,main:1,builderpatterns1.VegMealBuilder:1,VegMealBuilder:1
+builderpatterns1.VegMealBuilder:1,VegMealBuilder:1,builderpatterns1.Meal:1,Meal:1
+builderpatterns1.BuilderDemo1,main:1,builderpatterns1.MealDirector:1,builderpatterns1.MealDirector:1
+builderpatterns1.BuilderDemo1,main:1,builderpatterns1.MealDirector:1,constructMeal:1
+builderpatterns1.MealDirector:1,constructMeal:1,builderpatterns1.VegMealBuilder:1,buildMainItem:1
+builderpatterns1.VegMealBuilder:1,buildMainItem:1,builderpatterns1.Meal:1,setMainItem:1
+builderpatterns1.MealDirector:1,constructMeal:1,builderpatterns1.VegMealBuilder:1,buildDrink:1
+builderpatterns1.VegMealBuilder:1,buildDrink:1,builderpatterns1.Meal:1,setDrink:1
+builderpatterns1.BuilderDemo1,main:1,builderpatterns1.VegMealBuilder:1,getResult:1
+builderpatterns1.BuilderDemo1,main:1,builderpatterns1.Meal:1,show:1

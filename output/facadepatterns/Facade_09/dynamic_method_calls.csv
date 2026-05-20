@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns9.FacadeDemo9,main:1
+facadepatterns9.FacadeDemo9,main:1,facadepatterns9.DataFetcher:1,DataFetcher:1
+facadepatterns9.FacadeDemo9,main:1,facadepatterns9.DataFormatter:1,DataFormatter:1
+facadepatterns9.FacadeDemo9,main:1,facadepatterns9.PdfExporter:1,PdfExporter:1
+facadepatterns9.FacadeDemo9,main:1,facadepatterns9.ReportFacade:1,facadepatterns9.ReportFacade:1
+facadepatterns9.FacadeDemo9,main:1,facadepatterns9.ReportFacade:1,generateReport:1
+facadepatterns9.ReportFacade:1,generateReport:1,facadepatterns9.DataFetcher:1,fetch:1
+facadepatterns9.ReportFacade:1,generateReport:1,facadepatterns9.DataFormatter:1,format:1
+facadepatterns9.ReportFacade:1,generateReport:1,facadepatterns9.PdfExporter:1,export:1

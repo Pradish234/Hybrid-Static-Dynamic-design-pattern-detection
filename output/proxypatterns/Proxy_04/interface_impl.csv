@@ -1,0 +1,3 @@
+interface,implementation
+ExpensiveObject,proxypatterns4.RealExpensiveObject
+ExpensiveObject,proxypatterns4.ExpensiveObjectProxy

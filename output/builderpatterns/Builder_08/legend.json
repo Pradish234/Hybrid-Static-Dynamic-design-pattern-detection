@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns8.BuilderDemo8": "V",
+    "builderpatterns8.OfficePCBuilder": "W",
+    "builderpatterns8.PCConfig": "X",
+    "builderpatterns8.PCDirector": "Y"
+  },
+  "interfaces": {
+    "PCBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns8.OfficePCBuilder:1": "u",
+    "builderpatterns8.PCConfig:1": "v",
+    "builderpatterns8.PCDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

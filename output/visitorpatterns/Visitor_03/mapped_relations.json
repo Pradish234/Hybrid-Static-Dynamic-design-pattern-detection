@@ -1,0 +1,574 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧F",
+      "implementation": "C"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "D",
+      "method": "generateInvoice"
+    },
+    {
+      "class": "D",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "D.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns3.VisitorDemo3"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns3.Electronics:1",
+      "callee_meth": "visitorpatterns3.Electronics:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Electronics:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns3.Electronics:2",
+      "callee_meth": "visitorpatterns3.Electronics:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Electronics:2"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns3.Grocery:1",
+      "callee_meth": "visitorpatterns3.Grocery:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Grocery:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.visitorpatterns3.Grocery:2",
+      "callee_meth": "visitorpatterns3.Grocery:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Grocery:2"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.InvoiceVisitor:1",
+      "callee_meth": "InvoiceVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.InvoiceVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "D.generateInvoice:1",
+      "callee_meth": "generateInvoice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.VisitorDemo3"
+      }
+    },
+    {
+      "caller_obj": "D.generateInvoice:1",
+      "caller_meth": "generateInvoice:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Electronics:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "y.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.Electronics:1",
+        "callee_obj_raw": "visitorpatterns3.InvoiceVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getModel:1",
+      "callee_meth": "getModel:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:1"
+      }
+    },
+    {
+      "caller_obj": "D.generateInvoice:1",
+      "caller_meth": "generateInvoice:1",
+      "callee_obj": "v.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Electronics:2"
+      }
+    },
+    {
+      "caller_obj": "v.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "y.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.Electronics:2",
+        "callee_obj_raw": "visitorpatterns3.InvoiceVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getModel:2",
+      "callee_meth": "getModel:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getPrice:3",
+      "callee_meth": "getPrice:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getPrice:4",
+      "callee_meth": "getPrice:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Electronics:2"
+      }
+    },
+    {
+      "caller_obj": "D.generateInvoice:1",
+      "caller_meth": "generateInvoice:1",
+      "callee_obj": "w.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Grocery:1"
+      }
+    },
+    {
+      "caller_obj": "w.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "y.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.Grocery:1",
+        "callee_obj_raw": "visitorpatterns3.InvoiceVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getName:1",
+      "callee_meth": "getName:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:1"
+      }
+    },
+    {
+      "caller_obj": "D.generateInvoice:1",
+      "caller_meth": "generateInvoice:1",
+      "callee_obj": "x.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.VisitorDemo3",
+        "callee_obj_raw": "visitorpatterns3.Grocery:2"
+      }
+    },
+    {
+      "caller_obj": "x.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "y.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.Grocery:2",
+        "callee_obj_raw": "visitorpatterns3.InvoiceVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getName:2",
+      "callee_meth": "getName:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getPrice:3",
+      "callee_meth": "getPrice:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getPrice:4",
+      "callee_meth": "getPrice:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "callee_obj_raw": "visitorpatterns3.Grocery:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns3.Electronics:1",
+        "contained_raw": "15000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "visitorpatterns3.Electronics:2",
+        "contained_raw": "8000"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "visitorpatterns3.Grocery:1",
+        "contained_raw": "200"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns3.Grocery:2",
+        "contained_raw": "100"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns3.Electronics:1",
+      "creator_meth": "visitorpatterns3.Electronics:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns3.Electronics:2",
+      "creator_meth": "visitorpatterns3.Electronics:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns3.Grocery:1",
+      "creator_meth": "visitorpatterns3.Grocery:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.visitorpatterns3.Grocery:2",
+      "creator_meth": "visitorpatterns3.Grocery:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.InvoiceVisitor:1",
+      "creator_meth": "InvoiceVisitor:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:1",
+        "instance_raw": "15000"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:1",
+        "instance_raw": "15000"
+      }
+    },
+    {
+      "creator_obj": "y.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "instance_raw": "15000"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:1",
+        "instance_raw": "15000"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:3",
+      "creator_meth": "getPrice:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:2",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:4",
+      "creator_meth": "getPrice:4",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:2",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "y.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "v.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Electronics:2",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "y.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "w.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "x.getPrice:3",
+      "creator_meth": "getPrice:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:2",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "x.getPrice:4",
+      "creator_meth": "getPrice:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:2",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "y.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.InvoiceVisitor:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "x.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.Grocery:2",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "D.generateInvoice:1",
+      "creator_meth": "generateInvoice:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.VisitorDemo3",
+        "instance_raw": "23300"
+      }
+    },
+    {
+      "creator_obj": "D.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns3.VisitorDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_03\\relations.json"
+}

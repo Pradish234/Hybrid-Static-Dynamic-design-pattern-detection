@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,singletonpatterns4.SingletonDemo4,main:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager,<clinit>:1
+singletonpatterns4.ConfigManager,<clinit>:1,singletonpatterns4.ConfigManager:1,singletonpatterns4.ConfigManager:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager,getInstance:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager:1,getAppName:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager:1,getVersion:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager:1,setAppName:1
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager,getInstance:2
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager:1,getAppName:2
+singletonpatterns4.SingletonDemo4,main:1,singletonpatterns4.ConfigManager:1,getVersion:2

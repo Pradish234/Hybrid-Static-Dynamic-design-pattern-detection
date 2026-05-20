@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo3.CardPaymentStrategy,SortingStrategyDemo3.UpiPaymentStrategy,share_interface:PaymentStrategy

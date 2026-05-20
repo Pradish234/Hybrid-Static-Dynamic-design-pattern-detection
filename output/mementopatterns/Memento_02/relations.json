@@ -1,0 +1,16 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "mementopatterns2.MementoDemo2", "method": "main"}
+  ],
+  "class_equal": [
+  ],
+  "dynamic_method_calls": [],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": []
+}

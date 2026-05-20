@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,interpreterpatterns4.InterpreterDemo4,main:1
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.VarExpr:1,interpreterpatterns4.VarExpr:1
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.ConstExpr:1,interpreterpatterns4.ConstExpr:1
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.MultiplyExpr:1,interpreterpatterns4.MultiplyExpr:1
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.VarExpr:2,interpreterpatterns4.VarExpr:2
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.ConstExpr:2,interpreterpatterns4.ConstExpr:2
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.MultiplyExpr:2,interpreterpatterns4.MultiplyExpr:2
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.AddExpr:1,interpreterpatterns4.AddExpr:1
+interpreterpatterns4.InterpreterDemo4,main:1,interpreterpatterns4.AddExpr:1,interpret:1
+interpreterpatterns4.AddExpr:1,interpret:1,interpreterpatterns4.MultiplyExpr:1,interpret:1
+interpreterpatterns4.MultiplyExpr:1,interpret:1,interpreterpatterns4.VarExpr:1,interpret:1
+interpreterpatterns4.MultiplyExpr:1,interpret:1,interpreterpatterns4.ConstExpr:1,interpret:1
+interpreterpatterns4.AddExpr:1,interpret:1,interpreterpatterns4.MultiplyExpr:2,interpret:2
+interpreterpatterns4.MultiplyExpr:2,interpret:2,interpreterpatterns4.VarExpr:2,interpret:2
+interpreterpatterns4.MultiplyExpr:2,interpret:2,interpreterpatterns4.ConstExpr:2,interpret:2

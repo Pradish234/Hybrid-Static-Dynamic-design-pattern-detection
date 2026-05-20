@@ -1,0 +1,684 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "statepatterns5.StateDemo5"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.statepatterns5.VendingMachineContext:1",
+      "callee_meth": "statepatterns5.VendingMachineContext:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.statepatterns5.VendingMachineContext:1",
+      "caller_meth": "statepatterns5.VendingMachineContext:1",
+      "callee_obj": "v.NoCoinState:1",
+      "callee_meth": "NoCoinState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.NoCoinState:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.dispense:1",
+      "callee_meth": "dispense:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "v.dispense:1",
+      "callee_meth": "dispense:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.NoCoinState:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.insertCoin:1",
+      "callee_meth": "insertCoin:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.insertCoin:1",
+      "caller_meth": "insertCoin:1",
+      "callee_obj": "v.insertCoin:1",
+      "callee_meth": "insertCoin:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.NoCoinState:1"
+      }
+    },
+    {
+      "caller_obj": "v.insertCoin:1",
+      "caller_meth": "insertCoin:1",
+      "callee_obj": "w.HasCoinState:1",
+      "callee_meth": "HasCoinState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.NoCoinState:1",
+        "callee_obj_raw": "statepatterns5.HasCoinState:1"
+      }
+    },
+    {
+      "caller_obj": "v.insertCoin:1",
+      "caller_meth": "insertCoin:1",
+      "callee_obj": "u.setState:1",
+      "callee_meth": "setState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.NoCoinState:1",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.dispense:2",
+      "callee_meth": "dispense:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "w.dispense:1",
+      "callee_meth": "dispense:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.HasCoinState:1"
+      }
+    },
+    {
+      "caller_obj": "w.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "x.DispensingState:1",
+      "callee_meth": "DispensingState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:1",
+        "callee_obj_raw": "statepatterns5.DispensingState:1"
+      }
+    },
+    {
+      "caller_obj": "w.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "u.setState:2",
+      "callee_meth": "setState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:1",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "w.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "u.dispense:3",
+      "callee_meth": "dispense:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:1",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.dispense:3",
+      "caller_meth": "dispense:3",
+      "callee_obj": "x.dispense:1",
+      "callee_meth": "dispense:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.DispensingState:1"
+      }
+    },
+    {
+      "caller_obj": "x.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "y.NoCoinState:2",
+      "callee_meth": "NoCoinState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.DispensingState:1",
+        "callee_obj_raw": "statepatterns5.NoCoinState:2"
+      }
+    },
+    {
+      "caller_obj": "x.dispense:1",
+      "caller_meth": "dispense:1",
+      "callee_obj": "u.setState:3",
+      "callee_meth": "setState:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.DispensingState:1",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.insertCoin:2",
+      "callee_meth": "insertCoin:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.insertCoin:2",
+      "caller_meth": "insertCoin:2",
+      "callee_obj": "y.insertCoin:2",
+      "callee_meth": "insertCoin:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.NoCoinState:2"
+      }
+    },
+    {
+      "caller_obj": "y.insertCoin:2",
+      "caller_meth": "insertCoin:2",
+      "callee_obj": "z.HasCoinState:2",
+      "callee_meth": "HasCoinState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.NoCoinState:2",
+        "callee_obj_raw": "statepatterns5.HasCoinState:2"
+      }
+    },
+    {
+      "caller_obj": "y.insertCoin:2",
+      "caller_meth": "insertCoin:2",
+      "callee_obj": "u.setState:4",
+      "callee_meth": "setState:4",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.NoCoinState:2",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.dispense:4",
+      "callee_meth": "dispense:4",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.StateDemo5",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.dispense:4",
+      "caller_meth": "dispense:4",
+      "callee_obj": "z.dispense:2",
+      "callee_meth": "dispense:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.HasCoinState:2"
+      }
+    },
+    {
+      "caller_obj": "z.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "a.DispensingState:2",
+      "callee_meth": "DispensingState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:2",
+        "callee_obj_raw": "statepatterns5.DispensingState:2"
+      }
+    },
+    {
+      "caller_obj": "z.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "u.setState:5",
+      "callee_meth": "setState:5",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:2",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "z.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "u.dispense:5",
+      "callee_meth": "dispense:5",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.HasCoinState:2",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.dispense:5",
+      "caller_meth": "dispense:5",
+      "callee_obj": "a.dispense:2",
+      "callee_meth": "dispense:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.VendingMachineContext:1",
+        "callee_obj_raw": "statepatterns5.DispensingState:2"
+      }
+    },
+    {
+      "caller_obj": "a.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "b.NoCoinState:3",
+      "callee_meth": "NoCoinState:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.DispensingState:2",
+        "callee_obj_raw": "statepatterns5.NoCoinState:3"
+      }
+    },
+    {
+      "caller_obj": "a.dispense:2",
+      "caller_meth": "dispense:2",
+      "callee_obj": "u.setState:6",
+      "callee_meth": "setState:6",
+      "_raw": {
+        "caller_obj_raw": "statepatterns5.DispensingState:2",
+        "callee_obj_raw": "statepatterns5.VendingMachineContext:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.NoCoinState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.HasCoinState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.DispensingState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.NoCoinState:2"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "z",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.HasCoinState:2"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "a",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.DispensingState:2"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "b",
+      "_raw": {
+        "container_raw": "statepatterns5.VendingMachineContext:1",
+        "contained_raw": "statepatterns5.NoCoinState:3"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.NoCoinState:1",
+      "creator_meth": "NoCoinState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.statepatterns5.VendingMachineContext:1",
+      "creator_meth": "statepatterns5.VendingMachineContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.dispense:1",
+      "creator_meth": "dispense:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.dispense:1",
+      "creator_meth": "dispense:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.HasCoinState:1",
+      "creator_meth": "HasCoinState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.HasCoinState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:1",
+      "creator_meth": "setState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.insertCoin:1",
+      "creator_meth": "insertCoin:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.insertCoin:1",
+      "creator_meth": "insertCoin:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.DispensingState:1",
+      "creator_meth": "DispensingState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.DispensingState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:2",
+      "creator_meth": "setState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.NoCoinState:2",
+      "creator_meth": "NoCoinState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:3",
+      "creator_meth": "setState:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.dispense:1",
+      "creator_meth": "dispense:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.DispensingState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.dispense:3",
+      "creator_meth": "dispense:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.dispense:1",
+      "creator_meth": "dispense:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.HasCoinState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.dispense:2",
+      "creator_meth": "dispense:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.HasCoinState:2",
+      "creator_meth": "HasCoinState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.HasCoinState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:4",
+      "creator_meth": "setState:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.insertCoin:2",
+      "creator_meth": "insertCoin:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.insertCoin:2",
+      "creator_meth": "insertCoin:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.DispensingState:2",
+      "creator_meth": "DispensingState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.DispensingState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:5",
+      "creator_meth": "setState:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.NoCoinState:3",
+      "creator_meth": "NoCoinState:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.NoCoinState:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:6",
+      "creator_meth": "setState:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.dispense:2",
+      "creator_meth": "dispense:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.DispensingState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.dispense:5",
+      "creator_meth": "dispense:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.dispense:2",
+      "creator_meth": "dispense:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.HasCoinState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.dispense:4",
+      "creator_meth": "dispense:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.VendingMachineContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns5.StateDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:VendingState"
+    },
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:VendingState"
+    },
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:VendingState"
+    }
+  ],
+  "_source_file": "output\\statepatterns\\State_05\\relations.json"
+}

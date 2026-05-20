@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DataExporter", "implementation": "adapterpatterns6.CsvExporterAdapter"},
+    {"interface": "DataExporter", "implementation": "adapterpatterns6.JsonExporter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns6.ExportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns6.ExportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns6.ExportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns6.JsonExporter:1", "callee_meth": "JsonExporter:1"},
+    {"caller_obj": "adapterpatterns6.ExportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns6.JsonExporter:1", "callee_meth": "export:1"},
+    {"caller_obj": "adapterpatterns6.ExportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns6.LegacyCsvLibrary:1", "callee_meth": "LegacyCsvLibrary:1"},
+    {"caller_obj": "adapterpatterns6.ExportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns6.CsvExporterAdapter:1", "callee_meth": "adapterpatterns6.CsvExporterAdapter:1"},
+    {"caller_obj": "adapterpatterns6.ExportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns6.CsvExporterAdapter:1", "callee_meth": "export:1"},
+    {"caller_obj": "adapterpatterns6.CsvExporterAdapter:1", "caller_meth": "export:1", "callee_obj": "adapterpatterns6.LegacyCsvLibrary:1", "callee_meth": "writeCsv:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns6.CsvExporterAdapter:1", "contained_obj": "adapterpatterns6.LegacyCsvLibrary:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns6.JsonExporter:1", "creator_meth": "JsonExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.JsonExporter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.LegacyCsvLibrary:1", "creator_meth": "LegacyCsvLibrary:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.CsvExporterAdapter:1", "creator_meth": "adapterpatterns6.CsvExporterAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.LegacyCsvLibrary:1", "creator_meth": "writeCsv:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.CsvExporterAdapter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns6.ExportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns6.CsvExporterAdapter", "right": "adapterpatterns6.JsonExporter", "reason": "share_interface:DataExporter"}
+  ]
+}

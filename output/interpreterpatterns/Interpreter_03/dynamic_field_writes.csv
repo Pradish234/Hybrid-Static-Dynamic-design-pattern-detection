@@ -1,0 +1,7 @@
+container_obj,contained_obj
+interpreterpatterns3.IntNumber:1,17
+interpreterpatterns3.GreaterThan:1,interpreterpatterns3.IntVariable:1
+interpreterpatterns3.GreaterThan:1,interpreterpatterns3.IntNumber:1
+interpreterpatterns3.IntNumber:2,13
+interpreterpatterns3.LessThan:1,interpreterpatterns3.IntVariable:2
+interpreterpatterns3.LessThan:1,interpreterpatterns3.IntNumber:2

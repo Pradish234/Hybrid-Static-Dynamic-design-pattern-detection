@@ -1,0 +1,3 @@
+interface,implementation
+ReportSender,adapterpatterns9.EmailServiceAdapter
+ReportSender,adapterpatterns9.HttpReportSender

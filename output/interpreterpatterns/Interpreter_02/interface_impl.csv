@@ -1,0 +1,5 @@
+interface,implementation
+BoolExpression,interpreterpatterns2.BoolVariable
+BoolExpression,interpreterpatterns2.BoolConstant
+BoolExpression,interpreterpatterns2.AndExpression
+BoolExpression,interpreterpatterns2.OrExpression

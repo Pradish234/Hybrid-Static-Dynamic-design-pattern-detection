@@ -1,0 +1,93 @@
+{
+  "parent_child": [
+    {"parent": "Approver", "child": "chainpatterns3.SalesRep"},
+    {"parent": "Approver", "child": "chainpatterns3.Manager"},
+    {"parent": "Approver", "child": "chainpatterns3.Director"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns3.ChainDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns3.ChainDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.SalesRep:1", "callee_meth": "SalesRep:1"},
+    {"caller_obj": "chainpatterns3.SalesRep:1", "caller_meth": "SalesRep:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "Approver:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Manager:1", "callee_meth": "Manager:1"},
+    {"caller_obj": "chainpatterns3.Manager:1", "caller_meth": "Manager:1", "callee_obj": "chainpatterns3.Approver:2", "callee_meth": "Approver:2"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Director:1", "callee_meth": "Director:1"},
+    {"caller_obj": "chainpatterns3.Director:1", "caller_meth": "Director:1", "callee_obj": "chainpatterns3.Approver:3", "callee_meth": "Approver:3"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.DiscountRequest:1", "callee_meth": "chainpatterns3.DiscountRequest:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "approve:1"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:1", "callee_obj": "chainpatterns3.SalesRep:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.DiscountRequest:2", "callee_meth": "chainpatterns3.DiscountRequest:2"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "approve:2"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:2", "callee_obj": "chainpatterns3.SalesRep:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:2", "callee_obj": "chainpatterns3.Approver:2", "callee_meth": "approve:3"},
+    {"caller_obj": "chainpatterns3.Approver:2", "caller_meth": "approve:3", "callee_obj": "chainpatterns3.Manager:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.DiscountRequest:3", "callee_meth": "chainpatterns3.DiscountRequest:3"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "approve:4"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:4", "callee_obj": "chainpatterns3.SalesRep:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:4", "callee_obj": "chainpatterns3.Approver:2", "callee_meth": "approve:5"},
+    {"caller_obj": "chainpatterns3.Approver:2", "caller_meth": "approve:5", "callee_obj": "chainpatterns3.Manager:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns3.Approver:2", "caller_meth": "approve:5", "callee_obj": "chainpatterns3.Approver:3", "callee_meth": "approve:6"},
+    {"caller_obj": "chainpatterns3.Approver:3", "caller_meth": "approve:6", "callee_obj": "chainpatterns3.Director:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.DiscountRequest:4", "callee_meth": "chainpatterns3.DiscountRequest:4"},
+    {"caller_obj": "chainpatterns3.ChainDemo3", "caller_meth": "main:1", "callee_obj": "chainpatterns3.Approver:1", "callee_meth": "approve:7"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:7", "callee_obj": "chainpatterns3.SalesRep:1", "callee_meth": "process:4"},
+    {"caller_obj": "chainpatterns3.Approver:1", "caller_meth": "approve:7", "callee_obj": "chainpatterns3.Approver:2", "callee_meth": "approve:8"},
+    {"caller_obj": "chainpatterns3.Approver:2", "caller_meth": "approve:8", "callee_obj": "chainpatterns3.Manager:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns3.Approver:2", "caller_meth": "approve:8", "callee_obj": "chainpatterns3.Approver:3", "callee_meth": "approve:9"},
+    {"caller_obj": "chainpatterns3.Approver:3", "caller_meth": "approve:9", "callee_obj": "chainpatterns3.Director:1", "callee_meth": "process:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns3.Approver:1", "contained_obj": "chainpatterns3.Manager:1"},
+    {"container_obj": "chainpatterns3.Approver:2", "contained_obj": "chainpatterns3.Director:1"},
+    {"container_obj": "chainpatterns3.DiscountRequest:1", "contained_obj": "3.0"},
+    {"container_obj": "chainpatterns3.DiscountRequest:2", "contained_obj": "10.0"},
+    {"container_obj": "chainpatterns3.DiscountRequest:3", "contained_obj": "25.0"},
+    {"container_obj": "chainpatterns3.DiscountRequest:4", "contained_obj": "40.0"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "Approver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.SalesRep:1", "creator_meth": "SalesRep:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:2", "creator_meth": "Approver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Manager:1", "creator_meth": "Manager:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:3", "creator_meth": "Approver:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Director:1", "creator_meth": "Director:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.DiscountRequest:1", "creator_meth": "chainpatterns3.DiscountRequest:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.SalesRep:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "approve:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.DiscountRequest:2", "creator_meth": "chainpatterns3.DiscountRequest:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.SalesRep:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Manager:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:2", "creator_meth": "approve:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "approve:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.DiscountRequest:3", "creator_meth": "chainpatterns3.DiscountRequest:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.SalesRep:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Manager:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Director:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:3", "creator_meth": "approve:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:2", "creator_meth": "approve:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "approve:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.DiscountRequest:4", "creator_meth": "chainpatterns3.DiscountRequest:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.SalesRep:1", "creator_meth": "process:4", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Manager:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Director:1", "creator_meth": "process:2", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:3", "creator_meth": "approve:9", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:2", "creator_meth": "approve:8", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.Approver:1", "creator_meth": "approve:7", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns3.ChainDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns3.Manager", "right": "chainpatterns3.SalesRep", "reason": "share_super:Approver"},
+    {"left": "chainpatterns3.Director", "right": "chainpatterns3.Manager", "reason": "share_super:Approver"},
+    {"left": "chainpatterns3.Director", "right": "chainpatterns3.SalesRep", "reason": "share_super:Approver"}
+  ]
+}

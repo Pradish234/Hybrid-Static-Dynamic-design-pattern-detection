@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,adapterpatterns6.ExportDemo,main:1
+adapterpatterns6.ExportDemo,main:1,adapterpatterns6.JsonExporter:1,JsonExporter:1
+adapterpatterns6.ExportDemo,main:1,adapterpatterns6.JsonExporter:1,export:1
+adapterpatterns6.ExportDemo,main:1,adapterpatterns6.LegacyCsvLibrary:1,LegacyCsvLibrary:1
+adapterpatterns6.ExportDemo,main:1,adapterpatterns6.CsvExporterAdapter:1,adapterpatterns6.CsvExporterAdapter:1
+adapterpatterns6.ExportDemo,main:1,adapterpatterns6.CsvExporterAdapter:1,export:1
+adapterpatterns6.CsvExporterAdapter:1,export:1,adapterpatterns6.LegacyCsvLibrary:1,writeCsv:1

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns9.BasePriceCalculator:1,BasePriceCalculator:1,<void>,1
+decoratorpatterns9.PriceDecorator:1,decoratorpatterns9.PriceDecorator:1,<void>,1
+decoratorpatterns9.SeasonalDiscountDecorator:1,decoratorpatterns9.SeasonalDiscountDecorator:1,<void>,1
+decoratorpatterns9.PriceDecorator:2,decoratorpatterns9.PriceDecorator:2,<void>,1
+decoratorpatterns9.CouponDiscountDecorator:1,decoratorpatterns9.CouponDiscountDecorator:1,<void>,1
+decoratorpatterns9.BasePriceCalculator:1,calculate:1,200.0,1
+decoratorpatterns9.PriceDecorator:1,calculate:2,200.0,1
+decoratorpatterns9.SeasonalDiscountDecorator:1,calculate:1,180.0,1
+decoratorpatterns9.PriceDecorator:2,calculate:1,180.0,1
+decoratorpatterns9.CouponDiscountDecorator:1,calculate:1,160.0,1
+decoratorpatterns9.DecoratorDemo9,main:1,<void>,1

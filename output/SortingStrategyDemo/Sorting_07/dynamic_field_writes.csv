@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo7.BillingContext:1,SortingStrategyDemo7.PercentageDiscountStrategy:1
+SortingStrategyDemo7.BillingContext:1,SortingStrategyDemo7.FlatDiscountStrategy:1

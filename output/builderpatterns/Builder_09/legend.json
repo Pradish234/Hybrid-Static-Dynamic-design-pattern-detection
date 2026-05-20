@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns9.BudgetTravelBuilder": "V",
+    "builderpatterns9.BuilderDemo9": "W",
+    "builderpatterns9.TravelAgent": "X",
+    "builderpatterns9.TravelPackage": "Y"
+  },
+  "interfaces": {
+    "TravelBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns9.BudgetTravelBuilder:1": "u",
+    "builderpatterns9.TravelPackage:1": "v",
+    "builderpatterns9.TravelAgent:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

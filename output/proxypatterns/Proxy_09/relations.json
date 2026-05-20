@@ -1,0 +1,33 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Calculator", "implementation": "proxypatterns9.RealCalculator"},
+    {"interface": "Calculator", "implementation": "proxypatterns9.CalculatorProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns9.ProxyDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns9.ProxyDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns9.ProxyDemo9", "caller_meth": "main:1", "callee_obj": "proxypatterns9.CalculatorProxy:1", "callee_meth": "CalculatorProxy:1"},
+    {"caller_obj": "proxypatterns9.CalculatorProxy:1", "caller_meth": "CalculatorProxy:1", "callee_obj": "proxypatterns9.RealCalculator:1", "callee_meth": "RealCalculator:1"},
+    {"caller_obj": "proxypatterns9.ProxyDemo9", "caller_meth": "main:1", "callee_obj": "proxypatterns9.CalculatorProxy:1", "callee_meth": "compute:1"},
+    {"caller_obj": "proxypatterns9.CalculatorProxy:1", "caller_meth": "compute:1", "callee_obj": "proxypatterns9.RealCalculator:1", "callee_meth": "compute:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns9.CalculatorProxy:1", "contained_obj": "proxypatterns9.RealCalculator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns9.RealCalculator:1", "creator_meth": "RealCalculator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns9.CalculatorProxy:1", "creator_meth": "CalculatorProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns9.RealCalculator:1", "creator_meth": "compute:1", "instance_obj": "30", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns9.CalculatorProxy:1", "creator_meth": "compute:1", "instance_obj": "30", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns9.ProxyDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns9.CalculatorProxy", "right": "proxypatterns9.RealCalculator", "reason": "share_interface:Calculator"}
+  ]
+}

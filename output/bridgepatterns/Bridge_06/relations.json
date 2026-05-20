@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "Shape", "child": "bridgepatterns6.CircleShape"}
+  ],
+  "interface_implementation": [
+    {"interface": "Renderer", "implementation": "bridgepatterns6.RasterRenderer"},
+    {"interface": "Renderer", "implementation": "bridgepatterns6.VectorRenderer"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns6.RendererDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns6.RendererDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.VectorRenderer:1", "callee_meth": "VectorRenderer:1"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.CircleShape:1", "callee_meth": "bridgepatterns6.CircleShape:1"},
+    {"caller_obj": "bridgepatterns6.CircleShape:1", "caller_meth": "bridgepatterns6.CircleShape:1", "callee_obj": "bridgepatterns6.Shape:1", "callee_meth": "bridgepatterns6.Shape:1"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.CircleShape:1", "callee_meth": "draw:1"},
+    {"caller_obj": "bridgepatterns6.CircleShape:1", "caller_meth": "draw:1", "callee_obj": "bridgepatterns6.VectorRenderer:1", "callee_meth": "renderCircle:1"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.RasterRenderer:1", "callee_meth": "RasterRenderer:1"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.CircleShape:2", "callee_meth": "bridgepatterns6.CircleShape:2"},
+    {"caller_obj": "bridgepatterns6.CircleShape:2", "caller_meth": "bridgepatterns6.CircleShape:2", "callee_obj": "bridgepatterns6.Shape:2", "callee_meth": "bridgepatterns6.Shape:2"},
+    {"caller_obj": "bridgepatterns6.RendererDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns6.CircleShape:2", "callee_meth": "draw:2"},
+    {"caller_obj": "bridgepatterns6.CircleShape:2", "caller_meth": "draw:2", "callee_obj": "bridgepatterns6.RasterRenderer:1", "callee_meth": "renderCircle:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns6.Shape:1", "contained_obj": "bridgepatterns6.VectorRenderer:1"},
+    {"container_obj": "bridgepatterns6.CircleShape:1", "contained_obj": "5.0"},
+    {"container_obj": "bridgepatterns6.Shape:2", "contained_obj": "bridgepatterns6.RasterRenderer:1"},
+    {"container_obj": "bridgepatterns6.CircleShape:2", "contained_obj": "8.0"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns6.VectorRenderer:1", "creator_meth": "VectorRenderer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.Shape:1", "creator_meth": "bridgepatterns6.Shape:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.CircleShape:1", "creator_meth": "bridgepatterns6.CircleShape:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.VectorRenderer:1", "creator_meth": "renderCircle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.CircleShape:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.RasterRenderer:1", "creator_meth": "RasterRenderer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.Shape:2", "creator_meth": "bridgepatterns6.Shape:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.CircleShape:2", "creator_meth": "bridgepatterns6.CircleShape:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.RasterRenderer:1", "creator_meth": "renderCircle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.CircleShape:2", "creator_meth": "draw:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns6.RendererDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns6.RasterRenderer", "right": "bridgepatterns6.VectorRenderer", "reason": "share_interface:Renderer"}
+  ]
+}

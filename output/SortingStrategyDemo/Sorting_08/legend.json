@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo8.EmailNotificationStrategy": "V",
+    "SortingStrategyDemo8.NotifierContext": "W",
+    "SortingStrategyDemo8.SmsNotificationStrategy": "X",
+    "SortingStrategyDemo8.SortingStrategyDemo8": "Y"
+  },
+  "interfaces": {
+    "NotificationStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo8.EmailNotificationStrategy:1": "u",
+    "SortingStrategyDemo8.NotifierContext:1": "v",
+    "SortingStrategyDemo8.SmsNotificationStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

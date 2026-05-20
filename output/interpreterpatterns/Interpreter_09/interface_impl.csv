@@ -1,0 +1,4 @@
+interface,implementation
+TempExpr,interpreterpatterns9.CelsiusVar
+TempExpr,interpreterpatterns9.CelsiusConstant
+TempCond,interpreterpatterns9.GreaterThanCond

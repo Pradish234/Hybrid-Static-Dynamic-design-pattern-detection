@@ -1,0 +1,3 @@
+interface,implementation
+Payment,proxypatterns8.RealPayment
+Payment,proxypatterns8.PaymentProxy

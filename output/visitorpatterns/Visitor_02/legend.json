@@ -1,0 +1,30 @@
+{
+  "classes": {
+    "100": "U",
+    "1640": "V",
+    "2": "W",
+    "200": "X",
+    "290": "Y",
+    "3": "Z",
+    "400": "A",
+    "750": "B",
+    "800": "C",
+    "<void>": "D",
+    "visitorpatterns2.Book": "E",
+    "visitorpatterns2.DiscountVisitor": "F",
+    "visitorpatterns2.Fruit": "G",
+    "visitorpatterns2.VisitorDemo2": "H"
+  },
+  "interfaces": {
+    "ItemElement": "∧I",
+    "ShoppingCartVisitor": "∧J"
+  },
+  "objects": {
+    "visitorpatterns2.Book:1": "u",
+    "visitorpatterns2.Book:2": "v",
+    "visitorpatterns2.Fruit:1": "w",
+    "visitorpatterns2.Fruit:2": "x",
+    "visitorpatterns2.DiscountVisitor:1": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

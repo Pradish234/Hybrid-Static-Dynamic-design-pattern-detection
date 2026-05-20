@@ -1,0 +1,426 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "C",
+      "method": "diagnostics"
+    },
+    {
+      "class": "C",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "C.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns6.VisitorDemo6"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns6.Cpu:1",
+      "callee_meth": "visitorpatterns6.Cpu:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Cpu:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns6.Keyboard:1",
+      "callee_meth": "visitorpatterns6.Keyboard:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns6.Keyboard:2",
+      "callee_meth": "visitorpatterns6.Keyboard:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:2"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.DiagnosticsVisitor:1",
+      "callee_meth": "DiagnosticsVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "C.diagnostics:1",
+      "callee_meth": "diagnostics:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.VisitorDemo6"
+      }
+    },
+    {
+      "caller_obj": "C.diagnostics:1",
+      "caller_meth": "diagnostics:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Cpu:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.Cpu:1",
+        "callee_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Cpu:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Cpu:1"
+      }
+    },
+    {
+      "caller_obj": "C.diagnostics:1",
+      "caller_meth": "diagnostics:1",
+      "callee_obj": "v.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:1"
+      }
+    },
+    {
+      "caller_obj": "v.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.Keyboard:1",
+        "callee_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:1"
+      }
+    },
+    {
+      "caller_obj": "C.diagnostics:1",
+      "caller_meth": "diagnostics:1",
+      "callee_obj": "w.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.VisitorDemo6",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:2"
+      }
+    },
+    {
+      "caller_obj": "w.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "x.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.Keyboard:2",
+        "callee_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPrice:3",
+      "callee_meth": "getPrice:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:2"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPrice:4",
+      "callee_meth": "getPrice:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "callee_obj_raw": "visitorpatterns6.Keyboard:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns6.Cpu:1",
+        "contained_raw": "10000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "visitorpatterns6.Keyboard:1",
+        "contained_raw": "1500"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns6.Keyboard:2",
+        "contained_raw": "1200"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns6.Cpu:1",
+      "creator_meth": "visitorpatterns6.Cpu:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Cpu:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns6.Keyboard:1",
+      "creator_meth": "visitorpatterns6.Keyboard:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns6.Keyboard:2",
+      "creator_meth": "visitorpatterns6.Keyboard:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.DiagnosticsVisitor:1",
+      "creator_meth": "DiagnosticsVisitor:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Cpu:1",
+        "instance_raw": "10000"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Cpu:1",
+        "instance_raw": "10000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "instance_raw": "10000"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Cpu:1",
+        "instance_raw": "10000"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:1",
+        "instance_raw": "1500"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:1",
+        "instance_raw": "1500"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "instance_raw": "1500"
+      }
+    },
+    {
+      "creator_obj": "v.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:1",
+        "instance_raw": "1500"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:3",
+      "creator_meth": "getPrice:3",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:2",
+        "instance_raw": "1200"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:4",
+      "creator_meth": "getPrice:4",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:2",
+        "instance_raw": "1200"
+      }
+    },
+    {
+      "creator_obj": "x.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.DiagnosticsVisitor:1",
+        "instance_raw": "1200"
+      }
+    },
+    {
+      "creator_obj": "w.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.Keyboard:2",
+        "instance_raw": "1200"
+      }
+    },
+    {
+      "creator_obj": "C.diagnostics:1",
+      "creator_meth": "diagnostics:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.VisitorDemo6",
+        "instance_raw": "12700"
+      }
+    },
+    {
+      "creator_obj": "C.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns6.VisitorDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "B",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_06\\relations.json"
+}

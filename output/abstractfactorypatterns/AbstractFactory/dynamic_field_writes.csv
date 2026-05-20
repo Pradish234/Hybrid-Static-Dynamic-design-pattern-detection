@@ -1,0 +1,7 @@
+container_obj,contained_obj
+abstractfactorypatterns.Application:1,abstractfactorypatterns.WinFactory:1
+abstractfactorypatterns.Application:1,abstractfactorypatterns.WinButton:1
+abstractfactorypatterns.Application:1,abstractfactorypatterns.WinCheckbox:1
+abstractfactorypatterns.Application:2,abstractfactorypatterns.MacFactory:1
+abstractfactorypatterns.Application:2,abstractfactorypatterns.MacButton:1
+abstractfactorypatterns.Application:2,abstractfactorypatterns.MacCheckbox:1

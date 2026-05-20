@@ -1,0 +1,6 @@
+container_obj,contained_obj
+chainpatterns5.PurchaseApprover:1,chainpatterns5.DepartmentHead:1
+chainpatterns5.PurchaseApprover:2,chainpatterns5.CEO:1
+chainpatterns5.PurchaseRequest:1,300.0
+chainpatterns5.PurchaseRequest:2,3200.0
+chainpatterns5.PurchaseRequest:3,12000.0

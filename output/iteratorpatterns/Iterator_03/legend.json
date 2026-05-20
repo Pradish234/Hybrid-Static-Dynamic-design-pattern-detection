@@ -1,0 +1,26 @@
+{
+  "classes": {
+    "0": "U",
+    "1": "V",
+    "2": "W",
+    "3": "X",
+    "4": "Y",
+    "5": "Z",
+    "<void>": "A",
+    "false": "B",
+    "int[5] (id=30)": "C",
+    "iteratorpatterns3.IntCollection": "D",
+    "iteratorpatterns3.IntIterator": "E",
+    "iteratorpatterns3.IteratorDemo3": "F",
+    "true": "G"
+  },
+  "interfaces": {
+    "MyCollection": "∧H",
+    "MyIterator": "∧I"
+  },
+  "objects": {
+    "iteratorpatterns3.IntCollection:1": "u",
+    "iteratorpatterns3.IntIterator:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

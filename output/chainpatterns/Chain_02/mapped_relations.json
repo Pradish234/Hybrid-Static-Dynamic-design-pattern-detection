@@ -1,0 +1,448 @@
+{
+  "parent_child": [
+    {
+      "parent": "Y",
+      "child": "B"
+    },
+    {
+      "parent": "Y",
+      "child": "D"
+    },
+    {
+      "parent": "Y",
+      "child": "A"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "chainpatterns2.ChainDemo2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.chainpatterns2.InfoLogger:1",
+      "callee_meth": "chainpatterns2.InfoLogger:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.InfoLogger:1"
+      }
+    },
+    {
+      "caller_obj": "u.chainpatterns2.InfoLogger:1",
+      "caller_meth": "chainpatterns2.InfoLogger:1",
+      "callee_obj": "v.chainpatterns2.Logger:1",
+      "callee_meth": "chainpatterns2.Logger:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.InfoLogger:1",
+        "callee_obj_raw": "chainpatterns2.Logger:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.chainpatterns2.WarnLogger:1",
+      "callee_meth": "chainpatterns2.WarnLogger:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.WarnLogger:1"
+      }
+    },
+    {
+      "caller_obj": "w.chainpatterns2.WarnLogger:1",
+      "caller_meth": "chainpatterns2.WarnLogger:1",
+      "callee_obj": "x.chainpatterns2.Logger:2",
+      "callee_meth": "chainpatterns2.Logger:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.WarnLogger:1",
+        "callee_obj_raw": "chainpatterns2.Logger:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.chainpatterns2.ErrorLogger:1",
+      "callee_meth": "chainpatterns2.ErrorLogger:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.ErrorLogger:1"
+      }
+    },
+    {
+      "caller_obj": "y.chainpatterns2.ErrorLogger:1",
+      "caller_meth": "chainpatterns2.ErrorLogger:1",
+      "callee_obj": "z.chainpatterns2.Logger:3",
+      "callee_meth": "chainpatterns2.Logger:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ErrorLogger:1",
+        "callee_obj_raw": "chainpatterns2.Logger:3"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setNext:1",
+      "callee_meth": "setNext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.Logger:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.setNext:2",
+      "callee_meth": "setNext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.Logger:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.Logger:1"
+      }
+    },
+    {
+      "caller_obj": "v.log:1",
+      "caller_meth": "log:1",
+      "callee_obj": "u.write:1",
+      "callee_meth": "write:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:1",
+        "callee_obj_raw": "chainpatterns2.InfoLogger:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.log:2",
+      "callee_meth": "log:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.Logger:1"
+      }
+    },
+    {
+      "caller_obj": "v.log:2",
+      "caller_meth": "log:2",
+      "callee_obj": "x.log:3",
+      "callee_meth": "log:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:1",
+        "callee_obj_raw": "chainpatterns2.Logger:2"
+      }
+    },
+    {
+      "caller_obj": "x.log:3",
+      "caller_meth": "log:3",
+      "callee_obj": "w.write:1",
+      "callee_meth": "write:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:2",
+        "callee_obj_raw": "chainpatterns2.WarnLogger:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.log:4",
+      "callee_meth": "log:4",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.ChainDemo2",
+        "callee_obj_raw": "chainpatterns2.Logger:1"
+      }
+    },
+    {
+      "caller_obj": "v.log:4",
+      "caller_meth": "log:4",
+      "callee_obj": "x.log:5",
+      "callee_meth": "log:5",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:1",
+        "callee_obj_raw": "chainpatterns2.Logger:2"
+      }
+    },
+    {
+      "caller_obj": "x.log:5",
+      "caller_meth": "log:5",
+      "callee_obj": "z.log:6",
+      "callee_meth": "log:6",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:2",
+        "callee_obj_raw": "chainpatterns2.Logger:3"
+      }
+    },
+    {
+      "caller_obj": "z.log:6",
+      "caller_meth": "log:6",
+      "callee_obj": "y.write:1",
+      "callee_meth": "write:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns2.Logger:3",
+        "callee_obj_raw": "chainpatterns2.ErrorLogger:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "chainpatterns2.Logger:1",
+        "contained_raw": "1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "chainpatterns2.Logger:2",
+        "contained_raw": "2"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "chainpatterns2.Logger:3",
+        "contained_raw": "3"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "chainpatterns2.Logger:1",
+        "contained_raw": "chainpatterns2.WarnLogger:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "chainpatterns2.Logger:2",
+        "contained_raw": "chainpatterns2.ErrorLogger:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.chainpatterns2.Logger:1",
+      "creator_meth": "chainpatterns2.Logger:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.chainpatterns2.InfoLogger:1",
+      "creator_meth": "chainpatterns2.InfoLogger:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.InfoLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.chainpatterns2.Logger:2",
+      "creator_meth": "chainpatterns2.Logger:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.chainpatterns2.WarnLogger:1",
+      "creator_meth": "chainpatterns2.WarnLogger:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.WarnLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.chainpatterns2.Logger:3",
+      "creator_meth": "chainpatterns2.Logger:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.chainpatterns2.ErrorLogger:1",
+      "creator_meth": "chainpatterns2.ErrorLogger:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.ErrorLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setNext:1",
+      "creator_meth": "setNext:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.setNext:2",
+      "creator_meth": "setNext:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.write:1",
+      "creator_meth": "write:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.InfoLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.write:1",
+      "creator_meth": "write:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.WarnLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.log:3",
+      "creator_meth": "log:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.log:2",
+      "creator_meth": "log:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.write:1",
+      "creator_meth": "write:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.ErrorLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.log:6",
+      "creator_meth": "log:6",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.log:5",
+      "creator_meth": "log:5",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.log:4",
+      "creator_meth": "log:4",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.Logger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns2.ChainDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_super:Logger"
+    },
+    {
+      "left": "A",
+      "right": "D",
+      "reason": "share_super:Logger"
+    },
+    {
+      "left": "B",
+      "right": "D",
+      "reason": "share_super:Logger"
+    }
+  ],
+  "_source_file": "output\\chainpatterns\\Chain_02\\relations.json"
+}

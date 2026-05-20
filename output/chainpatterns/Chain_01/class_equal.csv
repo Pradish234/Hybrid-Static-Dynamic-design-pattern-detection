@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns1.AdvancedSupport,chainpatterns1.ManagerSupport,share_super:SupportHandler
+chainpatterns1.BasicSupport,chainpatterns1.ManagerSupport,share_super:SupportHandler
+chainpatterns1.AdvancedSupport,chainpatterns1.BasicSupport,share_super:SupportHandler

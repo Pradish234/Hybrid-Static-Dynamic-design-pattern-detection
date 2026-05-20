@@ -1,0 +1,4 @@
+parent,child
+Logger,chainpatterns2.InfoLogger
+Logger,chainpatterns2.WarnLogger
+Logger,chainpatterns2.ErrorLogger

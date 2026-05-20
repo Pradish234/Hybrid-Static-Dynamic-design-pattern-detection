@@ -1,0 +1,259 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns7.BuilderDemo7"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ChickenSandwichBuilder:1",
+      "callee_meth": "ChickenSandwichBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.BuilderDemo7",
+        "callee_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.ChickenSandwichBuilder:1",
+      "caller_meth": "ChickenSandwichBuilder:1",
+      "callee_obj": "v.Sandwich:1",
+      "callee_meth": "Sandwich:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "callee_obj_raw": "builderpatterns7.Sandwich:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns7.SandwichDirector:1",
+      "callee_meth": "builderpatterns7.SandwichDirector:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.BuilderDemo7",
+        "callee_obj_raw": "builderpatterns7.SandwichDirector:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.makeSandwich:1",
+      "callee_meth": "makeSandwich:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.BuilderDemo7",
+        "callee_obj_raw": "builderpatterns7.SandwichDirector:1"
+      }
+    },
+    {
+      "caller_obj": "w.makeSandwich:1",
+      "caller_meth": "makeSandwich:1",
+      "callee_obj": "u.buildBread:1",
+      "callee_meth": "buildBread:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.SandwichDirector:1",
+        "callee_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildBread:1",
+      "caller_meth": "buildBread:1",
+      "callee_obj": "v.setBread:1",
+      "callee_meth": "setBread:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "callee_obj_raw": "builderpatterns7.Sandwich:1"
+      }
+    },
+    {
+      "caller_obj": "w.makeSandwich:1",
+      "caller_meth": "makeSandwich:1",
+      "callee_obj": "u.buildFilling:1",
+      "callee_meth": "buildFilling:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.SandwichDirector:1",
+        "callee_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildFilling:1",
+      "caller_meth": "buildFilling:1",
+      "callee_obj": "v.setFilling:1",
+      "callee_meth": "setFilling:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "callee_obj_raw": "builderpatterns7.Sandwich:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.BuilderDemo7",
+        "callee_obj_raw": "builderpatterns7.ChickenSandwichBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.describe:1",
+      "callee_meth": "describe:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns7.BuilderDemo7",
+        "callee_obj_raw": "builderpatterns7.Sandwich:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "contained_raw": "builderpatterns7.Sandwich:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns7.SandwichDirector:1",
+        "contained_raw": "builderpatterns7.ChickenSandwichBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Sandwich:1",
+      "creator_meth": "Sandwich:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.Sandwich:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ChickenSandwichBuilder:1",
+      "creator_meth": "ChickenSandwichBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns7.SandwichDirector:1",
+      "creator_meth": "builderpatterns7.SandwichDirector:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.SandwichDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setBread:1",
+      "creator_meth": "setBread:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.Sandwich:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildBread:1",
+      "creator_meth": "buildBread:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setFilling:1",
+      "creator_meth": "setFilling:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.Sandwich:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildFilling:1",
+      "creator_meth": "buildFilling:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.makeSandwich:1",
+      "creator_meth": "makeSandwich:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.SandwichDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.ChickenSandwichBuilder:1",
+        "instance_raw": "builderpatterns7.Sandwich:1"
+      }
+    },
+    {
+      "creator_obj": "v.describe:1",
+      "creator_meth": "describe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.Sandwich:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns7.BuilderDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_07\\relations.json"
+}

@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,templatemethodpatterns6.TemplateDemo6,main:1
+templatemethodpatterns6.TemplateDemo6,main:1,templatemethodpatterns6.PastaRecipe:1,PastaRecipe:1
+templatemethodpatterns6.PastaRecipe:1,PastaRecipe:1,templatemethodpatterns6.CookingRecipe:1,CookingRecipe:1
+templatemethodpatterns6.TemplateDemo6,main:1,templatemethodpatterns6.CookingRecipe:1,cook:1
+templatemethodpatterns6.CookingRecipe:1,cook:1,templatemethodpatterns6.PastaRecipe:1,prepareIngredients:1
+templatemethodpatterns6.CookingRecipe:1,cook:1,templatemethodpatterns6.PastaRecipe:1,cookMain:1
+templatemethodpatterns6.CookingRecipe:1,cook:1,templatemethodpatterns6.CookingRecipe:1,serve:1
+templatemethodpatterns6.TemplateDemo6,main:1,templatemethodpatterns6.RiceRecipe:1,RiceRecipe:1
+templatemethodpatterns6.RiceRecipe:1,RiceRecipe:1,templatemethodpatterns6.CookingRecipe:2,CookingRecipe:2
+templatemethodpatterns6.TemplateDemo6,main:1,templatemethodpatterns6.CookingRecipe:2,cook:2
+templatemethodpatterns6.CookingRecipe:2,cook:2,templatemethodpatterns6.RiceRecipe:1,prepareIngredients:1
+templatemethodpatterns6.CookingRecipe:2,cook:2,templatemethodpatterns6.RiceRecipe:1,cookMain:1
+templatemethodpatterns6.CookingRecipe:2,cook:2,templatemethodpatterns6.CookingRecipe:2,serve:2

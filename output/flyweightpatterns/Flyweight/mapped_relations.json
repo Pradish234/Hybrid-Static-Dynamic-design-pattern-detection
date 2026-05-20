@@ -1,0 +1,399 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.<clinit>:1",
+      "callee_meth": "<clinit>:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns.FlyweightDemo"
+      }
+    },
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns.FlyweightDemo"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ShapeFactory:1",
+      "callee_meth": "ShapeFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:1",
+      "callee_meth": "getCircle:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getCircle:1",
+      "caller_meth": "getCircle:1",
+      "callee_obj": "v.flyweightpatterns.Circle:1",
+      "callee_meth": "flyweightpatterns.Circle:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.ShapeFactory:1",
+        "callee_obj_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:2",
+      "callee_meth": "getCircle:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:3",
+      "callee_meth": "getCircle:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getCircle:3",
+      "caller_meth": "getCircle:3",
+      "callee_obj": "w.flyweightpatterns.Circle:2",
+      "callee_meth": "flyweightpatterns.Circle:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.ShapeFactory:1",
+        "callee_obj_raw": "flyweightpatterns.Circle:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:3",
+      "callee_meth": "draw:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:4",
+      "callee_meth": "getCircle:4",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:4",
+      "callee_meth": "draw:4",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:5",
+      "callee_meth": "getCircle:5",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getCircle:5",
+      "caller_meth": "getCircle:5",
+      "callee_obj": "x.flyweightpatterns.Circle:3",
+      "callee_meth": "flyweightpatterns.Circle:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.ShapeFactory:1",
+        "callee_obj_raw": "flyweightpatterns.Circle:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.draw:5",
+      "callee_meth": "draw:5",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCircle:6",
+      "callee_meth": "getCircle:6",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.ShapeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:6",
+      "callee_meth": "draw:6",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns.FlyweightDemo",
+        "callee_obj_raw": "flyweightpatterns.Circle:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "W",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "flyweightpatterns.FlyweightDemo",
+        "contained_raw": "java.lang.String[3] (id=21)"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns.ShapeFactory:1",
+        "contained_raw": "java.util.HashMap (id=28)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "W.<clinit>:1",
+      "creator_meth": "<clinit>:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.FlyweightDemo",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ShapeFactory:1",
+      "creator_meth": "ShapeFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.flyweightpatterns.Circle:1",
+      "creator_meth": "flyweightpatterns.Circle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:1",
+      "creator_meth": "getCircle:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:2",
+      "creator_meth": "getCircle:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.flyweightpatterns.Circle:2",
+      "creator_meth": "flyweightpatterns.Circle:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:3",
+      "creator_meth": "getCircle:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:2"
+      }
+    },
+    {
+      "creator_obj": "w.draw:3",
+      "creator_meth": "draw:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:4",
+      "creator_meth": "getCircle:4",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:2"
+      }
+    },
+    {
+      "creator_obj": "w.draw:4",
+      "creator_meth": "draw:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.flyweightpatterns.Circle:3",
+      "creator_meth": "flyweightpatterns.Circle:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:5",
+      "creator_meth": "getCircle:5",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:3"
+      }
+    },
+    {
+      "creator_obj": "x.draw:5",
+      "creator_meth": "draw:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCircle:6",
+      "creator_meth": "getCircle:6",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.ShapeFactory:1",
+        "instance_raw": "flyweightpatterns.Circle:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:6",
+      "creator_meth": "draw:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns.FlyweightDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight\\relations.json"
+}

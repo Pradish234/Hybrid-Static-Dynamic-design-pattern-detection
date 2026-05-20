@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DocumentFactory", "implementation": "abstractfactorypatterns2.PdfFactory"},
+    {"interface": "ImageDocument", "implementation": "abstractfactorypatterns2.PdfImageDocument"},
+    {"interface": "TextDocument", "implementation": "abstractfactorypatterns2.PdfTextDocument"},
+    {"interface": "DocumentFactory", "implementation": "abstractfactorypatterns2.WordFactory"},
+    {"interface": "ImageDocument", "implementation": "abstractfactorypatterns2.WordImageDocument"},
+    {"interface": "TextDocument", "implementation": "abstractfactorypatterns2.WordTextDocument"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns2.DocumentExportDemo", "method": "export"},
+    {"class": "abstractfactorypatterns2.DocumentExportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns2.DocumentExportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns2.PdfFactory:1", "callee_meth": "PdfFactory:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns2.DocumentExportDemo", "callee_meth": "export:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "export:1", "callee_obj": "abstractfactorypatterns2.PdfFactory:1", "callee_meth": "createTextDocument:1"},
+    {"caller_obj": "abstractfactorypatterns2.PdfFactory:1", "caller_meth": "createTextDocument:1", "callee_obj": "abstractfactorypatterns2.PdfTextDocument:1", "callee_meth": "PdfTextDocument:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "export:1", "callee_obj": "abstractfactorypatterns2.PdfFactory:1", "callee_meth": "createImageDocument:1"},
+    {"caller_obj": "abstractfactorypatterns2.PdfFactory:1", "caller_meth": "createImageDocument:1", "callee_obj": "abstractfactorypatterns2.PdfImageDocument:1", "callee_meth": "PdfImageDocument:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "export:1", "callee_obj": "abstractfactorypatterns2.PdfTextDocument:1", "callee_meth": "write:1"},
+    {"caller_obj": "abstractfactorypatterns2.DocumentExportDemo", "caller_meth": "export:1", "callee_obj": "abstractfactorypatterns2.PdfImageDocument:1", "callee_meth": "insertImage:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns2.PdfFactory:1", "creator_meth": "PdfFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfTextDocument:1", "creator_meth": "PdfTextDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfFactory:1", "creator_meth": "createTextDocument:1", "instance_obj": "abstractfactorypatterns2.PdfTextDocument:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfImageDocument:1", "creator_meth": "PdfImageDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfFactory:1", "creator_meth": "createImageDocument:1", "instance_obj": "abstractfactorypatterns2.PdfImageDocument:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfTextDocument:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.PdfImageDocument:1", "creator_meth": "insertImage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.DocumentExportDemo", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns2.DocumentExportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns2.PdfFactory", "right": "abstractfactorypatterns2.WordFactory", "reason": "share_interface:DocumentFactory"},
+    {"left": "abstractfactorypatterns2.PdfTextDocument", "right": "abstractfactorypatterns2.WordTextDocument", "reason": "share_interface:TextDocument"},
+    {"left": "abstractfactorypatterns2.PdfImageDocument", "right": "abstractfactorypatterns2.WordImageDocument", "reason": "share_interface:ImageDocument"}
+  ]
+}

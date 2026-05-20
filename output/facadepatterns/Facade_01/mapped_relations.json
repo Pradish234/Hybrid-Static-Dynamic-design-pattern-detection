@@ -1,0 +1,382 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns1.FacadeDemo1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Amplifier:1",
+      "callee_meth": "Amplifier:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.Amplifier:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.DvdPlayer:1",
+      "callee_meth": "DvdPlayer:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.Projector:1",
+      "callee_meth": "Projector:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.Projector:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns1.HomeTheaterFacade:1",
+      "callee_meth": "facadepatterns1.HomeTheaterFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.HomeTheaterFacade:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.watchMovie:1",
+      "callee_meth": "watchMovie:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.HomeTheaterFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "u.on:1",
+      "callee_meth": "on:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Amplifier:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "u.setVolume:1",
+      "callee_meth": "setVolume:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Amplifier:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "w.on:1",
+      "callee_meth": "on:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Projector:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "w.setWideScreenMode:1",
+      "callee_meth": "setWideScreenMode:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Projector:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "v.on:1",
+      "callee_meth": "on:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "x.watchMovie:1",
+      "caller_meth": "watchMovie:1",
+      "callee_obj": "v.play:1",
+      "callee_meth": "play:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.endMovie:1",
+      "callee_meth": "endMovie:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.FacadeDemo1",
+        "callee_obj_raw": "facadepatterns1.HomeTheaterFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.endMovie:1",
+      "caller_meth": "endMovie:1",
+      "callee_obj": "v.stop:1",
+      "callee_meth": "stop:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "x.endMovie:1",
+      "caller_meth": "endMovie:1",
+      "callee_obj": "v.off:1",
+      "callee_meth": "off:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "x.endMovie:1",
+      "caller_meth": "endMovie:1",
+      "callee_obj": "w.off:1",
+      "callee_meth": "off:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Projector:1"
+      }
+    },
+    {
+      "caller_obj": "x.endMovie:1",
+      "caller_meth": "endMovie:1",
+      "callee_obj": "u.off:1",
+      "callee_meth": "off:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "callee_obj_raw": "facadepatterns1.Amplifier:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "contained_raw": "facadepatterns1.Amplifier:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "contained_raw": "facadepatterns1.DvdPlayer:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "contained_raw": "facadepatterns1.Projector:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Amplifier:1",
+      "creator_meth": "Amplifier:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Amplifier:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.DvdPlayer:1",
+      "creator_meth": "DvdPlayer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.DvdPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.Projector:1",
+      "creator_meth": "Projector:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Projector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns1.HomeTheaterFacade:1",
+      "creator_meth": "facadepatterns1.HomeTheaterFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.on:1",
+      "creator_meth": "on:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Amplifier:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setVolume:1",
+      "creator_meth": "setVolume:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Amplifier:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.on:1",
+      "creator_meth": "on:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Projector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.setWideScreenMode:1",
+      "creator_meth": "setWideScreenMode:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Projector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.on:1",
+      "creator_meth": "on:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.DvdPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.play:1",
+      "creator_meth": "play:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.DvdPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.watchMovie:1",
+      "creator_meth": "watchMovie:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.stop:1",
+      "creator_meth": "stop:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.DvdPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.off:1",
+      "creator_meth": "off:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.DvdPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.off:1",
+      "creator_meth": "off:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Projector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.off:1",
+      "creator_meth": "off:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.Amplifier:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.endMovie:1",
+      "creator_meth": "endMovie:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.HomeTheaterFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns1.FacadeDemo1",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_01\\relations.json"
+}

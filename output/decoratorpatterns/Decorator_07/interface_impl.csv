@@ -1,0 +1,3 @@
+interface,implementation
+Text,decoratorpatterns7.PlainText
+Text,decoratorpatterns7.TextDecorator

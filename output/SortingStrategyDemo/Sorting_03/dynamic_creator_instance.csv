@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo3.CardPaymentStrategy:1,CardPaymentStrategy:1,<void>,1
+SortingStrategyDemo3.CheckoutContext:1,SortingStrategyDemo3.CheckoutContext:1,<void>,1
+SortingStrategyDemo3.CardPaymentStrategy:1,pay:1,<void>,1
+SortingStrategyDemo3.CheckoutContext:1,checkout:1,<void>,1
+SortingStrategyDemo3.UpiPaymentStrategy:1,UpiPaymentStrategy:1,<void>,1
+SortingStrategyDemo3.CheckoutContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo3.UpiPaymentStrategy:1,pay:1,<void>,1
+SortingStrategyDemo3.CheckoutContext:1,checkout:2,<void>,1
+SortingStrategyDemo3.SortingStrategyDemo3,main:1,<void>,1

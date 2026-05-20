@@ -1,0 +1,291 @@
+{
+  "parent_child": [
+    {
+      "parent": "X",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "C"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns6.RendererDemo"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.VectorRenderer:1",
+      "callee_meth": "VectorRenderer:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.VectorRenderer:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns6.CircleShape:1",
+      "callee_meth": "bridgepatterns6.CircleShape:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.CircleShape:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns6.CircleShape:1",
+      "caller_meth": "bridgepatterns6.CircleShape:1",
+      "callee_obj": "w.bridgepatterns6.Shape:1",
+      "callee_meth": "bridgepatterns6.Shape:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.CircleShape:1",
+        "callee_obj_raw": "bridgepatterns6.Shape:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.CircleShape:1"
+      }
+    },
+    {
+      "caller_obj": "v.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "u.renderCircle:1",
+      "callee_meth": "renderCircle:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.CircleShape:1",
+        "callee_obj_raw": "bridgepatterns6.VectorRenderer:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.RasterRenderer:1",
+      "callee_meth": "RasterRenderer:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.RasterRenderer:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns6.CircleShape:2",
+      "callee_meth": "bridgepatterns6.CircleShape:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.CircleShape:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns6.CircleShape:2",
+      "caller_meth": "bridgepatterns6.CircleShape:2",
+      "callee_obj": "z.bridgepatterns6.Shape:2",
+      "callee_meth": "bridgepatterns6.Shape:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.CircleShape:2",
+        "callee_obj_raw": "bridgepatterns6.Shape:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.RendererDemo",
+        "callee_obj_raw": "bridgepatterns6.CircleShape:2"
+      }
+    },
+    {
+      "caller_obj": "y.draw:2",
+      "caller_meth": "draw:2",
+      "callee_obj": "x.renderCircle:1",
+      "callee_meth": "renderCircle:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns6.CircleShape:2",
+        "callee_obj_raw": "bridgepatterns6.RasterRenderer:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns6.Shape:1",
+        "contained_raw": "bridgepatterns6.VectorRenderer:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "bridgepatterns6.CircleShape:1",
+        "contained_raw": "5.0"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns6.Shape:2",
+        "contained_raw": "bridgepatterns6.RasterRenderer:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "bridgepatterns6.CircleShape:2",
+        "contained_raw": "8.0"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.VectorRenderer:1",
+      "creator_meth": "VectorRenderer:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.VectorRenderer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns6.Shape:1",
+      "creator_meth": "bridgepatterns6.Shape:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.Shape:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns6.CircleShape:1",
+      "creator_meth": "bridgepatterns6.CircleShape:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.CircleShape:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.renderCircle:1",
+      "creator_meth": "renderCircle:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.VectorRenderer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.CircleShape:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.RasterRenderer:1",
+      "creator_meth": "RasterRenderer:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.RasterRenderer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns6.Shape:2",
+      "creator_meth": "bridgepatterns6.Shape:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.Shape:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns6.CircleShape:2",
+      "creator_meth": "bridgepatterns6.CircleShape:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.CircleShape:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.renderCircle:1",
+      "creator_meth": "renderCircle:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.RasterRenderer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.CircleShape:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns6.RendererDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "C",
+      "reason": "share_interface:Renderer"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_06\\relations.json"
+}

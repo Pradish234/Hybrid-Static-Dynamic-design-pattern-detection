@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns3.ClearCommand,commandpatterns3.WriteCommand,share_interface:Command

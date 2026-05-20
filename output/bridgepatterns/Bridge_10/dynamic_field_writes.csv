@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns10.Button:1,bridgepatterns10.WindowsPlatform:1
+bridgepatterns10.Button:2,bridgepatterns10.LinuxPlatform:1

@@ -1,0 +1,275 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns10.ButtonDemo"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WindowsPlatform:1",
+      "callee_meth": "WindowsPlatform:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.WindowsPlatform:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns10.SubmitButton:1",
+      "callee_meth": "bridgepatterns10.SubmitButton:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.SubmitButton:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns10.SubmitButton:1",
+      "caller_meth": "bridgepatterns10.SubmitButton:1",
+      "callee_obj": "w.bridgepatterns10.Button:1",
+      "callee_meth": "bridgepatterns10.Button:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.SubmitButton:1",
+        "callee_obj_raw": "bridgepatterns10.Button:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.click:1",
+      "callee_meth": "click:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.SubmitButton:1"
+      }
+    },
+    {
+      "caller_obj": "v.click:1",
+      "caller_meth": "click:1",
+      "callee_obj": "u.drawButton:1",
+      "callee_meth": "drawButton:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.SubmitButton:1",
+        "callee_obj_raw": "bridgepatterns10.WindowsPlatform:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.LinuxPlatform:1",
+      "callee_meth": "LinuxPlatform:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.LinuxPlatform:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns10.SubmitButton:2",
+      "callee_meth": "bridgepatterns10.SubmitButton:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.SubmitButton:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns10.SubmitButton:2",
+      "caller_meth": "bridgepatterns10.SubmitButton:2",
+      "callee_obj": "z.bridgepatterns10.Button:2",
+      "callee_meth": "bridgepatterns10.Button:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.SubmitButton:2",
+        "callee_obj_raw": "bridgepatterns10.Button:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.click:2",
+      "callee_meth": "click:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.ButtonDemo",
+        "callee_obj_raw": "bridgepatterns10.SubmitButton:2"
+      }
+    },
+    {
+      "caller_obj": "y.click:2",
+      "caller_meth": "click:2",
+      "callee_obj": "x.drawButton:1",
+      "callee_meth": "drawButton:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns10.SubmitButton:2",
+        "callee_obj_raw": "bridgepatterns10.LinuxPlatform:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns10.Button:1",
+        "contained_raw": "bridgepatterns10.WindowsPlatform:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns10.Button:2",
+        "contained_raw": "bridgepatterns10.LinuxPlatform:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.WindowsPlatform:1",
+      "creator_meth": "WindowsPlatform:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.WindowsPlatform:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns10.Button:1",
+      "creator_meth": "bridgepatterns10.Button:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.Button:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns10.SubmitButton:1",
+      "creator_meth": "bridgepatterns10.SubmitButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.SubmitButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.drawButton:1",
+      "creator_meth": "drawButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.WindowsPlatform:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.click:1",
+      "creator_meth": "click:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.SubmitButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.LinuxPlatform:1",
+      "creator_meth": "LinuxPlatform:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.LinuxPlatform:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns10.Button:2",
+      "creator_meth": "bridgepatterns10.Button:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.Button:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns10.SubmitButton:2",
+      "creator_meth": "bridgepatterns10.SubmitButton:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.SubmitButton:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.drawButton:1",
+      "creator_meth": "drawButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.LinuxPlatform:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.click:2",
+      "creator_meth": "click:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.SubmitButton:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns10.ButtonDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:Platform"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_10\\relations.json"
+}

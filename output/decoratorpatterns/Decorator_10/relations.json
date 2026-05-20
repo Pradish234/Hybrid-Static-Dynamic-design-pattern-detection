@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "CharacterDecorator", "child": "decoratorpatterns10.SwordDecorator"},
+    {"parent": "CharacterDecorator", "child": "decoratorpatterns10.RageDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Character", "implementation": "decoratorpatterns10.BasicWarrior"},
+    {"interface": "Character", "implementation": "decoratorpatterns10.CharacterDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns10.DecoratorDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns10.DecoratorDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns10.DecoratorDemo10", "caller_meth": "main:1", "callee_obj": "decoratorpatterns10.BasicWarrior:1", "callee_meth": "BasicWarrior:1"},
+    {"caller_obj": "decoratorpatterns10.DecoratorDemo10", "caller_meth": "main:1", "callee_obj": "decoratorpatterns10.SwordDecorator:1", "callee_meth": "decoratorpatterns10.SwordDecorator:1"},
+    {"caller_obj": "decoratorpatterns10.SwordDecorator:1", "caller_meth": "decoratorpatterns10.SwordDecorator:1", "callee_obj": "decoratorpatterns10.CharacterDecorator:1", "callee_meth": "decoratorpatterns10.CharacterDecorator:1"},
+    {"caller_obj": "decoratorpatterns10.DecoratorDemo10", "caller_meth": "main:1", "callee_obj": "decoratorpatterns10.RageDecorator:1", "callee_meth": "decoratorpatterns10.RageDecorator:1"},
+    {"caller_obj": "decoratorpatterns10.RageDecorator:1", "caller_meth": "decoratorpatterns10.RageDecorator:1", "callee_obj": "decoratorpatterns10.CharacterDecorator:2", "callee_meth": "decoratorpatterns10.CharacterDecorator:2"},
+    {"caller_obj": "decoratorpatterns10.DecoratorDemo10", "caller_meth": "main:1", "callee_obj": "decoratorpatterns10.RageDecorator:1", "callee_meth": "getAttack:1"},
+    {"caller_obj": "decoratorpatterns10.RageDecorator:1", "caller_meth": "getAttack:1", "callee_obj": "decoratorpatterns10.CharacterDecorator:2", "callee_meth": "getAttack:1"},
+    {"caller_obj": "decoratorpatterns10.CharacterDecorator:2", "caller_meth": "getAttack:1", "callee_obj": "decoratorpatterns10.SwordDecorator:1", "callee_meth": "getAttack:1"},
+    {"caller_obj": "decoratorpatterns10.SwordDecorator:1", "caller_meth": "getAttack:1", "callee_obj": "decoratorpatterns10.CharacterDecorator:1", "callee_meth": "getAttack:2"},
+    {"caller_obj": "decoratorpatterns10.CharacterDecorator:1", "caller_meth": "getAttack:2", "callee_obj": "decoratorpatterns10.BasicWarrior:1", "callee_meth": "getAttack:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns10.CharacterDecorator:1", "contained_obj": "decoratorpatterns10.BasicWarrior:1"},
+    {"container_obj": "decoratorpatterns10.CharacterDecorator:2", "contained_obj": "decoratorpatterns10.SwordDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns10.BasicWarrior:1", "creator_meth": "BasicWarrior:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.CharacterDecorator:1", "creator_meth": "decoratorpatterns10.CharacterDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.SwordDecorator:1", "creator_meth": "decoratorpatterns10.SwordDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.CharacterDecorator:2", "creator_meth": "decoratorpatterns10.CharacterDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.RageDecorator:1", "creator_meth": "decoratorpatterns10.RageDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.BasicWarrior:1", "creator_meth": "getAttack:1", "instance_obj": "10", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.CharacterDecorator:1", "creator_meth": "getAttack:2", "instance_obj": "10", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.SwordDecorator:1", "creator_meth": "getAttack:1", "instance_obj": "15", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.CharacterDecorator:2", "creator_meth": "getAttack:1", "instance_obj": "15", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.RageDecorator:1", "creator_meth": "getAttack:1", "instance_obj": "22", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns10.DecoratorDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns10.RageDecorator", "right": "decoratorpatterns10.SwordDecorator", "reason": "share_super:CharacterDecorator"},
+    {"left": "decoratorpatterns10.BasicWarrior", "right": "decoratorpatterns10.CharacterDecorator", "reason": "share_interface:Character"}
+  ]
+}

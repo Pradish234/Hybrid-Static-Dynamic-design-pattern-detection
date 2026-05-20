@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "byte[1024] (id=35)": "V",
+    "facadepatterns2.CPU": "W",
+    "facadepatterns2.ComputerFacade": "X",
+    "facadepatterns2.FacadeDemo2": "Y",
+    "facadepatterns2.HardDrive": "Z",
+    "facadepatterns2.Memory": "A"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns2.CPU:1": "u",
+    "facadepatterns2.Memory:1": "v",
+    "facadepatterns2.HardDrive:1": "w",
+    "facadepatterns2.ComputerFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

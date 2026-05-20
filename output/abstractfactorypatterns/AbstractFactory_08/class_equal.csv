@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns8.HtmlReportFactory,abstractfactorypatterns8.TextReportFactory,share_interface:ReportFactory
+abstractfactorypatterns8.HtmlTitle,abstractfactorypatterns8.TextTitle,share_interface:Title
+abstractfactorypatterns8.HtmlBody,abstractfactorypatterns8.TextBody,share_interface:Body

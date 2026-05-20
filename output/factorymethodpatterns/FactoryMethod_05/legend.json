@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "PizzaStore": "V",
+    "factorymethodpatterns5.FactoryMethodDemo5": "W",
+    "factorymethodpatterns5.NonVegPizza": "X",
+    "factorymethodpatterns5.NonVegPizzaStore": "Y",
+    "factorymethodpatterns5.PizzaStore": "Z",
+    "factorymethodpatterns5.VegPizza": "A",
+    "factorymethodpatterns5.VegPizzaStore": "B"
+  },
+  "interfaces": {
+    "Pizza": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns5.VegPizzaStore:1": "u",
+    "factorymethodpatterns5.PizzaStore:1": "v",
+    "factorymethodpatterns5.NonVegPizzaStore:1": "w",
+    "factorymethodpatterns5.PizzaStore:2": "x",
+    "factorymethodpatterns5.VegPizza:1": "y",
+    "factorymethodpatterns5.NonVegPizza:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

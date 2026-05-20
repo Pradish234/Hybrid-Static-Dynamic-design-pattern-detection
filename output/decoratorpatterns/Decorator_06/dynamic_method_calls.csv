@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns6.DecoratorDemo6,main:1
+decoratorpatterns6.DecoratorDemo6,main:1,decoratorpatterns6.BasicTicket:1,BasicTicket:1
+decoratorpatterns6.DecoratorDemo6,main:1,decoratorpatterns6.MealDecorator:1,decoratorpatterns6.MealDecorator:1
+decoratorpatterns6.MealDecorator:1,decoratorpatterns6.MealDecorator:1,decoratorpatterns6.TicketDecorator:1,decoratorpatterns6.TicketDecorator:1
+decoratorpatterns6.DecoratorDemo6,main:1,decoratorpatterns6.SeatUpgradeDecorator:1,decoratorpatterns6.SeatUpgradeDecorator:1
+decoratorpatterns6.SeatUpgradeDecorator:1,decoratorpatterns6.SeatUpgradeDecorator:1,decoratorpatterns6.TicketDecorator:2,decoratorpatterns6.TicketDecorator:2
+decoratorpatterns6.DecoratorDemo6,main:1,decoratorpatterns6.SeatUpgradeDecorator:1,price:1
+decoratorpatterns6.SeatUpgradeDecorator:1,price:1,decoratorpatterns6.TicketDecorator:2,price:1
+decoratorpatterns6.TicketDecorator:2,price:1,decoratorpatterns6.MealDecorator:1,price:1
+decoratorpatterns6.MealDecorator:1,price:1,decoratorpatterns6.TicketDecorator:1,price:2
+decoratorpatterns6.TicketDecorator:1,price:2,decoratorpatterns6.BasicTicket:1,price:1

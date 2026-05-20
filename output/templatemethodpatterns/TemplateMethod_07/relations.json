@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+    {"parent": "PaymentProcess", "child": "templatemethodpatterns7.CreditCardPayment"},
+    {"parent": "PaymentProcess", "child": "templatemethodpatterns7.UpiPayment"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns7.TemplateDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns7.TemplateDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns7.TemplateDemo7", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns7.CreditCardPayment:1", "callee_meth": "CreditCardPayment:1"},
+    {"caller_obj": "templatemethodpatterns7.CreditCardPayment:1", "caller_meth": "CreditCardPayment:1", "callee_obj": "templatemethodpatterns7.PaymentProcess:1", "callee_meth": "PaymentProcess:1"},
+    {"caller_obj": "templatemethodpatterns7.TemplateDemo7", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns7.PaymentProcess:1", "callee_meth": "processPayment:1"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:1", "caller_meth": "processPayment:1", "callee_obj": "templatemethodpatterns7.CreditCardPayment:1", "callee_meth": "validateDetails:1"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:1", "caller_meth": "processPayment:1", "callee_obj": "templatemethodpatterns7.CreditCardPayment:1", "callee_meth": "debitAmount:1"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:1", "caller_meth": "processPayment:1", "callee_obj": "templatemethodpatterns7.PaymentProcess:1", "callee_meth": "sendReceipt:1"},
+    {"caller_obj": "templatemethodpatterns7.TemplateDemo7", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns7.UpiPayment:1", "callee_meth": "UpiPayment:1"},
+    {"caller_obj": "templatemethodpatterns7.UpiPayment:1", "caller_meth": "UpiPayment:1", "callee_obj": "templatemethodpatterns7.PaymentProcess:2", "callee_meth": "PaymentProcess:2"},
+    {"caller_obj": "templatemethodpatterns7.TemplateDemo7", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns7.PaymentProcess:2", "callee_meth": "processPayment:2"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:2", "caller_meth": "processPayment:2", "callee_obj": "templatemethodpatterns7.UpiPayment:1", "callee_meth": "validateDetails:1"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:2", "caller_meth": "processPayment:2", "callee_obj": "templatemethodpatterns7.UpiPayment:1", "callee_meth": "debitAmount:1"},
+    {"caller_obj": "templatemethodpatterns7.PaymentProcess:2", "caller_meth": "processPayment:2", "callee_obj": "templatemethodpatterns7.PaymentProcess:2", "callee_meth": "sendReceipt:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:1", "creator_meth": "PaymentProcess:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.CreditCardPayment:1", "creator_meth": "CreditCardPayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.CreditCardPayment:1", "creator_meth": "validateDetails:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.CreditCardPayment:1", "creator_meth": "debitAmount:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:1", "creator_meth": "sendReceipt:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:1", "creator_meth": "processPayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:2", "creator_meth": "PaymentProcess:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.UpiPayment:1", "creator_meth": "UpiPayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.UpiPayment:1", "creator_meth": "validateDetails:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.UpiPayment:1", "creator_meth": "debitAmount:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:2", "creator_meth": "sendReceipt:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.PaymentProcess:2", "creator_meth": "processPayment:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns7.TemplateDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns7.CreditCardPayment", "right": "templatemethodpatterns7.UpiPayment", "reason": "share_super:PaymentProcess"}
+  ]
+}

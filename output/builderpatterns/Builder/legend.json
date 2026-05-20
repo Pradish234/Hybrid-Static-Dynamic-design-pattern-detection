@@ -1,0 +1,46 @@
+{
+  "classes": {
+    "120.0": "U",
+    "130.0": "V",
+    "160.0": "W",
+    "40.0": "X",
+    "50.0": "Y",
+    "80.0": "Z",
+    "<void>": "A",
+    "Burger": "B",
+    "Drink": "C",
+    "builderpatterns.BuilderDemo": "D",
+    "builderpatterns.Burger": "E",
+    "builderpatterns.ChickenBurger": "F",
+    "builderpatterns.Coke": "G",
+    "builderpatterns.Drink": "H",
+    "builderpatterns.Meal": "I",
+    "builderpatterns.MealDirector": "J",
+    "builderpatterns.NonVegMealBuilder": "K",
+    "builderpatterns.OrangeJuice": "L",
+    "builderpatterns.VegBurger": "M",
+    "builderpatterns.VegMealBuilder": "N",
+    "java.util.ArrayList (id=33)": "O",
+    "java.util.ArrayList (id=40)": "P"
+  },
+  "interfaces": {
+    "Item": "∧Q",
+    "MealBuilder": "∧R"
+  },
+  "objects": {
+    "builderpatterns.VegMealBuilder:1": "u",
+    "builderpatterns.Meal:1": "v",
+    "builderpatterns.NonVegMealBuilder:1": "w",
+    "builderpatterns.Meal:2": "x",
+    "builderpatterns.MealDirector:1": "y",
+    "builderpatterns.VegBurger:1": "z",
+    "builderpatterns.Burger:1": "a",
+    "builderpatterns.OrangeJuice:1": "b",
+    "builderpatterns.Drink:1": "c",
+    "builderpatterns.ChickenBurger:1": "d",
+    "builderpatterns.Burger:2": "e",
+    "builderpatterns.Coke:1": "f",
+    "builderpatterns.Drink:2": "g"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

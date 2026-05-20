@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Y",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns6.ProxyDemo6"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PrinterProxy:1",
+      "callee_meth": "PrinterProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.ProxyDemo6",
+        "callee_obj_raw": "proxypatterns6.PrinterProxy:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.print:1",
+      "callee_meth": "print:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.ProxyDemo6",
+        "callee_obj_raw": "proxypatterns6.PrinterProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.print:1",
+      "caller_meth": "print:1",
+      "callee_obj": "v.proxypatterns6.RealPrinter:1",
+      "callee_meth": "proxypatterns6.RealPrinter:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.PrinterProxy:1",
+        "callee_obj_raw": "proxypatterns6.RealPrinter:1"
+      }
+    },
+    {
+      "caller_obj": "u.print:1",
+      "caller_meth": "print:1",
+      "callee_obj": "v.print:1",
+      "callee_meth": "print:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.PrinterProxy:1",
+        "callee_obj_raw": "proxypatterns6.RealPrinter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.print:2",
+      "callee_meth": "print:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.ProxyDemo6",
+        "callee_obj_raw": "proxypatterns6.PrinterProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.print:2",
+      "caller_meth": "print:2",
+      "callee_obj": "v.print:2",
+      "callee_meth": "print:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns6.PrinterProxy:1",
+        "callee_obj_raw": "proxypatterns6.RealPrinter:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns6.PrinterProxy:1",
+        "contained_raw": "proxypatterns6.RealPrinter:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PrinterProxy:1",
+      "creator_meth": "PrinterProxy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.PrinterProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.proxypatterns6.RealPrinter:1",
+      "creator_meth": "proxypatterns6.RealPrinter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.RealPrinter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.print:1",
+      "creator_meth": "print:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.RealPrinter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.print:1",
+      "creator_meth": "print:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.PrinterProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.print:2",
+      "creator_meth": "print:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.RealPrinter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.print:2",
+      "creator_meth": "print:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.PrinterProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns6.ProxyDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:Printer"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_06\\relations.json"
+}

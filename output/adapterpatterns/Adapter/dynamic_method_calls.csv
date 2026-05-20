@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,adapterpatterns.AdapterDemo,main:1
+adapterpatterns.AdapterDemo,main:1,adapterpatterns.LegacyRectangle:1,LegacyRectangle:1
+adapterpatterns.AdapterDemo,main:1,adapterpatterns.RectangleAdapter:1,adapterpatterns.RectangleAdapter:1
+adapterpatterns.AdapterDemo,main:1,adapterpatterns.RectangleAdapter:1,request:1
+adapterpatterns.RectangleAdapter:1,request:1,adapterpatterns.LegacyRectangle:1,draw:1
+adapterpatterns.AdapterDemo,main:1,adapterpatterns.RectangleAdapter:1,request:2
+adapterpatterns.RectangleAdapter:1,request:2,adapterpatterns.LegacyRectangle:1,draw:2

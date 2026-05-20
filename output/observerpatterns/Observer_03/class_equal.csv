@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns3.LoggerObserver,observerpatterns3.TraderObserver,share_interface:IObserver

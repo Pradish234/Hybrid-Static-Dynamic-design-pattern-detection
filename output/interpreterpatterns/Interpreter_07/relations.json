@@ -1,0 +1,41 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "StringExpr", "implementation": "interpreterpatterns7.LiteralString"},
+    {"interface": "StringExpr", "implementation": "interpreterpatterns7.StringVar"},
+    {"interface": "StringExpr", "implementation": "interpreterpatterns7.AddLengthExpr"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns7.InterpreterDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns7.InterpreterDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns7.InterpreterDemo7", "caller_meth": "main:1", "callee_obj": "interpreterpatterns7.StringVar:1", "callee_meth": "interpreterpatterns7.StringVar:1"},
+    {"caller_obj": "interpreterpatterns7.InterpreterDemo7", "caller_meth": "main:1", "callee_obj": "interpreterpatterns7.LiteralString:1", "callee_meth": "interpreterpatterns7.LiteralString:1"},
+    {"caller_obj": "interpreterpatterns7.InterpreterDemo7", "caller_meth": "main:1", "callee_obj": "interpreterpatterns7.AddLengthExpr:1", "callee_meth": "interpreterpatterns7.AddLengthExpr:1"},
+    {"caller_obj": "interpreterpatterns7.InterpreterDemo7", "caller_meth": "main:1", "callee_obj": "interpreterpatterns7.AddLengthExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns7.AddLengthExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns7.StringVar:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns7.AddLengthExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns7.LiteralString:1", "callee_meth": "interpret:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns7.AddLengthExpr:1", "contained_obj": "interpreterpatterns7.StringVar:1"},
+    {"container_obj": "interpreterpatterns7.AddLengthExpr:1", "contained_obj": "interpreterpatterns7.LiteralString:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns7.StringVar:1", "creator_meth": "interpreterpatterns7.StringVar:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.LiteralString:1", "creator_meth": "interpreterpatterns7.LiteralString:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.AddLengthExpr:1", "creator_meth": "interpreterpatterns7.AddLengthExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.StringVar:1", "creator_meth": "interpret:1", "instance_obj": "7", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.LiteralString:1", "creator_meth": "interpret:1", "instance_obj": "2", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.AddLengthExpr:1", "creator_meth": "interpret:1", "instance_obj": "9", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns7.InterpreterDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns7.LiteralString", "right": "interpreterpatterns7.StringVar", "reason": "share_interface:StringExpr"},
+    {"left": "interpreterpatterns7.AddLengthExpr", "right": "interpreterpatterns7.StringVar", "reason": "share_interface:StringExpr"},
+    {"left": "interpreterpatterns7.AddLengthExpr", "right": "interpreterpatterns7.LiteralString", "reason": "share_interface:StringExpr"}
+  ]
+}

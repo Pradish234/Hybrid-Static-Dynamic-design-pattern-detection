@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns7.Sandwich:1,Sandwich:1,<void>,1
+builderpatterns7.ChickenSandwichBuilder:1,ChickenSandwichBuilder:1,<void>,1
+builderpatterns7.SandwichDirector:1,builderpatterns7.SandwichDirector:1,<void>,1
+builderpatterns7.Sandwich:1,setBread:1,<void>,1
+builderpatterns7.ChickenSandwichBuilder:1,buildBread:1,<void>,1
+builderpatterns7.Sandwich:1,setFilling:1,<void>,1
+builderpatterns7.ChickenSandwichBuilder:1,buildFilling:1,<void>,1
+builderpatterns7.SandwichDirector:1,makeSandwich:1,<void>,1
+builderpatterns7.ChickenSandwichBuilder:1,getResult:1,builderpatterns7.Sandwich:1,1
+builderpatterns7.Sandwich:1,describe:1,<void>,1
+builderpatterns7.BuilderDemo7,main:1,<void>,1

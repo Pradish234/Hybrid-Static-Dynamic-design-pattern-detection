@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "interpreterpatterns2.AndExpression": "V",
+    "interpreterpatterns2.BoolConstant": "W",
+    "interpreterpatterns2.BoolVariable": "X",
+    "interpreterpatterns2.InterpreterDemo2": "Y",
+    "interpreterpatterns2.OrExpression": "Z",
+    "true": "A"
+  },
+  "interfaces": {
+    "BoolExpression": "∧B"
+  },
+  "objects": {
+    "interpreterpatterns2.BoolVariable:1": "u",
+    "interpreterpatterns2.BoolVariable:2": "v",
+    "interpreterpatterns2.OrExpression:1": "w",
+    "interpreterpatterns2.BoolVariable:3": "x",
+    "interpreterpatterns2.BoolConstant:1": "y",
+    "interpreterpatterns2.AndExpression:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

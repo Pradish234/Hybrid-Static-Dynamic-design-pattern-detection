@@ -1,0 +1,2 @@
+container_obj,contained_obj
+proxypatterns5.FileReaderProxy:1,proxypatterns5.RealFileReader:1

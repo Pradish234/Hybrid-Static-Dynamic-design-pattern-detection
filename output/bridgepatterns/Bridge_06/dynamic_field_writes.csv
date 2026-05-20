@@ -1,0 +1,5 @@
+container_obj,contained_obj
+bridgepatterns6.Shape:1,bridgepatterns6.VectorRenderer:1
+bridgepatterns6.CircleShape:1,5.0
+bridgepatterns6.Shape:2,bridgepatterns6.RasterRenderer:1
+bridgepatterns6.CircleShape:2,8.0

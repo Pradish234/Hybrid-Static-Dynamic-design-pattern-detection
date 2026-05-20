@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns10.GreenSwatch,flyweightpatterns10.RedSwatch,share_interface:ColorSwatch

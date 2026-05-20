@@ -1,0 +1,3 @@
+interface,implementation
+Notification,factorymethodpatterns1.EmailNotification
+Notification,factorymethodpatterns1.SmsNotification

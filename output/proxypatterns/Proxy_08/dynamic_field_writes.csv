@@ -1,0 +1,5 @@
+container_obj,contained_obj
+proxypatterns8.PaymentProxy:1,proxypatterns8.RealPayment:1
+proxypatterns8.PaymentProxy:1,false
+proxypatterns8.PaymentProxy:2,proxypatterns8.RealPayment:2
+proxypatterns8.PaymentProxy:2,true

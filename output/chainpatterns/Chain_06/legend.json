@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "<void>": "U",
+    "EmailFilter": "V",
+    "chainpatterns6.ChainDemo6": "W",
+    "chainpatterns6.DefaultInbox": "X",
+    "chainpatterns6.Email": "Y",
+    "chainpatterns6.EmailFilter": "Z",
+    "chainpatterns6.KeywordFilter": "A",
+    "chainpatterns6.LinkFilter": "B",
+    "false": "C",
+    "true": "D"
+  },
+  "interfaces": {},
+  "objects": {
+    "chainpatterns6.KeywordFilter:1": "u",
+    "chainpatterns6.EmailFilter:1": "v",
+    "chainpatterns6.LinkFilter:1": "w",
+    "chainpatterns6.EmailFilter:2": "x",
+    "chainpatterns6.DefaultInbox:1": "y",
+    "chainpatterns6.EmailFilter:3": "z",
+    "chainpatterns6.Email:1": "a",
+    "chainpatterns6.Email:2": "b",
+    "chainpatterns6.Email:3": "c"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

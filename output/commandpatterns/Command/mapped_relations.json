@@ -1,0 +1,578 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns.CommandDemo"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.commandpatterns.Light:1",
+      "callee_meth": "commandpatterns.Light:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.Light:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.commandpatterns.Light:2",
+      "callee_meth": "commandpatterns.Light:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.Light:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns.LightOnCommand:1",
+      "callee_meth": "commandpatterns.LightOnCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.LightOnCommand:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns.LightOffCommand:1",
+      "callee_meth": "commandpatterns.LightOffCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.LightOffCommand:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.commandpatterns.LightOnCommand:2",
+      "callee_meth": "commandpatterns.LightOnCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.LightOnCommand:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.commandpatterns.LightOffCommand:2",
+      "callee_meth": "commandpatterns.LightOffCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.LightOffCommand:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.RemoteControl:1",
+      "callee_meth": "RemoteControl:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.setCommand:1",
+      "callee_meth": "setCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.pressButton:1",
+      "callee_meth": "pressButton:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "a.pressButton:1",
+      "caller_meth": "pressButton:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.RemoteControl:1",
+        "callee_obj_raw": "commandpatterns.LightOnCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.turnOn:1",
+      "callee_meth": "turnOn:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.LightOnCommand:1",
+        "callee_obj_raw": "commandpatterns.Light:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.setCommand:2",
+      "callee_meth": "setCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.pressButton:2",
+      "callee_meth": "pressButton:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "a.pressButton:2",
+      "caller_meth": "pressButton:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.RemoteControl:1",
+        "callee_obj_raw": "commandpatterns.LightOffCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.turnOff:1",
+      "callee_meth": "turnOff:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.LightOffCommand:1",
+        "callee_obj_raw": "commandpatterns.Light:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.setCommand:3",
+      "callee_meth": "setCommand:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.pressButton:3",
+      "callee_meth": "pressButton:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "a.pressButton:3",
+      "caller_meth": "pressButton:3",
+      "callee_obj": "y.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.RemoteControl:1",
+        "callee_obj_raw": "commandpatterns.LightOnCommand:2"
+      }
+    },
+    {
+      "caller_obj": "y.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "v.turnOn:2",
+      "callee_meth": "turnOn:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.LightOnCommand:2",
+        "callee_obj_raw": "commandpatterns.Light:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.setCommand:4",
+      "callee_meth": "setCommand:4",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.pressButton:4",
+      "callee_meth": "pressButton:4",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.CommandDemo",
+        "callee_obj_raw": "commandpatterns.RemoteControl:1"
+      }
+    },
+    {
+      "caller_obj": "a.pressButton:4",
+      "caller_meth": "pressButton:4",
+      "callee_obj": "z.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.RemoteControl:1",
+        "callee_obj_raw": "commandpatterns.LightOffCommand:2"
+      }
+    },
+    {
+      "caller_obj": "z.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "v.turnOff:2",
+      "callee_meth": "turnOff:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns.LightOffCommand:2",
+        "callee_obj_raw": "commandpatterns.Light:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns.LightOnCommand:1",
+        "contained_raw": "commandpatterns.Light:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns.LightOffCommand:1",
+        "contained_raw": "commandpatterns.Light:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "commandpatterns.LightOnCommand:2",
+        "contained_raw": "commandpatterns.Light:2"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "commandpatterns.LightOffCommand:2",
+        "contained_raw": "commandpatterns.Light:2"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "commandpatterns.RemoteControl:1",
+        "contained_raw": "commandpatterns.LightOnCommand:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "commandpatterns.RemoteControl:1",
+        "contained_raw": "commandpatterns.LightOffCommand:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "commandpatterns.RemoteControl:1",
+        "contained_raw": "commandpatterns.LightOnCommand:2"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "z",
+      "_raw": {
+        "container_raw": "commandpatterns.RemoteControl:1",
+        "contained_raw": "commandpatterns.LightOffCommand:2"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.commandpatterns.Light:1",
+      "creator_meth": "commandpatterns.Light:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.commandpatterns.Light:2",
+      "creator_meth": "commandpatterns.Light:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns.LightOnCommand:1",
+      "creator_meth": "commandpatterns.LightOnCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOnCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns.LightOffCommand:1",
+      "creator_meth": "commandpatterns.LightOffCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOffCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.commandpatterns.LightOnCommand:2",
+      "creator_meth": "commandpatterns.LightOnCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOnCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.commandpatterns.LightOffCommand:2",
+      "creator_meth": "commandpatterns.LightOffCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOffCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.RemoteControl:1",
+      "creator_meth": "RemoteControl:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.setCommand:1",
+      "creator_meth": "setCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.turnOn:1",
+      "creator_meth": "turnOn:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOnCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.pressButton:1",
+      "creator_meth": "pressButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.setCommand:2",
+      "creator_meth": "setCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.turnOff:1",
+      "creator_meth": "turnOff:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOffCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.pressButton:2",
+      "creator_meth": "pressButton:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.setCommand:3",
+      "creator_meth": "setCommand:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.turnOn:2",
+      "creator_meth": "turnOn:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOnCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.pressButton:3",
+      "creator_meth": "pressButton:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.setCommand:4",
+      "creator_meth": "setCommand:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.turnOff:2",
+      "creator_meth": "turnOff:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.Light:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.LightOffCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.pressButton:4",
+      "creator_meth": "pressButton:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.RemoteControl:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns.CommandDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command\\relations.json"
+}

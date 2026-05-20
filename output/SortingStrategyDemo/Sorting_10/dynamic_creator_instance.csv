@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo10.NormalTaxStrategy:1,NormalTaxStrategy:1,<void>,1
+SortingStrategyDemo10.TaxCalculatorContext:1,SortingStrategyDemo10.TaxCalculatorContext:1,<void>,1
+SortingStrategyDemo10.NormalTaxStrategy:1,calculate:1,100000.0,1
+SortingStrategyDemo10.TaxCalculatorContext:1,printTax:1,<void>,1
+SortingStrategyDemo10.ReducedTaxStrategy:1,ReducedTaxStrategy:1,<void>,1
+SortingStrategyDemo10.TaxCalculatorContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo10.ReducedTaxStrategy:1,calculate:1,50000.0,1
+SortingStrategyDemo10.TaxCalculatorContext:1,printTax:2,<void>,1
+SortingStrategyDemo10.SortingStrategyDemo10,main:1,<void>,1

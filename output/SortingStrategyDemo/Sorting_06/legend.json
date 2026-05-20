@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo6.ConsoleLogStrategy": "V",
+    "SortingStrategyDemo6.FileLogStrategy": "W",
+    "SortingStrategyDemo6.LoggerContext": "X",
+    "SortingStrategyDemo6.SortingStrategyDemo6": "Y"
+  },
+  "interfaces": {
+    "LogStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo6.ConsoleLogStrategy:1": "u",
+    "SortingStrategyDemo6.LoggerContext:1": "v",
+    "SortingStrategyDemo6.FileLogStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

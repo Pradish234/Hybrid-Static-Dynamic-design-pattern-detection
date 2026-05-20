@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns3.ObserverDemo3,main:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.TraderObserver:1,TraderObserver:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.LoggerObserver:1,LoggerObserver:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,registerObserver:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,registerObserver:2
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,notifyObservers:1
+observerpatterns3.ConcreteSubject:1,notifyObservers:1,observerpatterns3.TraderObserver:1,update:1
+observerpatterns3.ConcreteSubject:1,notifyObservers:1,observerpatterns3.LoggerObserver:1,update:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,notifyObservers:2
+observerpatterns3.ConcreteSubject:1,notifyObservers:2,observerpatterns3.TraderObserver:1,update:2
+observerpatterns3.ConcreteSubject:1,notifyObservers:2,observerpatterns3.LoggerObserver:1,update:2
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,removeObserver:1
+observerpatterns3.ObserverDemo3,main:1,observerpatterns3.ConcreteSubject:1,notifyObservers:3
+observerpatterns3.ConcreteSubject:1,notifyObservers:3,observerpatterns3.LoggerObserver:1,update:3

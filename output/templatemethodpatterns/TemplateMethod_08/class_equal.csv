@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns8.MarkdownExporter,templatemethodpatterns8.WordExporter,share_super:DocumentExporter

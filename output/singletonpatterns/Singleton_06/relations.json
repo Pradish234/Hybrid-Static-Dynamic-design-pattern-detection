@@ -1,0 +1,33 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns6.ServiceRegistry", "method": "getInstance"},
+    {"class": "singletonpatterns6.SingletonDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns6.SingletonDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns6.SingletonDemo6", "caller_meth": "main:1", "callee_obj": "singletonpatterns6.ServiceRegistry", "callee_meth": "<clinit>:1"},
+    {"caller_obj": "singletonpatterns6.ServiceRegistry", "caller_meth": "<clinit>:1", "callee_obj": "singletonpatterns6.ServiceRegistry:1", "callee_meth": "singletonpatterns6.ServiceRegistry:1"},
+    {"caller_obj": "singletonpatterns6.SingletonDemo6", "caller_meth": "main:1", "callee_obj": "singletonpatterns6.ServiceRegistry", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns6.SingletonDemo6", "caller_meth": "main:1", "callee_obj": "singletonpatterns6.ServiceRegistry:1", "callee_meth": "register:1"},
+    {"caller_obj": "singletonpatterns6.SingletonDemo6", "caller_meth": "main:1", "callee_obj": "singletonpatterns6.ServiceRegistry", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns6.SingletonDemo6", "caller_meth": "main:1", "callee_obj": "singletonpatterns6.ServiceRegistry:1", "callee_meth": "printService:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns6.ServiceRegistry", "contained_obj": "singletonpatterns6.ServiceRegistry:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns6.ServiceRegistry:1", "creator_meth": "singletonpatterns6.ServiceRegistry:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.ServiceRegistry", "creator_meth": "<clinit>:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.ServiceRegistry", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns6.ServiceRegistry:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.ServiceRegistry:1", "creator_meth": "register:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.ServiceRegistry", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns6.ServiceRegistry:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.ServiceRegistry:1", "creator_meth": "printService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns6.SingletonDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

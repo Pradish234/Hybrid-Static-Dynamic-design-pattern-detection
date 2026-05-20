@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+    {"parent": "CookingRecipe", "child": "templatemethodpatterns6.PastaRecipe"},
+    {"parent": "CookingRecipe", "child": "templatemethodpatterns6.RiceRecipe"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns6.TemplateDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns6.TemplateDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns6.TemplateDemo6", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns6.PastaRecipe:1", "callee_meth": "PastaRecipe:1"},
+    {"caller_obj": "templatemethodpatterns6.PastaRecipe:1", "caller_meth": "PastaRecipe:1", "callee_obj": "templatemethodpatterns6.CookingRecipe:1", "callee_meth": "CookingRecipe:1"},
+    {"caller_obj": "templatemethodpatterns6.TemplateDemo6", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns6.CookingRecipe:1", "callee_meth": "cook:1"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:1", "caller_meth": "cook:1", "callee_obj": "templatemethodpatterns6.PastaRecipe:1", "callee_meth": "prepareIngredients:1"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:1", "caller_meth": "cook:1", "callee_obj": "templatemethodpatterns6.PastaRecipe:1", "callee_meth": "cookMain:1"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:1", "caller_meth": "cook:1", "callee_obj": "templatemethodpatterns6.CookingRecipe:1", "callee_meth": "serve:1"},
+    {"caller_obj": "templatemethodpatterns6.TemplateDemo6", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns6.RiceRecipe:1", "callee_meth": "RiceRecipe:1"},
+    {"caller_obj": "templatemethodpatterns6.RiceRecipe:1", "caller_meth": "RiceRecipe:1", "callee_obj": "templatemethodpatterns6.CookingRecipe:2", "callee_meth": "CookingRecipe:2"},
+    {"caller_obj": "templatemethodpatterns6.TemplateDemo6", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns6.CookingRecipe:2", "callee_meth": "cook:2"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:2", "caller_meth": "cook:2", "callee_obj": "templatemethodpatterns6.RiceRecipe:1", "callee_meth": "prepareIngredients:1"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:2", "caller_meth": "cook:2", "callee_obj": "templatemethodpatterns6.RiceRecipe:1", "callee_meth": "cookMain:1"},
+    {"caller_obj": "templatemethodpatterns6.CookingRecipe:2", "caller_meth": "cook:2", "callee_obj": "templatemethodpatterns6.CookingRecipe:2", "callee_meth": "serve:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:1", "creator_meth": "CookingRecipe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.PastaRecipe:1", "creator_meth": "PastaRecipe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.PastaRecipe:1", "creator_meth": "prepareIngredients:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.PastaRecipe:1", "creator_meth": "cookMain:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:1", "creator_meth": "serve:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:1", "creator_meth": "cook:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:2", "creator_meth": "CookingRecipe:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.RiceRecipe:1", "creator_meth": "RiceRecipe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.RiceRecipe:1", "creator_meth": "prepareIngredients:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.RiceRecipe:1", "creator_meth": "cookMain:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:2", "creator_meth": "serve:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.CookingRecipe:2", "creator_meth": "cook:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns6.TemplateDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns6.PastaRecipe", "right": "templatemethodpatterns6.RiceRecipe", "reason": "share_super:CookingRecipe"}
+  ]
+}

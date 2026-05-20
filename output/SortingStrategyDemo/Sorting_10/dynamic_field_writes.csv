@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo10.TaxCalculatorContext:1,SortingStrategyDemo10.NormalTaxStrategy:1
+SortingStrategyDemo10.TaxCalculatorContext:1,SortingStrategyDemo10.ReducedTaxStrategy:1

@@ -1,0 +1,3 @@
+parent,child
+User,mediatorpatterns2.CustomerUser
+User,mediatorpatterns2.SupportAgentUser

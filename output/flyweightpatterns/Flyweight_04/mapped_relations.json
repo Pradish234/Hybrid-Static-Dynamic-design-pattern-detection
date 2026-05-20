@@ -1,0 +1,247 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns4.FlyweightDemo4"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.GlyphFactory:1",
+      "callee_meth": "GlyphFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.GlyphFactory:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getGlyph:1",
+      "callee_meth": "getGlyph:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.GlyphFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getGlyph:1",
+      "caller_meth": "getGlyph:1",
+      "callee_obj": "v.flyweightpatterns4.CharacterGlyph:1",
+      "callee_meth": "flyweightpatterns4.CharacterGlyph:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.GlyphFactory:1",
+        "callee_obj_raw": "flyweightpatterns4.CharacterGlyph:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getGlyph:2",
+      "callee_meth": "getGlyph:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.GlyphFactory:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getGlyph:3",
+      "callee_meth": "getGlyph:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.GlyphFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getGlyph:3",
+      "caller_meth": "getGlyph:3",
+      "callee_obj": "w.flyweightpatterns4.CharacterGlyph:2",
+      "callee_meth": "flyweightpatterns4.CharacterGlyph:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.GlyphFactory:1",
+        "callee_obj_raw": "flyweightpatterns4.CharacterGlyph:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.CharacterGlyph:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.CharacterGlyph:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:3",
+      "callee_meth": "draw:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns4.FlyweightDemo4",
+        "callee_obj_raw": "flyweightpatterns4.CharacterGlyph:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "A",
+      "_raw": {
+        "container_raw": "flyweightpatterns4.GlyphFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "flyweightpatterns4.CharacterGlyph:1",
+        "contained_raw": "A"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "flyweightpatterns4.CharacterGlyph:2",
+        "contained_raw": "B"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.GlyphFactory:1",
+      "creator_meth": "GlyphFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.GlyphFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.flyweightpatterns4.CharacterGlyph:1",
+      "creator_meth": "flyweightpatterns4.CharacterGlyph:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.CharacterGlyph:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getGlyph:1",
+      "creator_meth": "getGlyph:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.GlyphFactory:1",
+        "instance_raw": "flyweightpatterns4.CharacterGlyph:1"
+      }
+    },
+    {
+      "creator_obj": "u.getGlyph:2",
+      "creator_meth": "getGlyph:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.GlyphFactory:1",
+        "instance_raw": "flyweightpatterns4.CharacterGlyph:1"
+      }
+    },
+    {
+      "creator_obj": "w.flyweightpatterns4.CharacterGlyph:2",
+      "creator_meth": "flyweightpatterns4.CharacterGlyph:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.CharacterGlyph:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getGlyph:3",
+      "creator_meth": "getGlyph:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.GlyphFactory:1",
+        "instance_raw": "flyweightpatterns4.CharacterGlyph:2"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.CharacterGlyph:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.CharacterGlyph:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.draw:3",
+      "creator_meth": "draw:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.CharacterGlyph:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns4.FlyweightDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_04\\relations.json"
+}

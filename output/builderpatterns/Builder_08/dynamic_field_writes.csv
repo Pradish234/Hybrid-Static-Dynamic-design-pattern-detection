@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns8.OfficePCBuilder:1,builderpatterns8.PCConfig:1
+builderpatterns8.PCDirector:1,builderpatterns8.OfficePCBuilder:1

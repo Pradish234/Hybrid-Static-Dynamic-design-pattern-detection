@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns6.VectorRenderer:1,VectorRenderer:1,<void>,1
+bridgepatterns6.Shape:1,bridgepatterns6.Shape:1,<void>,1
+bridgepatterns6.CircleShape:1,bridgepatterns6.CircleShape:1,<void>,1
+bridgepatterns6.VectorRenderer:1,renderCircle:1,<void>,1
+bridgepatterns6.CircleShape:1,draw:1,<void>,1
+bridgepatterns6.RasterRenderer:1,RasterRenderer:1,<void>,1
+bridgepatterns6.Shape:2,bridgepatterns6.Shape:2,<void>,1
+bridgepatterns6.CircleShape:2,bridgepatterns6.CircleShape:2,<void>,1
+bridgepatterns6.RasterRenderer:1,renderCircle:1,<void>,1
+bridgepatterns6.CircleShape:2,draw:2,<void>,1
+bridgepatterns6.RendererDemo,main:1,<void>,1

@@ -1,0 +1,4 @@
+container_obj,contained_obj
+proxypatterns.ProxyImage:1,false
+proxypatterns.ProxyImage:2,true
+proxypatterns.ProxyImage:2,proxypatterns.RealImage:1

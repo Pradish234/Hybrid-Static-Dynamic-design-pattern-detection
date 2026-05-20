@@ -1,0 +1,347 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "B"
+    },
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns7.FactoryMethodDemo7"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WindowsDialog:1",
+      "callee_meth": "WindowsDialog:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.FactoryMethodDemo7",
+        "callee_obj_raw": "factorymethodpatterns7.WindowsDialog:1"
+      }
+    },
+    {
+      "caller_obj": "u.WindowsDialog:1",
+      "caller_meth": "WindowsDialog:1",
+      "callee_obj": "v.Dialog:1",
+      "callee_meth": "Dialog:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.WindowsDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.Dialog:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.renderWindow:1",
+      "callee_meth": "renderWindow:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.FactoryMethodDemo7",
+        "callee_obj_raw": "factorymethodpatterns7.Dialog:1"
+      }
+    },
+    {
+      "caller_obj": "v.renderWindow:1",
+      "caller_meth": "renderWindow:1",
+      "callee_obj": "u.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.Dialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.WindowsDialog:1"
+      }
+    },
+    {
+      "caller_obj": "u.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "w.WindowsButton:1",
+      "callee_meth": "WindowsButton:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.WindowsDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.WindowsButton:1"
+      }
+    },
+    {
+      "caller_obj": "u.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "w.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.WindowsDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.WindowsButton:1"
+      }
+    },
+    {
+      "caller_obj": "v.renderWindow:1",
+      "caller_meth": "renderWindow:1",
+      "callee_obj": "w.render:2",
+      "callee_meth": "render:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.Dialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.WindowsButton:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.MacDialog:1",
+      "callee_meth": "MacDialog:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.FactoryMethodDemo7",
+        "callee_obj_raw": "factorymethodpatterns7.MacDialog:1"
+      }
+    },
+    {
+      "caller_obj": "x.MacDialog:1",
+      "caller_meth": "MacDialog:1",
+      "callee_obj": "y.Dialog:2",
+      "callee_meth": "Dialog:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.MacDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.Dialog:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.renderWindow:2",
+      "callee_meth": "renderWindow:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.FactoryMethodDemo7",
+        "callee_obj_raw": "factorymethodpatterns7.Dialog:2"
+      }
+    },
+    {
+      "caller_obj": "y.renderWindow:2",
+      "caller_meth": "renderWindow:2",
+      "callee_obj": "x.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.Dialog:2",
+        "callee_obj_raw": "factorymethodpatterns7.MacDialog:1"
+      }
+    },
+    {
+      "caller_obj": "x.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "z.MacButton:1",
+      "callee_meth": "MacButton:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.MacDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.MacButton:1"
+      }
+    },
+    {
+      "caller_obj": "x.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "z.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.MacDialog:1",
+        "callee_obj_raw": "factorymethodpatterns7.MacButton:1"
+      }
+    },
+    {
+      "caller_obj": "y.renderWindow:2",
+      "caller_meth": "renderWindow:2",
+      "callee_obj": "z.render:2",
+      "callee_meth": "render:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns7.Dialog:2",
+        "callee_obj_raw": "factorymethodpatterns7.MacButton:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Dialog:1",
+      "creator_meth": "Dialog:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.Dialog:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.WindowsDialog:1",
+      "creator_meth": "WindowsDialog:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.WindowsDialog:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.WindowsButton:1",
+      "creator_meth": "WindowsButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.WindowsButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.WindowsButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.WindowsDialog:1",
+        "instance_raw": "factorymethodpatterns7.WindowsButton:1"
+      }
+    },
+    {
+      "creator_obj": "w.render:2",
+      "creator_meth": "render:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.WindowsButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.renderWindow:1",
+      "creator_meth": "renderWindow:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.Dialog:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.Dialog:2",
+      "creator_meth": "Dialog:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.Dialog:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.MacDialog:1",
+      "creator_meth": "MacDialog:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.MacDialog:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.MacButton:1",
+      "creator_meth": "MacButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.MacButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.MacButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.MacDialog:1",
+        "instance_raw": "factorymethodpatterns7.MacButton:1"
+      }
+    },
+    {
+      "creator_obj": "z.render:2",
+      "creator_meth": "render:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.MacButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.renderWindow:2",
+      "creator_meth": "renderWindow:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.Dialog:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns7.FactoryMethodDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:Button"
+    },
+    {
+      "left": "Z",
+      "right": "B",
+      "reason": "share_super:Dialog"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_07\\relations.json"
+}

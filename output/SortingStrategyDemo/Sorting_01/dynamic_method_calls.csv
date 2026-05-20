@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo1.SortingStrategyDemo1,main:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.BubbleSortStrategy:1,BubbleSortStrategy:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.SortContext:1,SortingStrategyDemo1.SortContext:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.SortContext:1,executeSort:1
+SortingStrategyDemo1.SortContext:1,executeSort:1,SortingStrategyDemo1.BubbleSortStrategy:1,sort:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.QuickSortStrategy:1,QuickSortStrategy:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.SortContext:1,setStrategy:1
+SortingStrategyDemo1.SortingStrategyDemo1,main:1,SortingStrategyDemo1.SortContext:1,executeSort:2
+SortingStrategyDemo1.SortContext:1,executeSort:2,SortingStrategyDemo1.QuickSortStrategy:1,sort:1

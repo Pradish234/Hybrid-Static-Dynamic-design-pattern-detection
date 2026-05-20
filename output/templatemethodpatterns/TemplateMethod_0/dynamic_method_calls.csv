@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,templatemethodpatterns2.TemplateDemo2,main:1
+templatemethodpatterns2.TemplateDemo2,main:1,templatemethodpatterns2.Tea:1,Tea:1
+templatemethodpatterns2.Tea:1,Tea:1,templatemethodpatterns2.Beverage:1,Beverage:1
+templatemethodpatterns2.TemplateDemo2,main:1,templatemethodpatterns2.Beverage:1,prepare:1
+templatemethodpatterns2.Beverage:1,prepare:1,templatemethodpatterns2.Beverage:1,boilWater:1
+templatemethodpatterns2.Beverage:1,prepare:1,templatemethodpatterns2.Tea:1,brew:1
+templatemethodpatterns2.Beverage:1,prepare:1,templatemethodpatterns2.Beverage:1,pourInCup:1
+templatemethodpatterns2.Beverage:1,prepare:1,templatemethodpatterns2.Tea:1,addIngredients:1
+templatemethodpatterns2.TemplateDemo2,main:1,templatemethodpatterns2.Coffee:1,Coffee:1
+templatemethodpatterns2.Coffee:1,Coffee:1,templatemethodpatterns2.Beverage:2,Beverage:2
+templatemethodpatterns2.TemplateDemo2,main:1,templatemethodpatterns2.Beverage:2,prepare:2
+templatemethodpatterns2.Beverage:2,prepare:2,templatemethodpatterns2.Beverage:2,boilWater:2
+templatemethodpatterns2.Beverage:2,prepare:2,templatemethodpatterns2.Coffee:1,brew:1
+templatemethodpatterns2.Beverage:2,prepare:2,templatemethodpatterns2.Beverage:2,pourInCup:2
+templatemethodpatterns2.Beverage:2,prepare:2,templatemethodpatterns2.Coffee:1,addIngredients:1

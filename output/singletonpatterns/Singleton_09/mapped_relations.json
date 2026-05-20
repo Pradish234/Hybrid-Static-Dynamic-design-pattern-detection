@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "getInstance"
+    },
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "singletonpatterns9.SingletonDemo9"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "Z.<clinit>:1",
+      "callee_meth": "<clinit>:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail"
+      }
+    },
+    {
+      "caller_obj": "Z.<clinit>:1",
+      "caller_meth": "<clinit>:1",
+      "callee_obj": "u.singletonpatterns9.AuditTrail:1",
+      "callee_meth": "singletonpatterns9.AuditTrail:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.AuditTrail",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "Z.getInstance:1",
+      "callee_meth": "getInstance:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.record:1",
+      "callee_meth": "record:1",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.record:2",
+      "callee_meth": "record:2",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "Z.getInstance:2",
+      "callee_meth": "getInstance:2",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.record:3",
+      "callee_meth": "record:3",
+      "_raw": {
+        "caller_obj_raw": "singletonpatterns9.SingletonDemo9",
+        "callee_obj_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "singletonpatterns9.AuditTrail:1",
+        "contained_raw": "0"
+      }
+    },
+    {
+      "container_obj": "Z",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "singletonpatterns9.AuditTrail",
+        "contained_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "singletonpatterns9.AuditTrail:1",
+        "contained_raw": "1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "singletonpatterns9.AuditTrail:1",
+        "contained_raw": "2"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "singletonpatterns9.AuditTrail:1",
+        "contained_raw": "3"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.singletonpatterns9.AuditTrail:1",
+      "creator_meth": "singletonpatterns9.AuditTrail:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.<clinit>:1",
+      "creator_meth": "<clinit>:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.getInstance:1",
+      "creator_meth": "getInstance:1",
+      "instance_obj": "u",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail",
+        "instance_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "creator_obj": "u.record:1",
+      "creator_meth": "record:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.record:2",
+      "creator_meth": "record:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.getInstance:2",
+      "creator_meth": "getInstance:2",
+      "instance_obj": "u",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail",
+        "instance_raw": "singletonpatterns9.AuditTrail:1"
+      }
+    },
+    {
+      "creator_obj": "u.record:3",
+      "creator_meth": "record:3",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.AuditTrail:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "singletonpatterns9.SingletonDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\singletonpatterns\\Singleton_09\\relations.json"
+}

@@ -1,0 +1,8 @@
+container_obj,contained_obj
+iteratorpatterns.NameCollection:1,java.lang.String[4] (id=25)
+iteratorpatterns.NameIterator:1,0
+iteratorpatterns.NameIterator:1,java.lang.String[4] (id=25)
+iteratorpatterns.NameIterator:1,1
+iteratorpatterns.NameIterator:1,2
+iteratorpatterns.NameIterator:1,3
+iteratorpatterns.NameIterator:1,4

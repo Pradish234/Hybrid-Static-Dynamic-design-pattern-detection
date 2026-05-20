@@ -1,0 +1,7 @@
+left,right,reason
+interpreterpatterns4.ConstExpr,interpreterpatterns4.MultiplyExpr,share_interface:Expr
+interpreterpatterns4.AddExpr,interpreterpatterns4.MultiplyExpr,share_interface:Expr
+interpreterpatterns4.AddExpr,interpreterpatterns4.VarExpr,share_interface:Expr
+interpreterpatterns4.MultiplyExpr,interpreterpatterns4.VarExpr,share_interface:Expr
+interpreterpatterns4.AddExpr,interpreterpatterns4.ConstExpr,share_interface:Expr
+interpreterpatterns4.ConstExpr,interpreterpatterns4.VarExpr,share_interface:Expr

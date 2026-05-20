@@ -1,0 +1,4 @@
+container_obj,contained_obj
+singletonpatterns7.SettingsSingleton:1,false
+singletonpatterns7.SettingsSingleton,singletonpatterns7.SettingsSingleton:1
+singletonpatterns7.SettingsSingleton:1,true

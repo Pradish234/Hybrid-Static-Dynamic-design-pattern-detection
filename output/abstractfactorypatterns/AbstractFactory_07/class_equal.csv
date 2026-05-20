@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns7.MySqlFactory,abstractfactorypatterns7.PostgresFactory,share_interface:DbFactory
+abstractfactorypatterns7.MySqlConnection,abstractfactorypatterns7.PostgresConnection,share_interface:DbConnection
+abstractfactorypatterns7.MySqlCommand,abstractfactorypatterns7.PostgresCommand,share_interface:DbCommand

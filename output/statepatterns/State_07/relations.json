@@ -1,0 +1,58 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DownloadState", "implementation": "statepatterns7.NotStartedState"},
+    {"interface": "DownloadState", "implementation": "statepatterns7.InProgressState"},
+    {"interface": "DownloadState", "implementation": "statepatterns7.CompletedState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns7.StateDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns7.StateDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns7.StateDemo7", "caller_meth": "main:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "statepatterns7.DownloadContext:1"},
+    {"caller_obj": "statepatterns7.DownloadContext:1", "caller_meth": "statepatterns7.DownloadContext:1", "callee_obj": "statepatterns7.NotStartedState:1", "callee_meth": "NotStartedState:1"},
+    {"caller_obj": "statepatterns7.StateDemo7", "caller_meth": "main:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "start:1"},
+    {"caller_obj": "statepatterns7.DownloadContext:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.NotStartedState:1", "callee_meth": "start:1"},
+    {"caller_obj": "statepatterns7.NotStartedState:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.InProgressState:1", "callee_meth": "InProgressState:1"},
+    {"caller_obj": "statepatterns7.NotStartedState:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns7.NotStartedState:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "start:2"},
+    {"caller_obj": "statepatterns7.DownloadContext:1", "caller_meth": "start:2", "callee_obj": "statepatterns7.InProgressState:1", "callee_meth": "start:1"},
+    {"caller_obj": "statepatterns7.InProgressState:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.CompletedState:1", "callee_meth": "CompletedState:1"},
+    {"caller_obj": "statepatterns7.InProgressState:1", "caller_meth": "start:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns7.StateDemo7", "caller_meth": "main:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "start:3"},
+    {"caller_obj": "statepatterns7.DownloadContext:1", "caller_meth": "start:3", "callee_obj": "statepatterns7.CompletedState:1", "callee_meth": "start:1"},
+    {"caller_obj": "statepatterns7.StateDemo7", "caller_meth": "main:1", "callee_obj": "statepatterns7.DownloadContext:1", "callee_meth": "start:4"},
+    {"caller_obj": "statepatterns7.DownloadContext:1", "caller_meth": "start:4", "callee_obj": "statepatterns7.CompletedState:1", "callee_meth": "start:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns7.DownloadContext:1", "contained_obj": "statepatterns7.NotStartedState:1"},
+    {"container_obj": "statepatterns7.DownloadContext:1", "contained_obj": "statepatterns7.InProgressState:1"},
+    {"container_obj": "statepatterns7.DownloadContext:1", "contained_obj": "statepatterns7.CompletedState:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns7.NotStartedState:1", "creator_meth": "NotStartedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "statepatterns7.DownloadContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.InProgressState:1", "creator_meth": "InProgressState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.CompletedState:1", "creator_meth": "CompletedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.InProgressState:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "start:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.NotStartedState:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.CompletedState:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "start:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.CompletedState:1", "creator_meth": "start:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.DownloadContext:1", "creator_meth": "start:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns7.StateDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns7.CompletedState", "right": "statepatterns7.NotStartedState", "reason": "share_interface:DownloadState"},
+    {"left": "statepatterns7.InProgressState", "right": "statepatterns7.NotStartedState", "reason": "share_interface:DownloadState"},
+    {"left": "statepatterns7.CompletedState", "right": "statepatterns7.InProgressState", "reason": "share_interface:DownloadState"}
+  ]
+}

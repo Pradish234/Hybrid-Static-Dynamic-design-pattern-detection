@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns2.ConcreteSubject
+IObserver,observerpatterns2.MobileAppObserver
+IObserver,observerpatterns2.DisplayBoardObserver

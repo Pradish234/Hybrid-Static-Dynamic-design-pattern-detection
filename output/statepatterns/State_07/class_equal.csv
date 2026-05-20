@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns7.CompletedState,statepatterns7.NotStartedState,share_interface:DownloadState
+statepatterns7.InProgressState,statepatterns7.NotStartedState,share_interface:DownloadState
+statepatterns7.CompletedState,statepatterns7.InProgressState,share_interface:DownloadState

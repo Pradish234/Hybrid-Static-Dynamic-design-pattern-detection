@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns8.PaypalGateway,bridgepatterns8.StripeGateway,share_interface:PaymentGateway

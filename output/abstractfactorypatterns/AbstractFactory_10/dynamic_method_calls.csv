@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns10.CloudDemo,main:1
+abstractfactorypatterns10.CloudDemo,main:1,abstractfactorypatterns10.AwsCloudFactory:1,AwsCloudFactory:1
+abstractfactorypatterns10.CloudDemo,main:1,abstractfactorypatterns10.AwsCloudFactory:1,createBlobStorage:1
+abstractfactorypatterns10.AwsCloudFactory:1,createBlobStorage:1,abstractfactorypatterns10.AwsBlobStorage:1,AwsBlobStorage:1
+abstractfactorypatterns10.CloudDemo,main:1,abstractfactorypatterns10.AwsCloudFactory:1,createQueueService:1
+abstractfactorypatterns10.AwsCloudFactory:1,createQueueService:1,abstractfactorypatterns10.AwsQueueService:1,AwsQueueService:1
+abstractfactorypatterns10.CloudDemo,main:1,abstractfactorypatterns10.AwsBlobStorage:1,upload:1
+abstractfactorypatterns10.CloudDemo,main:1,abstractfactorypatterns10.AwsQueueService:1,send:1

@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ImageExportStrategy", "implementation": "SortingStrategyDemo9.PngExportStrategy"},
+    {"interface": "ImageExportStrategy", "implementation": "SortingStrategyDemo9.JpegExportStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo9.SortingStrategyDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.PngExportStrategy:1", "callee_meth": "PngExportStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.ImageEditorContext:1", "callee_meth": "SortingStrategyDemo9.ImageEditorContext:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.ImageEditorContext:1", "callee_meth": "exportImage:1"},
+    {"caller_obj": "SortingStrategyDemo9.ImageEditorContext:1", "caller_meth": "exportImage:1", "callee_obj": "SortingStrategyDemo9.PngExportStrategy:1", "callee_meth": "export:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.JpegExportStrategy:1", "callee_meth": "JpegExportStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.ImageEditorContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo9.ImageEditorContext:1", "callee_meth": "exportImage:2"},
+    {"caller_obj": "SortingStrategyDemo9.ImageEditorContext:1", "caller_meth": "exportImage:2", "callee_obj": "SortingStrategyDemo9.JpegExportStrategy:1", "callee_meth": "export:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo9.ImageEditorContext:1", "contained_obj": "SortingStrategyDemo9.PngExportStrategy:1"},
+    {"container_obj": "SortingStrategyDemo9.ImageEditorContext:1", "contained_obj": "SortingStrategyDemo9.JpegExportStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo9.PngExportStrategy:1", "creator_meth": "PngExportStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.ImageEditorContext:1", "creator_meth": "SortingStrategyDemo9.ImageEditorContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.PngExportStrategy:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.ImageEditorContext:1", "creator_meth": "exportImage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.JpegExportStrategy:1", "creator_meth": "JpegExportStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.ImageEditorContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.JpegExportStrategy:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.ImageEditorContext:1", "creator_meth": "exportImage:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo9.SortingStrategyDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo9.JpegExportStrategy", "right": "SortingStrategyDemo9.PngExportStrategy", "reason": "share_interface:ImageExportStrategy"}
+  ]
+}

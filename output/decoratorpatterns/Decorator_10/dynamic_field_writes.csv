@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns10.CharacterDecorator:1,decoratorpatterns10.BasicWarrior:1
+decoratorpatterns10.CharacterDecorator:2,decoratorpatterns10.SwordDecorator:1

@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns10.PrometheusAdapter,adapterpatterns10.SimpleMetricsReporter,share_interface:MetricsReporter

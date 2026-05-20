@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns7.ChickenSandwichBuilder:1,builderpatterns7.Sandwich:1
+builderpatterns7.SandwichDirector:1,builderpatterns7.ChickenSandwichBuilder:1

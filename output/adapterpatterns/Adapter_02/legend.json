@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns2.BasicAudioPlayer": "V",
+    "adapterpatterns2.LegacyVideoLibrary": "W",
+    "adapterpatterns2.MediaDemo": "X",
+    "adapterpatterns2.VideoToMediaAdapter": "Y"
+  },
+  "interfaces": {
+    "MediaPlayer": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns2.BasicAudioPlayer:1": "u",
+    "adapterpatterns2.LegacyVideoLibrary:1": "v",
+    "adapterpatterns2.VideoToMediaAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

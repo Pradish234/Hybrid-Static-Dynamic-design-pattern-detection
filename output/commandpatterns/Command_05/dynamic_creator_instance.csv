@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns5.BankAccount:1,BankAccount:1,<void>,1
+commandpatterns5.TransactionInvoker:1,TransactionInvoker:1,<void>,1
+commandpatterns5.DepositCommand:1,commandpatterns5.DepositCommand:1,<void>,1
+commandpatterns5.BankAccount:1,deposit:1,<void>,1
+commandpatterns5.DepositCommand:1,execute:1,<void>,1
+commandpatterns5.TransactionInvoker:1,submit:1,<void>,1
+commandpatterns5.WithdrawCommand:1,commandpatterns5.WithdrawCommand:1,<void>,1
+commandpatterns5.BankAccount:1,withdraw:1,<void>,1
+commandpatterns5.WithdrawCommand:1,execute:1,<void>,1
+commandpatterns5.TransactionInvoker:1,submit:2,<void>,1
+commandpatterns5.DepositCommand:2,commandpatterns5.DepositCommand:2,<void>,1
+commandpatterns5.BankAccount:1,deposit:2,<void>,1
+commandpatterns5.DepositCommand:2,execute:2,<void>,1
+commandpatterns5.TransactionInvoker:1,submit:3,<void>,1
+commandpatterns5.CommandDemo5,main:1,<void>,1

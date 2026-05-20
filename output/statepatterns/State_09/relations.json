@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DoorState", "implementation": "statepatterns9.ClosedState"},
+    {"interface": "DoorState", "implementation": "statepatterns9.OpenState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns9.StateDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns9.StateDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns9.StateDemo9", "caller_meth": "main:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "statepatterns9.DoorContext:1"},
+    {"caller_obj": "statepatterns9.DoorContext:1", "caller_meth": "statepatterns9.DoorContext:1", "callee_obj": "statepatterns9.ClosedState:1", "callee_meth": "ClosedState:1"},
+    {"caller_obj": "statepatterns9.StateDemo9", "caller_meth": "main:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "open:1"},
+    {"caller_obj": "statepatterns9.DoorContext:1", "caller_meth": "open:1", "callee_obj": "statepatterns9.ClosedState:1", "callee_meth": "open:1"},
+    {"caller_obj": "statepatterns9.ClosedState:1", "caller_meth": "open:1", "callee_obj": "statepatterns9.OpenState:1", "callee_meth": "OpenState:1"},
+    {"caller_obj": "statepatterns9.ClosedState:1", "caller_meth": "open:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns9.StateDemo9", "caller_meth": "main:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "open:2"},
+    {"caller_obj": "statepatterns9.DoorContext:1", "caller_meth": "open:2", "callee_obj": "statepatterns9.OpenState:1", "callee_meth": "open:1"},
+    {"caller_obj": "statepatterns9.StateDemo9", "caller_meth": "main:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "close:1"},
+    {"caller_obj": "statepatterns9.DoorContext:1", "caller_meth": "close:1", "callee_obj": "statepatterns9.OpenState:1", "callee_meth": "close:1"},
+    {"caller_obj": "statepatterns9.OpenState:1", "caller_meth": "close:1", "callee_obj": "statepatterns9.ClosedState:2", "callee_meth": "ClosedState:2"},
+    {"caller_obj": "statepatterns9.OpenState:1", "caller_meth": "close:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns9.StateDemo9", "caller_meth": "main:1", "callee_obj": "statepatterns9.DoorContext:1", "callee_meth": "close:2"},
+    {"caller_obj": "statepatterns9.DoorContext:1", "caller_meth": "close:2", "callee_obj": "statepatterns9.ClosedState:2", "callee_meth": "close:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns9.DoorContext:1", "contained_obj": "statepatterns9.ClosedState:1"},
+    {"container_obj": "statepatterns9.DoorContext:1", "contained_obj": "statepatterns9.OpenState:1"},
+    {"container_obj": "statepatterns9.DoorContext:1", "contained_obj": "statepatterns9.ClosedState:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns9.ClosedState:1", "creator_meth": "ClosedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "statepatterns9.DoorContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.OpenState:1", "creator_meth": "OpenState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.ClosedState:1", "creator_meth": "open:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "open:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.OpenState:1", "creator_meth": "open:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "open:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.ClosedState:2", "creator_meth": "ClosedState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.OpenState:1", "creator_meth": "close:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "close:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.ClosedState:2", "creator_meth": "close:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.DoorContext:1", "creator_meth": "close:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns9.StateDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns9.ClosedState", "right": "statepatterns9.OpenState", "reason": "share_interface:DoorState"}
+  ]
+}

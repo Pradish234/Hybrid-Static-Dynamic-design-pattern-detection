@@ -1,0 +1,15 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+prototypepatterns4.PrototypeRegistry:1,PrototypeRegistry:1,<void>,1
+prototypepatterns4.ConcretePrototypeA:1,prototypepatterns4.ConcretePrototypeA:1,<void>,1
+prototypepatterns4.ConcretePrototypeB:1,prototypepatterns4.ConcretePrototypeB:1,<void>,1
+prototypepatterns4.PrototypeRegistry:1,addPrototype:1,<void>,1
+prototypepatterns4.PrototypeRegistry:1,addPrototype:2,<void>,1
+prototypepatterns4.ConcretePrototypeA:2,prototypepatterns4.ConcretePrototypeA:2,<void>,1
+prototypepatterns4.ConcretePrototypeA:1,clonePrototype:1,prototypepatterns4.ConcretePrototypeA:2,1
+prototypepatterns4.PrototypeRegistry:1,getClone:1,prototypepatterns4.ConcretePrototypeA:2,1
+prototypepatterns4.ConcretePrototypeA:2,display:1,<void>,1
+prototypepatterns4.ConcretePrototypeB:2,prototypepatterns4.ConcretePrototypeB:2,<void>,1
+prototypepatterns4.ConcretePrototypeB:1,clonePrototype:1,prototypepatterns4.ConcretePrototypeB:2,1
+prototypepatterns4.PrototypeRegistry:1,getClone:2,prototypepatterns4.ConcretePrototypeB:2,1
+prototypepatterns4.ConcretePrototypeB:2,display:1,<void>,1
+prototypepatterns4.PrototypeDemo4,main:1,<void>,1

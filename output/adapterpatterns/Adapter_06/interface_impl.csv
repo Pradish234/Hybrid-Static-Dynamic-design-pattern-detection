@@ -1,0 +1,3 @@
+interface,implementation
+DataExporter,adapterpatterns6.CsvExporterAdapter
+DataExporter,adapterpatterns6.JsonExporter

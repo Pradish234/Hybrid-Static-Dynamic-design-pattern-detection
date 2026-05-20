@@ -1,0 +1,102 @@
+
+/* ---------- Global ---------- */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 850px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Headings ---------- */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* ---------- Form ---------- */
+form {
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="file"] {
+    margin-top: 6px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 10px 22px;
+    background-color: #1f4fd8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163db3;
+}
+
+/* ---------- Results ---------- */
+#results {
+    margin-top: 35px;
+}
+
+.result-card {
+    border: 1px solid #ddd;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    background-color: #fafafa;
+}
+
+.result-card h3 {
+    margin-top: 0;
+    color: #1f4fd8;
+}
+
+/* ---------- Confidence Bar ---------- */
+.bar-container {
+    width: 100%;
+    background-color: #e0e0e0;
+    height: 14px;
+    border-radius: 7px;
+    margin-top: 8px;
+}
+
+.bar {
+    height: 100%;
+    background-color: #4caf50;
+    border-radius: 7px;
+}
+
+/* ---------- Error ---------- */
+.error {
+    color: red;
+    font-weight: 600;
+}

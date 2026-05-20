@@ -1,0 +1,3 @@
+parent,child
+User,mediatorpatterns4.TeacherUser
+User,mediatorpatterns4.StudentUser

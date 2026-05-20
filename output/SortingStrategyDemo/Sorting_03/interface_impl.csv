@@ -1,0 +1,3 @@
+interface,implementation
+PaymentStrategy,SortingStrategyDemo3.CardPaymentStrategy
+PaymentStrategy,SortingStrategyDemo3.UpiPaymentStrategy

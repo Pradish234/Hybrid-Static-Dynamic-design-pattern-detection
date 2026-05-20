@@ -1,0 +1,40 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TextFormatStrategy", "implementation": "SortingStrategyDemo2.UpperCaseStrategy"},
+    {"interface": "TextFormatStrategy", "implementation": "SortingStrategyDemo2.LowerCaseStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo2.SortingStrategyDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.UpperCaseStrategy:1", "callee_meth": "UpperCaseStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.TextFormatterContext:1", "callee_meth": "SortingStrategyDemo2.TextFormatterContext:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.TextFormatterContext:1", "callee_meth": "print:1"},
+    {"caller_obj": "SortingStrategyDemo2.TextFormatterContext:1", "caller_meth": "print:1", "callee_obj": "SortingStrategyDemo2.UpperCaseStrategy:1", "callee_meth": "format:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.LowerCaseStrategy:1", "callee_meth": "LowerCaseStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.TextFormatterContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo2.TextFormatterContext:1", "callee_meth": "print:2"},
+    {"caller_obj": "SortingStrategyDemo2.TextFormatterContext:1", "caller_meth": "print:2", "callee_obj": "SortingStrategyDemo2.LowerCaseStrategy:1", "callee_meth": "format:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo2.TextFormatterContext:1", "contained_obj": "SortingStrategyDemo2.UpperCaseStrategy:1"},
+    {"container_obj": "SortingStrategyDemo2.TextFormatterContext:1", "contained_obj": "SortingStrategyDemo2.LowerCaseStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo2.UpperCaseStrategy:1", "creator_meth": "UpperCaseStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.TextFormatterContext:1", "creator_meth": "SortingStrategyDemo2.TextFormatterContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.TextFormatterContext:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.LowerCaseStrategy:1", "creator_meth": "LowerCaseStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.TextFormatterContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.TextFormatterContext:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo2.SortingStrategyDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo2.LowerCaseStrategy", "right": "SortingStrategyDemo2.UpperCaseStrategy", "reason": "share_interface:TextFormatStrategy"}
+  ]
+}

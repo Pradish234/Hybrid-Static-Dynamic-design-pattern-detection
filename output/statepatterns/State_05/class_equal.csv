@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns5.DispensingState,statepatterns5.HasCoinState,share_interface:VendingState
+statepatterns5.HasCoinState,statepatterns5.NoCoinState,share_interface:VendingState
+statepatterns5.DispensingState,statepatterns5.NoCoinState,share_interface:VendingState

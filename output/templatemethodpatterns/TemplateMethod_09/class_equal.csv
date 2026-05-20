@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns9.CCompiler,templatemethodpatterns9.JavaCompiler,share_super:Compiler

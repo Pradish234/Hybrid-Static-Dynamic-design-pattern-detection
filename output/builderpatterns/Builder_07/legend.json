@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns7.BuilderDemo7": "V",
+    "builderpatterns7.ChickenSandwichBuilder": "W",
+    "builderpatterns7.Sandwich": "X",
+    "builderpatterns7.SandwichDirector": "Y"
+  },
+  "interfaces": {
+    "SandwichBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns7.ChickenSandwichBuilder:1": "u",
+    "builderpatterns7.Sandwich:1": "v",
+    "builderpatterns7.SandwichDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

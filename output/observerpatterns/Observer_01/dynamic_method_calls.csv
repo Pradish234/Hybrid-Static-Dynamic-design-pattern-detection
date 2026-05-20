@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns1.ObserverDemo1,main:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.EmailObserver:1,EmailObserver:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.SmsObserver:1,SmsObserver:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,registerObserver:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,registerObserver:2
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,notifyObservers:1
+observerpatterns1.ConcreteSubject:1,notifyObservers:1,observerpatterns1.EmailObserver:1,update:1
+observerpatterns1.ConcreteSubject:1,notifyObservers:1,observerpatterns1.SmsObserver:1,update:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,notifyObservers:2
+observerpatterns1.ConcreteSubject:1,notifyObservers:2,observerpatterns1.EmailObserver:1,update:2
+observerpatterns1.ConcreteSubject:1,notifyObservers:2,observerpatterns1.SmsObserver:1,update:2
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,removeObserver:1
+observerpatterns1.ObserverDemo1,main:1,observerpatterns1.ConcreteSubject:1,notifyObservers:3
+observerpatterns1.ConcreteSubject:1,notifyObservers:3,observerpatterns1.SmsObserver:1,update:3

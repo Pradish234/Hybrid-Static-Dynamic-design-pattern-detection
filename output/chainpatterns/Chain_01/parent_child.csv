@@ -1,0 +1,4 @@
+parent,child
+SupportHandler,chainpatterns1.BasicSupport
+SupportHandler,chainpatterns1.AdvancedSupport
+SupportHandler,chainpatterns1.ManagerSupport

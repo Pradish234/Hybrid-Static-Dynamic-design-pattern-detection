@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns2.DisplayBoardObserver,observerpatterns2.MobileAppObserver,share_interface:IObserver

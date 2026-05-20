@@ -1,0 +1,4 @@
+parent,child
+Approver,chainpatterns3.SalesRep
+Approver,chainpatterns3.Manager
+Approver,chainpatterns3.Director

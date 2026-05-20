@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns8.ObserverDemo8,main:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.EmailStudentObserver:1,EmailStudentObserver:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.AppStudentObserver:1,AppStudentObserver:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,registerObserver:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,registerObserver:2
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,notifyObservers:1
+observerpatterns8.ConcreteSubject:1,notifyObservers:1,observerpatterns8.EmailStudentObserver:1,update:1
+observerpatterns8.ConcreteSubject:1,notifyObservers:1,observerpatterns8.AppStudentObserver:1,update:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,notifyObservers:2
+observerpatterns8.ConcreteSubject:1,notifyObservers:2,observerpatterns8.EmailStudentObserver:1,update:2
+observerpatterns8.ConcreteSubject:1,notifyObservers:2,observerpatterns8.AppStudentObserver:1,update:2
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,removeObserver:1
+observerpatterns8.ObserverDemo8,main:1,observerpatterns8.ConcreteSubject:1,notifyObservers:3
+observerpatterns8.ConcreteSubject:1,notifyObservers:3,observerpatterns8.EmailStudentObserver:1,update:3

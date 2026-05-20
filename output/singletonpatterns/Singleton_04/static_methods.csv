@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns4.ConfigManager,getInstance
+singletonpatterns4.SingletonDemo4,main

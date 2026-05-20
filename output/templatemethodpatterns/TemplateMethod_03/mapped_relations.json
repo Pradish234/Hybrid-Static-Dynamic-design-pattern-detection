@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "X"
+    },
+    {
+      "parent": "V",
+      "child": "W"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns3.TemplateDemo3"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PdfReport:1",
+      "callee_meth": "PdfReport:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.TemplateDemo3",
+        "callee_obj_raw": "templatemethodpatterns3.PdfReport:1"
+      }
+    },
+    {
+      "caller_obj": "u.PdfReport:1",
+      "caller_meth": "PdfReport:1",
+      "callee_obj": "v.ReportGenerator:1",
+      "callee_meth": "ReportGenerator:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.PdfReport:1",
+        "callee_obj_raw": "templatemethodpatterns3.ReportGenerator:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.generate:1",
+      "callee_meth": "generate:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.TemplateDemo3",
+        "callee_obj_raw": "templatemethodpatterns3.ReportGenerator:1"
+      }
+    },
+    {
+      "caller_obj": "v.generate:1",
+      "caller_meth": "generate:1",
+      "callee_obj": "u.loadData:1",
+      "callee_meth": "loadData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:1",
+        "callee_obj_raw": "templatemethodpatterns3.PdfReport:1"
+      }
+    },
+    {
+      "caller_obj": "v.generate:1",
+      "caller_meth": "generate:1",
+      "callee_obj": "u.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:1",
+        "callee_obj_raw": "templatemethodpatterns3.PdfReport:1"
+      }
+    },
+    {
+      "caller_obj": "v.generate:1",
+      "caller_meth": "generate:1",
+      "callee_obj": "u.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:1",
+        "callee_obj_raw": "templatemethodpatterns3.PdfReport:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.ExcelReport:1",
+      "callee_meth": "ExcelReport:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.TemplateDemo3",
+        "callee_obj_raw": "templatemethodpatterns3.ExcelReport:1"
+      }
+    },
+    {
+      "caller_obj": "w.ExcelReport:1",
+      "caller_meth": "ExcelReport:1",
+      "callee_obj": "x.ReportGenerator:2",
+      "callee_meth": "ReportGenerator:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ExcelReport:1",
+        "callee_obj_raw": "templatemethodpatterns3.ReportGenerator:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.generate:2",
+      "callee_meth": "generate:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.TemplateDemo3",
+        "callee_obj_raw": "templatemethodpatterns3.ReportGenerator:2"
+      }
+    },
+    {
+      "caller_obj": "x.generate:2",
+      "caller_meth": "generate:2",
+      "callee_obj": "w.loadData:1",
+      "callee_meth": "loadData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:2",
+        "callee_obj_raw": "templatemethodpatterns3.ExcelReport:1"
+      }
+    },
+    {
+      "caller_obj": "x.generate:2",
+      "caller_meth": "generate:2",
+      "callee_obj": "w.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:2",
+        "callee_obj_raw": "templatemethodpatterns3.ExcelReport:1"
+      }
+    },
+    {
+      "caller_obj": "x.generate:2",
+      "caller_meth": "generate:2",
+      "callee_obj": "w.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns3.ReportGenerator:2",
+        "callee_obj_raw": "templatemethodpatterns3.ExcelReport:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.ReportGenerator:1",
+      "creator_meth": "ReportGenerator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ReportGenerator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.PdfReport:1",
+      "creator_meth": "PdfReport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.PdfReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.loadData:1",
+      "creator_meth": "loadData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.PdfReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.format:1",
+      "creator_meth": "format:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.PdfReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.PdfReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.generate:1",
+      "creator_meth": "generate:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ReportGenerator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.ReportGenerator:2",
+      "creator_meth": "ReportGenerator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ReportGenerator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ExcelReport:1",
+      "creator_meth": "ExcelReport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ExcelReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.loadData:1",
+      "creator_meth": "loadData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ExcelReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.format:1",
+      "creator_meth": "format:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ExcelReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ExcelReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.generate:2",
+      "creator_meth": "generate:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.ReportGenerator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns3.TemplateDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_super:ReportGenerator"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_03\\relations.json"
+}

@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns4.FlyweightDemo4,main:1
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.GlyphFactory:1,GlyphFactory:1
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.GlyphFactory:1,getGlyph:1
+flyweightpatterns4.GlyphFactory:1,getGlyph:1,flyweightpatterns4.CharacterGlyph:1,flyweightpatterns4.CharacterGlyph:1
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.GlyphFactory:1,getGlyph:2
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.GlyphFactory:1,getGlyph:3
+flyweightpatterns4.GlyphFactory:1,getGlyph:3,flyweightpatterns4.CharacterGlyph:2,flyweightpatterns4.CharacterGlyph:2
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.CharacterGlyph:1,draw:1
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.CharacterGlyph:1,draw:2
+flyweightpatterns4.FlyweightDemo4,main:1,flyweightpatterns4.CharacterGlyph:2,draw:3

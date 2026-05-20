@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+templatemethodpatterns9.Compiler:1,Compiler:1,<void>,1
+templatemethodpatterns9.JavaCompiler:1,JavaCompiler:1,<void>,1
+templatemethodpatterns9.JavaCompiler:1,parseSource:1,<void>,1
+templatemethodpatterns9.JavaCompiler:1,optimizeCode:1,<void>,1
+templatemethodpatterns9.JavaCompiler:1,generateBinary:1,<void>,1
+templatemethodpatterns9.Compiler:1,compileProgram:1,<void>,1
+templatemethodpatterns9.Compiler:2,Compiler:2,<void>,1
+templatemethodpatterns9.CCompiler:1,CCompiler:1,<void>,1
+templatemethodpatterns9.CCompiler:1,parseSource:1,<void>,1
+templatemethodpatterns9.CCompiler:1,optimizeCode:1,<void>,1
+templatemethodpatterns9.CCompiler:1,generateBinary:1,<void>,1
+templatemethodpatterns9.Compiler:2,compileProgram:2,<void>,1
+templatemethodpatterns9.TemplateDemo9,main:1,<void>,1

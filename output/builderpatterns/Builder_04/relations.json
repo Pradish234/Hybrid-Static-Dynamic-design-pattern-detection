@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "CarBuilder", "implementation": "builderpatterns4.SportsCarBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns4.BuilderDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns4.BuilderDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns4.BuilderDemo4", "caller_meth": "main:1", "callee_obj": "builderpatterns4.SportsCarBuilder:1", "callee_meth": "SportsCarBuilder:1"},
+    {"caller_obj": "builderpatterns4.SportsCarBuilder:1", "caller_meth": "SportsCarBuilder:1", "callee_obj": "builderpatterns4.Car:1", "callee_meth": "Car:1"},
+    {"caller_obj": "builderpatterns4.BuilderDemo4", "caller_meth": "main:1", "callee_obj": "builderpatterns4.CarDirector:1", "callee_meth": "builderpatterns4.CarDirector:1"},
+    {"caller_obj": "builderpatterns4.BuilderDemo4", "caller_meth": "main:1", "callee_obj": "builderpatterns4.CarDirector:1", "callee_meth": "constructCar:1"},
+    {"caller_obj": "builderpatterns4.CarDirector:1", "caller_meth": "constructCar:1", "callee_obj": "builderpatterns4.SportsCarBuilder:1", "callee_meth": "buildEngine:1"},
+    {"caller_obj": "builderpatterns4.SportsCarBuilder:1", "caller_meth": "buildEngine:1", "callee_obj": "builderpatterns4.Car:1", "callee_meth": "setEngine:1"},
+    {"caller_obj": "builderpatterns4.CarDirector:1", "caller_meth": "constructCar:1", "callee_obj": "builderpatterns4.SportsCarBuilder:1", "callee_meth": "buildTransmission:1"},
+    {"caller_obj": "builderpatterns4.SportsCarBuilder:1", "caller_meth": "buildTransmission:1", "callee_obj": "builderpatterns4.Car:1", "callee_meth": "setTransmission:1"},
+    {"caller_obj": "builderpatterns4.BuilderDemo4", "caller_meth": "main:1", "callee_obj": "builderpatterns4.SportsCarBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns4.BuilderDemo4", "caller_meth": "main:1", "callee_obj": "builderpatterns4.Car:1", "callee_meth": "show:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns4.SportsCarBuilder:1", "contained_obj": "builderpatterns4.Car:1"},
+    {"container_obj": "builderpatterns4.CarDirector:1", "contained_obj": "builderpatterns4.SportsCarBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns4.Car:1", "creator_meth": "Car:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.SportsCarBuilder:1", "creator_meth": "SportsCarBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.CarDirector:1", "creator_meth": "builderpatterns4.CarDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.Car:1", "creator_meth": "setEngine:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.SportsCarBuilder:1", "creator_meth": "buildEngine:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.Car:1", "creator_meth": "setTransmission:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.SportsCarBuilder:1", "creator_meth": "buildTransmission:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.CarDirector:1", "creator_meth": "constructCar:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.SportsCarBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns4.Car:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.Car:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns4.BuilderDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

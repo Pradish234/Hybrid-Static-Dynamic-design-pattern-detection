@@ -1,0 +1,282 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns7.FacadeDemo7"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.LightSystem:1",
+      "callee_meth": "LightSystem:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.LightSystem:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.ClimateSystem:1",
+      "callee_meth": "ClimateSystem:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.ClimateSystem:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.SecuritySystem:1",
+      "callee_meth": "SecuritySystem:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.SecuritySystem:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns7.SmartHomeFacade:1",
+      "callee_meth": "facadepatterns7.SmartHomeFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.SmartHomeFacade:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.arriveHome:1",
+      "callee_meth": "arriveHome:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.SmartHomeFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.arriveHome:1",
+      "caller_meth": "arriveHome:1",
+      "callee_obj": "w.disarm:1",
+      "callee_meth": "disarm:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.SmartHomeFacade:1",
+        "callee_obj_raw": "facadepatterns7.SecuritySystem:1"
+      }
+    },
+    {
+      "caller_obj": "x.arriveHome:1",
+      "caller_meth": "arriveHome:1",
+      "callee_obj": "u.on:1",
+      "callee_meth": "on:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.SmartHomeFacade:1",
+        "callee_obj_raw": "facadepatterns7.LightSystem:1"
+      }
+    },
+    {
+      "caller_obj": "x.arriveHome:1",
+      "caller_meth": "arriveHome:1",
+      "callee_obj": "v.setTemperature:1",
+      "callee_meth": "setTemperature:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.SmartHomeFacade:1",
+        "callee_obj_raw": "facadepatterns7.ClimateSystem:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.leaveHome:1",
+      "callee_meth": "leaveHome:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.FacadeDemo7",
+        "callee_obj_raw": "facadepatterns7.SmartHomeFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.leaveHome:1",
+      "caller_meth": "leaveHome:1",
+      "callee_obj": "u.off:1",
+      "callee_meth": "off:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.SmartHomeFacade:1",
+        "callee_obj_raw": "facadepatterns7.LightSystem:1"
+      }
+    },
+    {
+      "caller_obj": "x.leaveHome:1",
+      "caller_meth": "leaveHome:1",
+      "callee_obj": "w.arm:1",
+      "callee_meth": "arm:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns7.SmartHomeFacade:1",
+        "callee_obj_raw": "facadepatterns7.SecuritySystem:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns7.SmartHomeFacade:1",
+        "contained_raw": "facadepatterns7.LightSystem:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns7.SmartHomeFacade:1",
+        "contained_raw": "facadepatterns7.ClimateSystem:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns7.SmartHomeFacade:1",
+        "contained_raw": "facadepatterns7.SecuritySystem:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.LightSystem:1",
+      "creator_meth": "LightSystem:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.LightSystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.ClimateSystem:1",
+      "creator_meth": "ClimateSystem:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.ClimateSystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.SecuritySystem:1",
+      "creator_meth": "SecuritySystem:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SecuritySystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns7.SmartHomeFacade:1",
+      "creator_meth": "facadepatterns7.SmartHomeFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SmartHomeFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.disarm:1",
+      "creator_meth": "disarm:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SecuritySystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.on:1",
+      "creator_meth": "on:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.LightSystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setTemperature:1",
+      "creator_meth": "setTemperature:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.ClimateSystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.arriveHome:1",
+      "creator_meth": "arriveHome:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SmartHomeFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.off:1",
+      "creator_meth": "off:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.LightSystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.arm:1",
+      "creator_meth": "arm:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SecuritySystem:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.leaveHome:1",
+      "creator_meth": "leaveHome:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.SmartHomeFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns7.FacadeDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_07\\relations.json"
+}

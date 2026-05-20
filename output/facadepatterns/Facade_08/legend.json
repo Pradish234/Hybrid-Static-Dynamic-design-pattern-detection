@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "facadepatterns8.ConsoleLogger": "V",
+    "facadepatterns8.FacadeDemo8": "W",
+    "facadepatterns8.FileLogger": "X",
+    "facadepatterns8.LoggingFacade": "Y",
+    "facadepatterns8.RemoteLogger": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns8.FileLogger:1": "u",
+    "facadepatterns8.ConsoleLogger:1": "v",
+    "facadepatterns8.RemoteLogger:1": "w",
+    "facadepatterns8.LoggingFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

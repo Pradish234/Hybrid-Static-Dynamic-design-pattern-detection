@@ -1,0 +1,3 @@
+parent,child
+Remote,bridgepatterns.AdvancedRemote
+Remote,bridgepatterns.BasicRemote

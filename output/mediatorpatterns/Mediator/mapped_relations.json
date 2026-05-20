@@ -1,0 +1,480 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "mediatorpatterns.MediatorDemo"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ChatRoomMediator:1",
+      "callee_meth": "ChatRoomMediator:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.mediatorpatterns.ConcreteUser:1",
+      "callee_meth": "mediatorpatterns.ConcreteUser:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:1"
+      }
+    },
+    {
+      "caller_obj": "v.mediatorpatterns.ConcreteUser:1",
+      "caller_meth": "mediatorpatterns.ConcreteUser:1",
+      "callee_obj": "w.mediatorpatterns.User:1",
+      "callee_meth": "mediatorpatterns.User:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ConcreteUser:1",
+        "callee_obj_raw": "mediatorpatterns.User:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.mediatorpatterns.ConcreteUser:2",
+      "callee_meth": "mediatorpatterns.ConcreteUser:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:2"
+      }
+    },
+    {
+      "caller_obj": "x.mediatorpatterns.ConcreteUser:2",
+      "caller_meth": "mediatorpatterns.ConcreteUser:2",
+      "callee_obj": "y.mediatorpatterns.User:2",
+      "callee_meth": "mediatorpatterns.User:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ConcreteUser:2",
+        "callee_obj_raw": "mediatorpatterns.User:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.mediatorpatterns.ConcreteUser:3",
+      "callee_meth": "mediatorpatterns.ConcreteUser:3",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:3"
+      }
+    },
+    {
+      "caller_obj": "z.mediatorpatterns.ConcreteUser:3",
+      "caller_meth": "mediatorpatterns.ConcreteUser:3",
+      "callee_obj": "a.mediatorpatterns.User:3",
+      "callee_meth": "mediatorpatterns.User:3",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ConcreteUser:3",
+        "callee_obj_raw": "mediatorpatterns.User:3"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerUser:1",
+      "callee_meth": "registerUser:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerUser:2",
+      "callee_meth": "registerUser:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerUser:3",
+      "callee_meth": "registerUser:3",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:1"
+      }
+    },
+    {
+      "caller_obj": "v.send:1",
+      "caller_meth": "send:1",
+      "callee_obj": "u.sendMessage:1",
+      "callee_meth": "sendMessage:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ConcreteUser:1",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "w.getName:1",
+      "callee_meth": "getName:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.User:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "x.receive:1",
+      "callee_meth": "receive:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:2"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "w.getName:2",
+      "callee_meth": "getName:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.User:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "z.receive:2",
+      "callee_meth": "receive:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:3"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.send:2",
+      "callee_meth": "send:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.MediatorDemo",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:2"
+      }
+    },
+    {
+      "caller_obj": "x.send:2",
+      "caller_meth": "send:2",
+      "callee_obj": "u.sendMessage:2",
+      "callee_meth": "sendMessage:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ConcreteUser:2",
+        "callee_obj_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:2",
+      "caller_meth": "sendMessage:2",
+      "callee_obj": "y.getName:3",
+      "callee_meth": "getName:3",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.User:2"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:2",
+      "caller_meth": "sendMessage:2",
+      "callee_obj": "v.receive:3",
+      "callee_meth": "receive:3",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:2",
+      "caller_meth": "sendMessage:2",
+      "callee_obj": "y.getName:4",
+      "callee_meth": "getName:4",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.User:2"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:2",
+      "caller_meth": "sendMessage:2",
+      "callee_obj": "z.receive:4",
+      "callee_meth": "receive:4",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "callee_obj_raw": "mediatorpatterns.ConcreteUser:3"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "contained_raw": "java.util.ArrayList (id=31)"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "mediatorpatterns.User:1",
+        "contained_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "mediatorpatterns.User:2",
+        "contained_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "mediatorpatterns.User:3",
+        "contained_raw": "mediatorpatterns.ChatRoomMediator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ChatRoomMediator:1",
+      "creator_meth": "ChatRoomMediator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.mediatorpatterns.User:1",
+      "creator_meth": "mediatorpatterns.User:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.User:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.mediatorpatterns.ConcreteUser:1",
+      "creator_meth": "mediatorpatterns.ConcreteUser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.mediatorpatterns.User:2",
+      "creator_meth": "mediatorpatterns.User:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.User:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mediatorpatterns.ConcreteUser:2",
+      "creator_meth": "mediatorpatterns.ConcreteUser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.mediatorpatterns.User:3",
+      "creator_meth": "mediatorpatterns.User:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.User:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.mediatorpatterns.ConcreteUser:3",
+      "creator_meth": "mediatorpatterns.ConcreteUser:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerUser:1",
+      "creator_meth": "registerUser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerUser:2",
+      "creator_meth": "registerUser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerUser:3",
+      "creator_meth": "registerUser:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.receive:1",
+      "creator_meth": "receive:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.receive:2",
+      "creator_meth": "receive:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:1",
+      "creator_meth": "sendMessage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.receive:3",
+      "creator_meth": "receive:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.receive:4",
+      "creator_meth": "receive:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:2",
+      "creator_meth": "sendMessage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ChatRoomMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.send:2",
+      "creator_meth": "send:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.ConcreteUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns.MediatorDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\mediatorpatterns\\Mediator\\relations.json"
+}

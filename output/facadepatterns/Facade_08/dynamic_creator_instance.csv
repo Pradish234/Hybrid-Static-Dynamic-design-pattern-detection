@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+facadepatterns8.FileLogger:1,FileLogger:1,<void>,1
+facadepatterns8.ConsoleLogger:1,ConsoleLogger:1,<void>,1
+facadepatterns8.RemoteLogger:1,RemoteLogger:1,<void>,1
+facadepatterns8.LoggingFacade:1,facadepatterns8.LoggingFacade:1,<void>,1
+facadepatterns8.ConsoleLogger:1,logToConsole:1,<void>,1
+facadepatterns8.FileLogger:1,logToFile:1,<void>,1
+facadepatterns8.RemoteLogger:1,logToRemote:1,<void>,1
+facadepatterns8.LoggingFacade:1,logError:1,<void>,1
+facadepatterns8.FacadeDemo8,main:1,<void>,1

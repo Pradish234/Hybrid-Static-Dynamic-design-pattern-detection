@@ -1,0 +1,3 @@
+interface,implementation
+PaymentGateway,bridgepatterns8.PaypalGateway
+PaymentGateway,bridgepatterns8.StripeGateway

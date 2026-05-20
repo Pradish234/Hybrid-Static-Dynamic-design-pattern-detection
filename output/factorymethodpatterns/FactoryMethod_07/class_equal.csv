@@ -1,0 +1,3 @@
+left,right,reason
+factorymethodpatterns7.MacButton,factorymethodpatterns7.WindowsButton,share_interface:Button
+factorymethodpatterns7.MacDialog,factorymethodpatterns7.WindowsDialog,share_super:Dialog

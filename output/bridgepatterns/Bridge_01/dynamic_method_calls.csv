@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns1.RemoteDemo,main:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.TV:1,TV:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.SimpleRemote:1,bridgepatterns1.SimpleRemote:1
+bridgepatterns1.SimpleRemote:1,bridgepatterns1.SimpleRemote:1,bridgepatterns1.RemoteControl:1,bridgepatterns1.RemoteControl:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.SimpleRemote:1,togglePower:1
+bridgepatterns1.SimpleRemote:1,togglePower:1,bridgepatterns1.TV:1,turnOn:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.SimpleRemote:1,togglePower:2
+bridgepatterns1.SimpleRemote:1,togglePower:2,bridgepatterns1.TV:1,turnOff:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.Radio:1,Radio:1
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.SimpleRemote:2,bridgepatterns1.SimpleRemote:2
+bridgepatterns1.SimpleRemote:2,bridgepatterns1.SimpleRemote:2,bridgepatterns1.RemoteControl:2,bridgepatterns1.RemoteControl:2
+bridgepatterns1.RemoteDemo,main:1,bridgepatterns1.SimpleRemote:2,togglePower:3
+bridgepatterns1.SimpleRemote:2,togglePower:3,bridgepatterns1.Radio:1,turnOn:1

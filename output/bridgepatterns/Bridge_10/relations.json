@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "Button", "child": "bridgepatterns10.SubmitButton"}
+  ],
+  "interface_implementation": [
+    {"interface": "Platform", "implementation": "bridgepatterns10.LinuxPlatform"},
+    {"interface": "Platform", "implementation": "bridgepatterns10.WindowsPlatform"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns10.ButtonDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns10.ButtonDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.WindowsPlatform:1", "callee_meth": "WindowsPlatform:1"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.SubmitButton:1", "callee_meth": "bridgepatterns10.SubmitButton:1"},
+    {"caller_obj": "bridgepatterns10.SubmitButton:1", "caller_meth": "bridgepatterns10.SubmitButton:1", "callee_obj": "bridgepatterns10.Button:1", "callee_meth": "bridgepatterns10.Button:1"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.SubmitButton:1", "callee_meth": "click:1"},
+    {"caller_obj": "bridgepatterns10.SubmitButton:1", "caller_meth": "click:1", "callee_obj": "bridgepatterns10.WindowsPlatform:1", "callee_meth": "drawButton:1"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.LinuxPlatform:1", "callee_meth": "LinuxPlatform:1"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.SubmitButton:2", "callee_meth": "bridgepatterns10.SubmitButton:2"},
+    {"caller_obj": "bridgepatterns10.SubmitButton:2", "caller_meth": "bridgepatterns10.SubmitButton:2", "callee_obj": "bridgepatterns10.Button:2", "callee_meth": "bridgepatterns10.Button:2"},
+    {"caller_obj": "bridgepatterns10.ButtonDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns10.SubmitButton:2", "callee_meth": "click:2"},
+    {"caller_obj": "bridgepatterns10.SubmitButton:2", "caller_meth": "click:2", "callee_obj": "bridgepatterns10.LinuxPlatform:1", "callee_meth": "drawButton:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns10.Button:1", "contained_obj": "bridgepatterns10.WindowsPlatform:1"},
+    {"container_obj": "bridgepatterns10.Button:2", "contained_obj": "bridgepatterns10.LinuxPlatform:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns10.WindowsPlatform:1", "creator_meth": "WindowsPlatform:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.Button:1", "creator_meth": "bridgepatterns10.Button:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.SubmitButton:1", "creator_meth": "bridgepatterns10.SubmitButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.WindowsPlatform:1", "creator_meth": "drawButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.SubmitButton:1", "creator_meth": "click:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.LinuxPlatform:1", "creator_meth": "LinuxPlatform:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.Button:2", "creator_meth": "bridgepatterns10.Button:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.SubmitButton:2", "creator_meth": "bridgepatterns10.SubmitButton:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.LinuxPlatform:1", "creator_meth": "drawButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.SubmitButton:2", "creator_meth": "click:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns10.ButtonDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns10.LinuxPlatform", "right": "bridgepatterns10.WindowsPlatform", "reason": "share_interface:Platform"}
+  ]
+}

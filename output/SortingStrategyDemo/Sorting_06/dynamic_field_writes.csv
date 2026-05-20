@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo6.LoggerContext:1,SortingStrategyDemo6.ConsoleLogStrategy:1
+SortingStrategyDemo6.LoggerContext:1,SortingStrategyDemo6.FileLogStrategy:1

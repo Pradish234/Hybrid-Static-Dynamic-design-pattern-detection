@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo9.PngExportStrategy:1,PngExportStrategy:1,<void>,1
+SortingStrategyDemo9.ImageEditorContext:1,SortingStrategyDemo9.ImageEditorContext:1,<void>,1
+SortingStrategyDemo9.PngExportStrategy:1,export:1,<void>,1
+SortingStrategyDemo9.ImageEditorContext:1,exportImage:1,<void>,1
+SortingStrategyDemo9.JpegExportStrategy:1,JpegExportStrategy:1,<void>,1
+SortingStrategyDemo9.ImageEditorContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo9.JpegExportStrategy:1,export:1,<void>,1
+SortingStrategyDemo9.ImageEditorContext:1,exportImage:2,<void>,1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,<void>,1

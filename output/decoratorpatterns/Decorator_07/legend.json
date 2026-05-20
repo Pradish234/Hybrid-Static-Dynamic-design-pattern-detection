@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "TextDecorator": "V",
+    "decoratorpatterns7.BoldDecorator": "W",
+    "decoratorpatterns7.DecoratorDemo7": "X",
+    "decoratorpatterns7.PlainText": "Y",
+    "decoratorpatterns7.TextDecorator": "Z",
+    "decoratorpatterns7.UnderlineDecorator": "A"
+  },
+  "interfaces": {
+    "Text": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns7.PlainText:1": "u",
+    "decoratorpatterns7.UnderlineDecorator:1": "v",
+    "decoratorpatterns7.TextDecorator:1": "w",
+    "decoratorpatterns7.BoldDecorator:1": "x",
+    "decoratorpatterns7.TextDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

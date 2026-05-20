@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns1.CardPaymentProcessor:1,CardPaymentProcessor:1,<void>,1
+adapterpatterns1.CardPaymentProcessor:1,pay:1,<void>,1
+adapterpatterns1.LegacyBankApi:1,LegacyBankApi:1,<void>,1
+adapterpatterns1.BankApiAdapter:1,adapterpatterns1.BankApiAdapter:1,<void>,1
+adapterpatterns1.LegacyBankApi:1,makeTransfer:1,<void>,1
+adapterpatterns1.BankApiAdapter:1,pay:1,<void>,1
+adapterpatterns1.PaymentDemo,main:1,<void>,1

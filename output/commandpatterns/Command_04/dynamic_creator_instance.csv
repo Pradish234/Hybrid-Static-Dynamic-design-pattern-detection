@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns4.Fan:1,Fan:1,<void>,1
+commandpatterns4.Switch:1,Switch:1,<void>,1
+commandpatterns4.FanOnCommand:1,commandpatterns4.FanOnCommand:1,<void>,1
+commandpatterns4.Switch:1,setOnCommand:1,<void>,1
+commandpatterns4.FanOffCommand:1,commandpatterns4.FanOffCommand:1,<void>,1
+commandpatterns4.Switch:1,setOffCommand:1,<void>,1
+commandpatterns4.Fan:1,start:1,<void>,1
+commandpatterns4.FanOnCommand:1,execute:1,<void>,1
+commandpatterns4.Switch:1,pressOn:1,<void>,1
+commandpatterns4.Fan:1,stop:1,<void>,1
+commandpatterns4.FanOffCommand:1,execute:1,<void>,1
+commandpatterns4.Switch:1,pressOff:1,<void>,1
+commandpatterns4.CommandDemo4,main:1,<void>,1

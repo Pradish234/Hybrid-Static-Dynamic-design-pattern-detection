@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns9.HttpReportSender:1,HttpReportSender:1,<void>,1
+adapterpatterns9.HttpReportSender:1,sendReport:1,<void>,1
+adapterpatterns9.LegacyEmailService:1,LegacyEmailService:1,<void>,1
+adapterpatterns9.EmailServiceAdapter:1,adapterpatterns9.EmailServiceAdapter:1,<void>,1
+adapterpatterns9.LegacyEmailService:1,sendMail:1,<void>,1
+adapterpatterns9.EmailServiceAdapter:1,sendReport:1,<void>,1
+adapterpatterns9.ReportDemo,main:1,<void>,1

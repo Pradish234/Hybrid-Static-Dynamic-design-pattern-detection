@@ -1,0 +1,347 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Y"
+    },
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns2.FactoryMethodDemo2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.RoadLogistics:1",
+      "callee_meth": "RoadLogistics:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.FactoryMethodDemo2",
+        "callee_obj_raw": "factorymethodpatterns2.RoadLogistics:1"
+      }
+    },
+    {
+      "caller_obj": "u.RoadLogistics:1",
+      "caller_meth": "RoadLogistics:1",
+      "callee_obj": "v.Logistics:1",
+      "callee_meth": "Logistics:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.RoadLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Logistics:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.SeaLogistics:1",
+      "callee_meth": "SeaLogistics:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.FactoryMethodDemo2",
+        "callee_obj_raw": "factorymethodpatterns2.SeaLogistics:1"
+      }
+    },
+    {
+      "caller_obj": "w.SeaLogistics:1",
+      "caller_meth": "SeaLogistics:1",
+      "callee_obj": "x.Logistics:2",
+      "callee_meth": "Logistics:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.SeaLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Logistics:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.planDelivery:1",
+      "callee_meth": "planDelivery:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.FactoryMethodDemo2",
+        "callee_obj_raw": "factorymethodpatterns2.Logistics:1"
+      }
+    },
+    {
+      "caller_obj": "v.planDelivery:1",
+      "caller_meth": "planDelivery:1",
+      "callee_obj": "u.createTransport:1",
+      "callee_meth": "createTransport:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.Logistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.RoadLogistics:1"
+      }
+    },
+    {
+      "caller_obj": "u.createTransport:1",
+      "caller_meth": "createTransport:1",
+      "callee_obj": "y.Truck:1",
+      "callee_meth": "Truck:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.RoadLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Truck:1"
+      }
+    },
+    {
+      "caller_obj": "u.createTransport:1",
+      "caller_meth": "createTransport:1",
+      "callee_obj": "y.deliver:1",
+      "callee_meth": "deliver:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.RoadLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Truck:1"
+      }
+    },
+    {
+      "caller_obj": "v.planDelivery:1",
+      "caller_meth": "planDelivery:1",
+      "callee_obj": "y.deliver:2",
+      "callee_meth": "deliver:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.Logistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Truck:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.planDelivery:2",
+      "callee_meth": "planDelivery:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.FactoryMethodDemo2",
+        "callee_obj_raw": "factorymethodpatterns2.Logistics:2"
+      }
+    },
+    {
+      "caller_obj": "x.planDelivery:2",
+      "caller_meth": "planDelivery:2",
+      "callee_obj": "w.createTransport:1",
+      "callee_meth": "createTransport:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.Logistics:2",
+        "callee_obj_raw": "factorymethodpatterns2.SeaLogistics:1"
+      }
+    },
+    {
+      "caller_obj": "w.createTransport:1",
+      "caller_meth": "createTransport:1",
+      "callee_obj": "z.Ship:1",
+      "callee_meth": "Ship:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.SeaLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Ship:1"
+      }
+    },
+    {
+      "caller_obj": "w.createTransport:1",
+      "caller_meth": "createTransport:1",
+      "callee_obj": "z.deliver:1",
+      "callee_meth": "deliver:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.SeaLogistics:1",
+        "callee_obj_raw": "factorymethodpatterns2.Ship:1"
+      }
+    },
+    {
+      "caller_obj": "x.planDelivery:2",
+      "caller_meth": "planDelivery:2",
+      "callee_obj": "z.deliver:2",
+      "callee_meth": "deliver:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns2.Logistics:2",
+        "callee_obj_raw": "factorymethodpatterns2.Ship:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Logistics:1",
+      "creator_meth": "Logistics:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Logistics:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.RoadLogistics:1",
+      "creator_meth": "RoadLogistics:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.RoadLogistics:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Logistics:2",
+      "creator_meth": "Logistics:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Logistics:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.SeaLogistics:1",
+      "creator_meth": "SeaLogistics:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.SeaLogistics:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.Truck:1",
+      "creator_meth": "Truck:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Truck:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.deliver:1",
+      "creator_meth": "deliver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Truck:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createTransport:1",
+      "creator_meth": "createTransport:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.RoadLogistics:1",
+        "instance_raw": "factorymethodpatterns2.Truck:1"
+      }
+    },
+    {
+      "creator_obj": "y.deliver:2",
+      "creator_meth": "deliver:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Truck:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.planDelivery:1",
+      "creator_meth": "planDelivery:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Logistics:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.Ship:1",
+      "creator_meth": "Ship:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Ship:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.deliver:1",
+      "creator_meth": "deliver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Ship:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createTransport:1",
+      "creator_meth": "createTransport:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.SeaLogistics:1",
+        "instance_raw": "factorymethodpatterns2.Ship:1"
+      }
+    },
+    {
+      "creator_obj": "z.deliver:2",
+      "creator_meth": "deliver:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Ship:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.planDelivery:2",
+      "creator_meth": "planDelivery:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.Logistics:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns2.FactoryMethodDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_interface:Transport"
+    },
+    {
+      "left": "Y",
+      "right": "Z",
+      "reason": "share_super:Logistics"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_02\\relations.json"
+}

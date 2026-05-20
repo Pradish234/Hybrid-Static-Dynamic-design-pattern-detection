@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo2.TextFormatterContext:1,SortingStrategyDemo2.UpperCaseStrategy:1
+SortingStrategyDemo2.TextFormatterContext:1,SortingStrategyDemo2.LowerCaseStrategy:1

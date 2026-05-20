@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns7.UploadDemo,main:1
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.DiskStorage:1,DiskStorage:1
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.ImageUploader:1,bridgepatterns7.ImageUploader:1
+bridgepatterns7.ImageUploader:1,bridgepatterns7.ImageUploader:1,bridgepatterns7.FileUploader:1,bridgepatterns7.FileUploader:1
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.ImageUploader:1,upload:1
+bridgepatterns7.ImageUploader:1,upload:1,bridgepatterns7.DiskStorage:1,store:1
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.CloudStorage:1,CloudStorage:1
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.ImageUploader:2,bridgepatterns7.ImageUploader:2
+bridgepatterns7.ImageUploader:2,bridgepatterns7.ImageUploader:2,bridgepatterns7.FileUploader:2,bridgepatterns7.FileUploader:2
+bridgepatterns7.UploadDemo,main:1,bridgepatterns7.ImageUploader:2,upload:2
+bridgepatterns7.ImageUploader:2,upload:2,bridgepatterns7.CloudStorage:1,store:1

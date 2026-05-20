@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "<void>": "U",
+    "RemoteControl": "V",
+    "bridgepatterns1.Radio": "W",
+    "bridgepatterns1.RemoteControl": "X",
+    "bridgepatterns1.RemoteDemo": "Y",
+    "bridgepatterns1.SimpleRemote": "Z",
+    "bridgepatterns1.TV": "A",
+    "false": "B",
+    "true": "C"
+  },
+  "interfaces": {
+    "Device": "∧D"
+  },
+  "objects": {
+    "bridgepatterns1.TV:1": "u",
+    "bridgepatterns1.SimpleRemote:1": "v",
+    "bridgepatterns1.RemoteControl:1": "w",
+    "bridgepatterns1.Radio:1": "x",
+    "bridgepatterns1.SimpleRemote:2": "y",
+    "bridgepatterns1.RemoteControl:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

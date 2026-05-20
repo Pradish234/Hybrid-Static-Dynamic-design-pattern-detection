@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns4.FanOnCommand
+Command,commandpatterns4.FanOffCommand

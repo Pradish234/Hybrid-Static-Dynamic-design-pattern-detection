@@ -1,0 +1,270 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns6.CommandDemo6"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Chef:1",
+      "callee_meth": "Chef:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.Chef:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.Waiter:1",
+      "callee_meth": "Waiter:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.Waiter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns6.PizzaOrderCommand:1",
+      "callee_meth": "commandpatterns6.PizzaOrderCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.PizzaOrderCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.takeOrder:1",
+      "callee_meth": "takeOrder:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.Waiter:1"
+      }
+    },
+    {
+      "caller_obj": "v.takeOrder:1",
+      "caller_meth": "takeOrder:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.Waiter:1",
+        "callee_obj_raw": "commandpatterns6.PizzaOrderCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.cookPizza:1",
+      "callee_meth": "cookPizza:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.PizzaOrderCommand:1",
+        "callee_obj_raw": "commandpatterns6.Chef:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns6.PastaOrderCommand:1",
+      "callee_meth": "commandpatterns6.PastaOrderCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.PastaOrderCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.takeOrder:2",
+      "callee_meth": "takeOrder:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.CommandDemo6",
+        "callee_obj_raw": "commandpatterns6.Waiter:1"
+      }
+    },
+    {
+      "caller_obj": "v.takeOrder:2",
+      "caller_meth": "takeOrder:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.Waiter:1",
+        "callee_obj_raw": "commandpatterns6.PastaOrderCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.cookPasta:1",
+      "callee_meth": "cookPasta:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns6.PastaOrderCommand:1",
+        "callee_obj_raw": "commandpatterns6.Chef:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns6.PizzaOrderCommand:1",
+        "contained_raw": "commandpatterns6.Chef:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns6.PastaOrderCommand:1",
+        "contained_raw": "commandpatterns6.Chef:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Chef:1",
+      "creator_meth": "Chef:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Chef:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.Waiter:1",
+      "creator_meth": "Waiter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Waiter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns6.PizzaOrderCommand:1",
+      "creator_meth": "commandpatterns6.PizzaOrderCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.PizzaOrderCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.cookPizza:1",
+      "creator_meth": "cookPizza:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Chef:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.PizzaOrderCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.takeOrder:1",
+      "creator_meth": "takeOrder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Waiter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns6.PastaOrderCommand:1",
+      "creator_meth": "commandpatterns6.PastaOrderCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.PastaOrderCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.cookPasta:1",
+      "creator_meth": "cookPasta:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Chef:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.PastaOrderCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.takeOrder:2",
+      "creator_meth": "takeOrder:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.Waiter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns6.CommandDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_06\\relations.json"
+}

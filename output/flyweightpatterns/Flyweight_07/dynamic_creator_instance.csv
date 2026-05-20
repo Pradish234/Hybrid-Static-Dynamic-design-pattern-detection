@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns7.ParticleFactory:1,ParticleFactory:1,<void>,1
+flyweightpatterns7.SmokeParticle:1,SmokeParticle:1,<void>,1
+flyweightpatterns7.ParticleFactory:1,getParticle:1,flyweightpatterns7.SmokeParticle:1,1
+flyweightpatterns7.ParticleFactory:1,getParticle:2,flyweightpatterns7.SmokeParticle:1,1
+flyweightpatterns7.FireParticle:1,FireParticle:1,<void>,1
+flyweightpatterns7.ParticleFactory:1,getParticle:3,flyweightpatterns7.FireParticle:1,1
+flyweightpatterns7.SmokeParticle:1,draw:1,<void>,1
+flyweightpatterns7.SmokeParticle:1,draw:2,<void>,1
+flyweightpatterns7.FireParticle:1,draw:1,<void>,1
+flyweightpatterns7.FlyweightDemo7,main:1,<void>,1

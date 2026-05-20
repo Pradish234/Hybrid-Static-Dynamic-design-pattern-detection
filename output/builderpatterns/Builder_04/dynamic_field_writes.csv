@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns4.SportsCarBuilder:1,builderpatterns4.Car:1
+builderpatterns4.CarDirector:1,builderpatterns4.SportsCarBuilder:1

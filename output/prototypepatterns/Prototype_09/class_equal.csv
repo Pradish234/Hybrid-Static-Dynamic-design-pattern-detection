@@ -1,0 +1,2 @@
+left,right,reason
+prototypepatterns9.ConcretePrototypeA,prototypepatterns9.ConcretePrototypeB,share_interface:Prototype

@@ -1,0 +1,46 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns6.PizzaOrderCommand"},
+    {"interface": "Command", "implementation": "commandpatterns6.PastaOrderCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns6.CommandDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns6.CommandDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.Chef:1", "callee_meth": "Chef:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.Waiter:1", "callee_meth": "Waiter:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.PizzaOrderCommand:1", "callee_meth": "commandpatterns6.PizzaOrderCommand:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.Waiter:1", "callee_meth": "takeOrder:1"},
+    {"caller_obj": "commandpatterns6.Waiter:1", "caller_meth": "takeOrder:1", "callee_obj": "commandpatterns6.PizzaOrderCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns6.PizzaOrderCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns6.Chef:1", "callee_meth": "cookPizza:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.PastaOrderCommand:1", "callee_meth": "commandpatterns6.PastaOrderCommand:1"},
+    {"caller_obj": "commandpatterns6.CommandDemo6", "caller_meth": "main:1", "callee_obj": "commandpatterns6.Waiter:1", "callee_meth": "takeOrder:2"},
+    {"caller_obj": "commandpatterns6.Waiter:1", "caller_meth": "takeOrder:2", "callee_obj": "commandpatterns6.PastaOrderCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns6.PastaOrderCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns6.Chef:1", "callee_meth": "cookPasta:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns6.PizzaOrderCommand:1", "contained_obj": "commandpatterns6.Chef:1"},
+    {"container_obj": "commandpatterns6.PastaOrderCommand:1", "contained_obj": "commandpatterns6.Chef:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns6.Chef:1", "creator_meth": "Chef:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.Waiter:1", "creator_meth": "Waiter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.PizzaOrderCommand:1", "creator_meth": "commandpatterns6.PizzaOrderCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.Chef:1", "creator_meth": "cookPizza:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.PizzaOrderCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.Waiter:1", "creator_meth": "takeOrder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.PastaOrderCommand:1", "creator_meth": "commandpatterns6.PastaOrderCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.Chef:1", "creator_meth": "cookPasta:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.PastaOrderCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.Waiter:1", "creator_meth": "takeOrder:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns6.CommandDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns6.PastaOrderCommand", "right": "commandpatterns6.PizzaOrderCommand", "reason": "share_interface:Command"}
+  ]
+}

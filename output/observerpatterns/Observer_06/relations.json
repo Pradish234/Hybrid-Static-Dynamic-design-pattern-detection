@@ -1,0 +1,60 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ISubject", "implementation": "observerpatterns6.ConcreteSubject"},
+    {"interface": "IObserver", "implementation": "observerpatterns6.ProgressBarObserver"},
+    {"interface": "IObserver", "implementation": "observerpatterns6.ConsoleLogObserver"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "observerpatterns6.ObserverDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "observerpatterns6.ObserverDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "ConcreteSubject:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ProgressBarObserver:1", "callee_meth": "ProgressBarObserver:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConsoleLogObserver:1", "callee_meth": "ConsoleLogObserver:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "registerObserver:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "registerObserver:2"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "notifyObservers:1"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns6.ProgressBarObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns6.ConsoleLogObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "notifyObservers:2"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns6.ProgressBarObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns6.ConsoleLogObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "notifyObservers:3"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:3", "callee_obj": "observerpatterns6.ProgressBarObserver:1", "callee_meth": "update:3"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:3", "callee_obj": "observerpatterns6.ConsoleLogObserver:1", "callee_meth": "update:3"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "removeObserver:1"},
+    {"caller_obj": "observerpatterns6.ObserverDemo6", "caller_meth": "main:1", "callee_obj": "observerpatterns6.ConcreteSubject:1", "callee_meth": "notifyObservers:4"},
+    {"caller_obj": "observerpatterns6.ConcreteSubject:1", "caller_meth": "notifyObservers:4", "callee_obj": "observerpatterns6.ConsoleLogObserver:1", "callee_meth": "update:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "observerpatterns6.ConcreteSubject:1", "contained_obj": "java.util.ArrayList (id=33)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "ConcreteSubject:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ProgressBarObserver:1", "creator_meth": "ProgressBarObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConsoleLogObserver:1", "creator_meth": "ConsoleLogObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "registerObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "registerObserver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ProgressBarObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConsoleLogObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "notifyObservers:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ProgressBarObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConsoleLogObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "notifyObservers:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ProgressBarObserver:1", "creator_meth": "update:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConsoleLogObserver:1", "creator_meth": "update:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "notifyObservers:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "removeObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConsoleLogObserver:1", "creator_meth": "update:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ConcreteSubject:1", "creator_meth": "notifyObservers:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns6.ObserverDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "observerpatterns6.ConsoleLogObserver", "right": "observerpatterns6.ProgressBarObserver", "reason": "share_interface:IObserver"}
+  ]
+}

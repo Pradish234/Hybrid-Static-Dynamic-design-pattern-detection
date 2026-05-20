@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns7.DatabaseDemo": "V",
+    "abstractfactorypatterns7.MySqlCommand": "W",
+    "abstractfactorypatterns7.MySqlConnection": "X",
+    "abstractfactorypatterns7.MySqlFactory": "Y",
+    "abstractfactorypatterns7.PostgresCommand": "Z",
+    "abstractfactorypatterns7.PostgresConnection": "A",
+    "abstractfactorypatterns7.PostgresFactory": "B"
+  },
+  "interfaces": {
+    "DbCommand": "∧C",
+    "DbConnection": "∧D",
+    "DbFactory": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns7.MySqlFactory:1": "u",
+    "abstractfactorypatterns7.MySqlConnection:1": "v",
+    "abstractfactorypatterns7.MySqlCommand:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

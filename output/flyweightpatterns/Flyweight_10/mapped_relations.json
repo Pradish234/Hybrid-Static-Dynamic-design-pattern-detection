@@ -1,0 +1,242 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns10.FlyweightDemo10"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.SwatchFactory:1",
+      "callee_meth": "SwatchFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.SwatchFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getSwatch:1",
+      "callee_meth": "getSwatch:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.SwatchFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getSwatch:1",
+      "caller_meth": "getSwatch:1",
+      "callee_obj": "v.RedSwatch:1",
+      "callee_meth": "RedSwatch:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.SwatchFactory:1",
+        "callee_obj_raw": "flyweightpatterns10.RedSwatch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getSwatch:2",
+      "callee_meth": "getSwatch:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.SwatchFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getSwatch:3",
+      "callee_meth": "getSwatch:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.SwatchFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getSwatch:3",
+      "caller_meth": "getSwatch:3",
+      "callee_obj": "w.GreenSwatch:1",
+      "callee_meth": "GreenSwatch:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.SwatchFactory:1",
+        "callee_obj_raw": "flyweightpatterns10.GreenSwatch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.fill:1",
+      "callee_meth": "fill:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.RedSwatch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.fill:2",
+      "callee_meth": "fill:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.RedSwatch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.fill:1",
+      "callee_meth": "fill:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns10.FlyweightDemo10",
+        "callee_obj_raw": "flyweightpatterns10.GreenSwatch:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns10.SwatchFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.SwatchFactory:1",
+      "creator_meth": "SwatchFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.SwatchFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.RedSwatch:1",
+      "creator_meth": "RedSwatch:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.RedSwatch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getSwatch:1",
+      "creator_meth": "getSwatch:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.SwatchFactory:1",
+        "instance_raw": "flyweightpatterns10.RedSwatch:1"
+      }
+    },
+    {
+      "creator_obj": "u.getSwatch:2",
+      "creator_meth": "getSwatch:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.SwatchFactory:1",
+        "instance_raw": "flyweightpatterns10.RedSwatch:1"
+      }
+    },
+    {
+      "creator_obj": "w.GreenSwatch:1",
+      "creator_meth": "GreenSwatch:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.GreenSwatch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getSwatch:3",
+      "creator_meth": "getSwatch:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.SwatchFactory:1",
+        "instance_raw": "flyweightpatterns10.GreenSwatch:1"
+      }
+    },
+    {
+      "creator_obj": "v.fill:1",
+      "creator_meth": "fill:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.RedSwatch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.fill:2",
+      "creator_meth": "fill:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.RedSwatch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.fill:1",
+      "creator_meth": "fill:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.GreenSwatch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns10.FlyweightDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:ColorSwatch"
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_10\\relations.json"
+}

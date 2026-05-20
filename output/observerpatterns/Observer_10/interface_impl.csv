@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns10.ConcreteSubject
+IObserver,observerpatterns10.DeveloperObserver
+IObserver,observerpatterns10.TesterObserver

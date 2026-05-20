@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns10.ButtonDemo,main:1
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.WindowsPlatform:1,WindowsPlatform:1
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.SubmitButton:1,bridgepatterns10.SubmitButton:1
+bridgepatterns10.SubmitButton:1,bridgepatterns10.SubmitButton:1,bridgepatterns10.Button:1,bridgepatterns10.Button:1
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.SubmitButton:1,click:1
+bridgepatterns10.SubmitButton:1,click:1,bridgepatterns10.WindowsPlatform:1,drawButton:1
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.LinuxPlatform:1,LinuxPlatform:1
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.SubmitButton:2,bridgepatterns10.SubmitButton:2
+bridgepatterns10.SubmitButton:2,bridgepatterns10.SubmitButton:2,bridgepatterns10.Button:2,bridgepatterns10.Button:2
+bridgepatterns10.ButtonDemo,main:1,bridgepatterns10.SubmitButton:2,click:2
+bridgepatterns10.SubmitButton:2,click:2,bridgepatterns10.LinuxPlatform:1,drawButton:1

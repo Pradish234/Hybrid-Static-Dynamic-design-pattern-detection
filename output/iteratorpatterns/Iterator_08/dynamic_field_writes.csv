@@ -1,0 +1,7 @@
+container_obj,contained_obj
+iteratorpatterns8.PlaylistCollection:1,java.lang.String[3] (id=30)
+iteratorpatterns8.PlaylistIterator:1,0
+iteratorpatterns8.PlaylistIterator:1,java.lang.String[3] (id=30)
+iteratorpatterns8.PlaylistIterator:1,1
+iteratorpatterns8.PlaylistIterator:1,2
+iteratorpatterns8.PlaylistIterator:1,3

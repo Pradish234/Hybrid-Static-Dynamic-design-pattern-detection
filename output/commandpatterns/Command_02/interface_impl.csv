@@ -1,0 +1,4 @@
+interface,implementation
+Command,commandpatterns2.PlayCommand
+Command,commandpatterns2.PauseCommand
+Command,commandpatterns2.StopCommand

@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns10.SwatchFactory:1,SwatchFactory:1,<void>,1
+flyweightpatterns10.RedSwatch:1,RedSwatch:1,<void>,1
+flyweightpatterns10.SwatchFactory:1,getSwatch:1,flyweightpatterns10.RedSwatch:1,1
+flyweightpatterns10.SwatchFactory:1,getSwatch:2,flyweightpatterns10.RedSwatch:1,1
+flyweightpatterns10.GreenSwatch:1,GreenSwatch:1,<void>,1
+flyweightpatterns10.SwatchFactory:1,getSwatch:3,flyweightpatterns10.GreenSwatch:1,1
+flyweightpatterns10.RedSwatch:1,fill:1,<void>,1
+flyweightpatterns10.RedSwatch:1,fill:2,<void>,1
+flyweightpatterns10.GreenSwatch:1,fill:1,<void>,1
+flyweightpatterns10.FlyweightDemo10,main:1,<void>,1

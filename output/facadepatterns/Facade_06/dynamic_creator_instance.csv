@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+facadepatterns6.CartService:1,CartService:1,<void>,1
+facadepatterns6.PaymentService:1,PaymentService:1,<void>,1
+facadepatterns6.ShippingService:1,ShippingService:1,<void>,1
+facadepatterns6.CheckoutFacade:1,facadepatterns6.CheckoutFacade:1,<void>,1
+facadepatterns6.CartService:1,validateCart:1,<void>,1
+facadepatterns6.PaymentService:1,processPayment:1,<void>,1
+facadepatterns6.ShippingService:1,arrangeShipping:1,<void>,1
+facadepatterns6.CheckoutFacade:1,checkout:1,<void>,1
+facadepatterns6.FacadeDemo6,main:1,<void>,1

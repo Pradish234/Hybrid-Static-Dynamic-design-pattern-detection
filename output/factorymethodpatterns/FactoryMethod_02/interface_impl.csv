@@ -1,0 +1,3 @@
+interface,implementation
+Transport,factorymethodpatterns2.Truck
+Transport,factorymethodpatterns2.Ship

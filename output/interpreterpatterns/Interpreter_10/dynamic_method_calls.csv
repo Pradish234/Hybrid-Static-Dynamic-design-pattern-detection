@@ -1,0 +1,15 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,interpreterpatterns10.InterpreterDemo10,main:1
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreVar:1,interpreterpatterns10.ScoreVar:1
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreVar:2,interpreterpatterns10.ScoreVar:2
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreAdd:1,interpreterpatterns10.ScoreAdd:1
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreConst:1,interpreterpatterns10.ScoreConst:1
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreGreaterThan:1,interpreterpatterns10.ScoreGreaterThan:1
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreAdd:1,interpret:1
+interpreterpatterns10.ScoreAdd:1,interpret:1,interpreterpatterns10.ScoreVar:1,interpret:1
+interpreterpatterns10.ScoreAdd:1,interpret:1,interpreterpatterns10.ScoreVar:2,interpret:2
+interpreterpatterns10.InterpreterDemo10,main:1,interpreterpatterns10.ScoreGreaterThan:1,interpret:1
+interpreterpatterns10.ScoreGreaterThan:1,interpret:1,interpreterpatterns10.ScoreAdd:1,interpret:2
+interpreterpatterns10.ScoreAdd:1,interpret:2,interpreterpatterns10.ScoreVar:1,interpret:3
+interpreterpatterns10.ScoreAdd:1,interpret:2,interpreterpatterns10.ScoreVar:2,interpret:4
+interpreterpatterns10.ScoreGreaterThan:1,interpret:1,interpreterpatterns10.ScoreConst:1,interpret:1

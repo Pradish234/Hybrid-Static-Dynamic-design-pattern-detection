@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo4.ZipCompressionStrategy:1,ZipCompressionStrategy:1,<void>,1
+SortingStrategyDemo4.CompressionContext:1,SortingStrategyDemo4.CompressionContext:1,<void>,1
+SortingStrategyDemo4.ZipCompressionStrategy:1,compress:1,<void>,1
+SortingStrategyDemo4.CompressionContext:1,createArchive:1,<void>,1
+SortingStrategyDemo4.RarCompressionStrategy:1,RarCompressionStrategy:1,<void>,1
+SortingStrategyDemo4.CompressionContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo4.RarCompressionStrategy:1,compress:1,<void>,1
+SortingStrategyDemo4.CompressionContext:1,createArchive:2,<void>,1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,<void>,1

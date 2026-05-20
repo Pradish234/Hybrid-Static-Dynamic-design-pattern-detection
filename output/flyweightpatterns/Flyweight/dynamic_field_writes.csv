@@ -1,0 +1,3 @@
+container_obj,contained_obj
+flyweightpatterns.FlyweightDemo,java.lang.String[3] (id=21)
+flyweightpatterns.ShapeFactory:1,java.util.HashMap (id=28)

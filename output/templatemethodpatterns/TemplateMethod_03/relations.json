@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+    {"parent": "ReportGenerator", "child": "templatemethodpatterns3.PdfReport"},
+    {"parent": "ReportGenerator", "child": "templatemethodpatterns3.ExcelReport"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns3.TemplateDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns3.TemplateDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns3.TemplateDemo3", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns3.PdfReport:1", "callee_meth": "PdfReport:1"},
+    {"caller_obj": "templatemethodpatterns3.PdfReport:1", "caller_meth": "PdfReport:1", "callee_obj": "templatemethodpatterns3.ReportGenerator:1", "callee_meth": "ReportGenerator:1"},
+    {"caller_obj": "templatemethodpatterns3.TemplateDemo3", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns3.ReportGenerator:1", "callee_meth": "generate:1"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:1", "caller_meth": "generate:1", "callee_obj": "templatemethodpatterns3.PdfReport:1", "callee_meth": "loadData:1"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:1", "caller_meth": "generate:1", "callee_obj": "templatemethodpatterns3.PdfReport:1", "callee_meth": "format:1"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:1", "caller_meth": "generate:1", "callee_obj": "templatemethodpatterns3.PdfReport:1", "callee_meth": "export:1"},
+    {"caller_obj": "templatemethodpatterns3.TemplateDemo3", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns3.ExcelReport:1", "callee_meth": "ExcelReport:1"},
+    {"caller_obj": "templatemethodpatterns3.ExcelReport:1", "caller_meth": "ExcelReport:1", "callee_obj": "templatemethodpatterns3.ReportGenerator:2", "callee_meth": "ReportGenerator:2"},
+    {"caller_obj": "templatemethodpatterns3.TemplateDemo3", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns3.ReportGenerator:2", "callee_meth": "generate:2"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:2", "caller_meth": "generate:2", "callee_obj": "templatemethodpatterns3.ExcelReport:1", "callee_meth": "loadData:1"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:2", "caller_meth": "generate:2", "callee_obj": "templatemethodpatterns3.ExcelReport:1", "callee_meth": "format:1"},
+    {"caller_obj": "templatemethodpatterns3.ReportGenerator:2", "caller_meth": "generate:2", "callee_obj": "templatemethodpatterns3.ExcelReport:1", "callee_meth": "export:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns3.ReportGenerator:1", "creator_meth": "ReportGenerator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.PdfReport:1", "creator_meth": "PdfReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.PdfReport:1", "creator_meth": "loadData:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.PdfReport:1", "creator_meth": "format:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.PdfReport:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ReportGenerator:1", "creator_meth": "generate:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ReportGenerator:2", "creator_meth": "ReportGenerator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ExcelReport:1", "creator_meth": "ExcelReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ExcelReport:1", "creator_meth": "loadData:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ExcelReport:1", "creator_meth": "format:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ExcelReport:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.ReportGenerator:2", "creator_meth": "generate:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns3.TemplateDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns3.ExcelReport", "right": "templatemethodpatterns3.PdfReport", "reason": "share_super:ReportGenerator"}
+  ]
+}

@@ -1,0 +1,5 @@
+container_obj,contained_obj
+commandpatterns4.FanOnCommand:1,commandpatterns4.Fan:1
+commandpatterns4.Switch:1,commandpatterns4.FanOnCommand:1
+commandpatterns4.FanOffCommand:1,commandpatterns4.Fan:1
+commandpatterns4.Switch:1,commandpatterns4.FanOffCommand:1

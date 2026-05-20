@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Compiler": "V",
+    "templatemethodpatterns9.CCompiler": "W",
+    "templatemethodpatterns9.Compiler": "X",
+    "templatemethodpatterns9.JavaCompiler": "Y",
+    "templatemethodpatterns9.TemplateDemo9": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns9.JavaCompiler:1": "u",
+    "templatemethodpatterns9.Compiler:1": "v",
+    "templatemethodpatterns9.CCompiler:1": "w",
+    "templatemethodpatterns9.Compiler:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

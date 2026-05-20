@@ -1,0 +1,38 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns4.FacadeDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns4.FacadeDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns4.FacadeDemo4", "caller_meth": "main:1", "callee_obj": "facadepatterns4.FlightService:1", "callee_meth": "FlightService:1"},
+    {"caller_obj": "facadepatterns4.FacadeDemo4", "caller_meth": "main:1", "callee_obj": "facadepatterns4.HotelService:1", "callee_meth": "HotelService:1"},
+    {"caller_obj": "facadepatterns4.FacadeDemo4", "caller_meth": "main:1", "callee_obj": "facadepatterns4.TaxiService:1", "callee_meth": "TaxiService:1"},
+    {"caller_obj": "facadepatterns4.FacadeDemo4", "caller_meth": "main:1", "callee_obj": "facadepatterns4.TravelFacade:1", "callee_meth": "facadepatterns4.TravelFacade:1"},
+    {"caller_obj": "facadepatterns4.FacadeDemo4", "caller_meth": "main:1", "callee_obj": "facadepatterns4.TravelFacade:1", "callee_meth": "bookTrip:1"},
+    {"caller_obj": "facadepatterns4.TravelFacade:1", "caller_meth": "bookTrip:1", "callee_obj": "facadepatterns4.FlightService:1", "callee_meth": "bookFlight:1"},
+    {"caller_obj": "facadepatterns4.TravelFacade:1", "caller_meth": "bookTrip:1", "callee_obj": "facadepatterns4.HotelService:1", "callee_meth": "bookHotel:1"},
+    {"caller_obj": "facadepatterns4.TravelFacade:1", "caller_meth": "bookTrip:1", "callee_obj": "facadepatterns4.TaxiService:1", "callee_meth": "bookTaxi:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns4.TravelFacade:1", "contained_obj": "facadepatterns4.FlightService:1"},
+    {"container_obj": "facadepatterns4.TravelFacade:1", "contained_obj": "facadepatterns4.HotelService:1"},
+    {"container_obj": "facadepatterns4.TravelFacade:1", "contained_obj": "facadepatterns4.TaxiService:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns4.FlightService:1", "creator_meth": "FlightService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.HotelService:1", "creator_meth": "HotelService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.TaxiService:1", "creator_meth": "TaxiService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.TravelFacade:1", "creator_meth": "facadepatterns4.TravelFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.FlightService:1", "creator_meth": "bookFlight:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.HotelService:1", "creator_meth": "bookHotel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.TaxiService:1", "creator_meth": "bookTaxi:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.TravelFacade:1", "creator_meth": "bookTrip:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns4.FacadeDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

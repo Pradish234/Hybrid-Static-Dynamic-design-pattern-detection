@@ -1,0 +1,74 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ItemElement", "implementation": "visitorpatterns9.MainCourse"},
+    {"interface": "ItemElement", "implementation": "visitorpatterns9.Dessert"},
+    {"interface": "ShoppingCartVisitor", "implementation": "visitorpatterns9.BillVisitor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "visitorpatterns9.VisitorDemo9", "method": "generateBill"},
+    {"class": "visitorpatterns9.VisitorDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "visitorpatterns9.VisitorDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.MainCourse:1", "callee_meth": "visitorpatterns9.MainCourse:1"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.MainCourse:2", "callee_meth": "visitorpatterns9.MainCourse:2"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.Dessert:1", "callee_meth": "visitorpatterns9.Dessert:1"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.Dessert:2", "callee_meth": "visitorpatterns9.Dessert:2"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.BillVisitor:1", "callee_meth": "BillVisitor:1"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "main:1", "callee_obj": "visitorpatterns9.VisitorDemo9", "callee_meth": "generateBill:1"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "generateBill:1", "callee_obj": "visitorpatterns9.MainCourse:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns9.MainCourse:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns9.BillVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns9.MainCourse:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns9.MainCourse:1", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "generateBill:1", "callee_obj": "visitorpatterns9.MainCourse:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns9.MainCourse:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns9.BillVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns9.MainCourse:2", "callee_meth": "getPrice:3"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns9.MainCourse:2", "callee_meth": "getPrice:4"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "generateBill:1", "callee_obj": "visitorpatterns9.Dessert:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns9.Dessert:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns9.BillVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns9.Dessert:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns9.Dessert:1", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns9.VisitorDemo9", "caller_meth": "generateBill:1", "callee_obj": "visitorpatterns9.Dessert:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns9.Dessert:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns9.BillVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns9.Dessert:2", "callee_meth": "getPrice:3"},
+    {"caller_obj": "visitorpatterns9.BillVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns9.Dessert:2", "callee_meth": "getPrice:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "visitorpatterns9.MainCourse:1", "contained_obj": "250"},
+    {"container_obj": "visitorpatterns9.MainCourse:2", "contained_obj": "300"},
+    {"container_obj": "visitorpatterns9.Dessert:1", "contained_obj": "150"},
+    {"container_obj": "visitorpatterns9.Dessert:2", "contained_obj": "120"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "visitorpatterns9.MainCourse:1", "creator_meth": "visitorpatterns9.MainCourse:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:2", "creator_meth": "visitorpatterns9.MainCourse:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:1", "creator_meth": "visitorpatterns9.Dessert:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:2", "creator_meth": "visitorpatterns9.Dessert:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.BillVisitor:1", "creator_meth": "BillVisitor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:1", "creator_meth": "getPrice:1", "instance_obj": "250", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:1", "creator_meth": "getPrice:2", "instance_obj": "250", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.BillVisitor:1", "creator_meth": "visit:1", "instance_obj": "250", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:1", "creator_meth": "accept:1", "instance_obj": "250", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:2", "creator_meth": "getPrice:3", "instance_obj": "300", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:2", "creator_meth": "getPrice:4", "instance_obj": "300", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.BillVisitor:1", "creator_meth": "visit:2", "instance_obj": "300", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.MainCourse:2", "creator_meth": "accept:2", "instance_obj": "300", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:1", "creator_meth": "getPrice:1", "instance_obj": "150", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:1", "creator_meth": "getPrice:2", "instance_obj": "150", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.BillVisitor:1", "creator_meth": "visit:1", "instance_obj": "150", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:1", "creator_meth": "accept:1", "instance_obj": "150", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:2", "creator_meth": "getPrice:3", "instance_obj": "120", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:2", "creator_meth": "getPrice:4", "instance_obj": "120", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.BillVisitor:1", "creator_meth": "visit:2", "instance_obj": "120", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.Dessert:2", "creator_meth": "accept:2", "instance_obj": "120", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.VisitorDemo9", "creator_meth": "generateBill:1", "instance_obj": "820", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns9.VisitorDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "visitorpatterns9.Dessert", "right": "visitorpatterns9.MainCourse", "reason": "share_interface:ItemElement"}
+  ]
+}

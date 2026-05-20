@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns10.SimpleMetricsReporter:1,SimpleMetricsReporter:1,<void>,1
+adapterpatterns10.SimpleMetricsReporter:1,recordCounter:1,<void>,1
+adapterpatterns10.LegacyMetricsClient:1,LegacyMetricsClient:1,<void>,1
+adapterpatterns10.PrometheusAdapter:1,adapterpatterns10.PrometheusAdapter:1,<void>,1
+adapterpatterns10.LegacyMetricsClient:1,increment:1,<void>,1
+adapterpatterns10.PrometheusAdapter:1,recordCounter:1,<void>,1
+adapterpatterns10.MetricsDemo,main:1,<void>,1

@@ -1,0 +1,7 @@
+container_obj,contained_obj
+singletonpatterns8.ConnectionPool:1,3
+singletonpatterns8.ConnectionPool,singletonpatterns8.ConnectionPool:1
+singletonpatterns8.ConnectionPool:1,2
+singletonpatterns8.ConnectionPool:1,1
+singletonpatterns8.ConnectionPool:1,0
+singletonpatterns8.ConnectionPool:1,1

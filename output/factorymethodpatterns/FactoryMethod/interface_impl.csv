@@ -1,0 +1,4 @@
+interface,implementation
+IProduct,factorymethodpatterns.ConcreteProductA
+IProduct,factorymethodpatterns.ConcreteProductB
+ICreator,factorymethodpatterns.Creator

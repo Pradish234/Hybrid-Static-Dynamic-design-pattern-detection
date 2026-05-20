@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns5.EmailNotifier": "V",
+    "adapterpatterns5.LegacySlackClient": "W",
+    "adapterpatterns5.NotificationDemo": "X",
+    "adapterpatterns5.SlackAdapter": "Y"
+  },
+  "interfaces": {
+    "Notifier": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns5.EmailNotifier:1": "u",
+    "adapterpatterns5.LegacySlackClient:1": "v",
+    "adapterpatterns5.SlackAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

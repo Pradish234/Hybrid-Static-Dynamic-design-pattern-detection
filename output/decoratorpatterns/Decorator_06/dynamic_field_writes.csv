@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns6.TicketDecorator:1,decoratorpatterns6.BasicTicket:1
+decoratorpatterns6.TicketDecorator:2,decoratorpatterns6.MealDecorator:1

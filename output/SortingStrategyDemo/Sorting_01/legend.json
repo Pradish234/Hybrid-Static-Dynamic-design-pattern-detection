@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo1.BubbleSortStrategy": "V",
+    "SortingStrategyDemo1.QuickSortStrategy": "W",
+    "SortingStrategyDemo1.SortContext": "X",
+    "SortingStrategyDemo1.SortingStrategyDemo1": "Y"
+  },
+  "interfaces": {
+    "SortStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo1.BubbleSortStrategy:1": "u",
+    "SortingStrategyDemo1.SortContext:1": "v",
+    "SortingStrategyDemo1.QuickSortStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

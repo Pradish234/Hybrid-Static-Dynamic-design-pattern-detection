@@ -1,0 +1,5 @@
+interface,implementation
+Expression,interpreterpatterns1.NumberExpression
+Expression,interpreterpatterns1.VariableExpression
+Expression,interpreterpatterns1.AddExpression
+Expression,interpreterpatterns1.SubtractExpression

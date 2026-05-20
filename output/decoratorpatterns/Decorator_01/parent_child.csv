@@ -1,0 +1,3 @@
+parent,child
+NotifierDecorator,decoratorpatterns1.EmailNotifier
+NotifierDecorator,decoratorpatterns1.SmsNotifier

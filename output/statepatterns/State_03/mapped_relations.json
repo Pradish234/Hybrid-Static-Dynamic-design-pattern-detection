@@ -1,0 +1,468 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "statepatterns3.StateDemo3"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.statepatterns3.TrafficLightContext:1",
+      "callee_meth": "statepatterns3.TrafficLightContext:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.StateDemo3",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.statepatterns3.TrafficLightContext:1",
+      "caller_meth": "statepatterns3.TrafficLightContext:1",
+      "callee_obj": "v.RedState:1",
+      "callee_meth": "RedState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.TrafficLightContext:1",
+        "callee_obj_raw": "statepatterns3.RedState:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.change:1",
+      "callee_meth": "change:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.StateDemo3",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "v.change:1",
+      "callee_meth": "change:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.TrafficLightContext:1",
+        "callee_obj_raw": "statepatterns3.RedState:1"
+      }
+    },
+    {
+      "caller_obj": "v.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "w.GreenState:1",
+      "callee_meth": "GreenState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.RedState:1",
+        "callee_obj_raw": "statepatterns3.GreenState:1"
+      }
+    },
+    {
+      "caller_obj": "v.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "u.setState:1",
+      "callee_meth": "setState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.RedState:1",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.change:2",
+      "callee_meth": "change:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.StateDemo3",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.change:2",
+      "caller_meth": "change:2",
+      "callee_obj": "w.change:1",
+      "callee_meth": "change:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.TrafficLightContext:1",
+        "callee_obj_raw": "statepatterns3.GreenState:1"
+      }
+    },
+    {
+      "caller_obj": "w.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "x.YellowState:1",
+      "callee_meth": "YellowState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.GreenState:1",
+        "callee_obj_raw": "statepatterns3.YellowState:1"
+      }
+    },
+    {
+      "caller_obj": "w.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "u.setState:2",
+      "callee_meth": "setState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.GreenState:1",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.change:3",
+      "callee_meth": "change:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.StateDemo3",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.change:3",
+      "caller_meth": "change:3",
+      "callee_obj": "x.change:1",
+      "callee_meth": "change:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.TrafficLightContext:1",
+        "callee_obj_raw": "statepatterns3.YellowState:1"
+      }
+    },
+    {
+      "caller_obj": "x.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "y.RedState:2",
+      "callee_meth": "RedState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.YellowState:1",
+        "callee_obj_raw": "statepatterns3.RedState:2"
+      }
+    },
+    {
+      "caller_obj": "x.change:1",
+      "caller_meth": "change:1",
+      "callee_obj": "u.setState:3",
+      "callee_meth": "setState:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.YellowState:1",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.change:4",
+      "callee_meth": "change:4",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.StateDemo3",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.change:4",
+      "caller_meth": "change:4",
+      "callee_obj": "y.change:2",
+      "callee_meth": "change:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.TrafficLightContext:1",
+        "callee_obj_raw": "statepatterns3.RedState:2"
+      }
+    },
+    {
+      "caller_obj": "y.change:2",
+      "caller_meth": "change:2",
+      "callee_obj": "z.GreenState:2",
+      "callee_meth": "GreenState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.RedState:2",
+        "callee_obj_raw": "statepatterns3.GreenState:2"
+      }
+    },
+    {
+      "caller_obj": "y.change:2",
+      "caller_meth": "change:2",
+      "callee_obj": "u.setState:4",
+      "callee_meth": "setState:4",
+      "_raw": {
+        "caller_obj_raw": "statepatterns3.RedState:2",
+        "callee_obj_raw": "statepatterns3.TrafficLightContext:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "statepatterns3.TrafficLightContext:1",
+        "contained_raw": "statepatterns3.RedState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "statepatterns3.TrafficLightContext:1",
+        "contained_raw": "statepatterns3.GreenState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "statepatterns3.TrafficLightContext:1",
+        "contained_raw": "statepatterns3.YellowState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "statepatterns3.TrafficLightContext:1",
+        "contained_raw": "statepatterns3.RedState:2"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "z",
+      "_raw": {
+        "container_raw": "statepatterns3.TrafficLightContext:1",
+        "contained_raw": "statepatterns3.GreenState:2"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.RedState:1",
+      "creator_meth": "RedState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.RedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.statepatterns3.TrafficLightContext:1",
+      "creator_meth": "statepatterns3.TrafficLightContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.GreenState:1",
+      "creator_meth": "GreenState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.GreenState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:1",
+      "creator_meth": "setState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.change:1",
+      "creator_meth": "change:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.RedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.change:1",
+      "creator_meth": "change:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.YellowState:1",
+      "creator_meth": "YellowState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.YellowState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:2",
+      "creator_meth": "setState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.change:1",
+      "creator_meth": "change:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.GreenState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.change:2",
+      "creator_meth": "change:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.RedState:2",
+      "creator_meth": "RedState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.RedState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:3",
+      "creator_meth": "setState:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.change:1",
+      "creator_meth": "change:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.YellowState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.change:3",
+      "creator_meth": "change:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.GreenState:2",
+      "creator_meth": "GreenState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.GreenState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:4",
+      "creator_meth": "setState:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.change:2",
+      "creator_meth": "change:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.RedState:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.change:4",
+      "creator_meth": "change:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.TrafficLightContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns3.StateDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:LightState"
+    },
+    {
+      "left": "V",
+      "right": "Z",
+      "reason": "share_interface:LightState"
+    },
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:LightState"
+    }
+  ],
+  "_source_file": "output\\statepatterns\\State_03\\relations.json"
+}

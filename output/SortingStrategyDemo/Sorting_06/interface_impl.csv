@@ -1,0 +1,3 @@
+interface,implementation
+LogStrategy,SortingStrategyDemo6.ConsoleLogStrategy
+LogStrategy,SortingStrategyDemo6.FileLogStrategy

@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ConsoleLogStrategy:1",
+      "callee_meth": "ConsoleLogStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.ConsoleLogStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo6.LoggerContext:1",
+      "callee_meth": "SortingStrategyDemo6.LoggerContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.LoggerContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.logMessage:1",
+      "callee_meth": "logMessage:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.LoggerContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.logMessage:1",
+      "caller_meth": "logMessage:1",
+      "callee_obj": "u.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "callee_obj_raw": "SortingStrategyDemo6.ConsoleLogStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.FileLogStrategy:1",
+      "callee_meth": "FileLogStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.FileLogStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.LoggerContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.logMessage:2",
+      "callee_meth": "logMessage:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "callee_obj_raw": "SortingStrategyDemo6.LoggerContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.logMessage:2",
+      "caller_meth": "logMessage:2",
+      "callee_obj": "w.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "callee_obj_raw": "SortingStrategyDemo6.FileLogStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "contained_raw": "SortingStrategyDemo6.ConsoleLogStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "contained_raw": "SortingStrategyDemo6.FileLogStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ConsoleLogStrategy:1",
+      "creator_meth": "ConsoleLogStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.ConsoleLogStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo6.LoggerContext:1",
+      "creator_meth": "SortingStrategyDemo6.LoggerContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.ConsoleLogStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.logMessage:1",
+      "creator_meth": "logMessage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.FileLogStrategy:1",
+      "creator_meth": "FileLogStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.FileLogStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.FileLogStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.logMessage:2",
+      "creator_meth": "logMessage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.LoggerContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo6.SortingStrategyDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:LogStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_06\\relations.json"
+}

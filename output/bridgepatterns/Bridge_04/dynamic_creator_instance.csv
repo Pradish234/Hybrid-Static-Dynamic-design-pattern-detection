@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns4.EmailSender:1,EmailSender:1,<void>,1
+bridgepatterns4.Notification:1,bridgepatterns4.Notification:1,<void>,1
+bridgepatterns4.AlertNotification:1,bridgepatterns4.AlertNotification:1,<void>,1
+bridgepatterns4.EmailSender:1,sendMessage:1,<void>,1
+bridgepatterns4.AlertNotification:1,notifyUser:1,<void>,1
+bridgepatterns4.SmsSender:1,SmsSender:1,<void>,1
+bridgepatterns4.Notification:2,bridgepatterns4.Notification:2,<void>,1
+bridgepatterns4.AlertNotification:2,bridgepatterns4.AlertNotification:2,<void>,1
+bridgepatterns4.SmsSender:1,sendMessage:1,<void>,1
+bridgepatterns4.AlertNotification:2,notifyUser:2,<void>,1
+bridgepatterns4.NotificationDemo,main:1,<void>,1

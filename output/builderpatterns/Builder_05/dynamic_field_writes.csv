@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns5.SimpleReportBuilder:1,builderpatterns5.Report:1
+builderpatterns5.ReportDirector:1,builderpatterns5.SimpleReportBuilder:1

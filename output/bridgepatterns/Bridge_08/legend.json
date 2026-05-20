@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Payment": "V",
+    "bridgepatterns8.OnlinePayment": "W",
+    "bridgepatterns8.Payment": "X",
+    "bridgepatterns8.PaymentDemo": "Y",
+    "bridgepatterns8.PaypalGateway": "Z",
+    "bridgepatterns8.StripeGateway": "A"
+  },
+  "interfaces": {
+    "PaymentGateway": "∧B"
+  },
+  "objects": {
+    "bridgepatterns8.StripeGateway:1": "u",
+    "bridgepatterns8.OnlinePayment:1": "v",
+    "bridgepatterns8.Payment:1": "w",
+    "bridgepatterns8.PaypalGateway:1": "x",
+    "bridgepatterns8.OnlinePayment:2": "y",
+    "bridgepatterns8.Payment:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

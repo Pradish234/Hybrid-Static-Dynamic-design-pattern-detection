@@ -1,0 +1,302 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns3.FacadeDemo3"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.AccountService:1",
+      "callee_meth": "AccountService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.AccountService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LedgerService:1",
+      "callee_meth": "LedgerService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.LedgerService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.NotificationService:1",
+      "callee_meth": "NotificationService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.NotificationService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns3.BankFacade:1",
+      "callee_meth": "facadepatterns3.BankFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.BankFacade:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.deposit:1",
+      "callee_meth": "deposit:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.BankFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.deposit:1",
+      "caller_meth": "deposit:1",
+      "callee_obj": "u.validateAccount:1",
+      "callee_meth": "validateAccount:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.AccountService:1"
+      }
+    },
+    {
+      "caller_obj": "x.deposit:1",
+      "caller_meth": "deposit:1",
+      "callee_obj": "v.credit:1",
+      "callee_meth": "credit:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.LedgerService:1"
+      }
+    },
+    {
+      "caller_obj": "x.deposit:1",
+      "caller_meth": "deposit:1",
+      "callee_obj": "w.sendNotification:1",
+      "callee_meth": "sendNotification:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.NotificationService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.withdraw:1",
+      "callee_meth": "withdraw:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.FacadeDemo3",
+        "callee_obj_raw": "facadepatterns3.BankFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.withdraw:1",
+      "caller_meth": "withdraw:1",
+      "callee_obj": "u.validateAccount:2",
+      "callee_meth": "validateAccount:2",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.AccountService:1"
+      }
+    },
+    {
+      "caller_obj": "x.withdraw:1",
+      "caller_meth": "withdraw:1",
+      "callee_obj": "v.debit:1",
+      "callee_meth": "debit:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.LedgerService:1"
+      }
+    },
+    {
+      "caller_obj": "x.withdraw:1",
+      "caller_meth": "withdraw:1",
+      "callee_obj": "w.sendNotification:2",
+      "callee_meth": "sendNotification:2",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns3.BankFacade:1",
+        "callee_obj_raw": "facadepatterns3.NotificationService:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns3.BankFacade:1",
+        "contained_raw": "facadepatterns3.AccountService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns3.BankFacade:1",
+        "contained_raw": "facadepatterns3.LedgerService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns3.BankFacade:1",
+        "contained_raw": "facadepatterns3.NotificationService:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.AccountService:1",
+      "creator_meth": "AccountService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.AccountService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LedgerService:1",
+      "creator_meth": "LedgerService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.LedgerService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.NotificationService:1",
+      "creator_meth": "NotificationService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.NotificationService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns3.BankFacade:1",
+      "creator_meth": "facadepatterns3.BankFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.BankFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.validateAccount:1",
+      "creator_meth": "validateAccount:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.AccountService:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.credit:1",
+      "creator_meth": "credit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.LedgerService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.sendNotification:1",
+      "creator_meth": "sendNotification:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.NotificationService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.deposit:1",
+      "creator_meth": "deposit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.BankFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.validateAccount:2",
+      "creator_meth": "validateAccount:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.AccountService:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.debit:1",
+      "creator_meth": "debit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.LedgerService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.sendNotification:2",
+      "creator_meth": "sendNotification:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.NotificationService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.withdraw:1",
+      "creator_meth": "withdraw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.BankFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns3.FacadeDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_03\\relations.json"
+}

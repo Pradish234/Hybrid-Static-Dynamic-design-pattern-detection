@@ -1,0 +1,544 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "B"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "chainpatterns10.ChainDemo10"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ITHandler:1",
+      "callee_meth": "ITHandler:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.ITHandler:1"
+      }
+    },
+    {
+      "caller_obj": "u.ITHandler:1",
+      "caller_meth": "ITHandler:1",
+      "callee_obj": "v.HelpDeskHandler:1",
+      "callee_meth": "HelpDeskHandler:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ITHandler:1",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.HRHandler:1",
+      "callee_meth": "HRHandler:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HRHandler:1"
+      }
+    },
+    {
+      "caller_obj": "w.HRHandler:1",
+      "caller_meth": "HRHandler:1",
+      "callee_obj": "x.HelpDeskHandler:2",
+      "callee_meth": "HelpDeskHandler:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HRHandler:1",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.FacilitiesHandler:1",
+      "callee_meth": "FacilitiesHandler:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.FacilitiesHandler:1"
+      }
+    },
+    {
+      "caller_obj": "y.FacilitiesHandler:1",
+      "caller_meth": "FacilitiesHandler:1",
+      "callee_obj": "z.HelpDeskHandler:3",
+      "callee_meth": "HelpDeskHandler:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.FacilitiesHandler:1",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setNext:1",
+      "callee_meth": "setNext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.setNext:2",
+      "callee_meth": "setNext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.chainpatterns10.HelpRequest:1",
+      "callee_meth": "chainpatterns10.HelpRequest:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpRequest:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.handle:1",
+      "callee_meth": "handle:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:1"
+      }
+    },
+    {
+      "caller_obj": "v.handle:1",
+      "caller_meth": "handle:1",
+      "callee_obj": "u.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:1",
+        "callee_obj_raw": "chainpatterns10.ITHandler:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "b.chainpatterns10.HelpRequest:2",
+      "callee_meth": "chainpatterns10.HelpRequest:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpRequest:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.handle:2",
+      "callee_meth": "handle:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:1"
+      }
+    },
+    {
+      "caller_obj": "v.handle:2",
+      "caller_meth": "handle:2",
+      "callee_obj": "u.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:1",
+        "callee_obj_raw": "chainpatterns10.ITHandler:1"
+      }
+    },
+    {
+      "caller_obj": "v.handle:2",
+      "caller_meth": "handle:2",
+      "callee_obj": "x.handle:3",
+      "callee_meth": "handle:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:1",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:2"
+      }
+    },
+    {
+      "caller_obj": "x.handle:3",
+      "caller_meth": "handle:3",
+      "callee_obj": "w.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:2",
+        "callee_obj_raw": "chainpatterns10.HRHandler:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "c.chainpatterns10.HelpRequest:3",
+      "callee_meth": "chainpatterns10.HelpRequest:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpRequest:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.handle:4",
+      "callee_meth": "handle:4",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.ChainDemo10",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:1"
+      }
+    },
+    {
+      "caller_obj": "v.handle:4",
+      "caller_meth": "handle:4",
+      "callee_obj": "u.process:3",
+      "callee_meth": "process:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:1",
+        "callee_obj_raw": "chainpatterns10.ITHandler:1"
+      }
+    },
+    {
+      "caller_obj": "v.handle:4",
+      "caller_meth": "handle:4",
+      "callee_obj": "x.handle:5",
+      "callee_meth": "handle:5",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:1",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:2"
+      }
+    },
+    {
+      "caller_obj": "x.handle:5",
+      "caller_meth": "handle:5",
+      "callee_obj": "w.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:2",
+        "callee_obj_raw": "chainpatterns10.HRHandler:1"
+      }
+    },
+    {
+      "caller_obj": "x.handle:5",
+      "caller_meth": "handle:5",
+      "callee_obj": "z.handle:6",
+      "callee_meth": "handle:6",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:2",
+        "callee_obj_raw": "chainpatterns10.HelpDeskHandler:3"
+      }
+    },
+    {
+      "caller_obj": "z.handle:6",
+      "caller_meth": "handle:6",
+      "callee_obj": "y.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns10.HelpDeskHandler:3",
+        "callee_obj_raw": "chainpatterns10.FacilitiesHandler:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "chainpatterns10.HelpDeskHandler:1",
+        "contained_raw": "chainpatterns10.HRHandler:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "chainpatterns10.HelpDeskHandler:2",
+        "contained_raw": "chainpatterns10.FacilitiesHandler:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.HelpDeskHandler:1",
+      "creator_meth": "HelpDeskHandler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ITHandler:1",
+      "creator_meth": "ITHandler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.ITHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.HelpDeskHandler:2",
+      "creator_meth": "HelpDeskHandler:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.HRHandler:1",
+      "creator_meth": "HRHandler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HRHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.HelpDeskHandler:3",
+      "creator_meth": "HelpDeskHandler:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.FacilitiesHandler:1",
+      "creator_meth": "FacilitiesHandler:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.FacilitiesHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setNext:1",
+      "creator_meth": "setNext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.setNext:2",
+      "creator_meth": "setNext:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.chainpatterns10.HelpRequest:1",
+      "creator_meth": "chainpatterns10.HelpRequest:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpRequest:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.ITHandler:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.handle:1",
+      "creator_meth": "handle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.chainpatterns10.HelpRequest:2",
+      "creator_meth": "chainpatterns10.HelpRequest:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpRequest:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.ITHandler:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HRHandler:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "x.handle:3",
+      "creator_meth": "handle:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.handle:2",
+      "creator_meth": "handle:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "c.chainpatterns10.HelpRequest:3",
+      "creator_meth": "chainpatterns10.HelpRequest:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpRequest:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:3",
+      "creator_meth": "process:3",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.ITHandler:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HRHandler:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "y.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.FacilitiesHandler:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "z.handle:6",
+      "creator_meth": "handle:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.handle:5",
+      "creator_meth": "handle:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.handle:4",
+      "creator_meth": "handle:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.HelpDeskHandler:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns10.ChainDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "B",
+      "reason": "share_super:HelpDeskHandler"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_super:HelpDeskHandler"
+    },
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_super:HelpDeskHandler"
+    }
+  ],
+  "_source_file": "output\\chainpatterns\\Chain_10\\relations.json"
+}

@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns3.WriteCommand
+Command,commandpatterns3.ClearCommand

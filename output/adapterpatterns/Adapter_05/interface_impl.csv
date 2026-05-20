@@ -1,0 +1,3 @@
+interface,implementation
+Notifier,adapterpatterns5.EmailNotifier
+Notifier,adapterpatterns5.SlackAdapter

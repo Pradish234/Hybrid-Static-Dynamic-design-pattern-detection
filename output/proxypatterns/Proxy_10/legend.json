@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns10.ChatServerProxy": "V",
+    "proxypatterns10.ProxyDemo10": "W",
+    "proxypatterns10.RealChatServer": "X"
+  },
+  "interfaces": {
+    "ChatServer": "∧Y"
+  },
+  "objects": {
+    "proxypatterns10.ChatServerProxy:1": "u",
+    "proxypatterns10.RealChatServer:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

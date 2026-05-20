@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns9.BudgetTravelBuilder:1,builderpatterns9.TravelPackage:1
+builderpatterns9.TravelAgent:1,builderpatterns9.BudgetTravelBuilder:1

@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo2.UpperCaseStrategy:1,UpperCaseStrategy:1,<void>,1
+SortingStrategyDemo2.TextFormatterContext:1,SortingStrategyDemo2.TextFormatterContext:1,<void>,1
+SortingStrategyDemo2.TextFormatterContext:1,print:1,<void>,1
+SortingStrategyDemo2.LowerCaseStrategy:1,LowerCaseStrategy:1,<void>,1
+SortingStrategyDemo2.TextFormatterContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo2.TextFormatterContext:1,print:2,<void>,1
+SortingStrategyDemo2.SortingStrategyDemo2,main:1,<void>,1

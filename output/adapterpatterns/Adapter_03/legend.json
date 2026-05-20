@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns3.ConsoleLogger": "V",
+    "adapterpatterns3.FileLoggerAdapter": "W",
+    "adapterpatterns3.LegacyFileWriter": "X",
+    "adapterpatterns3.LoggingDemo": "Y"
+  },
+  "interfaces": {
+    "Logger": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns3.ConsoleLogger:1": "u",
+    "adapterpatterns3.LegacyFileWriter:1": "v",
+    "adapterpatterns3.FileLoggerAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

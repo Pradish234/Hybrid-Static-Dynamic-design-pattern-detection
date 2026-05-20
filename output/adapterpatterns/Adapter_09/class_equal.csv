@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns9.EmailServiceAdapter,adapterpatterns9.HttpReportSender,share_interface:ReportSender

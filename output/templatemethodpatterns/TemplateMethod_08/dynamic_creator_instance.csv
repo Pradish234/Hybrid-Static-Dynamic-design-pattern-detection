@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+templatemethodpatterns8.DocumentExporter:1,DocumentExporter:1,<void>,1
+templatemethodpatterns8.WordExporter:1,WordExporter:1,<void>,1
+templatemethodpatterns8.WordExporter:1,loadContent:1,<void>,1
+templatemethodpatterns8.WordExporter:1,convertFormat:1,<void>,1
+templatemethodpatterns8.DocumentExporter:1,saveToFile:1,<void>,1
+templatemethodpatterns8.DocumentExporter:1,export:1,<void>,1
+templatemethodpatterns8.DocumentExporter:2,DocumentExporter:2,<void>,1
+templatemethodpatterns8.MarkdownExporter:1,MarkdownExporter:1,<void>,1
+templatemethodpatterns8.MarkdownExporter:1,loadContent:1,<void>,1
+templatemethodpatterns8.MarkdownExporter:1,convertFormat:1,<void>,1
+templatemethodpatterns8.DocumentExporter:2,saveToFile:2,<void>,1
+templatemethodpatterns8.DocumentExporter:2,export:2,<void>,1
+templatemethodpatterns8.TemplateDemo8,main:1,<void>,1

@@ -1,0 +1,332 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "statepatterns2.StateDemo2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.statepatterns2.OrderContext:1",
+      "callee_meth": "statepatterns2.OrderContext:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.StateDemo2",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.statepatterns2.OrderContext:1",
+      "caller_meth": "statepatterns2.OrderContext:1",
+      "callee_obj": "v.NewOrderState:1",
+      "callee_meth": "NewOrderState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.OrderContext:1",
+        "callee_obj_raw": "statepatterns2.NewOrderState:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.advance:1",
+      "callee_meth": "advance:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.StateDemo2",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.advance:1",
+      "caller_meth": "advance:1",
+      "callee_obj": "v.next:1",
+      "callee_meth": "next:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.OrderContext:1",
+        "callee_obj_raw": "statepatterns2.NewOrderState:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "w.ProcessingState:1",
+      "callee_meth": "ProcessingState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.NewOrderState:1",
+        "callee_obj_raw": "statepatterns2.ProcessingState:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "u.setState:1",
+      "callee_meth": "setState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.NewOrderState:1",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.advance:2",
+      "callee_meth": "advance:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.StateDemo2",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.advance:2",
+      "caller_meth": "advance:2",
+      "callee_obj": "w.next:1",
+      "callee_meth": "next:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.OrderContext:1",
+        "callee_obj_raw": "statepatterns2.ProcessingState:1"
+      }
+    },
+    {
+      "caller_obj": "w.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "x.ShippedState:1",
+      "callee_meth": "ShippedState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.ProcessingState:1",
+        "callee_obj_raw": "statepatterns2.ShippedState:1"
+      }
+    },
+    {
+      "caller_obj": "w.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "u.setState:2",
+      "callee_meth": "setState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.ProcessingState:1",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.advance:3",
+      "callee_meth": "advance:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.StateDemo2",
+        "callee_obj_raw": "statepatterns2.OrderContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.advance:3",
+      "caller_meth": "advance:3",
+      "callee_obj": "x.next:1",
+      "callee_meth": "next:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns2.OrderContext:1",
+        "callee_obj_raw": "statepatterns2.ShippedState:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "statepatterns2.OrderContext:1",
+        "contained_raw": "statepatterns2.NewOrderState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "statepatterns2.OrderContext:1",
+        "contained_raw": "statepatterns2.ProcessingState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "statepatterns2.OrderContext:1",
+        "contained_raw": "statepatterns2.ShippedState:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.NewOrderState:1",
+      "creator_meth": "NewOrderState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.NewOrderState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.statepatterns2.OrderContext:1",
+      "creator_meth": "statepatterns2.OrderContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ProcessingState:1",
+      "creator_meth": "ProcessingState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.ProcessingState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:1",
+      "creator_meth": "setState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.next:1",
+      "creator_meth": "next:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.NewOrderState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.advance:1",
+      "creator_meth": "advance:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.ShippedState:1",
+      "creator_meth": "ShippedState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.ShippedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:2",
+      "creator_meth": "setState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.next:1",
+      "creator_meth": "next:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.ProcessingState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.advance:2",
+      "creator_meth": "advance:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.next:1",
+      "creator_meth": "next:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.ShippedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.advance:3",
+      "creator_meth": "advance:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.OrderContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns2.StateDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:OrderState"
+    },
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:OrderState"
+    },
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:OrderState"
+    }
+  ],
+  "_source_file": "output\\statepatterns\\State_02\\relations.json"
+}

@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns9.EmailCommand,commandpatterns9.SmsCommand,share_interface:Command

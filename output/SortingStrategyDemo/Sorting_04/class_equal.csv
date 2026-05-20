@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo4.RarCompressionStrategy,SortingStrategyDemo4.ZipCompressionStrategy,share_interface:CompressionStrategy

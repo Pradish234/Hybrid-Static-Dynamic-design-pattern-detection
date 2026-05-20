@@ -1,0 +1,3 @@
+interface,implementation
+PriceCalculator,decoratorpatterns9.BasePriceCalculator
+PriceCalculator,decoratorpatterns9.PriceDecorator

@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns6.ConsoleLogObserver,observerpatterns6.ProgressBarObserver,share_interface:IObserver

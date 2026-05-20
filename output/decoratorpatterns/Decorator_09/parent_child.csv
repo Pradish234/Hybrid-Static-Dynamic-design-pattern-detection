@@ -1,0 +1,3 @@
+parent,child
+PriceDecorator,decoratorpatterns9.SeasonalDiscountDecorator
+PriceDecorator,decoratorpatterns9.CouponDiscountDecorator

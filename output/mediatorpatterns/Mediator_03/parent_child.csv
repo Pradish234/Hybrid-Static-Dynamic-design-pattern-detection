@@ -1,0 +1,3 @@
+parent,child
+User,mediatorpatterns3.DeveloperUser
+User,mediatorpatterns3.TesterUser

@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "ShapeDecorator", "child": "decoratorpatterns4.RedBorderDecorator"},
+    {"parent": "ShapeDecorator", "child": "decoratorpatterns4.FilledDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Shape", "implementation": "decoratorpatterns4.Circle"},
+    {"interface": "Shape", "implementation": "decoratorpatterns4.ShapeDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns4.DecoratorDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns4.DecoratorDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns4.DecoratorDemo4", "caller_meth": "main:1", "callee_obj": "decoratorpatterns4.Circle:1", "callee_meth": "Circle:1"},
+    {"caller_obj": "decoratorpatterns4.DecoratorDemo4", "caller_meth": "main:1", "callee_obj": "decoratorpatterns4.FilledDecorator:1", "callee_meth": "decoratorpatterns4.FilledDecorator:1"},
+    {"caller_obj": "decoratorpatterns4.FilledDecorator:1", "caller_meth": "decoratorpatterns4.FilledDecorator:1", "callee_obj": "decoratorpatterns4.ShapeDecorator:1", "callee_meth": "decoratorpatterns4.ShapeDecorator:1"},
+    {"caller_obj": "decoratorpatterns4.DecoratorDemo4", "caller_meth": "main:1", "callee_obj": "decoratorpatterns4.RedBorderDecorator:1", "callee_meth": "decoratorpatterns4.RedBorderDecorator:1"},
+    {"caller_obj": "decoratorpatterns4.RedBorderDecorator:1", "caller_meth": "decoratorpatterns4.RedBorderDecorator:1", "callee_obj": "decoratorpatterns4.ShapeDecorator:2", "callee_meth": "decoratorpatterns4.ShapeDecorator:2"},
+    {"caller_obj": "decoratorpatterns4.DecoratorDemo4", "caller_meth": "main:1", "callee_obj": "decoratorpatterns4.RedBorderDecorator:1", "callee_meth": "draw:1"},
+    {"caller_obj": "decoratorpatterns4.RedBorderDecorator:1", "caller_meth": "draw:1", "callee_obj": "decoratorpatterns4.ShapeDecorator:2", "callee_meth": "draw:1"},
+    {"caller_obj": "decoratorpatterns4.ShapeDecorator:2", "caller_meth": "draw:1", "callee_obj": "decoratorpatterns4.FilledDecorator:1", "callee_meth": "draw:1"},
+    {"caller_obj": "decoratorpatterns4.FilledDecorator:1", "caller_meth": "draw:1", "callee_obj": "decoratorpatterns4.ShapeDecorator:1", "callee_meth": "draw:2"},
+    {"caller_obj": "decoratorpatterns4.ShapeDecorator:1", "caller_meth": "draw:2", "callee_obj": "decoratorpatterns4.Circle:1", "callee_meth": "draw:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns4.ShapeDecorator:1", "contained_obj": "decoratorpatterns4.Circle:1"},
+    {"container_obj": "decoratorpatterns4.ShapeDecorator:2", "contained_obj": "decoratorpatterns4.FilledDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns4.Circle:1", "creator_meth": "Circle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.ShapeDecorator:1", "creator_meth": "decoratorpatterns4.ShapeDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.FilledDecorator:1", "creator_meth": "decoratorpatterns4.FilledDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.ShapeDecorator:2", "creator_meth": "decoratorpatterns4.ShapeDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.RedBorderDecorator:1", "creator_meth": "decoratorpatterns4.RedBorderDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.Circle:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.ShapeDecorator:1", "creator_meth": "draw:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.FilledDecorator:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.ShapeDecorator:2", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.RedBorderDecorator:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns4.DecoratorDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns4.FilledDecorator", "right": "decoratorpatterns4.RedBorderDecorator", "reason": "share_super:ShapeDecorator"},
+    {"left": "decoratorpatterns4.Circle", "right": "decoratorpatterns4.ShapeDecorator", "reason": "share_interface:Shape"}
+  ]
+}

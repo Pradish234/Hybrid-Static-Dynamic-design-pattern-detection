@@ -1,0 +1,6 @@
+container_obj,contained_obj
+statepatterns4.AudioPlayerContext:1,statepatterns4.StoppedState:1
+statepatterns4.AudioPlayerContext:1,statepatterns4.PlayingState:1
+statepatterns4.AudioPlayerContext:1,statepatterns4.PausedState:1
+statepatterns4.AudioPlayerContext:1,statepatterns4.PlayingState:2
+statepatterns4.AudioPlayerContext:1,statepatterns4.PausedState:2

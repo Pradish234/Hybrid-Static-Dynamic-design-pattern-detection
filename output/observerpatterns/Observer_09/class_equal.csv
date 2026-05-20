@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns9.ControlRoomObserver,observerpatterns9.DashboardObserver,share_interface:IObserver

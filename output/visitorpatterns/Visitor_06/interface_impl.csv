@@ -1,0 +1,4 @@
+interface,implementation
+ItemElement,visitorpatterns6.Cpu
+ItemElement,visitorpatterns6.Keyboard
+ShoppingCartVisitor,visitorpatterns6.DiagnosticsVisitor

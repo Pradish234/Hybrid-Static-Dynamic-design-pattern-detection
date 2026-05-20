@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,commandpatterns10.CommandDemo10,main:1
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.Printer:1,Printer:1
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.PrintInvoker:1,PrintInvoker:1
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.PrintCommand:1,commandpatterns10.PrintCommand:1
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.PrintInvoker:1,submit:1
+commandpatterns10.PrintInvoker:1,submit:1,commandpatterns10.PrintCommand:1,execute:1
+commandpatterns10.PrintCommand:1,execute:1,commandpatterns10.Printer:1,printDocument:1
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.PrintCommand:2,commandpatterns10.PrintCommand:2
+commandpatterns10.CommandDemo10,main:1,commandpatterns10.PrintInvoker:1,submit:2
+commandpatterns10.PrintInvoker:1,submit:2,commandpatterns10.PrintCommand:2,execute:2
+commandpatterns10.PrintCommand:2,execute:2,commandpatterns10.Printer:1,printDocument:2

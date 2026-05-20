@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns4.ExpensiveObjectProxy:1,ExpensiveObjectProxy:1,<void>,1
+proxypatterns4.RealExpensiveObject:1,proxypatterns4.RealExpensiveObject:1,<void>,1
+proxypatterns4.RealExpensiveObject:1,process:1,<void>,1
+proxypatterns4.ExpensiveObjectProxy:1,process:1,<void>,1
+proxypatterns4.RealExpensiveObject:1,process:2,<void>,1
+proxypatterns4.ExpensiveObjectProxy:1,process:2,<void>,1
+proxypatterns4.ProxyDemo4,main:1,<void>,1

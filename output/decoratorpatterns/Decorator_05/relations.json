@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "LoggerDecorator", "child": "decoratorpatterns5.TimestampLogger"},
+    {"parent": "LoggerDecorator", "child": "decoratorpatterns5.LevelLogger"}
+  ],
+  "interface_implementation": [
+    {"interface": "Logger", "implementation": "decoratorpatterns5.ConsoleLogger"},
+    {"interface": "Logger", "implementation": "decoratorpatterns5.LoggerDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns5.DecoratorDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns5.DecoratorDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns5.DecoratorDemo5", "caller_meth": "main:1", "callee_obj": "decoratorpatterns5.ConsoleLogger:1", "callee_meth": "ConsoleLogger:1"},
+    {"caller_obj": "decoratorpatterns5.DecoratorDemo5", "caller_meth": "main:1", "callee_obj": "decoratorpatterns5.TimestampLogger:1", "callee_meth": "decoratorpatterns5.TimestampLogger:1"},
+    {"caller_obj": "decoratorpatterns5.TimestampLogger:1", "caller_meth": "decoratorpatterns5.TimestampLogger:1", "callee_obj": "decoratorpatterns5.LoggerDecorator:1", "callee_meth": "decoratorpatterns5.LoggerDecorator:1"},
+    {"caller_obj": "decoratorpatterns5.DecoratorDemo5", "caller_meth": "main:1", "callee_obj": "decoratorpatterns5.LevelLogger:1", "callee_meth": "decoratorpatterns5.LevelLogger:1"},
+    {"caller_obj": "decoratorpatterns5.LevelLogger:1", "caller_meth": "decoratorpatterns5.LevelLogger:1", "callee_obj": "decoratorpatterns5.LoggerDecorator:2", "callee_meth": "decoratorpatterns5.LoggerDecorator:2"},
+    {"caller_obj": "decoratorpatterns5.DecoratorDemo5", "caller_meth": "main:1", "callee_obj": "decoratorpatterns5.LevelLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "decoratorpatterns5.LevelLogger:1", "caller_meth": "log:1", "callee_obj": "decoratorpatterns5.LoggerDecorator:2", "callee_meth": "log:1"},
+    {"caller_obj": "decoratorpatterns5.LoggerDecorator:2", "caller_meth": "log:1", "callee_obj": "decoratorpatterns5.TimestampLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "decoratorpatterns5.TimestampLogger:1", "caller_meth": "log:1", "callee_obj": "decoratorpatterns5.LoggerDecorator:1", "callee_meth": "log:2"},
+    {"caller_obj": "decoratorpatterns5.LoggerDecorator:1", "caller_meth": "log:2", "callee_obj": "decoratorpatterns5.ConsoleLogger:1", "callee_meth": "log:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns5.LoggerDecorator:1", "contained_obj": "decoratorpatterns5.ConsoleLogger:1"},
+    {"container_obj": "decoratorpatterns5.LoggerDecorator:2", "contained_obj": "decoratorpatterns5.TimestampLogger:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns5.ConsoleLogger:1", "creator_meth": "ConsoleLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LoggerDecorator:1", "creator_meth": "decoratorpatterns5.LoggerDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.TimestampLogger:1", "creator_meth": "decoratorpatterns5.TimestampLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LoggerDecorator:2", "creator_meth": "decoratorpatterns5.LoggerDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LevelLogger:1", "creator_meth": "decoratorpatterns5.LevelLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.ConsoleLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LoggerDecorator:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.TimestampLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LoggerDecorator:2", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.LevelLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns5.DecoratorDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns5.ConsoleLogger", "right": "decoratorpatterns5.LoggerDecorator", "reason": "share_interface:Logger"},
+    {"left": "decoratorpatterns5.LevelLogger", "right": "decoratorpatterns5.TimestampLogger", "reason": "share_super:LoggerDecorator"}
+  ]
+}

@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns1.VegMealBuilder:1,builderpatterns1.Meal:1
+builderpatterns1.MealDirector:1,builderpatterns1.VegMealBuilder:1

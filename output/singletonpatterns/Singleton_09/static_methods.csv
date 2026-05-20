@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns9.AuditTrail,getInstance
+singletonpatterns9.SingletonDemo9,main

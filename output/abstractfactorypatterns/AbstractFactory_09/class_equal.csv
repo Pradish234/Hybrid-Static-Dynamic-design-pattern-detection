@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns9.DesertWorldFactory,abstractfactorypatterns9.ForestWorldFactory,share_interface:WorldFactory
+abstractfactorypatterns9.DesertEnemy,abstractfactorypatterns9.ForestEnemy,share_interface:Enemy
+abstractfactorypatterns9.DesertTerrain,abstractfactorypatterns9.ForestTerrain,share_interface:Terrain

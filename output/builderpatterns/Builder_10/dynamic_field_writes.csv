@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns10.ErrorNotificationBuilder:1,builderpatterns10.Notification:1
+builderpatterns10.NotificationDirector:1,builderpatterns10.ErrorNotificationBuilder:1

@@ -1,0 +1,3 @@
+parent,child
+FormatterCreator,factorymethodpatterns10.JsonFormatterCreator
+FormatterCreator,factorymethodpatterns10.XmlFormatterCreator

@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "0": "U",
+    "1": "V",
+    "2": "W",
+    "3": "X",
+    "<void>": "Y",
+    "false": "Z",
+    "iteratorpatterns5.BookCollection": "A",
+    "iteratorpatterns5.BookIterator": "B",
+    "iteratorpatterns5.IteratorDemo5": "C",
+    "java.lang.String[3] (id=30)": "D",
+    "true": "E"
+  },
+  "interfaces": {
+    "MyCollection": "∧F",
+    "MyIterator": "∧G"
+  },
+  "objects": {
+    "iteratorpatterns5.BookCollection:1": "u",
+    "iteratorpatterns5.BookIterator:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

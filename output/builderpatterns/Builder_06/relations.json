@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "SmartphoneBuilder", "implementation": "builderpatterns6.BudgetPhoneBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns6.BuilderDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns6.BuilderDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns6.BuilderDemo6", "caller_meth": "main:1", "callee_obj": "builderpatterns6.BudgetPhoneBuilder:1", "callee_meth": "BudgetPhoneBuilder:1"},
+    {"caller_obj": "builderpatterns6.BudgetPhoneBuilder:1", "caller_meth": "BudgetPhoneBuilder:1", "callee_obj": "builderpatterns6.Smartphone:1", "callee_meth": "Smartphone:1"},
+    {"caller_obj": "builderpatterns6.BuilderDemo6", "caller_meth": "main:1", "callee_obj": "builderpatterns6.SmartphoneDirector:1", "callee_meth": "builderpatterns6.SmartphoneDirector:1"},
+    {"caller_obj": "builderpatterns6.BuilderDemo6", "caller_meth": "main:1", "callee_obj": "builderpatterns6.SmartphoneDirector:1", "callee_meth": "assemblePhone:1"},
+    {"caller_obj": "builderpatterns6.SmartphoneDirector:1", "caller_meth": "assemblePhone:1", "callee_obj": "builderpatterns6.BudgetPhoneBuilder:1", "callee_meth": "buildScreen:1"},
+    {"caller_obj": "builderpatterns6.BudgetPhoneBuilder:1", "caller_meth": "buildScreen:1", "callee_obj": "builderpatterns6.Smartphone:1", "callee_meth": "setScreen:1"},
+    {"caller_obj": "builderpatterns6.SmartphoneDirector:1", "caller_meth": "assemblePhone:1", "callee_obj": "builderpatterns6.BudgetPhoneBuilder:1", "callee_meth": "buildBattery:1"},
+    {"caller_obj": "builderpatterns6.BudgetPhoneBuilder:1", "caller_meth": "buildBattery:1", "callee_obj": "builderpatterns6.Smartphone:1", "callee_meth": "setBattery:1"},
+    {"caller_obj": "builderpatterns6.BuilderDemo6", "caller_meth": "main:1", "callee_obj": "builderpatterns6.BudgetPhoneBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns6.BuilderDemo6", "caller_meth": "main:1", "callee_obj": "builderpatterns6.Smartphone:1", "callee_meth": "specs:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns6.BudgetPhoneBuilder:1", "contained_obj": "builderpatterns6.Smartphone:1"},
+    {"container_obj": "builderpatterns6.SmartphoneDirector:1", "contained_obj": "builderpatterns6.BudgetPhoneBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns6.Smartphone:1", "creator_meth": "Smartphone:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.BudgetPhoneBuilder:1", "creator_meth": "BudgetPhoneBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.SmartphoneDirector:1", "creator_meth": "builderpatterns6.SmartphoneDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.Smartphone:1", "creator_meth": "setScreen:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.BudgetPhoneBuilder:1", "creator_meth": "buildScreen:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.Smartphone:1", "creator_meth": "setBattery:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.BudgetPhoneBuilder:1", "creator_meth": "buildBattery:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.SmartphoneDirector:1", "creator_meth": "assemblePhone:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.BudgetPhoneBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns6.Smartphone:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.Smartphone:1", "creator_meth": "specs:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns6.BuilderDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

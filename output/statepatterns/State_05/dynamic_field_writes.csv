@@ -1,0 +1,8 @@
+container_obj,contained_obj
+statepatterns5.VendingMachineContext:1,statepatterns5.NoCoinState:1
+statepatterns5.VendingMachineContext:1,statepatterns5.HasCoinState:1
+statepatterns5.VendingMachineContext:1,statepatterns5.DispensingState:1
+statepatterns5.VendingMachineContext:1,statepatterns5.NoCoinState:2
+statepatterns5.VendingMachineContext:1,statepatterns5.HasCoinState:2
+statepatterns5.VendingMachineContext:1,statepatterns5.DispensingState:2
+statepatterns5.VendingMachineContext:1,statepatterns5.NoCoinState:3

@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "PCBuilder", "implementation": "builderpatterns8.OfficePCBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns8.BuilderDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns8.BuilderDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns8.BuilderDemo8", "caller_meth": "main:1", "callee_obj": "builderpatterns8.OfficePCBuilder:1", "callee_meth": "OfficePCBuilder:1"},
+    {"caller_obj": "builderpatterns8.OfficePCBuilder:1", "caller_meth": "OfficePCBuilder:1", "callee_obj": "builderpatterns8.PCConfig:1", "callee_meth": "PCConfig:1"},
+    {"caller_obj": "builderpatterns8.BuilderDemo8", "caller_meth": "main:1", "callee_obj": "builderpatterns8.PCDirector:1", "callee_meth": "builderpatterns8.PCDirector:1"},
+    {"caller_obj": "builderpatterns8.BuilderDemo8", "caller_meth": "main:1", "callee_obj": "builderpatterns8.PCDirector:1", "callee_meth": "setupPC:1"},
+    {"caller_obj": "builderpatterns8.PCDirector:1", "caller_meth": "setupPC:1", "callee_obj": "builderpatterns8.OfficePCBuilder:1", "callee_meth": "installOs:1"},
+    {"caller_obj": "builderpatterns8.OfficePCBuilder:1", "caller_meth": "installOs:1", "callee_obj": "builderpatterns8.PCConfig:1", "callee_meth": "setOs:1"},
+    {"caller_obj": "builderpatterns8.PCDirector:1", "caller_meth": "setupPC:1", "callee_obj": "builderpatterns8.OfficePCBuilder:1", "callee_meth": "installGpu:1"},
+    {"caller_obj": "builderpatterns8.OfficePCBuilder:1", "caller_meth": "installGpu:1", "callee_obj": "builderpatterns8.PCConfig:1", "callee_meth": "setGpu:1"},
+    {"caller_obj": "builderpatterns8.BuilderDemo8", "caller_meth": "main:1", "callee_obj": "builderpatterns8.OfficePCBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns8.BuilderDemo8", "caller_meth": "main:1", "callee_obj": "builderpatterns8.PCConfig:1", "callee_meth": "print:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns8.OfficePCBuilder:1", "contained_obj": "builderpatterns8.PCConfig:1"},
+    {"container_obj": "builderpatterns8.PCDirector:1", "contained_obj": "builderpatterns8.OfficePCBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns8.PCConfig:1", "creator_meth": "PCConfig:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.OfficePCBuilder:1", "creator_meth": "OfficePCBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.PCDirector:1", "creator_meth": "builderpatterns8.PCDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.PCConfig:1", "creator_meth": "setOs:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.OfficePCBuilder:1", "creator_meth": "installOs:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.PCConfig:1", "creator_meth": "setGpu:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.OfficePCBuilder:1", "creator_meth": "installGpu:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.PCDirector:1", "creator_meth": "setupPC:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.OfficePCBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns8.PCConfig:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.PCConfig:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns8.BuilderDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

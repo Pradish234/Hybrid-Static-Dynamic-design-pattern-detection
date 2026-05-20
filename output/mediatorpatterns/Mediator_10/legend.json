@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "User": "V",
+    "java.util.ArrayList (id=31)": "W",
+    "mediatorpatterns10.GroupChatMediator": "X",
+    "mediatorpatterns10.GroupUser": "Y",
+    "mediatorpatterns10.MediatorDemo10": "Z",
+    "mediatorpatterns10.User": "A"
+  },
+  "interfaces": {
+    "ChatMediator": "∧B"
+  },
+  "objects": {
+    "mediatorpatterns10.GroupChatMediator:1": "u",
+    "mediatorpatterns10.GroupUser:1": "v",
+    "mediatorpatterns10.User:1": "w",
+    "mediatorpatterns10.GroupUser:2": "x",
+    "mediatorpatterns10.User:2": "y",
+    "mediatorpatterns10.GroupUser:3": "z",
+    "mediatorpatterns10.User:3": "a"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

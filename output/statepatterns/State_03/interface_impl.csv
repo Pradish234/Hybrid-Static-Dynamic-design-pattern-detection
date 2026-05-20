@@ -1,0 +1,4 @@
+interface,implementation
+LightState,statepatterns3.RedState
+LightState,statepatterns3.GreenState
+LightState,statepatterns3.YellowState

@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns4.ShapeDecorator:1,decoratorpatterns4.Circle:1
+decoratorpatterns4.ShapeDecorator:2,decoratorpatterns4.FilledDecorator:1

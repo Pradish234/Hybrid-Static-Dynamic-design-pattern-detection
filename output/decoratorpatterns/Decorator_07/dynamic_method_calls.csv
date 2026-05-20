@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns7.DecoratorDemo7,main:1
+decoratorpatterns7.DecoratorDemo7,main:1,decoratorpatterns7.PlainText:1,decoratorpatterns7.PlainText:1
+decoratorpatterns7.DecoratorDemo7,main:1,decoratorpatterns7.UnderlineDecorator:1,decoratorpatterns7.UnderlineDecorator:1
+decoratorpatterns7.UnderlineDecorator:1,decoratorpatterns7.UnderlineDecorator:1,decoratorpatterns7.TextDecorator:1,decoratorpatterns7.TextDecorator:1
+decoratorpatterns7.DecoratorDemo7,main:1,decoratorpatterns7.BoldDecorator:1,decoratorpatterns7.BoldDecorator:1
+decoratorpatterns7.BoldDecorator:1,decoratorpatterns7.BoldDecorator:1,decoratorpatterns7.TextDecorator:2,decoratorpatterns7.TextDecorator:2
+decoratorpatterns7.DecoratorDemo7,main:1,decoratorpatterns7.BoldDecorator:1,render:1
+decoratorpatterns7.BoldDecorator:1,render:1,decoratorpatterns7.TextDecorator:2,render:1
+decoratorpatterns7.TextDecorator:2,render:1,decoratorpatterns7.UnderlineDecorator:1,render:1
+decoratorpatterns7.UnderlineDecorator:1,render:1,decoratorpatterns7.TextDecorator:1,render:2
+decoratorpatterns7.TextDecorator:1,render:2,decoratorpatterns7.PlainText:1,render:1

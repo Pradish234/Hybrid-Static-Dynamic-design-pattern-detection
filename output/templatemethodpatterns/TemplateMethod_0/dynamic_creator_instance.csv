@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+templatemethodpatterns2.Beverage:1,Beverage:1,<void>,1
+templatemethodpatterns2.Tea:1,Tea:1,<void>,1
+templatemethodpatterns2.Beverage:1,boilWater:1,<void>,1
+templatemethodpatterns2.Tea:1,brew:1,<void>,1
+templatemethodpatterns2.Beverage:1,pourInCup:1,<void>,1
+templatemethodpatterns2.Tea:1,addIngredients:1,<void>,1
+templatemethodpatterns2.Beverage:1,prepare:1,<void>,1
+templatemethodpatterns2.Beverage:2,Beverage:2,<void>,1
+templatemethodpatterns2.Coffee:1,Coffee:1,<void>,1
+templatemethodpatterns2.Beverage:2,boilWater:2,<void>,1
+templatemethodpatterns2.Coffee:1,brew:1,<void>,1
+templatemethodpatterns2.Beverage:2,pourInCup:2,<void>,1
+templatemethodpatterns2.Coffee:1,addIngredients:1,<void>,1
+templatemethodpatterns2.Beverage:2,prepare:2,<void>,1
+templatemethodpatterns2.TemplateDemo2,main:1,<void>,1

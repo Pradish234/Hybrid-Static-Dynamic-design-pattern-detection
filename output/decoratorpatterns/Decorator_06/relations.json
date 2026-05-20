@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "TicketDecorator", "child": "decoratorpatterns6.MealDecorator"},
+    {"parent": "TicketDecorator", "child": "decoratorpatterns6.SeatUpgradeDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Ticket", "implementation": "decoratorpatterns6.BasicTicket"},
+    {"interface": "Ticket", "implementation": "decoratorpatterns6.TicketDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns6.DecoratorDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns6.DecoratorDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns6.DecoratorDemo6", "caller_meth": "main:1", "callee_obj": "decoratorpatterns6.BasicTicket:1", "callee_meth": "BasicTicket:1"},
+    {"caller_obj": "decoratorpatterns6.DecoratorDemo6", "caller_meth": "main:1", "callee_obj": "decoratorpatterns6.MealDecorator:1", "callee_meth": "decoratorpatterns6.MealDecorator:1"},
+    {"caller_obj": "decoratorpatterns6.MealDecorator:1", "caller_meth": "decoratorpatterns6.MealDecorator:1", "callee_obj": "decoratorpatterns6.TicketDecorator:1", "callee_meth": "decoratorpatterns6.TicketDecorator:1"},
+    {"caller_obj": "decoratorpatterns6.DecoratorDemo6", "caller_meth": "main:1", "callee_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "callee_meth": "decoratorpatterns6.SeatUpgradeDecorator:1"},
+    {"caller_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "caller_meth": "decoratorpatterns6.SeatUpgradeDecorator:1", "callee_obj": "decoratorpatterns6.TicketDecorator:2", "callee_meth": "decoratorpatterns6.TicketDecorator:2"},
+    {"caller_obj": "decoratorpatterns6.DecoratorDemo6", "caller_meth": "main:1", "callee_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "callee_meth": "price:1"},
+    {"caller_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "caller_meth": "price:1", "callee_obj": "decoratorpatterns6.TicketDecorator:2", "callee_meth": "price:1"},
+    {"caller_obj": "decoratorpatterns6.TicketDecorator:2", "caller_meth": "price:1", "callee_obj": "decoratorpatterns6.MealDecorator:1", "callee_meth": "price:1"},
+    {"caller_obj": "decoratorpatterns6.MealDecorator:1", "caller_meth": "price:1", "callee_obj": "decoratorpatterns6.TicketDecorator:1", "callee_meth": "price:2"},
+    {"caller_obj": "decoratorpatterns6.TicketDecorator:1", "caller_meth": "price:2", "callee_obj": "decoratorpatterns6.BasicTicket:1", "callee_meth": "price:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns6.TicketDecorator:1", "contained_obj": "decoratorpatterns6.BasicTicket:1"},
+    {"container_obj": "decoratorpatterns6.TicketDecorator:2", "contained_obj": "decoratorpatterns6.MealDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns6.BasicTicket:1", "creator_meth": "BasicTicket:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.TicketDecorator:1", "creator_meth": "decoratorpatterns6.TicketDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.MealDecorator:1", "creator_meth": "decoratorpatterns6.MealDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.TicketDecorator:2", "creator_meth": "decoratorpatterns6.TicketDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "creator_meth": "decoratorpatterns6.SeatUpgradeDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.BasicTicket:1", "creator_meth": "price:1", "instance_obj": "100.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.TicketDecorator:1", "creator_meth": "price:2", "instance_obj": "100.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.MealDecorator:1", "creator_meth": "price:1", "instance_obj": "130.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.TicketDecorator:2", "creator_meth": "price:1", "instance_obj": "130.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.SeatUpgradeDecorator:1", "creator_meth": "price:1", "instance_obj": "180.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns6.DecoratorDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns6.BasicTicket", "right": "decoratorpatterns6.TicketDecorator", "reason": "share_interface:Ticket"},
+    {"left": "decoratorpatterns6.MealDecorator", "right": "decoratorpatterns6.SeatUpgradeDecorator", "reason": "share_super:TicketDecorator"}
+  ]
+}

@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns5.AuthorResource,bridgepatterns5.BookResource,share_interface:Resource

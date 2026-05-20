@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "25.0": "U",
+    "77.0": "V",
+    "<void>": "W",
+    "adapterpatterns7.DigitalThermometer": "X",
+    "adapterpatterns7.FahrenheitAdapter": "Y",
+    "adapterpatterns7.LegacyFahrenheitSensor": "Z",
+    "adapterpatterns7.TemperatureDemo": "A"
+  },
+  "interfaces": {
+    "TemperatureReader": "∧B"
+  },
+  "objects": {
+    "adapterpatterns7.DigitalThermometer:1": "u",
+    "adapterpatterns7.LegacyFahrenheitSensor:1": "v",
+    "adapterpatterns7.FahrenheitAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

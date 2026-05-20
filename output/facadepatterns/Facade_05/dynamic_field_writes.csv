@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns5.RestaurantFacade:1,facadepatterns5.Kitchen:1
+facadepatterns5.RestaurantFacade:1,facadepatterns5.Billing:1
+facadepatterns5.RestaurantFacade:1,facadepatterns5.Serving:1

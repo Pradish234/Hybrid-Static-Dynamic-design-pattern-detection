@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "DocumentExporter": "V",
+    "templatemethodpatterns8.DocumentExporter": "W",
+    "templatemethodpatterns8.MarkdownExporter": "X",
+    "templatemethodpatterns8.TemplateDemo8": "Y",
+    "templatemethodpatterns8.WordExporter": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns8.WordExporter:1": "u",
+    "templatemethodpatterns8.DocumentExporter:1": "v",
+    "templatemethodpatterns8.MarkdownExporter:1": "w",
+    "templatemethodpatterns8.DocumentExporter:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

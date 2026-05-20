@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns1.MacButton,abstractfactorypatterns1.WinButton,share_interface:Button
+abstractfactorypatterns1.MacFactory,abstractfactorypatterns1.WinFactory,share_interface:GUIFactory
+abstractfactorypatterns1.MacCheckbox,abstractfactorypatterns1.WinCheckbox,share_interface:Checkbox

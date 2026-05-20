@@ -1,0 +1,204 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "interpreterpatterns7.InterpreterDemo7"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.interpreterpatterns7.StringVar:1",
+      "callee_meth": "interpreterpatterns7.StringVar:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.InterpreterDemo7",
+        "callee_obj_raw": "interpreterpatterns7.StringVar:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.interpreterpatterns7.LiteralString:1",
+      "callee_meth": "interpreterpatterns7.LiteralString:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.InterpreterDemo7",
+        "callee_obj_raw": "interpreterpatterns7.LiteralString:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.interpreterpatterns7.AddLengthExpr:1",
+      "callee_meth": "interpreterpatterns7.AddLengthExpr:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.InterpreterDemo7",
+        "callee_obj_raw": "interpreterpatterns7.AddLengthExpr:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.interpret:1",
+      "callee_meth": "interpret:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.InterpreterDemo7",
+        "callee_obj_raw": "interpreterpatterns7.AddLengthExpr:1"
+      }
+    },
+    {
+      "caller_obj": "w.interpret:1",
+      "caller_meth": "interpret:1",
+      "callee_obj": "u.interpret:1",
+      "callee_meth": "interpret:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "callee_obj_raw": "interpreterpatterns7.StringVar:1"
+      }
+    },
+    {
+      "caller_obj": "w.interpret:1",
+      "caller_meth": "interpret:1",
+      "callee_obj": "v.interpret:1",
+      "callee_meth": "interpret:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "callee_obj_raw": "interpreterpatterns7.LiteralString:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "contained_raw": "interpreterpatterns7.StringVar:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "contained_raw": "interpreterpatterns7.LiteralString:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.interpreterpatterns7.StringVar:1",
+      "creator_meth": "interpreterpatterns7.StringVar:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.StringVar:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.interpreterpatterns7.LiteralString:1",
+      "creator_meth": "interpreterpatterns7.LiteralString:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.LiteralString:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.interpreterpatterns7.AddLengthExpr:1",
+      "creator_meth": "interpreterpatterns7.AddLengthExpr:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.interpret:1",
+      "creator_meth": "interpret:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.StringVar:1",
+        "instance_raw": "7"
+      }
+    },
+    {
+      "creator_obj": "v.interpret:1",
+      "creator_meth": "interpret:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.LiteralString:1",
+        "instance_raw": "2"
+      }
+    },
+    {
+      "creator_obj": "w.interpret:1",
+      "creator_meth": "interpret:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.AddLengthExpr:1",
+        "instance_raw": "9"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns7.InterpreterDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_interface:StringExpr"
+    },
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_interface:StringExpr"
+    },
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:StringExpr"
+    }
+  ],
+  "_source_file": "output\\interpreterpatterns\\Interpreter_07\\relations.json"
+}

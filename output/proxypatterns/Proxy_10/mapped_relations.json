@@ -1,0 +1,162 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Y",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns10.ProxyDemo10"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ChatServerProxy:1",
+      "callee_meth": "ChatServerProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns10.ProxyDemo10",
+        "callee_obj_raw": "proxypatterns10.ChatServerProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.ChatServerProxy:1",
+      "caller_meth": "ChatServerProxy:1",
+      "callee_obj": "v.RealChatServer:1",
+      "callee_meth": "RealChatServer:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns10.ChatServerProxy:1",
+        "callee_obj_raw": "proxypatterns10.RealChatServer:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.sendMessage:1",
+      "callee_meth": "sendMessage:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns10.ProxyDemo10",
+        "callee_obj_raw": "proxypatterns10.ChatServerProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "v.sendMessage:1",
+      "callee_meth": "sendMessage:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns10.ChatServerProxy:1",
+        "callee_obj_raw": "proxypatterns10.RealChatServer:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.sendMessage:2",
+      "callee_meth": "sendMessage:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns10.ProxyDemo10",
+        "callee_obj_raw": "proxypatterns10.ChatServerProxy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns10.ChatServerProxy:1",
+        "contained_raw": "proxypatterns10.RealChatServer:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.RealChatServer:1",
+      "creator_meth": "RealChatServer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.RealChatServer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ChatServerProxy:1",
+      "creator_meth": "ChatServerProxy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.ChatServerProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.sendMessage:1",
+      "creator_meth": "sendMessage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.RealChatServer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:1",
+      "creator_meth": "sendMessage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.ChatServerProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:2",
+      "creator_meth": "sendMessage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.ChatServerProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns10.ProxyDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:ChatServer"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_10\\relations.json"
+}

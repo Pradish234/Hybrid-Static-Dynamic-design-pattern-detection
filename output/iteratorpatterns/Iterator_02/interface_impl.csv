@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns2.ReverseNameCollection
+MyIterator,iteratorpatterns2.ReverseNameIterator

@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns6.ServiceRegistry,getInstance
+singletonpatterns6.SingletonDemo6,main

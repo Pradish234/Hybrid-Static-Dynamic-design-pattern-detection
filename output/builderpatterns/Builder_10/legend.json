@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns10.BuilderDemo10": "V",
+    "builderpatterns10.ErrorNotificationBuilder": "W",
+    "builderpatterns10.Notification": "X",
+    "builderpatterns10.NotificationDirector": "Y"
+  },
+  "interfaces": {
+    "NotificationBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns10.ErrorNotificationBuilder:1": "u",
+    "builderpatterns10.Notification:1": "v",
+    "builderpatterns10.NotificationDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

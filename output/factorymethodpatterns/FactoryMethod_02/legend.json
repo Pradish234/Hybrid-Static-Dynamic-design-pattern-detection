@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Logistics": "V",
+    "factorymethodpatterns2.FactoryMethodDemo2": "W",
+    "factorymethodpatterns2.Logistics": "X",
+    "factorymethodpatterns2.RoadLogistics": "Y",
+    "factorymethodpatterns2.SeaLogistics": "Z",
+    "factorymethodpatterns2.Ship": "A",
+    "factorymethodpatterns2.Truck": "B"
+  },
+  "interfaces": {
+    "Transport": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns2.RoadLogistics:1": "u",
+    "factorymethodpatterns2.Logistics:1": "v",
+    "factorymethodpatterns2.SeaLogistics:1": "w",
+    "factorymethodpatterns2.Logistics:2": "x",
+    "factorymethodpatterns2.Truck:1": "y",
+    "factorymethodpatterns2.Ship:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

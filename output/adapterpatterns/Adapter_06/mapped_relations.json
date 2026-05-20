@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns6.ExportDemo"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.JsonExporter:1",
+      "callee_meth": "JsonExporter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.ExportDemo",
+        "callee_obj_raw": "adapterpatterns6.JsonExporter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.ExportDemo",
+        "callee_obj_raw": "adapterpatterns6.JsonExporter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LegacyCsvLibrary:1",
+      "callee_meth": "LegacyCsvLibrary:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.ExportDemo",
+        "callee_obj_raw": "adapterpatterns6.LegacyCsvLibrary:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.adapterpatterns6.CsvExporterAdapter:1",
+      "callee_meth": "adapterpatterns6.CsvExporterAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.ExportDemo",
+        "callee_obj_raw": "adapterpatterns6.CsvExporterAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.ExportDemo",
+        "callee_obj_raw": "adapterpatterns6.CsvExporterAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "w.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "v.writeCsv:1",
+      "callee_meth": "writeCsv:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns6.CsvExporterAdapter:1",
+        "callee_obj_raw": "adapterpatterns6.LegacyCsvLibrary:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "adapterpatterns6.CsvExporterAdapter:1",
+        "contained_raw": "adapterpatterns6.LegacyCsvLibrary:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.JsonExporter:1",
+      "creator_meth": "JsonExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.JsonExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.JsonExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LegacyCsvLibrary:1",
+      "creator_meth": "LegacyCsvLibrary:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.LegacyCsvLibrary:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.adapterpatterns6.CsvExporterAdapter:1",
+      "creator_meth": "adapterpatterns6.CsvExporterAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.CsvExporterAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.writeCsv:1",
+      "creator_meth": "writeCsv:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.LegacyCsvLibrary:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.CsvExporterAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns6.ExportDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:DataExporter"
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter_06\\relations.json"
+}

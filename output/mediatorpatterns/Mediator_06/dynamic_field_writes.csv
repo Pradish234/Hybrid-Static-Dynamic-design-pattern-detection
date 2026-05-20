@@ -1,0 +1,4 @@
+container_obj,contained_obj
+mediatorpatterns6.NotificationMediator:1,java.util.ArrayList (id=32)
+mediatorpatterns6.User:1,mediatorpatterns6.NotificationMediator:1
+mediatorpatterns6.User:2,mediatorpatterns6.NotificationMediator:1

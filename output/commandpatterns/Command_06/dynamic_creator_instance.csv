@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns6.Chef:1,Chef:1,<void>,1
+commandpatterns6.Waiter:1,Waiter:1,<void>,1
+commandpatterns6.PizzaOrderCommand:1,commandpatterns6.PizzaOrderCommand:1,<void>,1
+commandpatterns6.Chef:1,cookPizza:1,<void>,1
+commandpatterns6.PizzaOrderCommand:1,execute:1,<void>,1
+commandpatterns6.Waiter:1,takeOrder:1,<void>,1
+commandpatterns6.PastaOrderCommand:1,commandpatterns6.PastaOrderCommand:1,<void>,1
+commandpatterns6.Chef:1,cookPasta:1,<void>,1
+commandpatterns6.PastaOrderCommand:1,execute:1,<void>,1
+commandpatterns6.Waiter:1,takeOrder:2,<void>,1
+commandpatterns6.CommandDemo6,main:1,<void>,1

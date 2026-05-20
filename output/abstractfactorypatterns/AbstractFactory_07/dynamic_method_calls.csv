@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns7.DatabaseDemo,main:1
+abstractfactorypatterns7.DatabaseDemo,main:1,abstractfactorypatterns7.MySqlFactory:1,MySqlFactory:1
+abstractfactorypatterns7.DatabaseDemo,main:1,abstractfactorypatterns7.MySqlFactory:1,createConnection:1
+abstractfactorypatterns7.MySqlFactory:1,createConnection:1,abstractfactorypatterns7.MySqlConnection:1,MySqlConnection:1
+abstractfactorypatterns7.DatabaseDemo,main:1,abstractfactorypatterns7.MySqlFactory:1,createCommand:1
+abstractfactorypatterns7.MySqlFactory:1,createCommand:1,abstractfactorypatterns7.MySqlCommand:1,MySqlCommand:1
+abstractfactorypatterns7.DatabaseDemo,main:1,abstractfactorypatterns7.MySqlConnection:1,connect:1
+abstractfactorypatterns7.DatabaseDemo,main:1,abstractfactorypatterns7.MySqlCommand:1,execute:1

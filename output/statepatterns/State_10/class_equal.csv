@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns10.HardLevel,statepatterns10.MediumLevel,share_interface:LevelState
+statepatterns10.EasyLevel,statepatterns10.HardLevel,share_interface:LevelState
+statepatterns10.EasyLevel,statepatterns10.MediumLevel,share_interface:LevelState

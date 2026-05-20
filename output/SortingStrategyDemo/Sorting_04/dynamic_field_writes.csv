@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo4.CompressionContext:1,SortingStrategyDemo4.ZipCompressionStrategy:1
+SortingStrategyDemo4.CompressionContext:1,SortingStrategyDemo4.RarCompressionStrategy:1

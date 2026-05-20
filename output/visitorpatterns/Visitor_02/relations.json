@@ -1,0 +1,76 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ItemElement", "implementation": "visitorpatterns2.Book"},
+    {"interface": "ItemElement", "implementation": "visitorpatterns2.Fruit"},
+    {"interface": "ShoppingCartVisitor", "implementation": "visitorpatterns2.DiscountVisitor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "visitorpatterns2.VisitorDemo2", "method": "calculateTotal"},
+    {"class": "visitorpatterns2.VisitorDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "visitorpatterns2.VisitorDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.Book:1", "callee_meth": "visitorpatterns2.Book:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.Book:2", "callee_meth": "visitorpatterns2.Book:2"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.Fruit:1", "callee_meth": "visitorpatterns2.Fruit:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.Fruit:2", "callee_meth": "visitorpatterns2.Fruit:2"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.DiscountVisitor:1", "callee_meth": "DiscountVisitor:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "main:1", "callee_obj": "visitorpatterns2.VisitorDemo2", "callee_meth": "calculateTotal:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "calculateTotal:1", "callee_obj": "visitorpatterns2.Book:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns2.Book:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns2.DiscountVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns2.Book:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns2.Book:1", "callee_meth": "getIsbn:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "calculateTotal:1", "callee_obj": "visitorpatterns2.Book:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns2.Book:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns2.DiscountVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns2.Book:2", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns2.Book:2", "callee_meth": "getIsbn:2"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "calculateTotal:1", "callee_obj": "visitorpatterns2.Fruit:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns2.Fruit:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns2.DiscountVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns2.Fruit:1", "callee_meth": "getPricePerKg:1"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns2.Fruit:1", "callee_meth": "getWeightInKg:1"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns2.Fruit:1", "callee_meth": "getName:1"},
+    {"caller_obj": "visitorpatterns2.VisitorDemo2", "caller_meth": "calculateTotal:1", "callee_obj": "visitorpatterns2.Fruit:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns2.Fruit:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns2.DiscountVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns2.Fruit:2", "callee_meth": "getPricePerKg:2"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns2.Fruit:2", "callee_meth": "getWeightInKg:2"},
+    {"caller_obj": "visitorpatterns2.DiscountVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns2.Fruit:2", "callee_meth": "getName:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "visitorpatterns2.Book:1", "contained_obj": "400"},
+    {"container_obj": "visitorpatterns2.Book:2", "contained_obj": "800"},
+    {"container_obj": "visitorpatterns2.Fruit:1", "contained_obj": "100"},
+    {"container_obj": "visitorpatterns2.Fruit:1", "contained_obj": "2"},
+    {"container_obj": "visitorpatterns2.Fruit:2", "contained_obj": "100"},
+    {"container_obj": "visitorpatterns2.Fruit:2", "contained_obj": "3"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "visitorpatterns2.Book:1", "creator_meth": "visitorpatterns2.Book:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Book:2", "creator_meth": "visitorpatterns2.Book:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:1", "creator_meth": "visitorpatterns2.Fruit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:2", "creator_meth": "visitorpatterns2.Fruit:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.DiscountVisitor:1", "creator_meth": "DiscountVisitor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Book:1", "creator_meth": "getPrice:1", "instance_obj": "400", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.DiscountVisitor:1", "creator_meth": "visit:1", "instance_obj": "400", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Book:1", "creator_meth": "accept:1", "instance_obj": "400", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Book:2", "creator_meth": "getPrice:2", "instance_obj": "800", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.DiscountVisitor:1", "creator_meth": "visit:2", "instance_obj": "750", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Book:2", "creator_meth": "accept:2", "instance_obj": "750", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:1", "creator_meth": "getPricePerKg:1", "instance_obj": "100", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:1", "creator_meth": "getWeightInKg:1", "instance_obj": "2", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.DiscountVisitor:1", "creator_meth": "visit:1", "instance_obj": "200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:1", "creator_meth": "accept:1", "instance_obj": "200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:2", "creator_meth": "getPricePerKg:2", "instance_obj": "100", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:2", "creator_meth": "getWeightInKg:2", "instance_obj": "3", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.DiscountVisitor:1", "creator_meth": "visit:2", "instance_obj": "290", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.Fruit:2", "creator_meth": "accept:2", "instance_obj": "290", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.VisitorDemo2", "creator_meth": "calculateTotal:1", "instance_obj": "1640", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns2.VisitorDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "visitorpatterns2.Book", "right": "visitorpatterns2.Fruit", "reason": "share_interface:ItemElement"}
+  ]
+}

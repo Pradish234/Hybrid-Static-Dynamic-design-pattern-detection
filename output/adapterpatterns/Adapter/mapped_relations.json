@@ -1,0 +1,171 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Y",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns.AdapterDemo"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.LegacyRectangle:1",
+      "callee_meth": "LegacyRectangle:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.AdapterDemo",
+        "callee_obj_raw": "adapterpatterns.LegacyRectangle:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.adapterpatterns.RectangleAdapter:1",
+      "callee_meth": "adapterpatterns.RectangleAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.AdapterDemo",
+        "callee_obj_raw": "adapterpatterns.RectangleAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.request:1",
+      "callee_meth": "request:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.AdapterDemo",
+        "callee_obj_raw": "adapterpatterns.RectangleAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "v.request:1",
+      "caller_meth": "request:1",
+      "callee_obj": "u.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.RectangleAdapter:1",
+        "callee_obj_raw": "adapterpatterns.LegacyRectangle:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.request:2",
+      "callee_meth": "request:2",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.AdapterDemo",
+        "callee_obj_raw": "adapterpatterns.RectangleAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "v.request:2",
+      "caller_meth": "request:2",
+      "callee_obj": "u.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns.RectangleAdapter:1",
+        "callee_obj_raw": "adapterpatterns.LegacyRectangle:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "adapterpatterns.RectangleAdapter:1",
+        "contained_raw": "adapterpatterns.LegacyRectangle:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.LegacyRectangle:1",
+      "creator_meth": "LegacyRectangle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.LegacyRectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.adapterpatterns.RectangleAdapter:1",
+      "creator_meth": "adapterpatterns.RectangleAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.RectangleAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.LegacyRectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.request:1",
+      "creator_meth": "request:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.RectangleAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.LegacyRectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.request:2",
+      "creator_meth": "request:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.RectangleAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns.AdapterDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter\\relations.json"
+}

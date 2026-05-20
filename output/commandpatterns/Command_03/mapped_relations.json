@@ -1,0 +1,442 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns3.CommandDemo3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.TextEditor:1",
+      "callee_meth": "TextEditor:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.EditorInvoker:1",
+      "callee_meth": "EditorInvoker:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns3.WriteCommand:1",
+      "callee_meth": "commandpatterns3.WriteCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.WriteCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:1",
+      "callee_meth": "setCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.click:1",
+      "callee_meth": "click:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.click:1",
+      "caller_meth": "click:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.EditorInvoker:1",
+        "callee_obj_raw": "commandpatterns3.WriteCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.write:1",
+      "callee_meth": "write:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.WriteCommand:1",
+        "callee_obj_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns3.WriteCommand:2",
+      "callee_meth": "commandpatterns3.WriteCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.WriteCommand:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:2",
+      "callee_meth": "setCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.click:2",
+      "callee_meth": "click:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.click:2",
+      "caller_meth": "click:2",
+      "callee_obj": "x.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.EditorInvoker:1",
+        "callee_obj_raw": "commandpatterns3.WriteCommand:2"
+      }
+    },
+    {
+      "caller_obj": "x.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "u.write:2",
+      "callee_meth": "write:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.WriteCommand:2",
+        "callee_obj_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.commandpatterns3.ClearCommand:1",
+      "callee_meth": "commandpatterns3.ClearCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.ClearCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:3",
+      "callee_meth": "setCommand:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.click:3",
+      "callee_meth": "click:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.CommandDemo3",
+        "callee_obj_raw": "commandpatterns3.EditorInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.click:3",
+      "caller_meth": "click:3",
+      "callee_obj": "y.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.EditorInvoker:1",
+        "callee_obj_raw": "commandpatterns3.ClearCommand:1"
+      }
+    },
+    {
+      "caller_obj": "y.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.clear:1",
+      "callee_meth": "clear:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns3.ClearCommand:1",
+        "callee_obj_raw": "commandpatterns3.TextEditor:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns3.WriteCommand:1",
+        "contained_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "commandpatterns3.EditorInvoker:1",
+        "contained_raw": "commandpatterns3.WriteCommand:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns3.WriteCommand:2",
+        "contained_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "commandpatterns3.EditorInvoker:1",
+        "contained_raw": "commandpatterns3.WriteCommand:2"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns3.ClearCommand:1",
+        "contained_raw": "commandpatterns3.TextEditor:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "commandpatterns3.EditorInvoker:1",
+        "contained_raw": "commandpatterns3.ClearCommand:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.TextEditor:1",
+      "creator_meth": "TextEditor:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.TextEditor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.EditorInvoker:1",
+      "creator_meth": "EditorInvoker:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns3.WriteCommand:1",
+      "creator_meth": "commandpatterns3.WriteCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.WriteCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:1",
+      "creator_meth": "setCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.write:1",
+      "creator_meth": "write:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.TextEditor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.WriteCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.click:1",
+      "creator_meth": "click:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns3.WriteCommand:2",
+      "creator_meth": "commandpatterns3.WriteCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.WriteCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:2",
+      "creator_meth": "setCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.write:2",
+      "creator_meth": "write:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.TextEditor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.WriteCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.click:2",
+      "creator_meth": "click:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.commandpatterns3.ClearCommand:1",
+      "creator_meth": "commandpatterns3.ClearCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.ClearCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:3",
+      "creator_meth": "setCommand:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.clear:1",
+      "creator_meth": "clear:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.TextEditor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.ClearCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.click:3",
+      "creator_meth": "click:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.EditorInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns3.CommandDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Z",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_03\\relations.json"
+}

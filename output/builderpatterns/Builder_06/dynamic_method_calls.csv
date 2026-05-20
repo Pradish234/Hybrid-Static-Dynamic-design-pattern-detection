@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns6.BuilderDemo6,main:1
+builderpatterns6.BuilderDemo6,main:1,builderpatterns6.BudgetPhoneBuilder:1,BudgetPhoneBuilder:1
+builderpatterns6.BudgetPhoneBuilder:1,BudgetPhoneBuilder:1,builderpatterns6.Smartphone:1,Smartphone:1
+builderpatterns6.BuilderDemo6,main:1,builderpatterns6.SmartphoneDirector:1,builderpatterns6.SmartphoneDirector:1
+builderpatterns6.BuilderDemo6,main:1,builderpatterns6.SmartphoneDirector:1,assemblePhone:1
+builderpatterns6.SmartphoneDirector:1,assemblePhone:1,builderpatterns6.BudgetPhoneBuilder:1,buildScreen:1
+builderpatterns6.BudgetPhoneBuilder:1,buildScreen:1,builderpatterns6.Smartphone:1,setScreen:1
+builderpatterns6.SmartphoneDirector:1,assemblePhone:1,builderpatterns6.BudgetPhoneBuilder:1,buildBattery:1
+builderpatterns6.BudgetPhoneBuilder:1,buildBattery:1,builderpatterns6.Smartphone:1,setBattery:1
+builderpatterns6.BuilderDemo6,main:1,builderpatterns6.BudgetPhoneBuilder:1,getResult:1
+builderpatterns6.BuilderDemo6,main:1,builderpatterns6.Smartphone:1,specs:1

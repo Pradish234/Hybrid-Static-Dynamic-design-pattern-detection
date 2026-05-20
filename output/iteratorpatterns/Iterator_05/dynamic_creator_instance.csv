@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+iteratorpatterns5.BookCollection:1,BookCollection:1,<void>,1
+iteratorpatterns5.BookIterator:1,iteratorpatterns5.BookIterator:1,<void>,1
+iteratorpatterns5.BookCollection:1,createIterator:1,iteratorpatterns5.BookIterator:1,1
+iteratorpatterns5.BookIterator:1,hasNext:1,true,1
+iteratorpatterns5.BookIterator:1,hasNext:2,true,1
+iteratorpatterns5.BookIterator:1,hasNext:3,true,1
+iteratorpatterns5.BookIterator:1,hasNext:4,true,1
+iteratorpatterns5.BookIterator:1,hasNext:5,true,1
+iteratorpatterns5.BookIterator:1,hasNext:6,true,1
+iteratorpatterns5.BookIterator:1,hasNext:7,false,1
+iteratorpatterns5.IteratorDemo5,main:1,<void>,1

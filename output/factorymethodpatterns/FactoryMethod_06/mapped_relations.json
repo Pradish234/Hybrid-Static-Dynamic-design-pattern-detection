@@ -1,0 +1,347 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "A"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns6.FactoryMethodDemo6"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.FileLoggerCreator:1",
+      "callee_meth": "FileLoggerCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FactoryMethodDemo6",
+        "callee_obj_raw": "factorymethodpatterns6.FileLoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "u.FileLoggerCreator:1",
+      "caller_meth": "FileLoggerCreator:1",
+      "callee_obj": "v.LoggerCreator:1",
+      "callee_meth": "LoggerCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FileLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.LoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.ConsoleLoggerCreator:1",
+      "callee_meth": "ConsoleLoggerCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FactoryMethodDemo6",
+        "callee_obj_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "w.ConsoleLoggerCreator:1",
+      "caller_meth": "ConsoleLoggerCreator:1",
+      "callee_obj": "x.LoggerCreator:2",
+      "callee_meth": "LoggerCreator:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.LoggerCreator:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.logError:1",
+      "callee_meth": "logError:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FactoryMethodDemo6",
+        "callee_obj_raw": "factorymethodpatterns6.LoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "v.logError:1",
+      "caller_meth": "logError:1",
+      "callee_obj": "u.createLogger:1",
+      "callee_meth": "createLogger:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.LoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.FileLoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "u.createLogger:1",
+      "caller_meth": "createLogger:1",
+      "callee_obj": "y.FileLogger:1",
+      "callee_meth": "FileLogger:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FileLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.FileLogger:1"
+      }
+    },
+    {
+      "caller_obj": "u.createLogger:1",
+      "caller_meth": "createLogger:1",
+      "callee_obj": "y.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FileLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.FileLogger:1"
+      }
+    },
+    {
+      "caller_obj": "v.logError:1",
+      "caller_meth": "logError:1",
+      "callee_obj": "y.log:2",
+      "callee_meth": "log:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.LoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.FileLogger:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.logError:2",
+      "callee_meth": "logError:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.FactoryMethodDemo6",
+        "callee_obj_raw": "factorymethodpatterns6.LoggerCreator:2"
+      }
+    },
+    {
+      "caller_obj": "x.logError:2",
+      "caller_meth": "logError:2",
+      "callee_obj": "w.createLogger:1",
+      "callee_meth": "createLogger:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.LoggerCreator:2",
+        "callee_obj_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1"
+      }
+    },
+    {
+      "caller_obj": "w.createLogger:1",
+      "caller_meth": "createLogger:1",
+      "callee_obj": "z.ConsoleLogger:1",
+      "callee_meth": "ConsoleLogger:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.ConsoleLogger:1"
+      }
+    },
+    {
+      "caller_obj": "w.createLogger:1",
+      "caller_meth": "createLogger:1",
+      "callee_obj": "z.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1",
+        "callee_obj_raw": "factorymethodpatterns6.ConsoleLogger:1"
+      }
+    },
+    {
+      "caller_obj": "x.logError:2",
+      "caller_meth": "logError:2",
+      "callee_obj": "z.log:2",
+      "callee_meth": "log:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns6.LoggerCreator:2",
+        "callee_obj_raw": "factorymethodpatterns6.ConsoleLogger:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.LoggerCreator:1",
+      "creator_meth": "LoggerCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.LoggerCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.FileLoggerCreator:1",
+      "creator_meth": "FileLoggerCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FileLoggerCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.LoggerCreator:2",
+      "creator_meth": "LoggerCreator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.LoggerCreator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ConsoleLoggerCreator:1",
+      "creator_meth": "ConsoleLoggerCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.FileLogger:1",
+      "creator_meth": "FileLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FileLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FileLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createLogger:1",
+      "creator_meth": "createLogger:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FileLoggerCreator:1",
+        "instance_raw": "factorymethodpatterns6.FileLogger:1"
+      }
+    },
+    {
+      "creator_obj": "y.log:2",
+      "creator_meth": "log:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FileLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.logError:1",
+      "creator_meth": "logError:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.LoggerCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.ConsoleLogger:1",
+      "creator_meth": "ConsoleLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createLogger:1",
+      "creator_meth": "createLogger:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.ConsoleLoggerCreator:1",
+        "instance_raw": "factorymethodpatterns6.ConsoleLogger:1"
+      }
+    },
+    {
+      "creator_obj": "z.log:2",
+      "creator_meth": "log:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.logError:2",
+      "creator_meth": "logError:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.LoggerCreator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns6.FactoryMethodDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_super:LoggerCreator"
+    },
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Logger"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_06\\relations.json"
+}

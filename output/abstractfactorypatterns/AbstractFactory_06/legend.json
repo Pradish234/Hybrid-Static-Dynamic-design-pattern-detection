@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns6.BikeEngine": "V",
+    "abstractfactorypatterns6.BikeFactory": "W",
+    "abstractfactorypatterns6.BikeTire": "X",
+    "abstractfactorypatterns6.CarEngine": "Y",
+    "abstractfactorypatterns6.CarFactory": "Z",
+    "abstractfactorypatterns6.CarTire": "A",
+    "abstractfactorypatterns6.VehicleDemo": "B"
+  },
+  "interfaces": {
+    "Engine": "∧C",
+    "Tire": "∧D",
+    "VehicleFactory": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns6.CarFactory:1": "u",
+    "abstractfactorypatterns6.CarEngine:1": "v",
+    "abstractfactorypatterns6.CarTire:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

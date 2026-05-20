@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TaxStrategy", "implementation": "SortingStrategyDemo10.NormalTaxStrategy"},
+    {"interface": "TaxStrategy", "implementation": "SortingStrategyDemo10.ReducedTaxStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo10.SortingStrategyDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.NormalTaxStrategy:1", "callee_meth": "NormalTaxStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "callee_meth": "SortingStrategyDemo10.TaxCalculatorContext:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "callee_meth": "printTax:1"},
+    {"caller_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "caller_meth": "printTax:1", "callee_obj": "SortingStrategyDemo10.NormalTaxStrategy:1", "callee_meth": "calculate:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.ReducedTaxStrategy:1", "callee_meth": "ReducedTaxStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "callee_meth": "printTax:2"},
+    {"caller_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "caller_meth": "printTax:2", "callee_obj": "SortingStrategyDemo10.ReducedTaxStrategy:1", "callee_meth": "calculate:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "contained_obj": "SortingStrategyDemo10.NormalTaxStrategy:1"},
+    {"container_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "contained_obj": "SortingStrategyDemo10.ReducedTaxStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo10.NormalTaxStrategy:1", "creator_meth": "NormalTaxStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "creator_meth": "SortingStrategyDemo10.TaxCalculatorContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.NormalTaxStrategy:1", "creator_meth": "calculate:1", "instance_obj": "100000.0", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "creator_meth": "printTax:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.ReducedTaxStrategy:1", "creator_meth": "ReducedTaxStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.ReducedTaxStrategy:1", "creator_meth": "calculate:1", "instance_obj": "50000.0", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.TaxCalculatorContext:1", "creator_meth": "printTax:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo10.SortingStrategyDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo10.NormalTaxStrategy", "right": "SortingStrategyDemo10.ReducedTaxStrategy", "reason": "share_interface:TaxStrategy"}
+  ]
+}

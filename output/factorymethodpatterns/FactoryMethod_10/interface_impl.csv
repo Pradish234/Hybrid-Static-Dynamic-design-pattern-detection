@@ -1,0 +1,3 @@
+interface,implementation
+MessageFormatter,factorymethodpatterns10.JsonFormatter
+MessageFormatter,factorymethodpatterns10.XmlFormatter

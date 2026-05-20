@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns5.ThickBrush,flyweightpatterns5.ThinBrush,share_interface:Brush

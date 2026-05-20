@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns8.FacadeDemo8,main:1
+facadepatterns8.FacadeDemo8,main:1,facadepatterns8.FileLogger:1,FileLogger:1
+facadepatterns8.FacadeDemo8,main:1,facadepatterns8.ConsoleLogger:1,ConsoleLogger:1
+facadepatterns8.FacadeDemo8,main:1,facadepatterns8.RemoteLogger:1,RemoteLogger:1
+facadepatterns8.FacadeDemo8,main:1,facadepatterns8.LoggingFacade:1,facadepatterns8.LoggingFacade:1
+facadepatterns8.FacadeDemo8,main:1,facadepatterns8.LoggingFacade:1,logError:1
+facadepatterns8.LoggingFacade:1,logError:1,facadepatterns8.ConsoleLogger:1,logToConsole:1
+facadepatterns8.LoggingFacade:1,logError:1,facadepatterns8.FileLogger:1,logToFile:1
+facadepatterns8.LoggingFacade:1,logError:1,facadepatterns8.RemoteLogger:1,logToRemote:1

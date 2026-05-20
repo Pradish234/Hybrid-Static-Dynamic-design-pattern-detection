@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns4.ProxyDemo4,main:1
+proxypatterns4.ProxyDemo4,main:1,proxypatterns4.ExpensiveObjectProxy:1,ExpensiveObjectProxy:1
+proxypatterns4.ProxyDemo4,main:1,proxypatterns4.ExpensiveObjectProxy:1,process:1
+proxypatterns4.ExpensiveObjectProxy:1,process:1,proxypatterns4.RealExpensiveObject:1,proxypatterns4.RealExpensiveObject:1
+proxypatterns4.ExpensiveObjectProxy:1,process:1,proxypatterns4.RealExpensiveObject:1,process:1
+proxypatterns4.ProxyDemo4,main:1,proxypatterns4.ExpensiveObjectProxy:1,process:2
+proxypatterns4.ExpensiveObjectProxy:1,process:2,proxypatterns4.RealExpensiveObject:1,process:2

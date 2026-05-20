@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns8.RoleCheck,chainpatterns8.TokenCheck,share_super:AuthStep
+chainpatterns8.AccessGranted,chainpatterns8.TokenCheck,share_super:AuthStep
+chainpatterns8.AccessGranted,chainpatterns8.RoleCheck,share_super:AuthStep

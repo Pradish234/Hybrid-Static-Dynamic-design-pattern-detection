@@ -1,0 +1,7 @@
+interface,implementation
+DocumentFactory,abstractfactorypatterns2.PdfFactory
+ImageDocument,abstractfactorypatterns2.PdfImageDocument
+TextDocument,abstractfactorypatterns2.PdfTextDocument
+DocumentFactory,abstractfactorypatterns2.WordFactory
+ImageDocument,abstractfactorypatterns2.WordImageDocument
+TextDocument,abstractfactorypatterns2.WordTextDocument

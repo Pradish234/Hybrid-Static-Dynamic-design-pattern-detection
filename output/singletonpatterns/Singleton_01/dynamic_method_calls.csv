@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,singletonpatterns1.SingletonDemo1,main:1
+singletonpatterns1.SingletonDemo1,main:1,singletonpatterns1.LoggerSingleton,<clinit>:1
+singletonpatterns1.LoggerSingleton,<clinit>:1,singletonpatterns1.LoggerSingleton:1,singletonpatterns1.LoggerSingleton:1
+singletonpatterns1.SingletonDemo1,main:1,singletonpatterns1.LoggerSingleton,getInstance:1
+singletonpatterns1.SingletonDemo1,main:1,singletonpatterns1.LoggerSingleton:1,log:1
+singletonpatterns1.SingletonDemo1,main:1,singletonpatterns1.LoggerSingleton,getInstance:2
+singletonpatterns1.SingletonDemo1,main:1,singletonpatterns1.LoggerSingleton:1,log:2

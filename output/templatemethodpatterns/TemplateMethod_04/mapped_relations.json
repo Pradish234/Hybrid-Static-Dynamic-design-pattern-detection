@@ -1,0 +1,333 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns4.TemplateDemo4"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CsvParser:1",
+      "callee_meth": "CsvParser:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.TemplateDemo4",
+        "callee_obj_raw": "templatemethodpatterns4.CsvParser:1"
+      }
+    },
+    {
+      "caller_obj": "u.CsvParser:1",
+      "caller_meth": "CsvParser:1",
+      "callee_obj": "v.FileParser:1",
+      "callee_meth": "FileParser:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.CsvParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.parse:1",
+      "callee_meth": "parse:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.TemplateDemo4",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:1"
+      }
+    },
+    {
+      "caller_obj": "v.parse:1",
+      "caller_meth": "parse:1",
+      "callee_obj": "v.openFile:1",
+      "callee_meth": "openFile:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:1"
+      }
+    },
+    {
+      "caller_obj": "v.parse:1",
+      "caller_meth": "parse:1",
+      "callee_obj": "u.readData:1",
+      "callee_meth": "readData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.CsvParser:1"
+      }
+    },
+    {
+      "caller_obj": "v.parse:1",
+      "caller_meth": "parse:1",
+      "callee_obj": "u.processData:1",
+      "callee_meth": "processData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.CsvParser:1"
+      }
+    },
+    {
+      "caller_obj": "v.parse:1",
+      "caller_meth": "parse:1",
+      "callee_obj": "v.closeFile:1",
+      "callee_meth": "closeFile:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.JsonParser:1",
+      "callee_meth": "JsonParser:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.TemplateDemo4",
+        "callee_obj_raw": "templatemethodpatterns4.JsonParser:1"
+      }
+    },
+    {
+      "caller_obj": "w.JsonParser:1",
+      "caller_meth": "JsonParser:1",
+      "callee_obj": "x.FileParser:2",
+      "callee_meth": "FileParser:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.JsonParser:1",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.parse:2",
+      "callee_meth": "parse:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.TemplateDemo4",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:2"
+      }
+    },
+    {
+      "caller_obj": "x.parse:2",
+      "caller_meth": "parse:2",
+      "callee_obj": "x.openFile:2",
+      "callee_meth": "openFile:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:2",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:2"
+      }
+    },
+    {
+      "caller_obj": "x.parse:2",
+      "caller_meth": "parse:2",
+      "callee_obj": "w.readData:1",
+      "callee_meth": "readData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:2",
+        "callee_obj_raw": "templatemethodpatterns4.JsonParser:1"
+      }
+    },
+    {
+      "caller_obj": "x.parse:2",
+      "caller_meth": "parse:2",
+      "callee_obj": "w.processData:1",
+      "callee_meth": "processData:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:2",
+        "callee_obj_raw": "templatemethodpatterns4.JsonParser:1"
+      }
+    },
+    {
+      "caller_obj": "x.parse:2",
+      "caller_meth": "parse:2",
+      "callee_obj": "x.closeFile:2",
+      "callee_meth": "closeFile:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns4.FileParser:2",
+        "callee_obj_raw": "templatemethodpatterns4.FileParser:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.FileParser:1",
+      "creator_meth": "FileParser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.CsvParser:1",
+      "creator_meth": "CsvParser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.CsvParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.openFile:1",
+      "creator_meth": "openFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.readData:1",
+      "creator_meth": "readData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.CsvParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.processData:1",
+      "creator_meth": "processData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.CsvParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.closeFile:1",
+      "creator_meth": "closeFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.parse:1",
+      "creator_meth": "parse:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.FileParser:2",
+      "creator_meth": "FileParser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.JsonParser:1",
+      "creator_meth": "JsonParser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.JsonParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.openFile:2",
+      "creator_meth": "openFile:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.readData:1",
+      "creator_meth": "readData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.JsonParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.processData:1",
+      "creator_meth": "processData:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.JsonParser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.closeFile:2",
+      "creator_meth": "closeFile:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.parse:2",
+      "creator_meth": "parse:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.FileParser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns4.TemplateDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_super:FileParser"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_04\\relations.json"
+}

@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+    {"parent": "DocumentExporter", "child": "templatemethodpatterns8.WordExporter"},
+    {"parent": "DocumentExporter", "child": "templatemethodpatterns8.MarkdownExporter"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns8.TemplateDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns8.TemplateDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns8.TemplateDemo8", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns8.WordExporter:1", "callee_meth": "WordExporter:1"},
+    {"caller_obj": "templatemethodpatterns8.WordExporter:1", "caller_meth": "WordExporter:1", "callee_obj": "templatemethodpatterns8.DocumentExporter:1", "callee_meth": "DocumentExporter:1"},
+    {"caller_obj": "templatemethodpatterns8.TemplateDemo8", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns8.DocumentExporter:1", "callee_meth": "export:1"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:1", "caller_meth": "export:1", "callee_obj": "templatemethodpatterns8.WordExporter:1", "callee_meth": "loadContent:1"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:1", "caller_meth": "export:1", "callee_obj": "templatemethodpatterns8.WordExporter:1", "callee_meth": "convertFormat:1"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:1", "caller_meth": "export:1", "callee_obj": "templatemethodpatterns8.DocumentExporter:1", "callee_meth": "saveToFile:1"},
+    {"caller_obj": "templatemethodpatterns8.TemplateDemo8", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns8.MarkdownExporter:1", "callee_meth": "MarkdownExporter:1"},
+    {"caller_obj": "templatemethodpatterns8.MarkdownExporter:1", "caller_meth": "MarkdownExporter:1", "callee_obj": "templatemethodpatterns8.DocumentExporter:2", "callee_meth": "DocumentExporter:2"},
+    {"caller_obj": "templatemethodpatterns8.TemplateDemo8", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns8.DocumentExporter:2", "callee_meth": "export:2"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:2", "caller_meth": "export:2", "callee_obj": "templatemethodpatterns8.MarkdownExporter:1", "callee_meth": "loadContent:1"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:2", "caller_meth": "export:2", "callee_obj": "templatemethodpatterns8.MarkdownExporter:1", "callee_meth": "convertFormat:1"},
+    {"caller_obj": "templatemethodpatterns8.DocumentExporter:2", "caller_meth": "export:2", "callee_obj": "templatemethodpatterns8.DocumentExporter:2", "callee_meth": "saveToFile:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:1", "creator_meth": "DocumentExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.WordExporter:1", "creator_meth": "WordExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.WordExporter:1", "creator_meth": "loadContent:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.WordExporter:1", "creator_meth": "convertFormat:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:1", "creator_meth": "saveToFile:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:2", "creator_meth": "DocumentExporter:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.MarkdownExporter:1", "creator_meth": "MarkdownExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.MarkdownExporter:1", "creator_meth": "loadContent:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.MarkdownExporter:1", "creator_meth": "convertFormat:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:2", "creator_meth": "saveToFile:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.DocumentExporter:2", "creator_meth": "export:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns8.TemplateDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns8.MarkdownExporter", "right": "templatemethodpatterns8.WordExporter", "reason": "share_super:DocumentExporter"}
+  ]
+}

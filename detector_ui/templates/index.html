@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Design Pattern Detection</title>
+
+    <style>
+        :root {
+            --primary: #1f4fd8;
+            --secondary: #f4f6fb;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --success: #16a34a;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            margin: 0;
+            background: var(--secondary);
+            color: var(--text-dark);
+        }
+
+        /* ---------- Layout ---------- */
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 30px;
+        }
+
+        header {
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        /* ---------- Upload Card ---------- */
+
+        .upload-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .upload-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+        }
+
+        .submit-btn {
+            margin-top: 30px;
+            padding: 12px 20px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .submit-btn:hover {
+            background: #163bbd;
+        }
+
+        /* ---------- Results ---------- */
+
+        #results {
+            margin-top: 20px;
+        }
+
+        .results-title {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .result-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 18px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+        }
+
+        .result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .pattern-name {
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: capitalize;
+        }
+
+        .probability {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--success);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #e5e7eb;
+            border-radius: 999px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #22c55e, #16a34a);
+            border-radius: 999px;
+        }
+
+        .instances {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        /* ---------- Footer ---------- */
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* ---------- Responsive ---------- */
+
+        @media (max-width: 768px) {
+            .upload-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Design Pattern Detection</h1>
+        <p>Hybrid static–dynamic analysis with machine learning for GoF pattern identification</p>
+    </header>
+
+    <div class="upload-card">
+        <form id="upload-form">
+            <div class="upload-grid">
+                <div>
+                    <label>Java Source Code (ZIP)</label>
+                    <input type="file" name="java_zip" required>
+                </div>
+
+                <div>
+                    <label>Execution Trace (CSV)</label>
+                    <input type="file" name="trace_csv" required>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Detect Design Patterns
+            </button>
+        </form>
+    </div>
+
+    <div id="results"></div>
+
+    <footer>
+        © Design Pattern Detection System | Academic Prototype
+    </footer>
+
+</div>
+
+<script>
+document.getElementById("upload-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+    const resultsDiv = document.getElementById("results");
+
+    resultsDiv.innerHTML = "<p>Analyzing input…</p>";
+
+    const response = await fetch("/predict", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await response.json();
+    renderResults(data);
+});
+
+function renderResults(data) {
+    const container = document.getElementById("results");
+    container.innerHTML = "";
+
+    if (!data || data.length === 0) {
+        container.innerHTML = "<p>No design patterns detected.</p>";
+        return;
+    }
+
+    container.innerHTML = `<h2 class="results-title">Detection Results</h2>`;
+
+    data.forEach(item => {
+        const percent = (item.probability * 100).toFixed(1);
+
+        container.innerHTML += `
+            <div class="result-card">
+                <div class="result-header">
+                    <div class="pattern-name">${item.pattern}</div>
+                    <div class="probability">${percent}%</div>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:${percent}%"></div>
+                </div>
+
+                <div class="instances">
+                    Instances detected: <strong>${item.instances}</strong>
+                </div>
+            </div>
+        `;
+    });
+}
+</script>
+
+</body>
+</html>

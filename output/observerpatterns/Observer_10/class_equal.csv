@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns10.DeveloperObserver,observerpatterns10.TesterObserver,share_interface:IObserver

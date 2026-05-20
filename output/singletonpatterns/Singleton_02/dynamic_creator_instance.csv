@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns2.LazyLogger:1,singletonpatterns2.LazyLogger:1,<void>,1
+singletonpatterns2.LazyLogger,getInstance:1,singletonpatterns2.LazyLogger:1,1
+singletonpatterns2.LazyLogger:1,log:1,<void>,1
+singletonpatterns2.LazyLogger,getInstance:2,singletonpatterns2.LazyLogger:1,1
+singletonpatterns2.LazyLogger:1,log:2,<void>,1
+singletonpatterns2.SingletonDemo2,main:1,<void>,1

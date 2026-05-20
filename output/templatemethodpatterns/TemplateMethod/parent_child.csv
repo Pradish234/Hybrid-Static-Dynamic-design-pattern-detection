@@ -1,0 +1,3 @@
+parent,child
+Game,templatemethodpatterns.ChessGame
+Game,templatemethodpatterns.FootballGame

@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns3.ConcreteSubject
+IObserver,observerpatterns3.TraderObserver
+IObserver,observerpatterns3.LoggerObserver

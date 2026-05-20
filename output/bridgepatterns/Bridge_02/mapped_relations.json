@@ -1,0 +1,264 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "X"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns2.ShapeDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.RedColor:1",
+      "callee_meth": "RedColor:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.RedColor:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns2.Circle:1",
+      "callee_meth": "bridgepatterns2.Circle:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns2.Circle:1",
+      "caller_meth": "bridgepatterns2.Circle:1",
+      "callee_obj": "w.bridgepatterns2.Shape:1",
+      "callee_meth": "bridgepatterns2.Shape:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.Circle:1",
+        "callee_obj_raw": "bridgepatterns2.Shape:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "v.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "u.fill:1",
+      "callee_meth": "fill:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.Circle:1",
+        "callee_obj_raw": "bridgepatterns2.RedColor:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.BlueColor:1",
+      "callee_meth": "BlueColor:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.BlueColor:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns2.Rectangle:1",
+      "callee_meth": "bridgepatterns2.Rectangle:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.Rectangle:1"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns2.Rectangle:1",
+      "caller_meth": "bridgepatterns2.Rectangle:1",
+      "callee_obj": "z.bridgepatterns2.Shape:2",
+      "callee_meth": "bridgepatterns2.Shape:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.Rectangle:1",
+        "callee_obj_raw": "bridgepatterns2.Shape:2"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.ShapeDemo",
+        "callee_obj_raw": "bridgepatterns2.Rectangle:1"
+      }
+    },
+    {
+      "caller_obj": "y.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "x.fill:1",
+      "callee_meth": "fill:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns2.Rectangle:1",
+        "callee_obj_raw": "bridgepatterns2.BlueColor:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns2.Shape:1",
+        "contained_raw": "bridgepatterns2.RedColor:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns2.Shape:2",
+        "contained_raw": "bridgepatterns2.BlueColor:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.RedColor:1",
+      "creator_meth": "RedColor:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.RedColor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns2.Shape:1",
+      "creator_meth": "bridgepatterns2.Shape:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Shape:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns2.Circle:1",
+      "creator_meth": "bridgepatterns2.Circle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.BlueColor:1",
+      "creator_meth": "BlueColor:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.BlueColor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns2.Shape:2",
+      "creator_meth": "bridgepatterns2.Shape:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Shape:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns2.Rectangle:1",
+      "creator_meth": "bridgepatterns2.Rectangle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Rectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.Rectangle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns2.ShapeDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Color"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_super:Shape"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_02\\relations.json"
+}

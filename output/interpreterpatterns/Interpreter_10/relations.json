@@ -1,0 +1,59 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ScoreExpr", "implementation": "interpreterpatterns10.ScoreVar"},
+    {"interface": "ScoreExpr", "implementation": "interpreterpatterns10.ScoreConst"},
+    {"interface": "ScoreExpr", "implementation": "interpreterpatterns10.ScoreAdd"},
+    {"interface": "ScoreCond", "implementation": "interpreterpatterns10.ScoreGreaterThan"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns10.InterpreterDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns10.InterpreterDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreVar:1", "callee_meth": "interpreterpatterns10.ScoreVar:1"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreVar:2", "callee_meth": "interpreterpatterns10.ScoreVar:2"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreAdd:1", "callee_meth": "interpreterpatterns10.ScoreAdd:1"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreConst:1", "callee_meth": "interpreterpatterns10.ScoreConst:1"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreGreaterThan:1", "callee_meth": "interpreterpatterns10.ScoreGreaterThan:1"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreAdd:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns10.ScoreAdd:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns10.ScoreVar:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns10.ScoreAdd:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns10.ScoreVar:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns10.InterpreterDemo10", "caller_meth": "main:1", "callee_obj": "interpreterpatterns10.ScoreGreaterThan:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns10.ScoreGreaterThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns10.ScoreAdd:1", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns10.ScoreAdd:1", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns10.ScoreVar:1", "callee_meth": "interpret:3"},
+    {"caller_obj": "interpreterpatterns10.ScoreAdd:1", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns10.ScoreVar:2", "callee_meth": "interpret:4"},
+    {"caller_obj": "interpreterpatterns10.ScoreGreaterThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns10.ScoreConst:1", "callee_meth": "interpret:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns10.ScoreAdd:1", "contained_obj": "interpreterpatterns10.ScoreVar:1"},
+    {"container_obj": "interpreterpatterns10.ScoreAdd:1", "contained_obj": "interpreterpatterns10.ScoreVar:2"},
+    {"container_obj": "interpreterpatterns10.ScoreConst:1", "contained_obj": "50"},
+    {"container_obj": "interpreterpatterns10.ScoreGreaterThan:1", "contained_obj": "interpreterpatterns10.ScoreAdd:1"},
+    {"container_obj": "interpreterpatterns10.ScoreGreaterThan:1", "contained_obj": "interpreterpatterns10.ScoreConst:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns10.ScoreVar:1", "creator_meth": "interpreterpatterns10.ScoreVar:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreVar:2", "creator_meth": "interpreterpatterns10.ScoreVar:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreAdd:1", "creator_meth": "interpreterpatterns10.ScoreAdd:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreConst:1", "creator_meth": "interpreterpatterns10.ScoreConst:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreGreaterThan:1", "creator_meth": "interpreterpatterns10.ScoreGreaterThan:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreVar:1", "creator_meth": "interpret:1", "instance_obj": "30", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreVar:2", "creator_meth": "interpret:2", "instance_obj": "60", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreAdd:1", "creator_meth": "interpret:1", "instance_obj": "90", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreVar:1", "creator_meth": "interpret:3", "instance_obj": "30", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreVar:2", "creator_meth": "interpret:4", "instance_obj": "60", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreAdd:1", "creator_meth": "interpret:2", "instance_obj": "90", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreConst:1", "creator_meth": "interpret:1", "instance_obj": "50", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.ScoreGreaterThan:1", "creator_meth": "interpret:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns10.InterpreterDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns10.ScoreAdd", "right": "interpreterpatterns10.ScoreVar", "reason": "share_interface:ScoreExpr"},
+    {"left": "interpreterpatterns10.ScoreConst", "right": "interpreterpatterns10.ScoreVar", "reason": "share_interface:ScoreExpr"},
+    {"left": "interpreterpatterns10.ScoreAdd", "right": "interpreterpatterns10.ScoreConst", "reason": "share_interface:ScoreExpr"}
+  ]
+}

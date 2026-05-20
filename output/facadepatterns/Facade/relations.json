@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns.FacadeDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns.FacadeDemo", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.Amplifier:1", "callee_meth": "Amplifier:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.DvdPlayer:1", "callee_meth": "DvdPlayer:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.Projector:1", "callee_meth": "Projector:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.HomeTheaterFacade:1", "callee_meth": "facadepatterns.HomeTheaterFacade:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.HomeTheaterFacade:1", "callee_meth": "watchMovie:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.Amplifier:1", "callee_meth": "on:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.Amplifier:1", "callee_meth": "setVolume:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.Projector:1", "callee_meth": "on:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.Projector:1", "callee_meth": "setWideScreenMode:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.DvdPlayer:1", "callee_meth": "on:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "watchMovie:1", "callee_obj": "facadepatterns.DvdPlayer:1", "callee_meth": "play:1"},
+    {"caller_obj": "facadepatterns.FacadeDemo", "caller_meth": "main:1", "callee_obj": "facadepatterns.HomeTheaterFacade:1", "callee_meth": "endMovie:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "endMovie:1", "callee_obj": "facadepatterns.DvdPlayer:1", "callee_meth": "stop:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "endMovie:1", "callee_obj": "facadepatterns.DvdPlayer:1", "callee_meth": "off:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "endMovie:1", "callee_obj": "facadepatterns.Projector:1", "callee_meth": "off:1"},
+    {"caller_obj": "facadepatterns.HomeTheaterFacade:1", "caller_meth": "endMovie:1", "callee_obj": "facadepatterns.Amplifier:1", "callee_meth": "off:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns.HomeTheaterFacade:1", "contained_obj": "facadepatterns.Amplifier:1"},
+    {"container_obj": "facadepatterns.HomeTheaterFacade:1", "contained_obj": "facadepatterns.DvdPlayer:1"},
+    {"container_obj": "facadepatterns.HomeTheaterFacade:1", "contained_obj": "facadepatterns.Projector:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns.Amplifier:1", "creator_meth": "Amplifier:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.DvdPlayer:1", "creator_meth": "DvdPlayer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Projector:1", "creator_meth": "Projector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.HomeTheaterFacade:1", "creator_meth": "facadepatterns.HomeTheaterFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Amplifier:1", "creator_meth": "on:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Amplifier:1", "creator_meth": "setVolume:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Projector:1", "creator_meth": "on:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Projector:1", "creator_meth": "setWideScreenMode:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.DvdPlayer:1", "creator_meth": "on:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.DvdPlayer:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.HomeTheaterFacade:1", "creator_meth": "watchMovie:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.DvdPlayer:1", "creator_meth": "stop:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.DvdPlayer:1", "creator_meth": "off:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Projector:1", "creator_meth": "off:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.Amplifier:1", "creator_meth": "off:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.HomeTheaterFacade:1", "creator_meth": "endMovie:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns.FacadeDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

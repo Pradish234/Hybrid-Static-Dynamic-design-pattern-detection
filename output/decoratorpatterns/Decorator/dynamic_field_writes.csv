@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns.NotifierDecorator:1,decoratorpatterns.BasicNotifier:1
+decoratorpatterns.NotifierDecorator:2,decoratorpatterns.EmailNotifierDecorator:1

@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ReportSender", "implementation": "adapterpatterns9.EmailServiceAdapter"},
+    {"interface": "ReportSender", "implementation": "adapterpatterns9.HttpReportSender"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns9.ReportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns9.ReportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns9.ReportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns9.HttpReportSender:1", "callee_meth": "HttpReportSender:1"},
+    {"caller_obj": "adapterpatterns9.ReportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns9.HttpReportSender:1", "callee_meth": "sendReport:1"},
+    {"caller_obj": "adapterpatterns9.ReportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns9.LegacyEmailService:1", "callee_meth": "LegacyEmailService:1"},
+    {"caller_obj": "adapterpatterns9.ReportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns9.EmailServiceAdapter:1", "callee_meth": "adapterpatterns9.EmailServiceAdapter:1"},
+    {"caller_obj": "adapterpatterns9.ReportDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns9.EmailServiceAdapter:1", "callee_meth": "sendReport:1"},
+    {"caller_obj": "adapterpatterns9.EmailServiceAdapter:1", "caller_meth": "sendReport:1", "callee_obj": "adapterpatterns9.LegacyEmailService:1", "callee_meth": "sendMail:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns9.EmailServiceAdapter:1", "contained_obj": "adapterpatterns9.LegacyEmailService:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns9.HttpReportSender:1", "creator_meth": "HttpReportSender:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.HttpReportSender:1", "creator_meth": "sendReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.LegacyEmailService:1", "creator_meth": "LegacyEmailService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.EmailServiceAdapter:1", "creator_meth": "adapterpatterns9.EmailServiceAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.LegacyEmailService:1", "creator_meth": "sendMail:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.EmailServiceAdapter:1", "creator_meth": "sendReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns9.ReportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns9.EmailServiceAdapter", "right": "adapterpatterns9.HttpReportSender", "reason": "share_interface:ReportSender"}
+  ]
+}

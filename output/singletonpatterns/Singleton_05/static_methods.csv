@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns5.CounterSingleton,getInstance
+singletonpatterns5.SingletonDemo5,main

@@ -1,0 +1,528 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧D",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧F",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧F",
+      "implementation": "C"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WinFactory:1",
+      "callee_meth": "WinFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.abstractfactorypatterns.Application:1",
+      "callee_meth": "abstractfactorypatterns.Application:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.createUI:1",
+      "callee_meth": "createUI:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:1"
+      }
+    },
+    {
+      "caller_obj": "v.createUI:1",
+      "caller_meth": "createUI:1",
+      "callee_obj": "u.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "w.WinButton:1",
+      "callee_meth": "WinButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.WinFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinButton:1"
+      }
+    },
+    {
+      "caller_obj": "v.createUI:1",
+      "caller_meth": "createUI:1",
+      "callee_obj": "u.createCheckbox:1",
+      "callee_meth": "createCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createCheckbox:1",
+      "caller_meth": "createCheckbox:1",
+      "callee_obj": "x.WinCheckbox:1",
+      "callee_meth": "WinCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.WinFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinCheckbox:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:1"
+      }
+    },
+    {
+      "caller_obj": "v.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "w.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinButton:1"
+      }
+    },
+    {
+      "caller_obj": "v.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "x.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:1",
+        "callee_obj_raw": "abstractfactorypatterns.WinCheckbox:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.MacFactory:1",
+      "callee_meth": "MacFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.MacFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.abstractfactorypatterns.Application:2",
+      "callee_meth": "abstractfactorypatterns.Application:2",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.createUI:2",
+      "callee_meth": "createUI:2",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:2"
+      }
+    },
+    {
+      "caller_obj": "z.createUI:2",
+      "caller_meth": "createUI:2",
+      "callee_obj": "y.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:2",
+        "callee_obj_raw": "abstractfactorypatterns.MacFactory:1"
+      }
+    },
+    {
+      "caller_obj": "y.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "a.MacButton:1",
+      "callee_meth": "MacButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.MacFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns.MacButton:1"
+      }
+    },
+    {
+      "caller_obj": "z.createUI:2",
+      "caller_meth": "createUI:2",
+      "callee_obj": "y.createCheckbox:1",
+      "callee_meth": "createCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:2",
+        "callee_obj_raw": "abstractfactorypatterns.MacFactory:1"
+      }
+    },
+    {
+      "caller_obj": "y.createCheckbox:1",
+      "caller_meth": "createCheckbox:1",
+      "callee_obj": "b.MacCheckbox:1",
+      "callee_meth": "MacCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.MacFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns.MacCheckbox:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.render:2",
+      "callee_meth": "render:2",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "callee_obj_raw": "abstractfactorypatterns.Application:2"
+      }
+    },
+    {
+      "caller_obj": "z.render:2",
+      "caller_meth": "render:2",
+      "callee_obj": "a.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:2",
+        "callee_obj_raw": "abstractfactorypatterns.MacButton:1"
+      }
+    },
+    {
+      "caller_obj": "z.render:2",
+      "caller_meth": "render:2",
+      "callee_obj": "b.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns.Application:2",
+        "callee_obj_raw": "abstractfactorypatterns.MacCheckbox:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:1",
+        "contained_raw": "abstractfactorypatterns.WinFactory:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:1",
+        "contained_raw": "abstractfactorypatterns.WinButton:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:1",
+        "contained_raw": "abstractfactorypatterns.WinCheckbox:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:2",
+        "contained_raw": "abstractfactorypatterns.MacFactory:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "a",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:2",
+        "contained_raw": "abstractfactorypatterns.MacButton:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "b",
+      "_raw": {
+        "container_raw": "abstractfactorypatterns.Application:2",
+        "contained_raw": "abstractfactorypatterns.MacCheckbox:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.WinFactory:1",
+      "creator_meth": "WinFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.abstractfactorypatterns.Application:1",
+      "creator_meth": "abstractfactorypatterns.Application:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.WinButton:1",
+      "creator_meth": "WinButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinFactory:1",
+        "instance_raw": "abstractfactorypatterns.WinButton:1"
+      }
+    },
+    {
+      "creator_obj": "x.WinCheckbox:1",
+      "creator_meth": "WinCheckbox:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createCheckbox:1",
+      "creator_meth": "createCheckbox:1",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinFactory:1",
+        "instance_raw": "abstractfactorypatterns.WinCheckbox:1"
+      }
+    },
+    {
+      "creator_obj": "v.createUI:1",
+      "creator_meth": "createUI:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.WinCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.MacFactory:1",
+      "creator_meth": "MacFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.abstractfactorypatterns.Application:2",
+      "creator_meth": "abstractfactorypatterns.Application:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.MacButton:1",
+      "creator_meth": "MacButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "a",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacFactory:1",
+        "instance_raw": "abstractfactorypatterns.MacButton:1"
+      }
+    },
+    {
+      "creator_obj": "b.MacCheckbox:1",
+      "creator_meth": "MacCheckbox:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.createCheckbox:1",
+      "creator_meth": "createCheckbox:1",
+      "instance_obj": "b",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacFactory:1",
+        "instance_raw": "abstractfactorypatterns.MacCheckbox:1"
+      }
+    },
+    {
+      "creator_obj": "z.createUI:2",
+      "creator_meth": "createUI:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.MacCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.render:2",
+      "creator_meth": "render:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.Application:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns.AbstractFactoryDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_interface:Checkbox"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:Button"
+    },
+    {
+      "left": "Z",
+      "right": "C",
+      "reason": "share_interface:UIFactory"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory\\relations.json"
+}

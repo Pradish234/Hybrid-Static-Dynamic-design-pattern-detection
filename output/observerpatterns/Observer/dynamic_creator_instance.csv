@@ -1,0 +1,13 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+observerpattern.ConcreteSubject:1,ConcreteSubject:1,<void>,1
+observerpattern.EmailObserver:1,observerpattern.EmailObserver:1,<void>,1
+observerpattern.SmsObserver:1,observerpattern.SmsObserver:1,<void>,1
+observerpattern.ConcreteSubject:1,registerObserver:1,<void>,1
+observerpattern.ConcreteSubject:1,registerObserver:2,<void>,1
+observerpattern.EmailObserver:1,update:1,<void>,1
+observerpattern.SmsObserver:1,update:1,<void>,1
+observerpattern.ConcreteSubject:1,notifyObservers:1,<void>,1
+observerpattern.ConcreteSubject:1,removeObserver:1,<void>,1
+observerpattern.SmsObserver:1,update:2,<void>,1
+observerpattern.ConcreteSubject:1,notifyObservers:2,<void>,1
+observerpattern.ObserverDemo,main:1,<void>,1

@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.EmailNotificationStrategy:1",
+      "callee_meth": "EmailNotificationStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.EmailNotificationStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo8.NotifierContext:1",
+      "callee_meth": "SortingStrategyDemo8.NotifierContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.NotifierContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.notifyUser:1",
+      "callee_meth": "notifyUser:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.NotifierContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.notifyUser:1",
+      "caller_meth": "notifyUser:1",
+      "callee_obj": "u.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "callee_obj_raw": "SortingStrategyDemo8.EmailNotificationStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.SmsNotificationStrategy:1",
+      "callee_meth": "SmsNotificationStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.SmsNotificationStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.NotifierContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.notifyUser:2",
+      "callee_meth": "notifyUser:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "callee_obj_raw": "SortingStrategyDemo8.NotifierContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.notifyUser:2",
+      "caller_meth": "notifyUser:2",
+      "callee_obj": "w.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "callee_obj_raw": "SortingStrategyDemo8.SmsNotificationStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "contained_raw": "SortingStrategyDemo8.EmailNotificationStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "contained_raw": "SortingStrategyDemo8.SmsNotificationStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.EmailNotificationStrategy:1",
+      "creator_meth": "EmailNotificationStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.EmailNotificationStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo8.NotifierContext:1",
+      "creator_meth": "SortingStrategyDemo8.NotifierContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.EmailNotificationStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.notifyUser:1",
+      "creator_meth": "notifyUser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.SmsNotificationStrategy:1",
+      "creator_meth": "SmsNotificationStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.SmsNotificationStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.SmsNotificationStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.notifyUser:2",
+      "creator_meth": "notifyUser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.NotifierContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo8.SortingStrategyDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:NotificationStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_08\\relations.json"
+}

@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns1.NotificationCreator:1,NotificationCreator:1,<void>,1
+factorymethodpatterns1.EmailNotificationCreator:1,EmailNotificationCreator:1,<void>,1
+factorymethodpatterns1.EmailNotification:1,factorymethodpatterns1.EmailNotification:1,<void>,1
+factorymethodpatterns1.EmailNotification:1,send:1,<void>,1
+factorymethodpatterns1.EmailNotificationCreator:1,createNotification:1,factorymethodpatterns1.EmailNotification:1,1
+factorymethodpatterns1.NotificationCreator:2,NotificationCreator:2,<void>,1
+factorymethodpatterns1.SmsNotificationCreator:1,SmsNotificationCreator:1,<void>,1
+factorymethodpatterns1.SmsNotification:1,factorymethodpatterns1.SmsNotification:1,<void>,1
+factorymethodpatterns1.SmsNotification:1,send:1,<void>,1
+factorymethodpatterns1.SmsNotificationCreator:1,createNotification:1,factorymethodpatterns1.SmsNotification:1,1
+factorymethodpatterns1.EmailNotification:1,send:2,<void>,1
+factorymethodpatterns1.SmsNotification:1,send:2,<void>,1
+factorymethodpatterns1.FactoryMethodDemo1,main:1,<void>,1

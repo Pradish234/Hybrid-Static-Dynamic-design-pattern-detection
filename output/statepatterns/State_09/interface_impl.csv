@@ -1,0 +1,3 @@
+interface,implementation
+DoorState,statepatterns9.ClosedState
+DoorState,statepatterns9.OpenState

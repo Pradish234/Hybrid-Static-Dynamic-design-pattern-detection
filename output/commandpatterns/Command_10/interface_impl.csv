@@ -1,0 +1,2 @@
+interface,implementation
+Command,commandpatterns10.PrintCommand

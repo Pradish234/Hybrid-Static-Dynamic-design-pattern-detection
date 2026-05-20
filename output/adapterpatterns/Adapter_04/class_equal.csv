@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns4.RectangleDrawer,adapterpatterns4.SquareAdapter,share_interface:ShapeDrawer

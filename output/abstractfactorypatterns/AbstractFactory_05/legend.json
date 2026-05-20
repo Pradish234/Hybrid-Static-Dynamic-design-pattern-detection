@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns5.EmailBody": "V",
+    "abstractfactorypatterns5.EmailNotificationFactory": "W",
+    "abstractfactorypatterns5.EmailSender": "X",
+    "abstractfactorypatterns5.NotificationDemo": "Y",
+    "abstractfactorypatterns5.SmsBody": "Z",
+    "abstractfactorypatterns5.SmsNotificationFactory": "A",
+    "abstractfactorypatterns5.SmsSender": "B"
+  },
+  "interfaces": {
+    "MessageBody": "∧C",
+    "MessageSender": "∧D",
+    "NotificationFactory": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns5.EmailNotificationFactory:1": "u",
+    "abstractfactorypatterns5.EmailBody:1": "v",
+    "abstractfactorypatterns5.EmailSender:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

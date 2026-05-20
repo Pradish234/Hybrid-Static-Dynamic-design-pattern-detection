@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo4.CompressionContext": "V",
+    "SortingStrategyDemo4.RarCompressionStrategy": "W",
+    "SortingStrategyDemo4.SortingStrategyDemo4": "X",
+    "SortingStrategyDemo4.ZipCompressionStrategy": "Y"
+  },
+  "interfaces": {
+    "CompressionStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo4.ZipCompressionStrategy:1": "u",
+    "SortingStrategyDemo4.CompressionContext:1": "v",
+    "SortingStrategyDemo4.RarCompressionStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

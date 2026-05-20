@@ -1,0 +1,4 @@
+left,right,reason
+commandpatterns8.TvMuteCommand,commandpatterns8.TvOnCommand,share_interface:Command
+commandpatterns8.TvMuteCommand,commandpatterns8.TvOffCommand,share_interface:Command
+commandpatterns8.TvOffCommand,commandpatterns8.TvOnCommand,share_interface:Command

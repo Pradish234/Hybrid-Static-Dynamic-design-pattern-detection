@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns2.RedColor:1,RedColor:1,<void>,1
+bridgepatterns2.Shape:1,bridgepatterns2.Shape:1,<void>,1
+bridgepatterns2.Circle:1,bridgepatterns2.Circle:1,<void>,1
+bridgepatterns2.Circle:1,draw:1,<void>,1
+bridgepatterns2.BlueColor:1,BlueColor:1,<void>,1
+bridgepatterns2.Shape:2,bridgepatterns2.Shape:2,<void>,1
+bridgepatterns2.Rectangle:1,bridgepatterns2.Rectangle:1,<void>,1
+bridgepatterns2.Rectangle:1,draw:1,<void>,1
+bridgepatterns2.ShapeDemo,main:1,<void>,1

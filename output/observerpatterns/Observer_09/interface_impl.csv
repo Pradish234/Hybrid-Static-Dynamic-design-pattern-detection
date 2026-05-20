@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns9.ConcreteSubject
+IObserver,observerpatterns9.ControlRoomObserver
+IObserver,observerpatterns9.DashboardObserver

@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns2.BasicAudioPlayer:1,BasicAudioPlayer:1,<void>,1
+adapterpatterns2.BasicAudioPlayer:1,play:1,<void>,1
+adapterpatterns2.LegacyVideoLibrary:1,LegacyVideoLibrary:1,<void>,1
+adapterpatterns2.VideoToMediaAdapter:1,adapterpatterns2.VideoToMediaAdapter:1,<void>,1
+adapterpatterns2.LegacyVideoLibrary:1,playMp4:1,<void>,1
+adapterpatterns2.VideoToMediaAdapter:1,play:1,<void>,1
+adapterpatterns2.MediaDemo,main:1,<void>,1

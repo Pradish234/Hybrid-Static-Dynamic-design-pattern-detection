@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "ReportCreator": "V",
+    "factorymethodpatterns9.DetailedReport": "W",
+    "factorymethodpatterns9.DetailedReportCreator": "X",
+    "factorymethodpatterns9.FactoryMethodDemo9": "Y",
+    "factorymethodpatterns9.ReportCreator": "Z",
+    "factorymethodpatterns9.SummaryReport": "A",
+    "factorymethodpatterns9.SummaryReportCreator": "B"
+  },
+  "interfaces": {
+    "Report": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns9.SummaryReportCreator:1": "u",
+    "factorymethodpatterns9.ReportCreator:1": "v",
+    "factorymethodpatterns9.DetailedReportCreator:1": "w",
+    "factorymethodpatterns9.ReportCreator:2": "x",
+    "factorymethodpatterns9.SummaryReport:1": "y",
+    "factorymethodpatterns9.DetailedReport:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

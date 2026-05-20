@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "LoggerCreator", "child": "factorymethodpatterns6.FileLoggerCreator"},
+    {"parent": "LoggerCreator", "child": "factorymethodpatterns6.ConsoleLoggerCreator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Logger", "implementation": "factorymethodpatterns6.FileLogger"},
+    {"interface": "Logger", "implementation": "factorymethodpatterns6.ConsoleLogger"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns6.FactoryMethodDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns6.FactoryMethodDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns6.FactoryMethodDemo6", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns6.FileLoggerCreator:1", "callee_meth": "FileLoggerCreator:1"},
+    {"caller_obj": "factorymethodpatterns6.FileLoggerCreator:1", "caller_meth": "FileLoggerCreator:1", "callee_obj": "factorymethodpatterns6.LoggerCreator:1", "callee_meth": "LoggerCreator:1"},
+    {"caller_obj": "factorymethodpatterns6.FactoryMethodDemo6", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "callee_meth": "ConsoleLoggerCreator:1"},
+    {"caller_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "caller_meth": "ConsoleLoggerCreator:1", "callee_obj": "factorymethodpatterns6.LoggerCreator:2", "callee_meth": "LoggerCreator:2"},
+    {"caller_obj": "factorymethodpatterns6.FactoryMethodDemo6", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns6.LoggerCreator:1", "callee_meth": "logError:1"},
+    {"caller_obj": "factorymethodpatterns6.LoggerCreator:1", "caller_meth": "logError:1", "callee_obj": "factorymethodpatterns6.FileLoggerCreator:1", "callee_meth": "createLogger:1"},
+    {"caller_obj": "factorymethodpatterns6.FileLoggerCreator:1", "caller_meth": "createLogger:1", "callee_obj": "factorymethodpatterns6.FileLogger:1", "callee_meth": "FileLogger:1"},
+    {"caller_obj": "factorymethodpatterns6.FileLoggerCreator:1", "caller_meth": "createLogger:1", "callee_obj": "factorymethodpatterns6.FileLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "factorymethodpatterns6.LoggerCreator:1", "caller_meth": "logError:1", "callee_obj": "factorymethodpatterns6.FileLogger:1", "callee_meth": "log:2"},
+    {"caller_obj": "factorymethodpatterns6.FactoryMethodDemo6", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns6.LoggerCreator:2", "callee_meth": "logError:2"},
+    {"caller_obj": "factorymethodpatterns6.LoggerCreator:2", "caller_meth": "logError:2", "callee_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "callee_meth": "createLogger:1"},
+    {"caller_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "caller_meth": "createLogger:1", "callee_obj": "factorymethodpatterns6.ConsoleLogger:1", "callee_meth": "ConsoleLogger:1"},
+    {"caller_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "caller_meth": "createLogger:1", "callee_obj": "factorymethodpatterns6.ConsoleLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "factorymethodpatterns6.LoggerCreator:2", "caller_meth": "logError:2", "callee_obj": "factorymethodpatterns6.ConsoleLogger:1", "callee_meth": "log:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns6.LoggerCreator:1", "creator_meth": "LoggerCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FileLoggerCreator:1", "creator_meth": "FileLoggerCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.LoggerCreator:2", "creator_meth": "LoggerCreator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "creator_meth": "ConsoleLoggerCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FileLogger:1", "creator_meth": "FileLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FileLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FileLoggerCreator:1", "creator_meth": "createLogger:1", "instance_obj": "factorymethodpatterns6.FileLogger:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FileLogger:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.LoggerCreator:1", "creator_meth": "logError:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.ConsoleLogger:1", "creator_meth": "ConsoleLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.ConsoleLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.ConsoleLoggerCreator:1", "creator_meth": "createLogger:1", "instance_obj": "factorymethodpatterns6.ConsoleLogger:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.ConsoleLogger:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.LoggerCreator:2", "creator_meth": "logError:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns6.FactoryMethodDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns6.ConsoleLoggerCreator", "right": "factorymethodpatterns6.FileLoggerCreator", "reason": "share_super:LoggerCreator"},
+    {"left": "factorymethodpatterns6.ConsoleLogger", "right": "factorymethodpatterns6.FileLogger", "reason": "share_interface:Logger"}
+  ]
+}

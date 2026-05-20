@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns1.EmailObserver,observerpatterns1.SmsObserver,share_interface:IObserver

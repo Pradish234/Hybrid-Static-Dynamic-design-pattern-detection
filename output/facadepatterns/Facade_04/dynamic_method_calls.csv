@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns4.FacadeDemo4,main:1
+facadepatterns4.FacadeDemo4,main:1,facadepatterns4.FlightService:1,FlightService:1
+facadepatterns4.FacadeDemo4,main:1,facadepatterns4.HotelService:1,HotelService:1
+facadepatterns4.FacadeDemo4,main:1,facadepatterns4.TaxiService:1,TaxiService:1
+facadepatterns4.FacadeDemo4,main:1,facadepatterns4.TravelFacade:1,facadepatterns4.TravelFacade:1
+facadepatterns4.FacadeDemo4,main:1,facadepatterns4.TravelFacade:1,bookTrip:1
+facadepatterns4.TravelFacade:1,bookTrip:1,facadepatterns4.FlightService:1,bookFlight:1
+facadepatterns4.TravelFacade:1,bookTrip:1,facadepatterns4.HotelService:1,bookHotel:1
+facadepatterns4.TravelFacade:1,bookTrip:1,facadepatterns4.TaxiService:1,bookTaxi:1

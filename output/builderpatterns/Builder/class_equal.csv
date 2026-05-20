@@ -1,0 +1,5 @@
+left,right,reason
+builderpatterns.ChickenBurger,builderpatterns.VegBurger,share_super:Burger
+builderpatterns.NonVegMealBuilder,builderpatterns.VegMealBuilder,share_interface:MealBuilder
+builderpatterns.Coke,builderpatterns.OrangeJuice,share_super:Drink
+builderpatterns.Burger,builderpatterns.Drink,share_interface:Item

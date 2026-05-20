@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns9.ClosedState": "V",
+    "statepatterns9.DoorContext": "W",
+    "statepatterns9.OpenState": "X",
+    "statepatterns9.StateDemo9": "Y"
+  },
+  "interfaces": {
+    "DoorState": "∧Z"
+  },
+  "objects": {
+    "statepatterns9.DoorContext:1": "u",
+    "statepatterns9.ClosedState:1": "v",
+    "statepatterns9.OpenState:1": "w",
+    "statepatterns9.ClosedState:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

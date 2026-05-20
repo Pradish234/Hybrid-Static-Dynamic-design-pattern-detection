@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns9.StudentCollection
+MyIterator,iteratorpatterns9.StudentIterator

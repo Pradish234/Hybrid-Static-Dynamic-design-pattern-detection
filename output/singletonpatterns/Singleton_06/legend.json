@@ -1,0 +1,12 @@
+{
+  "classes": {
+    "<void>": "U",
+    "singletonpatterns6.ServiceRegistry": "V",
+    "singletonpatterns6.SingletonDemo6": "W"
+  },
+  "interfaces": {},
+  "objects": {
+    "singletonpatterns6.ServiceRegistry:1": "u"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

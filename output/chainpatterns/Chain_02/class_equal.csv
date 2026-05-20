@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns2.ErrorLogger,chainpatterns2.InfoLogger,share_super:Logger
+chainpatterns2.ErrorLogger,chainpatterns2.WarnLogger,share_super:Logger
+chainpatterns2.InfoLogger,chainpatterns2.WarnLogger,share_super:Logger

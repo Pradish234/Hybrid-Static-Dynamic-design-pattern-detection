@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "InstallerWizard": "V",
+    "templatemethodpatterns10.InstallerWizard": "W",
+    "templatemethodpatterns10.LinuxInstaller": "X",
+    "templatemethodpatterns10.TemplateDemo10": "Y",
+    "templatemethodpatterns10.WindowsInstaller": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns10.WindowsInstaller:1": "u",
+    "templatemethodpatterns10.InstallerWizard:1": "v",
+    "templatemethodpatterns10.LinuxInstaller:1": "w",
+    "templatemethodpatterns10.InstallerWizard:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

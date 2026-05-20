@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,statepatterns7.StateDemo7,main:1
+statepatterns7.StateDemo7,main:1,statepatterns7.DownloadContext:1,statepatterns7.DownloadContext:1
+statepatterns7.DownloadContext:1,statepatterns7.DownloadContext:1,statepatterns7.NotStartedState:1,NotStartedState:1
+statepatterns7.StateDemo7,main:1,statepatterns7.DownloadContext:1,start:1
+statepatterns7.DownloadContext:1,start:1,statepatterns7.NotStartedState:1,start:1
+statepatterns7.NotStartedState:1,start:1,statepatterns7.InProgressState:1,InProgressState:1
+statepatterns7.NotStartedState:1,start:1,statepatterns7.DownloadContext:1,setState:1
+statepatterns7.NotStartedState:1,start:1,statepatterns7.DownloadContext:1,start:2
+statepatterns7.DownloadContext:1,start:2,statepatterns7.InProgressState:1,start:1
+statepatterns7.InProgressState:1,start:1,statepatterns7.CompletedState:1,CompletedState:1
+statepatterns7.InProgressState:1,start:1,statepatterns7.DownloadContext:1,setState:2
+statepatterns7.StateDemo7,main:1,statepatterns7.DownloadContext:1,start:3
+statepatterns7.DownloadContext:1,start:3,statepatterns7.CompletedState:1,start:1
+statepatterns7.StateDemo7,main:1,statepatterns7.DownloadContext:1,start:4
+statepatterns7.DownloadContext:1,start:4,statepatterns7.CompletedState:1,start:2

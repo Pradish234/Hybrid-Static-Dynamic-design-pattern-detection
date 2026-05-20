@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "BlobStorage", "implementation": "abstractfactorypatterns10.AwsBlobStorage"},
+    {"interface": "CloudFactory", "implementation": "abstractfactorypatterns10.AwsCloudFactory"},
+    {"interface": "QueueService", "implementation": "abstractfactorypatterns10.AwsQueueService"},
+    {"interface": "BlobStorage", "implementation": "abstractfactorypatterns10.AzureBlobStorage"},
+    {"interface": "CloudFactory", "implementation": "abstractfactorypatterns10.AzureCloudFactory"},
+    {"interface": "QueueService", "implementation": "abstractfactorypatterns10.AzureQueueService"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns10.CloudDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns10.CloudDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns10.CloudDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "callee_meth": "AwsCloudFactory:1"},
+    {"caller_obj": "abstractfactorypatterns10.CloudDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "callee_meth": "createBlobStorage:1"},
+    {"caller_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "caller_meth": "createBlobStorage:1", "callee_obj": "abstractfactorypatterns10.AwsBlobStorage:1", "callee_meth": "AwsBlobStorage:1"},
+    {"caller_obj": "abstractfactorypatterns10.CloudDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "callee_meth": "createQueueService:1"},
+    {"caller_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "caller_meth": "createQueueService:1", "callee_obj": "abstractfactorypatterns10.AwsQueueService:1", "callee_meth": "AwsQueueService:1"},
+    {"caller_obj": "abstractfactorypatterns10.CloudDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns10.AwsBlobStorage:1", "callee_meth": "upload:1"},
+    {"caller_obj": "abstractfactorypatterns10.CloudDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns10.AwsQueueService:1", "callee_meth": "send:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "creator_meth": "AwsCloudFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsBlobStorage:1", "creator_meth": "AwsBlobStorage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "creator_meth": "createBlobStorage:1", "instance_obj": "abstractfactorypatterns10.AwsBlobStorage:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsQueueService:1", "creator_meth": "AwsQueueService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsCloudFactory:1", "creator_meth": "createQueueService:1", "instance_obj": "abstractfactorypatterns10.AwsQueueService:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsBlobStorage:1", "creator_meth": "upload:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.AwsQueueService:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns10.CloudDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns10.AwsCloudFactory", "right": "abstractfactorypatterns10.AzureCloudFactory", "reason": "share_interface:CloudFactory"},
+    {"left": "abstractfactorypatterns10.AwsQueueService", "right": "abstractfactorypatterns10.AzureQueueService", "reason": "share_interface:QueueService"},
+    {"left": "abstractfactorypatterns10.AwsBlobStorage", "right": "abstractfactorypatterns10.AzureBlobStorage", "reason": "share_interface:BlobStorage"}
+  ]
+}

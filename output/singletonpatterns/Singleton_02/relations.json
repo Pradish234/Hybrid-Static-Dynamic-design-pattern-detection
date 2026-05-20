@@ -1,0 +1,31 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns2.LazyLogger", "method": "getInstance"},
+    {"class": "singletonpatterns2.SingletonDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns2.SingletonDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns2.SingletonDemo2", "caller_meth": "main:1", "callee_obj": "singletonpatterns2.LazyLogger", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns2.LazyLogger", "caller_meth": "getInstance:1", "callee_obj": "singletonpatterns2.LazyLogger:1", "callee_meth": "singletonpatterns2.LazyLogger:1"},
+    {"caller_obj": "singletonpatterns2.SingletonDemo2", "caller_meth": "main:1", "callee_obj": "singletonpatterns2.LazyLogger:1", "callee_meth": "log:1"},
+    {"caller_obj": "singletonpatterns2.SingletonDemo2", "caller_meth": "main:1", "callee_obj": "singletonpatterns2.LazyLogger", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns2.SingletonDemo2", "caller_meth": "main:1", "callee_obj": "singletonpatterns2.LazyLogger:1", "callee_meth": "log:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns2.LazyLogger", "contained_obj": "singletonpatterns2.LazyLogger:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns2.LazyLogger:1", "creator_meth": "singletonpatterns2.LazyLogger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns2.LazyLogger", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns2.LazyLogger:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns2.LazyLogger:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns2.LazyLogger", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns2.LazyLogger:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns2.LazyLogger:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns2.SingletonDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

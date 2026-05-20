@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns10.PrintCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns10.CommandDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns10.CommandDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.Printer:1", "callee_meth": "Printer:1"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.PrintInvoker:1", "callee_meth": "PrintInvoker:1"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.PrintCommand:1", "callee_meth": "commandpatterns10.PrintCommand:1"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.PrintInvoker:1", "callee_meth": "submit:1"},
+    {"caller_obj": "commandpatterns10.PrintInvoker:1", "caller_meth": "submit:1", "callee_obj": "commandpatterns10.PrintCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns10.PrintCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns10.Printer:1", "callee_meth": "printDocument:1"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.PrintCommand:2", "callee_meth": "commandpatterns10.PrintCommand:2"},
+    {"caller_obj": "commandpatterns10.CommandDemo10", "caller_meth": "main:1", "callee_obj": "commandpatterns10.PrintInvoker:1", "callee_meth": "submit:2"},
+    {"caller_obj": "commandpatterns10.PrintInvoker:1", "caller_meth": "submit:2", "callee_obj": "commandpatterns10.PrintCommand:2", "callee_meth": "execute:2"},
+    {"caller_obj": "commandpatterns10.PrintCommand:2", "caller_meth": "execute:2", "callee_obj": "commandpatterns10.Printer:1", "callee_meth": "printDocument:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns10.PrintCommand:1", "contained_obj": "commandpatterns10.Printer:1"},
+    {"container_obj": "commandpatterns10.PrintCommand:2", "contained_obj": "commandpatterns10.Printer:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns10.Printer:1", "creator_meth": "Printer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintInvoker:1", "creator_meth": "PrintInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintCommand:1", "creator_meth": "commandpatterns10.PrintCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.Printer:1", "creator_meth": "printDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintInvoker:1", "creator_meth": "submit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintCommand:2", "creator_meth": "commandpatterns10.PrintCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.Printer:1", "creator_meth": "printDocument:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintCommand:2", "creator_meth": "execute:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.PrintInvoker:1", "creator_meth": "submit:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns10.CommandDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

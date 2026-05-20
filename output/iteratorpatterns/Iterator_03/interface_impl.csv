@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns3.IntCollection
+MyIterator,iteratorpatterns3.IntIterator

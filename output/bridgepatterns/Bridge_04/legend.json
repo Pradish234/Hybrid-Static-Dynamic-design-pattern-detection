@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Notification": "V",
+    "bridgepatterns4.AlertNotification": "W",
+    "bridgepatterns4.EmailSender": "X",
+    "bridgepatterns4.Notification": "Y",
+    "bridgepatterns4.NotificationDemo": "Z",
+    "bridgepatterns4.SmsSender": "A"
+  },
+  "interfaces": {
+    "MessageSender": "∧B"
+  },
+  "objects": {
+    "bridgepatterns4.EmailSender:1": "u",
+    "bridgepatterns4.AlertNotification:1": "v",
+    "bridgepatterns4.Notification:1": "w",
+    "bridgepatterns4.SmsSender:1": "x",
+    "bridgepatterns4.AlertNotification:2": "y",
+    "bridgepatterns4.Notification:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

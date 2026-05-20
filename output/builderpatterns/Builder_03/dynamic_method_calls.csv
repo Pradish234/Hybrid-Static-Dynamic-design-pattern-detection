@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns3.BuilderDemo3,main:1
+builderpatterns3.BuilderDemo3,main:1,builderpatterns3.GamingComputerBuilder:1,GamingComputerBuilder:1
+builderpatterns3.GamingComputerBuilder:1,GamingComputerBuilder:1,builderpatterns3.Computer:1,Computer:1
+builderpatterns3.BuilderDemo3,main:1,builderpatterns3.ComputerDirector:1,builderpatterns3.ComputerDirector:1
+builderpatterns3.BuilderDemo3,main:1,builderpatterns3.ComputerDirector:1,assembleComputer:1
+builderpatterns3.ComputerDirector:1,assembleComputer:1,builderpatterns3.GamingComputerBuilder:1,buildCpu:1
+builderpatterns3.GamingComputerBuilder:1,buildCpu:1,builderpatterns3.Computer:1,setCpu:1
+builderpatterns3.ComputerDirector:1,assembleComputer:1,builderpatterns3.GamingComputerBuilder:1,buildRam:1
+builderpatterns3.GamingComputerBuilder:1,buildRam:1,builderpatterns3.Computer:1,setRam:1
+builderpatterns3.ComputerDirector:1,assembleComputer:1,builderpatterns3.GamingComputerBuilder:1,buildStorage:1
+builderpatterns3.GamingComputerBuilder:1,buildStorage:1,builderpatterns3.Computer:1,setStorage:1
+builderpatterns3.BuilderDemo3,main:1,builderpatterns3.GamingComputerBuilder:1,getResult:1
+builderpatterns3.BuilderDemo3,main:1,builderpatterns3.Computer:1,printConfig:1

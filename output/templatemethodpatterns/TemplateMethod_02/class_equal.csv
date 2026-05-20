@@ -1,0 +1,2 @@
+left,right,reason
+templatemethodpatterns2.Coffee,templatemethodpatterns2.Tea,share_super:Beverage

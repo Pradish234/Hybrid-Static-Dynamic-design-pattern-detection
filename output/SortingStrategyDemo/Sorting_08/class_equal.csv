@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo8.EmailNotificationStrategy,SortingStrategyDemo8.SmsNotificationStrategy,share_interface:NotificationStrategy

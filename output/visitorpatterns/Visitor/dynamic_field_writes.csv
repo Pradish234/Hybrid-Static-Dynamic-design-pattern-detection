@@ -1,0 +1,7 @@
+container_obj,contained_obj
+visitorpatterns.Book:1,400
+visitorpatterns.Book:2,800
+visitorpatterns.Fruit:1,100
+visitorpatterns.Fruit:1,2
+visitorpatterns.Fruit:2,50
+visitorpatterns.Fruit:2,3

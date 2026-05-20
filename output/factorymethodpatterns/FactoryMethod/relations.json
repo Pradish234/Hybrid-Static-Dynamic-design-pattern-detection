@@ -1,0 +1,62 @@
+{
+  "parent_child": [
+    {"parent": "Creator", "child": "factorymethodpatterns.ConcreteCreatorA"},
+    {"parent": "Creator", "child": "factorymethodpatterns.ConcreteCreatorB"}
+  ],
+  "interface_implementation": [
+    {"interface": "IProduct", "implementation": "factorymethodpatterns.ConcreteProductA"},
+    {"interface": "IProduct", "implementation": "factorymethodpatterns.ConcreteProductB"},
+    {"interface": "ICreator", "implementation": "factorymethodpatterns.Creator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns.FactoryMethodDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns.FactoryMethodDemo", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.ConcreteCreatorA:1", "callee_meth": "ConcreteCreatorA:1"},
+    {"caller_obj": "factorymethodpatterns.ConcreteCreatorA:1", "caller_meth": "ConcreteCreatorA:1", "callee_obj": "factorymethodpatterns.Creator:1", "callee_meth": "Creator:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.Creator:1", "callee_meth": "createProduct:1"},
+    {"caller_obj": "factorymethodpatterns.Creator:1", "caller_meth": "createProduct:1", "callee_obj": "factorymethodpatterns.ConcreteCreatorA:1", "callee_meth": "factoryMethod:1"},
+    {"caller_obj": "factorymethodpatterns.ConcreteCreatorA:1", "caller_meth": "factoryMethod:1", "callee_obj": "factorymethodpatterns.ConcreteProductA:1", "callee_meth": "ConcreteProductA:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.ConcreteProductA:1", "callee_meth": "use:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.Creator:1", "callee_meth": "doSomethingWithProduct:1"},
+    {"caller_obj": "factorymethodpatterns.Creator:1", "caller_meth": "doSomethingWithProduct:1", "callee_obj": "factorymethodpatterns.ConcreteProductA:1", "callee_meth": "use:2"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.ConcreteCreatorB:1", "callee_meth": "ConcreteCreatorB:1"},
+    {"caller_obj": "factorymethodpatterns.ConcreteCreatorB:1", "caller_meth": "ConcreteCreatorB:1", "callee_obj": "factorymethodpatterns.Creator:2", "callee_meth": "Creator:2"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.Creator:2", "callee_meth": "createProduct:2"},
+    {"caller_obj": "factorymethodpatterns.Creator:2", "caller_meth": "createProduct:2", "callee_obj": "factorymethodpatterns.ConcreteCreatorB:1", "callee_meth": "factoryMethod:1"},
+    {"caller_obj": "factorymethodpatterns.ConcreteCreatorB:1", "caller_meth": "factoryMethod:1", "callee_obj": "factorymethodpatterns.ConcreteProductB:1", "callee_meth": "ConcreteProductB:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.ConcreteProductB:1", "callee_meth": "use:1"},
+    {"caller_obj": "factorymethodpatterns.FactoryMethodDemo", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns.Creator:2", "callee_meth": "doSomethingWithProduct:2"},
+    {"caller_obj": "factorymethodpatterns.Creator:2", "caller_meth": "doSomethingWithProduct:2", "callee_obj": "factorymethodpatterns.ConcreteProductB:1", "callee_meth": "use:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "factorymethodpatterns.Creator:1", "contained_obj": "factorymethodpatterns.ConcreteProductA:1"},
+    {"container_obj": "factorymethodpatterns.Creator:2", "contained_obj": "factorymethodpatterns.ConcreteProductB:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns.Creator:1", "creator_meth": "Creator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteCreatorA:1", "creator_meth": "ConcreteCreatorA:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductA:1", "creator_meth": "ConcreteProductA:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteCreatorA:1", "creator_meth": "factoryMethod:1", "instance_obj": "factorymethodpatterns.ConcreteProductA:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.Creator:1", "creator_meth": "createProduct:1", "instance_obj": "factorymethodpatterns.ConcreteProductA:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductA:1", "creator_meth": "use:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductA:1", "creator_meth": "use:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.Creator:1", "creator_meth": "doSomethingWithProduct:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.Creator:2", "creator_meth": "Creator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteCreatorB:1", "creator_meth": "ConcreteCreatorB:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductB:1", "creator_meth": "ConcreteProductB:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteCreatorB:1", "creator_meth": "factoryMethod:1", "instance_obj": "factorymethodpatterns.ConcreteProductB:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.Creator:2", "creator_meth": "createProduct:2", "instance_obj": "factorymethodpatterns.ConcreteProductB:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductB:1", "creator_meth": "use:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.ConcreteProductB:1", "creator_meth": "use:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.Creator:2", "creator_meth": "doSomethingWithProduct:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns.FactoryMethodDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns.ConcreteCreatorA", "right": "factorymethodpatterns.ConcreteCreatorB", "reason": "share_super:Creator"},
+    {"left": "factorymethodpatterns.ConcreteProductA", "right": "factorymethodpatterns.ConcreteProductB", "reason": "share_interface:IProduct"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "facadepatterns7.ClimateSystem": "V",
+    "facadepatterns7.FacadeDemo7": "W",
+    "facadepatterns7.LightSystem": "X",
+    "facadepatterns7.SecuritySystem": "Y",
+    "facadepatterns7.SmartHomeFacade": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns7.LightSystem:1": "u",
+    "facadepatterns7.ClimateSystem:1": "v",
+    "facadepatterns7.SecuritySystem:1": "w",
+    "facadepatterns7.SmartHomeFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

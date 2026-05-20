@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns9.ObserverDemo9,main:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ControlRoomObserver:1,ControlRoomObserver:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.DashboardObserver:1,DashboardObserver:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,registerObserver:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,registerObserver:2
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,notifyObservers:1
+observerpatterns9.ConcreteSubject:1,notifyObservers:1,observerpatterns9.ControlRoomObserver:1,update:1
+observerpatterns9.ConcreteSubject:1,notifyObservers:1,observerpatterns9.DashboardObserver:1,update:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,notifyObservers:2
+observerpatterns9.ConcreteSubject:1,notifyObservers:2,observerpatterns9.ControlRoomObserver:1,update:2
+observerpatterns9.ConcreteSubject:1,notifyObservers:2,observerpatterns9.DashboardObserver:1,update:2
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,removeObserver:1
+observerpatterns9.ObserverDemo9,main:1,observerpatterns9.ConcreteSubject:1,notifyObservers:3
+observerpatterns9.ConcreteSubject:1,notifyObservers:3,observerpatterns9.ControlRoomObserver:1,update:3

@@ -1,0 +1,52 @@
+{
+  "parent_child": [
+    {"parent": "InstallerWizard", "child": "templatemethodpatterns10.WindowsInstaller"},
+    {"parent": "InstallerWizard", "child": "templatemethodpatterns10.LinuxInstaller"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns10.TemplateDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns10.TemplateDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns10.TemplateDemo10", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns10.WindowsInstaller:1", "callee_meth": "WindowsInstaller:1"},
+    {"caller_obj": "templatemethodpatterns10.WindowsInstaller:1", "caller_meth": "WindowsInstaller:1", "callee_obj": "templatemethodpatterns10.InstallerWizard:1", "callee_meth": "InstallerWizard:1"},
+    {"caller_obj": "templatemethodpatterns10.TemplateDemo10", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns10.InstallerWizard:1", "callee_meth": "install:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:1", "caller_meth": "install:1", "callee_obj": "templatemethodpatterns10.WindowsInstaller:1", "callee_meth": "checkSystemRequirements:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:1", "caller_meth": "install:1", "callee_obj": "templatemethodpatterns10.WindowsInstaller:1", "callee_meth": "copyFiles:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:1", "caller_meth": "install:1", "callee_obj": "templatemethodpatterns10.WindowsInstaller:1", "callee_meth": "configureSystem:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:1", "caller_meth": "install:1", "callee_obj": "templatemethodpatterns10.InstallerWizard:1", "callee_meth": "finish:1"},
+    {"caller_obj": "templatemethodpatterns10.TemplateDemo10", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns10.LinuxInstaller:1", "callee_meth": "LinuxInstaller:1"},
+    {"caller_obj": "templatemethodpatterns10.LinuxInstaller:1", "caller_meth": "LinuxInstaller:1", "callee_obj": "templatemethodpatterns10.InstallerWizard:2", "callee_meth": "InstallerWizard:2"},
+    {"caller_obj": "templatemethodpatterns10.TemplateDemo10", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns10.InstallerWizard:2", "callee_meth": "install:2"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:2", "caller_meth": "install:2", "callee_obj": "templatemethodpatterns10.LinuxInstaller:1", "callee_meth": "checkSystemRequirements:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:2", "caller_meth": "install:2", "callee_obj": "templatemethodpatterns10.LinuxInstaller:1", "callee_meth": "copyFiles:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:2", "caller_meth": "install:2", "callee_obj": "templatemethodpatterns10.LinuxInstaller:1", "callee_meth": "configureSystem:1"},
+    {"caller_obj": "templatemethodpatterns10.InstallerWizard:2", "caller_meth": "install:2", "callee_obj": "templatemethodpatterns10.InstallerWizard:2", "callee_meth": "finish:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:1", "creator_meth": "InstallerWizard:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.WindowsInstaller:1", "creator_meth": "WindowsInstaller:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.WindowsInstaller:1", "creator_meth": "checkSystemRequirements:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.WindowsInstaller:1", "creator_meth": "copyFiles:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.WindowsInstaller:1", "creator_meth": "configureSystem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:1", "creator_meth": "finish:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:1", "creator_meth": "install:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:2", "creator_meth": "InstallerWizard:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.LinuxInstaller:1", "creator_meth": "LinuxInstaller:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.LinuxInstaller:1", "creator_meth": "checkSystemRequirements:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.LinuxInstaller:1", "creator_meth": "copyFiles:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.LinuxInstaller:1", "creator_meth": "configureSystem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:2", "creator_meth": "finish:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.InstallerWizard:2", "creator_meth": "install:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns10.TemplateDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns10.LinuxInstaller", "right": "templatemethodpatterns10.WindowsInstaller", "reason": "share_super:InstallerWizard"}
+  ]
+}

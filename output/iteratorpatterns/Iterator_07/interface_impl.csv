@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns7.CharCollection
+MyIterator,iteratorpatterns7.CharIterator

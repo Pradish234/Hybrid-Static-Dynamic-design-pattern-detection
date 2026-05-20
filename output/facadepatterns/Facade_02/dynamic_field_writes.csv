@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns2.ComputerFacade:1,facadepatterns2.CPU:1
+facadepatterns2.ComputerFacade:1,facadepatterns2.Memory:1
+facadepatterns2.ComputerFacade:1,facadepatterns2.HardDrive:1

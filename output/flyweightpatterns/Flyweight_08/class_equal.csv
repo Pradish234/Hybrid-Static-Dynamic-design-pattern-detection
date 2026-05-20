@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns8.HappyEmoji,flyweightpatterns8.SadEmoji,share_interface:Emoji

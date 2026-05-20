@@ -1,0 +1,26 @@
+{
+  "classes": {
+    "1234": "U",
+    "9999": "V",
+    "<void>": "W",
+    "false": "X",
+    "interpreterpatterns5.EqualsCond": "Y",
+    "interpreterpatterns5.InterpreterDemo5": "Z",
+    "interpreterpatterns5.ValNumber": "A",
+    "interpreterpatterns5.ValVariable": "B",
+    "true": "C"
+  },
+  "interfaces": {
+    "BoolCond": "∧D",
+    "ValueExpression": "∧E"
+  },
+  "objects": {
+    "interpreterpatterns5.ValVariable:1": "u",
+    "interpreterpatterns5.ValNumber:1": "v",
+    "interpreterpatterns5.EqualsCond:1": "w",
+    "interpreterpatterns5.ValVariable:2": "x",
+    "interpreterpatterns5.ValNumber:2": "y",
+    "interpreterpatterns5.EqualsCond:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

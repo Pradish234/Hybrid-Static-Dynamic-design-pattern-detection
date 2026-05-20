@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns4.ConcreteSubject
+IObserver,observerpatterns4.WebClientObserver
+IObserver,observerpatterns4.MobileClientObserver

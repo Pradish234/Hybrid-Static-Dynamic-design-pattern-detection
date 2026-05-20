@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "LoggerDecorator": "V",
+    "decoratorpatterns5.ConsoleLogger": "W",
+    "decoratorpatterns5.DecoratorDemo5": "X",
+    "decoratorpatterns5.LevelLogger": "Y",
+    "decoratorpatterns5.LoggerDecorator": "Z",
+    "decoratorpatterns5.TimestampLogger": "A"
+  },
+  "interfaces": {
+    "Logger": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns5.ConsoleLogger:1": "u",
+    "decoratorpatterns5.TimestampLogger:1": "v",
+    "decoratorpatterns5.LoggerDecorator:1": "w",
+    "decoratorpatterns5.LevelLogger:1": "x",
+    "decoratorpatterns5.LoggerDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

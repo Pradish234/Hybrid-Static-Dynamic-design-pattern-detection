@@ -1,0 +1,3 @@
+interface,implementation
+ChatServer,proxypatterns10.RealChatServer
+ChatServer,proxypatterns10.ChatServerProxy

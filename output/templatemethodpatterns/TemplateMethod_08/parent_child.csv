@@ -1,0 +1,3 @@
+parent,child
+DocumentExporter,templatemethodpatterns8.WordExporter
+DocumentExporter,templatemethodpatterns8.MarkdownExporter

@@ -1,0 +1,13 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,interpreterpatterns2.InterpreterDemo2,main:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.BoolVariable:1,interpreterpatterns2.BoolVariable:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.BoolVariable:2,interpreterpatterns2.BoolVariable:2
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.OrExpression:1,interpreterpatterns2.OrExpression:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.BoolVariable:3,interpreterpatterns2.BoolVariable:3
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.BoolConstant:1,interpreterpatterns2.BoolConstant:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.AndExpression:1,interpreterpatterns2.AndExpression:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.OrExpression:1,interpret:1
+interpreterpatterns2.OrExpression:1,interpret:1,interpreterpatterns2.BoolVariable:1,interpret:1
+interpreterpatterns2.InterpreterDemo2,main:1,interpreterpatterns2.AndExpression:1,interpret:1
+interpreterpatterns2.AndExpression:1,interpret:1,interpreterpatterns2.BoolVariable:3,interpret:2
+interpreterpatterns2.AndExpression:1,interpret:1,interpreterpatterns2.BoolConstant:1,interpret:1

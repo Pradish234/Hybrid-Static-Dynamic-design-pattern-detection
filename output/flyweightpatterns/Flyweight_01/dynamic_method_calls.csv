@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns1.FlyweightDemo1,main:1
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.ShapeFactory:1,ShapeFactory:1
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.ShapeFactory:1,getCircle:1
+flyweightpatterns1.ShapeFactory:1,getCircle:1,flyweightpatterns1.Circle:1,flyweightpatterns1.Circle:1
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.ShapeFactory:1,getCircle:2
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.ShapeFactory:1,getCircle:3
+flyweightpatterns1.ShapeFactory:1,getCircle:3,flyweightpatterns1.Circle:2,flyweightpatterns1.Circle:2
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.Circle:1,draw:1
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.Circle:1,draw:2
+flyweightpatterns1.FlyweightDemo1,main:1,flyweightpatterns1.Circle:2,draw:3

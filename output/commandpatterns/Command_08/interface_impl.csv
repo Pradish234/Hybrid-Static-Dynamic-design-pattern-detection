@@ -1,0 +1,4 @@
+interface,implementation
+Command,commandpatterns8.TvOnCommand
+Command,commandpatterns8.TvOffCommand
+Command,commandpatterns8.TvMuteCommand

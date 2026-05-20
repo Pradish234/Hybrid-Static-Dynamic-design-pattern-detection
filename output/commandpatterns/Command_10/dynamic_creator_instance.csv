@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns10.Printer:1,Printer:1,<void>,1
+commandpatterns10.PrintInvoker:1,PrintInvoker:1,<void>,1
+commandpatterns10.PrintCommand:1,commandpatterns10.PrintCommand:1,<void>,1
+commandpatterns10.Printer:1,printDocument:1,<void>,1
+commandpatterns10.PrintCommand:1,execute:1,<void>,1
+commandpatterns10.PrintInvoker:1,submit:1,<void>,1
+commandpatterns10.PrintCommand:2,commandpatterns10.PrintCommand:2,<void>,1
+commandpatterns10.Printer:1,printDocument:2,<void>,1
+commandpatterns10.PrintCommand:2,execute:2,<void>,1
+commandpatterns10.PrintInvoker:1,submit:2,<void>,1
+commandpatterns10.CommandDemo10,main:1,<void>,1

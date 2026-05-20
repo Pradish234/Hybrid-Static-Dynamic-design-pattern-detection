@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns8.PlaylistCollection
+MyIterator,iteratorpatterns8.PlaylistIterator

@@ -1,0 +1,3 @@
+interface,implementation
+MediaPlayer,adapterpatterns2.BasicAudioPlayer
+MediaPlayer,adapterpatterns2.VideoToMediaAdapter

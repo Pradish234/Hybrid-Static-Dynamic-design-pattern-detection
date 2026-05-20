@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns7.DigitalThermometer,adapterpatterns7.FahrenheitAdapter,share_interface:TemperatureReader

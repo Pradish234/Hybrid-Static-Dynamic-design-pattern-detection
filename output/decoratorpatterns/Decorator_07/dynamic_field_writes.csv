@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns7.TextDecorator:1,decoratorpatterns7.PlainText:1
+decoratorpatterns7.TextDecorator:2,decoratorpatterns7.UnderlineDecorator:1

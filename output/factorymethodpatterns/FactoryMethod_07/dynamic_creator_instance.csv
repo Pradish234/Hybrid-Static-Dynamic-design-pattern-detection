@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns7.Dialog:1,Dialog:1,<void>,1
+factorymethodpatterns7.WindowsDialog:1,WindowsDialog:1,<void>,1
+factorymethodpatterns7.WindowsButton:1,WindowsButton:1,<void>,1
+factorymethodpatterns7.WindowsButton:1,render:1,<void>,1
+factorymethodpatterns7.WindowsDialog:1,createButton:1,factorymethodpatterns7.WindowsButton:1,1
+factorymethodpatterns7.WindowsButton:1,render:2,<void>,1
+factorymethodpatterns7.Dialog:1,renderWindow:1,<void>,1
+factorymethodpatterns7.Dialog:2,Dialog:2,<void>,1
+factorymethodpatterns7.MacDialog:1,MacDialog:1,<void>,1
+factorymethodpatterns7.MacButton:1,MacButton:1,<void>,1
+factorymethodpatterns7.MacButton:1,render:1,<void>,1
+factorymethodpatterns7.MacDialog:1,createButton:1,factorymethodpatterns7.MacButton:1,1
+factorymethodpatterns7.MacButton:1,render:2,<void>,1
+factorymethodpatterns7.Dialog:2,renderWindow:2,<void>,1
+factorymethodpatterns7.FactoryMethodDemo7,main:1,<void>,1

@@ -1,0 +1,3 @@
+interface,implementation
+Brush,flyweightpatterns5.ThickBrush
+Brush,flyweightpatterns5.ThinBrush

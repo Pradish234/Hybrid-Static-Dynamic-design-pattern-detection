@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns4.Car:1,Car:1,<void>,1
+builderpatterns4.SportsCarBuilder:1,SportsCarBuilder:1,<void>,1
+builderpatterns4.CarDirector:1,builderpatterns4.CarDirector:1,<void>,1
+builderpatterns4.Car:1,setEngine:1,<void>,1
+builderpatterns4.SportsCarBuilder:1,buildEngine:1,<void>,1
+builderpatterns4.Car:1,setTransmission:1,<void>,1
+builderpatterns4.SportsCarBuilder:1,buildTransmission:1,<void>,1
+builderpatterns4.CarDirector:1,constructCar:1,<void>,1
+builderpatterns4.SportsCarBuilder:1,getResult:1,builderpatterns4.Car:1,1
+builderpatterns4.Car:1,show:1,<void>,1
+builderpatterns4.BuilderDemo4,main:1,<void>,1

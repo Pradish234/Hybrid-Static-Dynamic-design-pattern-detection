@@ -1,0 +1,3 @@
+interface,implementation
+Image,proxypatterns.ProxyImage
+Image,proxypatterns.RealImage

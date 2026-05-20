@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,templatemethodpatterns5.TemplateDemo5,main:1
+templatemethodpatterns5.TemplateDemo5,main:1,templatemethodpatterns5.EasyLevel:1,EasyLevel:1
+templatemethodpatterns5.EasyLevel:1,EasyLevel:1,templatemethodpatterns5.Level:1,Level:1
+templatemethodpatterns5.TemplateDemo5,main:1,templatemethodpatterns5.Level:1,startLevel:1
+templatemethodpatterns5.Level:1,startLevel:1,templatemethodpatterns5.EasyLevel:1,showIntro:1
+templatemethodpatterns5.Level:1,startLevel:1,templatemethodpatterns5.EasyLevel:1,startMission:1
+templatemethodpatterns5.Level:1,startLevel:1,templatemethodpatterns5.EasyLevel:1,endLevel:1
+templatemethodpatterns5.TemplateDemo5,main:1,templatemethodpatterns5.HardLevel:1,HardLevel:1
+templatemethodpatterns5.HardLevel:1,HardLevel:1,templatemethodpatterns5.Level:2,Level:2
+templatemethodpatterns5.TemplateDemo5,main:1,templatemethodpatterns5.Level:2,startLevel:2
+templatemethodpatterns5.Level:2,startLevel:2,templatemethodpatterns5.HardLevel:1,showIntro:1
+templatemethodpatterns5.Level:2,startLevel:2,templatemethodpatterns5.HardLevel:1,startMission:1
+templatemethodpatterns5.Level:2,startLevel:2,templatemethodpatterns5.HardLevel:1,endLevel:1

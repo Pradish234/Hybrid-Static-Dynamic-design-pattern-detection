@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+    {"parent": "Game", "child": "templatemethodpatterns1.ChessGame"},
+    {"parent": "Game", "child": "templatemethodpatterns1.FootballGame"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns1.TemplateDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "templatemethodpatterns1.TemplateDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "templatemethodpatterns1.TemplateDemo1", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns1.ChessGame:1", "callee_meth": "ChessGame:1"},
+    {"caller_obj": "templatemethodpatterns1.ChessGame:1", "caller_meth": "ChessGame:1", "callee_obj": "templatemethodpatterns1.Game:1", "callee_meth": "Game:1"},
+    {"caller_obj": "templatemethodpatterns1.TemplateDemo1", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns1.Game:1", "callee_meth": "play:1"},
+    {"caller_obj": "templatemethodpatterns1.Game:1", "caller_meth": "play:1", "callee_obj": "templatemethodpatterns1.ChessGame:1", "callee_meth": "initialize:1"},
+    {"caller_obj": "templatemethodpatterns1.Game:1", "caller_meth": "play:1", "callee_obj": "templatemethodpatterns1.ChessGame:1", "callee_meth": "startPlay:1"},
+    {"caller_obj": "templatemethodpatterns1.Game:1", "caller_meth": "play:1", "callee_obj": "templatemethodpatterns1.ChessGame:1", "callee_meth": "endPlay:1"},
+    {"caller_obj": "templatemethodpatterns1.TemplateDemo1", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns1.FootballGame:1", "callee_meth": "FootballGame:1"},
+    {"caller_obj": "templatemethodpatterns1.FootballGame:1", "caller_meth": "FootballGame:1", "callee_obj": "templatemethodpatterns1.Game:2", "callee_meth": "Game:2"},
+    {"caller_obj": "templatemethodpatterns1.TemplateDemo1", "caller_meth": "main:1", "callee_obj": "templatemethodpatterns1.Game:2", "callee_meth": "play:2"},
+    {"caller_obj": "templatemethodpatterns1.Game:2", "caller_meth": "play:2", "callee_obj": "templatemethodpatterns1.FootballGame:1", "callee_meth": "initialize:1"},
+    {"caller_obj": "templatemethodpatterns1.Game:2", "caller_meth": "play:2", "callee_obj": "templatemethodpatterns1.FootballGame:1", "callee_meth": "startPlay:1"},
+    {"caller_obj": "templatemethodpatterns1.Game:2", "caller_meth": "play:2", "callee_obj": "templatemethodpatterns1.FootballGame:1", "callee_meth": "endPlay:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "templatemethodpatterns1.Game:1", "creator_meth": "Game:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.ChessGame:1", "creator_meth": "ChessGame:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.ChessGame:1", "creator_meth": "initialize:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.ChessGame:1", "creator_meth": "startPlay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.ChessGame:1", "creator_meth": "endPlay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.Game:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.Game:2", "creator_meth": "Game:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.FootballGame:1", "creator_meth": "FootballGame:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.FootballGame:1", "creator_meth": "initialize:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.FootballGame:1", "creator_meth": "startPlay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.FootballGame:1", "creator_meth": "endPlay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.Game:2", "creator_meth": "play:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "templatemethodpatterns1.TemplateDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns1.ChessGame", "right": "templatemethodpatterns1.FootballGame", "reason": "share_super:Game"}
+  ]
+}

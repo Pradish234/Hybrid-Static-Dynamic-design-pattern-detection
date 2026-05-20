@@ -1,0 +1,3 @@
+parent,child
+Dialog,factorymethodpatterns7.WindowsDialog
+Dialog,factorymethodpatterns7.MacDialog

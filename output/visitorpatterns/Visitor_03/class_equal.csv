@@ -1,0 +1,2 @@
+left,right,reason
+visitorpatterns3.Electronics,visitorpatterns3.Grocery,share_interface:ItemElement

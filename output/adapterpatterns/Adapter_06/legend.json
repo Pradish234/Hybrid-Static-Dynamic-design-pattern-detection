@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns6.CsvExporterAdapter": "V",
+    "adapterpatterns6.ExportDemo": "W",
+    "adapterpatterns6.JsonExporter": "X",
+    "adapterpatterns6.LegacyCsvLibrary": "Y"
+  },
+  "interfaces": {
+    "DataExporter": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns6.JsonExporter:1": "u",
+    "adapterpatterns6.LegacyCsvLibrary:1": "v",
+    "adapterpatterns6.CsvExporterAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

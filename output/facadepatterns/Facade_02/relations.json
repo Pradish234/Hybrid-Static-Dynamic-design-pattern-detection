@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns2.FacadeDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns2.FacadeDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns2.FacadeDemo2", "caller_meth": "main:1", "callee_obj": "facadepatterns2.CPU:1", "callee_meth": "CPU:1"},
+    {"caller_obj": "facadepatterns2.FacadeDemo2", "caller_meth": "main:1", "callee_obj": "facadepatterns2.Memory:1", "callee_meth": "Memory:1"},
+    {"caller_obj": "facadepatterns2.FacadeDemo2", "caller_meth": "main:1", "callee_obj": "facadepatterns2.HardDrive:1", "callee_meth": "HardDrive:1"},
+    {"caller_obj": "facadepatterns2.FacadeDemo2", "caller_meth": "main:1", "callee_obj": "facadepatterns2.ComputerFacade:1", "callee_meth": "facadepatterns2.ComputerFacade:1"},
+    {"caller_obj": "facadepatterns2.FacadeDemo2", "caller_meth": "main:1", "callee_obj": "facadepatterns2.ComputerFacade:1", "callee_meth": "start:1"},
+    {"caller_obj": "facadepatterns2.ComputerFacade:1", "caller_meth": "start:1", "callee_obj": "facadepatterns2.CPU:1", "callee_meth": "freeze:1"},
+    {"caller_obj": "facadepatterns2.ComputerFacade:1", "caller_meth": "start:1", "callee_obj": "facadepatterns2.HardDrive:1", "callee_meth": "read:1"},
+    {"caller_obj": "facadepatterns2.ComputerFacade:1", "caller_meth": "start:1", "callee_obj": "facadepatterns2.Memory:1", "callee_meth": "load:1"},
+    {"caller_obj": "facadepatterns2.ComputerFacade:1", "caller_meth": "start:1", "callee_obj": "facadepatterns2.CPU:1", "callee_meth": "jump:1"},
+    {"caller_obj": "facadepatterns2.ComputerFacade:1", "caller_meth": "start:1", "callee_obj": "facadepatterns2.CPU:1", "callee_meth": "execute:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns2.ComputerFacade:1", "contained_obj": "facadepatterns2.CPU:1"},
+    {"container_obj": "facadepatterns2.ComputerFacade:1", "contained_obj": "facadepatterns2.Memory:1"},
+    {"container_obj": "facadepatterns2.ComputerFacade:1", "contained_obj": "facadepatterns2.HardDrive:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns2.CPU:1", "creator_meth": "CPU:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.Memory:1", "creator_meth": "Memory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.HardDrive:1", "creator_meth": "HardDrive:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.ComputerFacade:1", "creator_meth": "facadepatterns2.ComputerFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.CPU:1", "creator_meth": "freeze:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.HardDrive:1", "creator_meth": "read:1", "instance_obj": "byte[1024] (id=35)", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.Memory:1", "creator_meth": "load:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.CPU:1", "creator_meth": "jump:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.CPU:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.ComputerFacade:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns2.FacadeDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

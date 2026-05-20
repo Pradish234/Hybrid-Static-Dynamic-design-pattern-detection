@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BusTravelStrategy:1",
+      "callee_meth": "BusTravelStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.BusTravelStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo5.TravelContext:1",
+      "callee_meth": "SortingStrategyDemo5.TravelContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.TravelContext:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.go:1",
+      "callee_meth": "go:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.TravelContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.go:1",
+      "caller_meth": "go:1",
+      "callee_obj": "u.travel:1",
+      "callee_meth": "travel:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.TravelContext:1",
+        "callee_obj_raw": "SortingStrategyDemo5.BusTravelStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.TrainTravelStrategy:1",
+      "callee_meth": "TrainTravelStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.TrainTravelStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.TravelContext:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.go:2",
+      "callee_meth": "go:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "callee_obj_raw": "SortingStrategyDemo5.TravelContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.go:2",
+      "caller_meth": "go:2",
+      "callee_obj": "w.travel:1",
+      "callee_meth": "travel:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo5.TravelContext:1",
+        "callee_obj_raw": "SortingStrategyDemo5.TrainTravelStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo5.TravelContext:1",
+        "contained_raw": "SortingStrategyDemo5.BusTravelStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo5.TravelContext:1",
+        "contained_raw": "SortingStrategyDemo5.TrainTravelStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BusTravelStrategy:1",
+      "creator_meth": "BusTravelStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.BusTravelStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo5.TravelContext:1",
+      "creator_meth": "SortingStrategyDemo5.TravelContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TravelContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.travel:1",
+      "creator_meth": "travel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.BusTravelStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.go:1",
+      "creator_meth": "go:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TravelContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.TrainTravelStrategy:1",
+      "creator_meth": "TrainTravelStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TrainTravelStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TravelContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.travel:1",
+      "creator_meth": "travel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TrainTravelStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.go:2",
+      "creator_meth": "go:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.TravelContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo5.SortingStrategyDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:TravelStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_05\\relations.json"
+}

@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns6.VehicleDemo,main:1
+abstractfactorypatterns6.VehicleDemo,main:1,abstractfactorypatterns6.CarFactory:1,CarFactory:1
+abstractfactorypatterns6.VehicleDemo,main:1,abstractfactorypatterns6.CarFactory:1,createEngine:1
+abstractfactorypatterns6.CarFactory:1,createEngine:1,abstractfactorypatterns6.CarEngine:1,CarEngine:1
+abstractfactorypatterns6.VehicleDemo,main:1,abstractfactorypatterns6.CarFactory:1,createTire:1
+abstractfactorypatterns6.CarFactory:1,createTire:1,abstractfactorypatterns6.CarTire:1,CarTire:1
+abstractfactorypatterns6.VehicleDemo,main:1,abstractfactorypatterns6.CarEngine:1,start:1
+abstractfactorypatterns6.VehicleDemo,main:1,abstractfactorypatterns6.CarTire:1,rotate:1

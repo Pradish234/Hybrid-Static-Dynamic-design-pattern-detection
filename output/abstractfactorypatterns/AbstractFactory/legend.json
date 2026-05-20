@@ -1,0 +1,29 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns.AbstractFactoryDemo": "V",
+    "abstractfactorypatterns.Application": "W",
+    "abstractfactorypatterns.MacButton": "X",
+    "abstractfactorypatterns.MacCheckbox": "Y",
+    "abstractfactorypatterns.MacFactory": "Z",
+    "abstractfactorypatterns.WinButton": "A",
+    "abstractfactorypatterns.WinCheckbox": "B",
+    "abstractfactorypatterns.WinFactory": "C"
+  },
+  "interfaces": {
+    "Button": "∧D",
+    "Checkbox": "∧E",
+    "UIFactory": "∧F"
+  },
+  "objects": {
+    "abstractfactorypatterns.WinFactory:1": "u",
+    "abstractfactorypatterns.Application:1": "v",
+    "abstractfactorypatterns.WinButton:1": "w",
+    "abstractfactorypatterns.WinCheckbox:1": "x",
+    "abstractfactorypatterns.MacFactory:1": "y",
+    "abstractfactorypatterns.Application:2": "z",
+    "abstractfactorypatterns.MacButton:1": "a",
+    "abstractfactorypatterns.MacCheckbox:1": "b"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

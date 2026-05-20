@@ -1,0 +1,4 @@
+interface,implementation
+PlayerState,statepatterns4.StoppedState
+PlayerState,statepatterns4.PlayingState
+PlayerState,statepatterns4.PausedState

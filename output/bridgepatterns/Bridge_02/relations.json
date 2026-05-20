@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "Shape", "child": "bridgepatterns2.Circle"},
+    {"parent": "Shape", "child": "bridgepatterns2.Rectangle"}
+  ],
+  "interface_implementation": [
+    {"interface": "Color", "implementation": "bridgepatterns2.BlueColor"},
+    {"interface": "Color", "implementation": "bridgepatterns2.RedColor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns2.ShapeDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns2.ShapeDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.RedColor:1", "callee_meth": "RedColor:1"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.Circle:1", "callee_meth": "bridgepatterns2.Circle:1"},
+    {"caller_obj": "bridgepatterns2.Circle:1", "caller_meth": "bridgepatterns2.Circle:1", "callee_obj": "bridgepatterns2.Shape:1", "callee_meth": "bridgepatterns2.Shape:1"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.Circle:1", "callee_meth": "draw:1"},
+    {"caller_obj": "bridgepatterns2.Circle:1", "caller_meth": "draw:1", "callee_obj": "bridgepatterns2.RedColor:1", "callee_meth": "fill:1"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.BlueColor:1", "callee_meth": "BlueColor:1"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.Rectangle:1", "callee_meth": "bridgepatterns2.Rectangle:1"},
+    {"caller_obj": "bridgepatterns2.Rectangle:1", "caller_meth": "bridgepatterns2.Rectangle:1", "callee_obj": "bridgepatterns2.Shape:2", "callee_meth": "bridgepatterns2.Shape:2"},
+    {"caller_obj": "bridgepatterns2.ShapeDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns2.Rectangle:1", "callee_meth": "draw:1"},
+    {"caller_obj": "bridgepatterns2.Rectangle:1", "caller_meth": "draw:1", "callee_obj": "bridgepatterns2.BlueColor:1", "callee_meth": "fill:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns2.Shape:1", "contained_obj": "bridgepatterns2.RedColor:1"},
+    {"container_obj": "bridgepatterns2.Shape:2", "contained_obj": "bridgepatterns2.BlueColor:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns2.RedColor:1", "creator_meth": "RedColor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Shape:1", "creator_meth": "bridgepatterns2.Shape:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Circle:1", "creator_meth": "bridgepatterns2.Circle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Circle:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.BlueColor:1", "creator_meth": "BlueColor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Shape:2", "creator_meth": "bridgepatterns2.Shape:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Rectangle:1", "creator_meth": "bridgepatterns2.Rectangle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.Rectangle:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns2.ShapeDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns2.BlueColor", "right": "bridgepatterns2.RedColor", "reason": "share_interface:Color"},
+    {"left": "bridgepatterns2.Circle", "right": "bridgepatterns2.Rectangle", "reason": "share_super:Shape"}
+  ]
+}

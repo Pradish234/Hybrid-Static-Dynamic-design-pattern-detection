@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns9.PdfExporter,bridgepatterns9.WordExporter,share_interface:Exporter

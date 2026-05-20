@@ -1,0 +1,3 @@
+interface,implementation
+Renderer,bridgepatterns6.RasterRenderer
+Renderer,bridgepatterns6.VectorRenderer

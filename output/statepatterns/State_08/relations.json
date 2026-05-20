@@ -1,0 +1,81 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "PrinterState", "implementation": "statepatterns8.ReadyState"},
+    {"interface": "PrinterState", "implementation": "statepatterns8.PrintingState"},
+    {"interface": "PrinterState", "implementation": "statepatterns8.OutOfPaperState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns8.StateDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns8.StateDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns8.StateDemo8", "caller_meth": "main:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "statepatterns8.PrinterContext:1"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "statepatterns8.PrinterContext:1", "callee_obj": "statepatterns8.ReadyState:1", "callee_meth": "ReadyState:1"},
+    {"caller_obj": "statepatterns8.StateDemo8", "caller_meth": "main:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "print:1"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.ReadyState:1", "callee_meth": "print:1"},
+    {"caller_obj": "statepatterns8.ReadyState:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.PrintingState:1", "callee_meth": "PrintingState:1"},
+    {"caller_obj": "statepatterns8.ReadyState:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns8.ReadyState:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "print:2"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "print:2", "callee_obj": "statepatterns8.PrintingState:1", "callee_meth": "print:1"},
+    {"caller_obj": "statepatterns8.PrintingState:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.OutOfPaperState:1", "callee_meth": "OutOfPaperState:1"},
+    {"caller_obj": "statepatterns8.PrintingState:1", "caller_meth": "print:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns8.StateDemo8", "caller_meth": "main:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "print:3"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "print:3", "callee_obj": "statepatterns8.OutOfPaperState:1", "callee_meth": "print:1"},
+    {"caller_obj": "statepatterns8.StateDemo8", "caller_meth": "main:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "refillPaper:1"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "refillPaper:1", "callee_obj": "statepatterns8.OutOfPaperState:1", "callee_meth": "refillPaper:1"},
+    {"caller_obj": "statepatterns8.OutOfPaperState:1", "caller_meth": "refillPaper:1", "callee_obj": "statepatterns8.ReadyState:2", "callee_meth": "ReadyState:2"},
+    {"caller_obj": "statepatterns8.OutOfPaperState:1", "caller_meth": "refillPaper:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "setState:3"},
+    {"caller_obj": "statepatterns8.StateDemo8", "caller_meth": "main:1", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "print:4"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "print:4", "callee_obj": "statepatterns8.ReadyState:2", "callee_meth": "print:2"},
+    {"caller_obj": "statepatterns8.ReadyState:2", "caller_meth": "print:2", "callee_obj": "statepatterns8.PrintingState:2", "callee_meth": "PrintingState:2"},
+    {"caller_obj": "statepatterns8.ReadyState:2", "caller_meth": "print:2", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "setState:4"},
+    {"caller_obj": "statepatterns8.ReadyState:2", "caller_meth": "print:2", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "print:5"},
+    {"caller_obj": "statepatterns8.PrinterContext:1", "caller_meth": "print:5", "callee_obj": "statepatterns8.PrintingState:2", "callee_meth": "print:2"},
+    {"caller_obj": "statepatterns8.PrintingState:2", "caller_meth": "print:2", "callee_obj": "statepatterns8.OutOfPaperState:2", "callee_meth": "OutOfPaperState:2"},
+    {"caller_obj": "statepatterns8.PrintingState:2", "caller_meth": "print:2", "callee_obj": "statepatterns8.PrinterContext:1", "callee_meth": "setState:5"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.ReadyState:1"},
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.PrintingState:1"},
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.OutOfPaperState:1"},
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.ReadyState:2"},
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.PrintingState:2"},
+    {"container_obj": "statepatterns8.PrinterContext:1", "contained_obj": "statepatterns8.OutOfPaperState:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns8.ReadyState:1", "creator_meth": "ReadyState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "statepatterns8.PrinterContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrintingState:1", "creator_meth": "PrintingState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.OutOfPaperState:1", "creator_meth": "OutOfPaperState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrintingState:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.ReadyState:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.OutOfPaperState:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "print:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.ReadyState:2", "creator_meth": "ReadyState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "setState:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.OutOfPaperState:1", "creator_meth": "refillPaper:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "refillPaper:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrintingState:2", "creator_meth": "PrintingState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "setState:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.OutOfPaperState:2", "creator_meth": "OutOfPaperState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "setState:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrintingState:2", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "print:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.ReadyState:2", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.PrinterContext:1", "creator_meth": "print:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns8.StateDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns8.OutOfPaperState", "right": "statepatterns8.ReadyState", "reason": "share_interface:PrinterState"},
+    {"left": "statepatterns8.PrintingState", "right": "statepatterns8.ReadyState", "reason": "share_interface:PrinterState"},
+    {"left": "statepatterns8.OutOfPaperState", "right": "statepatterns8.PrintingState", "reason": "share_interface:PrinterState"}
+  ]
+}

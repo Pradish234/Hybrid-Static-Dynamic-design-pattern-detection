@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Request", "implementation": "proxypatterns7.RealRequest"},
+    {"interface": "Request", "implementation": "proxypatterns7.RequestProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns7.ProxyDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns7.ProxyDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns7.ProxyDemo7", "caller_meth": "main:1", "callee_obj": "proxypatterns7.RequestProxy:1", "callee_meth": "proxypatterns7.RequestProxy:1"},
+    {"caller_obj": "proxypatterns7.ProxyDemo7", "caller_meth": "main:1", "callee_obj": "proxypatterns7.RequestProxy:1", "callee_meth": "send:1"},
+    {"caller_obj": "proxypatterns7.RequestProxy:1", "caller_meth": "send:1", "callee_obj": "proxypatterns7.RealRequest:1", "callee_meth": "proxypatterns7.RealRequest:1"},
+    {"caller_obj": "proxypatterns7.RequestProxy:1", "caller_meth": "send:1", "callee_obj": "proxypatterns7.RealRequest:1", "callee_meth": "send:1"},
+    {"caller_obj": "proxypatterns7.ProxyDemo7", "caller_meth": "main:1", "callee_obj": "proxypatterns7.RequestProxy:1", "callee_meth": "send:2"},
+    {"caller_obj": "proxypatterns7.RequestProxy:1", "caller_meth": "send:2", "callee_obj": "proxypatterns7.RealRequest:1", "callee_meth": "send:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns7.RequestProxy:1", "contained_obj": "proxypatterns7.RealRequest:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns7.RequestProxy:1", "creator_meth": "proxypatterns7.RequestProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.RealRequest:1", "creator_meth": "proxypatterns7.RealRequest:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.RealRequest:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.RequestProxy:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.RealRequest:1", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.RequestProxy:1", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns7.ProxyDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns7.RealRequest", "right": "proxypatterns7.RequestProxy", "reason": "share_interface:Request"}
+  ]
+}

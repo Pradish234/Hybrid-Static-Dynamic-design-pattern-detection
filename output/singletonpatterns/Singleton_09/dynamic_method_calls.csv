@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,singletonpatterns9.SingletonDemo9,main:1
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail,<clinit>:1
+singletonpatterns9.AuditTrail,<clinit>:1,singletonpatterns9.AuditTrail:1,singletonpatterns9.AuditTrail:1
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail,getInstance:1
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail:1,record:1
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail:1,record:2
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail,getInstance:2
+singletonpatterns9.SingletonDemo9,main:1,singletonpatterns9.AuditTrail:1,record:3

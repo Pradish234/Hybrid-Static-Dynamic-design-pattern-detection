@@ -1,0 +1,3 @@
+parent,child
+NotificationCreator,factorymethodpatterns1.EmailNotificationCreator
+NotificationCreator,factorymethodpatterns1.SmsNotificationCreator

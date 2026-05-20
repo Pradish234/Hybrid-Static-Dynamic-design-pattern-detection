@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,statepatterns2.StateDemo2,main:1
+statepatterns2.StateDemo2,main:1,statepatterns2.OrderContext:1,statepatterns2.OrderContext:1
+statepatterns2.OrderContext:1,statepatterns2.OrderContext:1,statepatterns2.NewOrderState:1,NewOrderState:1
+statepatterns2.StateDemo2,main:1,statepatterns2.OrderContext:1,advance:1
+statepatterns2.OrderContext:1,advance:1,statepatterns2.NewOrderState:1,next:1
+statepatterns2.NewOrderState:1,next:1,statepatterns2.ProcessingState:1,ProcessingState:1
+statepatterns2.NewOrderState:1,next:1,statepatterns2.OrderContext:1,setState:1
+statepatterns2.StateDemo2,main:1,statepatterns2.OrderContext:1,advance:2
+statepatterns2.OrderContext:1,advance:2,statepatterns2.ProcessingState:1,next:1
+statepatterns2.ProcessingState:1,next:1,statepatterns2.ShippedState:1,ShippedState:1
+statepatterns2.ProcessingState:1,next:1,statepatterns2.OrderContext:1,setState:2
+statepatterns2.StateDemo2,main:1,statepatterns2.OrderContext:1,advance:3
+statepatterns2.OrderContext:1,advance:3,statepatterns2.ShippedState:1,next:1

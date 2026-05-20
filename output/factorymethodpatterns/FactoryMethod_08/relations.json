@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "AnimalShelter", "child": "factorymethodpatterns8.DogShelter"},
+    {"parent": "AnimalShelter", "child": "factorymethodpatterns8.CatShelter"}
+  ],
+  "interface_implementation": [
+    {"interface": "Animal", "implementation": "factorymethodpatterns8.Dog"},
+    {"interface": "Animal", "implementation": "factorymethodpatterns8.Cat"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns8.FactoryMethodDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns8.FactoryMethodDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns8.FactoryMethodDemo8", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns8.DogShelter:1", "callee_meth": "DogShelter:1"},
+    {"caller_obj": "factorymethodpatterns8.DogShelter:1", "caller_meth": "DogShelter:1", "callee_obj": "factorymethodpatterns8.AnimalShelter:1", "callee_meth": "AnimalShelter:1"},
+    {"caller_obj": "factorymethodpatterns8.FactoryMethodDemo8", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns8.CatShelter:1", "callee_meth": "CatShelter:1"},
+    {"caller_obj": "factorymethodpatterns8.CatShelter:1", "caller_meth": "CatShelter:1", "callee_obj": "factorymethodpatterns8.AnimalShelter:2", "callee_meth": "AnimalShelter:2"},
+    {"caller_obj": "factorymethodpatterns8.FactoryMethodDemo8", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns8.AnimalShelter:1", "callee_meth": "introduceAnimal:1"},
+    {"caller_obj": "factorymethodpatterns8.AnimalShelter:1", "caller_meth": "introduceAnimal:1", "callee_obj": "factorymethodpatterns8.DogShelter:1", "callee_meth": "createAnimal:1"},
+    {"caller_obj": "factorymethodpatterns8.DogShelter:1", "caller_meth": "createAnimal:1", "callee_obj": "factorymethodpatterns8.Dog:1", "callee_meth": "Dog:1"},
+    {"caller_obj": "factorymethodpatterns8.DogShelter:1", "caller_meth": "createAnimal:1", "callee_obj": "factorymethodpatterns8.Dog:1", "callee_meth": "speak:1"},
+    {"caller_obj": "factorymethodpatterns8.AnimalShelter:1", "caller_meth": "introduceAnimal:1", "callee_obj": "factorymethodpatterns8.Dog:1", "callee_meth": "speak:2"},
+    {"caller_obj": "factorymethodpatterns8.FactoryMethodDemo8", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns8.AnimalShelter:2", "callee_meth": "introduceAnimal:2"},
+    {"caller_obj": "factorymethodpatterns8.AnimalShelter:2", "caller_meth": "introduceAnimal:2", "callee_obj": "factorymethodpatterns8.CatShelter:1", "callee_meth": "createAnimal:1"},
+    {"caller_obj": "factorymethodpatterns8.CatShelter:1", "caller_meth": "createAnimal:1", "callee_obj": "factorymethodpatterns8.Cat:1", "callee_meth": "Cat:1"},
+    {"caller_obj": "factorymethodpatterns8.CatShelter:1", "caller_meth": "createAnimal:1", "callee_obj": "factorymethodpatterns8.Cat:1", "callee_meth": "speak:1"},
+    {"caller_obj": "factorymethodpatterns8.AnimalShelter:2", "caller_meth": "introduceAnimal:2", "callee_obj": "factorymethodpatterns8.Cat:1", "callee_meth": "speak:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns8.AnimalShelter:1", "creator_meth": "AnimalShelter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.DogShelter:1", "creator_meth": "DogShelter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.AnimalShelter:2", "creator_meth": "AnimalShelter:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.CatShelter:1", "creator_meth": "CatShelter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Dog:1", "creator_meth": "Dog:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Dog:1", "creator_meth": "speak:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.DogShelter:1", "creator_meth": "createAnimal:1", "instance_obj": "factorymethodpatterns8.Dog:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Dog:1", "creator_meth": "speak:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.AnimalShelter:1", "creator_meth": "introduceAnimal:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Cat:1", "creator_meth": "Cat:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Cat:1", "creator_meth": "speak:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.CatShelter:1", "creator_meth": "createAnimal:1", "instance_obj": "factorymethodpatterns8.Cat:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.Cat:1", "creator_meth": "speak:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.AnimalShelter:2", "creator_meth": "introduceAnimal:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns8.FactoryMethodDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns8.CatShelter", "right": "factorymethodpatterns8.DogShelter", "reason": "share_super:AnimalShelter"},
+    {"left": "factorymethodpatterns8.Cat", "right": "factorymethodpatterns8.Dog", "reason": "share_interface:Animal"}
+  ]
+}

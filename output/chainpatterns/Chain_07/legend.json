@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Validator": "V",
+    "chainpatterns7.ChainDemo7": "W",
+    "chainpatterns7.FinalValidator": "X",
+    "chainpatterns7.PasswordValidator": "Y",
+    "chainpatterns7.RegistrationForm": "Z",
+    "chainpatterns7.UsernameValidator": "A",
+    "chainpatterns7.Validator": "B",
+    "false": "C",
+    "true": "D"
+  },
+  "interfaces": {},
+  "objects": {
+    "chainpatterns7.UsernameValidator:1": "u",
+    "chainpatterns7.Validator:1": "v",
+    "chainpatterns7.PasswordValidator:1": "w",
+    "chainpatterns7.Validator:2": "x",
+    "chainpatterns7.FinalValidator:1": "y",
+    "chainpatterns7.Validator:3": "z",
+    "chainpatterns7.RegistrationForm:1": "a",
+    "chainpatterns7.RegistrationForm:2": "b",
+    "chainpatterns7.RegistrationForm:3": "c"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

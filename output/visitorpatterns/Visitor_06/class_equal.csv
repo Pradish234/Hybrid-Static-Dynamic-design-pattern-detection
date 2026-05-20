@@ -1,0 +1,2 @@
+left,right,reason
+visitorpatterns6.Cpu,visitorpatterns6.Keyboard,share_interface:ItemElement

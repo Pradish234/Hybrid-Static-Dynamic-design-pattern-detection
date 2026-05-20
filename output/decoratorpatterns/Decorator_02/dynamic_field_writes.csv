@@ -1,0 +1,3 @@
+container_obj,contained_obj
+decoratorpatterns2.CoffeeDecorator:1,decoratorpatterns2.BasicCoffee:1
+decoratorpatterns2.CoffeeDecorator:2,decoratorpatterns2.MilkDecorator:1

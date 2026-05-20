@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns10.WindowsPlatform:1,WindowsPlatform:1,<void>,1
+bridgepatterns10.Button:1,bridgepatterns10.Button:1,<void>,1
+bridgepatterns10.SubmitButton:1,bridgepatterns10.SubmitButton:1,<void>,1
+bridgepatterns10.WindowsPlatform:1,drawButton:1,<void>,1
+bridgepatterns10.SubmitButton:1,click:1,<void>,1
+bridgepatterns10.LinuxPlatform:1,LinuxPlatform:1,<void>,1
+bridgepatterns10.Button:2,bridgepatterns10.Button:2,<void>,1
+bridgepatterns10.SubmitButton:2,bridgepatterns10.SubmitButton:2,<void>,1
+bridgepatterns10.LinuxPlatform:1,drawButton:1,<void>,1
+bridgepatterns10.SubmitButton:2,click:2,<void>,1
+bridgepatterns10.ButtonDemo,main:1,<void>,1

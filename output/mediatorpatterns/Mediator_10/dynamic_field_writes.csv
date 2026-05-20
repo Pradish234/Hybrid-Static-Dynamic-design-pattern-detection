@@ -1,0 +1,5 @@
+container_obj,contained_obj
+mediatorpatterns10.GroupChatMediator:1,java.util.ArrayList (id=31)
+mediatorpatterns10.User:1,mediatorpatterns10.GroupChatMediator:1
+mediatorpatterns10.User:2,mediatorpatterns10.GroupChatMediator:1
+mediatorpatterns10.User:3,mediatorpatterns10.GroupChatMediator:1

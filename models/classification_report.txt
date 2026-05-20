@@ -1,0 +1,30 @@
+=== Per-class classification report ===
+                         precision    recall  f1-score   support
+
+    SortingStrategyDemo       1.00      0.91      0.95        11
+abstractfactorypatterns       1.00      1.00      1.00        11
+        adapterpatterns       1.00      0.91      0.95        11
+         bridgepatterns       0.91      0.91      0.91        11
+        builderpatterns       0.83      0.91      0.87        11
+          chainpatterns       0.92      1.00      0.96        11
+        commandpatterns       0.91      0.91      0.91        11
+      compositepatterns       0.91      0.91      0.91        11
+      decoratorpatterns       1.00      1.00      1.00        11
+         facadepatterns       1.00      1.00      1.00        11
+  factorymethodpatterns       1.00      0.82      0.90        11
+      flyweightpatterns       1.00      0.91      0.95        11
+    interpreterpatterns       1.00      0.91      0.95        11
+       iteratorpatterns       1.00      1.00      1.00        11
+       mediatorpatterns       0.85      1.00      0.92        11
+        mementopatterns       0.85      1.00      0.92        11
+       observerpatterns       1.00      0.91      0.95        11
+      prototypepatterns       1.00      1.00      1.00        11
+          proxypatterns       0.83      0.91      0.87        11
+      singletonpatterns       1.00      1.00      1.00        11
+          statepatterns       0.92      1.00      0.96        11
+ templatemethodpatterns       1.00      0.92      0.96        12
+        visitorpatterns       1.00      1.00      1.00        11
+
+               accuracy                           0.95       254
+              macro avg       0.95      0.95      0.95       254
+           weighted avg       0.95      0.95      0.95       254

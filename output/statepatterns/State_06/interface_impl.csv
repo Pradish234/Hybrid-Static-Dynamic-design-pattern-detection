@@ -1,0 +1,3 @@
+interface,implementation
+SessionState,statepatterns6.LoggedOutState
+SessionState,statepatterns6.LoggedInState

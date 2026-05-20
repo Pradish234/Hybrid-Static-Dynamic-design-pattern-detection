@@ -1,0 +1,38 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns10.FacadeDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns10.FacadeDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns10.FacadeDemo10", "caller_meth": "main:1", "callee_obj": "facadepatterns10.AudioDecoder:1", "callee_meth": "AudioDecoder:1"},
+    {"caller_obj": "facadepatterns10.FacadeDemo10", "caller_meth": "main:1", "callee_obj": "facadepatterns10.VideoDecoder:1", "callee_meth": "VideoDecoder:1"},
+    {"caller_obj": "facadepatterns10.FacadeDemo10", "caller_meth": "main:1", "callee_obj": "facadepatterns10.Encoder:1", "callee_meth": "Encoder:1"},
+    {"caller_obj": "facadepatterns10.FacadeDemo10", "caller_meth": "main:1", "callee_obj": "facadepatterns10.MediaConverterFacade:1", "callee_meth": "facadepatterns10.MediaConverterFacade:1"},
+    {"caller_obj": "facadepatterns10.FacadeDemo10", "caller_meth": "main:1", "callee_obj": "facadepatterns10.MediaConverterFacade:1", "callee_meth": "convertToMp4:1"},
+    {"caller_obj": "facadepatterns10.MediaConverterFacade:1", "caller_meth": "convertToMp4:1", "callee_obj": "facadepatterns10.AudioDecoder:1", "callee_meth": "decodeAudio:1"},
+    {"caller_obj": "facadepatterns10.MediaConverterFacade:1", "caller_meth": "convertToMp4:1", "callee_obj": "facadepatterns10.VideoDecoder:1", "callee_meth": "decodeVideo:1"},
+    {"caller_obj": "facadepatterns10.MediaConverterFacade:1", "caller_meth": "convertToMp4:1", "callee_obj": "facadepatterns10.Encoder:1", "callee_meth": "encodeToFormat:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns10.MediaConverterFacade:1", "contained_obj": "facadepatterns10.AudioDecoder:1"},
+    {"container_obj": "facadepatterns10.MediaConverterFacade:1", "contained_obj": "facadepatterns10.VideoDecoder:1"},
+    {"container_obj": "facadepatterns10.MediaConverterFacade:1", "contained_obj": "facadepatterns10.Encoder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns10.AudioDecoder:1", "creator_meth": "AudioDecoder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.VideoDecoder:1", "creator_meth": "VideoDecoder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.Encoder:1", "creator_meth": "Encoder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.MediaConverterFacade:1", "creator_meth": "facadepatterns10.MediaConverterFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.AudioDecoder:1", "creator_meth": "decodeAudio:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.VideoDecoder:1", "creator_meth": "decodeVideo:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.Encoder:1", "creator_meth": "encodeToFormat:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.MediaConverterFacade:1", "creator_meth": "convertToMp4:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns10.FacadeDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns8.FacadeDemo8"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.FileLogger:1",
+      "callee_meth": "FileLogger:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.FacadeDemo8",
+        "callee_obj_raw": "facadepatterns8.FileLogger:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.ConsoleLogger:1",
+      "callee_meth": "ConsoleLogger:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.FacadeDemo8",
+        "callee_obj_raw": "facadepatterns8.ConsoleLogger:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.RemoteLogger:1",
+      "callee_meth": "RemoteLogger:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.FacadeDemo8",
+        "callee_obj_raw": "facadepatterns8.RemoteLogger:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns8.LoggingFacade:1",
+      "callee_meth": "facadepatterns8.LoggingFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.FacadeDemo8",
+        "callee_obj_raw": "facadepatterns8.LoggingFacade:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.logError:1",
+      "callee_meth": "logError:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.FacadeDemo8",
+        "callee_obj_raw": "facadepatterns8.LoggingFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.logError:1",
+      "caller_meth": "logError:1",
+      "callee_obj": "v.logToConsole:1",
+      "callee_meth": "logToConsole:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.LoggingFacade:1",
+        "callee_obj_raw": "facadepatterns8.ConsoleLogger:1"
+      }
+    },
+    {
+      "caller_obj": "x.logError:1",
+      "caller_meth": "logError:1",
+      "callee_obj": "u.logToFile:1",
+      "callee_meth": "logToFile:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.LoggingFacade:1",
+        "callee_obj_raw": "facadepatterns8.FileLogger:1"
+      }
+    },
+    {
+      "caller_obj": "x.logError:1",
+      "caller_meth": "logError:1",
+      "callee_obj": "w.logToRemote:1",
+      "callee_meth": "logToRemote:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns8.LoggingFacade:1",
+        "callee_obj_raw": "facadepatterns8.RemoteLogger:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns8.LoggingFacade:1",
+        "contained_raw": "facadepatterns8.FileLogger:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns8.LoggingFacade:1",
+        "contained_raw": "facadepatterns8.ConsoleLogger:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns8.LoggingFacade:1",
+        "contained_raw": "facadepatterns8.RemoteLogger:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.FileLogger:1",
+      "creator_meth": "FileLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.FileLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.ConsoleLogger:1",
+      "creator_meth": "ConsoleLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.RemoteLogger:1",
+      "creator_meth": "RemoteLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.RemoteLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns8.LoggingFacade:1",
+      "creator_meth": "facadepatterns8.LoggingFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.LoggingFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.logToConsole:1",
+      "creator_meth": "logToConsole:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.logToFile:1",
+      "creator_meth": "logToFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.FileLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.logToRemote:1",
+      "creator_meth": "logToRemote:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.RemoteLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.logError:1",
+      "creator_meth": "logError:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.LoggingFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns8.FacadeDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_08\\relations.json"
+}

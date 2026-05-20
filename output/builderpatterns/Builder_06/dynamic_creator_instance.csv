@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns6.Smartphone:1,Smartphone:1,<void>,1
+builderpatterns6.BudgetPhoneBuilder:1,BudgetPhoneBuilder:1,<void>,1
+builderpatterns6.SmartphoneDirector:1,builderpatterns6.SmartphoneDirector:1,<void>,1
+builderpatterns6.Smartphone:1,setScreen:1,<void>,1
+builderpatterns6.BudgetPhoneBuilder:1,buildScreen:1,<void>,1
+builderpatterns6.Smartphone:1,setBattery:1,<void>,1
+builderpatterns6.BudgetPhoneBuilder:1,buildBattery:1,<void>,1
+builderpatterns6.SmartphoneDirector:1,assemblePhone:1,<void>,1
+builderpatterns6.BudgetPhoneBuilder:1,getResult:1,builderpatterns6.Smartphone:1,1
+builderpatterns6.Smartphone:1,specs:1,<void>,1
+builderpatterns6.BuilderDemo6,main:1,<void>,1

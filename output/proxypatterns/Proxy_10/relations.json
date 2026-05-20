@@ -1,0 +1,35 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ChatServer", "implementation": "proxypatterns10.RealChatServer"},
+    {"interface": "ChatServer", "implementation": "proxypatterns10.ChatServerProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns10.ProxyDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns10.ProxyDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns10.ProxyDemo10", "caller_meth": "main:1", "callee_obj": "proxypatterns10.ChatServerProxy:1", "callee_meth": "ChatServerProxy:1"},
+    {"caller_obj": "proxypatterns10.ChatServerProxy:1", "caller_meth": "ChatServerProxy:1", "callee_obj": "proxypatterns10.RealChatServer:1", "callee_meth": "RealChatServer:1"},
+    {"caller_obj": "proxypatterns10.ProxyDemo10", "caller_meth": "main:1", "callee_obj": "proxypatterns10.ChatServerProxy:1", "callee_meth": "sendMessage:1"},
+    {"caller_obj": "proxypatterns10.ChatServerProxy:1", "caller_meth": "sendMessage:1", "callee_obj": "proxypatterns10.RealChatServer:1", "callee_meth": "sendMessage:1"},
+    {"caller_obj": "proxypatterns10.ProxyDemo10", "caller_meth": "main:1", "callee_obj": "proxypatterns10.ChatServerProxy:1", "callee_meth": "sendMessage:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns10.ChatServerProxy:1", "contained_obj": "proxypatterns10.RealChatServer:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns10.RealChatServer:1", "creator_meth": "RealChatServer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns10.ChatServerProxy:1", "creator_meth": "ChatServerProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns10.RealChatServer:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns10.ChatServerProxy:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns10.ChatServerProxy:1", "creator_meth": "sendMessage:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns10.ProxyDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns10.ChatServerProxy", "right": "proxypatterns10.RealChatServer", "reason": "share_interface:ChatServer"}
+  ]
+}

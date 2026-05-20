@@ -1,0 +1,5 @@
+interface,implementation
+IntExpression,interpreterpatterns3.IntNumber
+IntExpression,interpreterpatterns3.IntVariable
+ConditionExpression,interpreterpatterns3.GreaterThan
+ConditionExpression,interpreterpatterns3.LessThan

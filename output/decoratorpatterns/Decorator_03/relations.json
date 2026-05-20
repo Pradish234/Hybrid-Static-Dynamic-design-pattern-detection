@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "DataSourceDecorator", "child": "decoratorpatterns3.EncryptionDecorator"},
+    {"parent": "DataSourceDecorator", "child": "decoratorpatterns3.CompressionDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "DataSource", "implementation": "decoratorpatterns3.FileDataSource"},
+    {"interface": "DataSource", "implementation": "decoratorpatterns3.DataSourceDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns3.DecoratorDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns3.DecoratorDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns3.DecoratorDemo3", "caller_meth": "main:1", "callee_obj": "decoratorpatterns3.FileDataSource:1", "callee_meth": "FileDataSource:1"},
+    {"caller_obj": "decoratorpatterns3.DecoratorDemo3", "caller_meth": "main:1", "callee_obj": "decoratorpatterns3.EncryptionDecorator:1", "callee_meth": "decoratorpatterns3.EncryptionDecorator:1"},
+    {"caller_obj": "decoratorpatterns3.EncryptionDecorator:1", "caller_meth": "decoratorpatterns3.EncryptionDecorator:1", "callee_obj": "decoratorpatterns3.DataSourceDecorator:1", "callee_meth": "decoratorpatterns3.DataSourceDecorator:1"},
+    {"caller_obj": "decoratorpatterns3.DecoratorDemo3", "caller_meth": "main:1", "callee_obj": "decoratorpatterns3.CompressionDecorator:1", "callee_meth": "decoratorpatterns3.CompressionDecorator:1"},
+    {"caller_obj": "decoratorpatterns3.CompressionDecorator:1", "caller_meth": "decoratorpatterns3.CompressionDecorator:1", "callee_obj": "decoratorpatterns3.DataSourceDecorator:2", "callee_meth": "decoratorpatterns3.DataSourceDecorator:2"},
+    {"caller_obj": "decoratorpatterns3.DecoratorDemo3", "caller_meth": "main:1", "callee_obj": "decoratorpatterns3.CompressionDecorator:1", "callee_meth": "write:1"},
+    {"caller_obj": "decoratorpatterns3.CompressionDecorator:1", "caller_meth": "write:1", "callee_obj": "decoratorpatterns3.DataSourceDecorator:2", "callee_meth": "write:1"},
+    {"caller_obj": "decoratorpatterns3.DataSourceDecorator:2", "caller_meth": "write:1", "callee_obj": "decoratorpatterns3.EncryptionDecorator:1", "callee_meth": "write:1"},
+    {"caller_obj": "decoratorpatterns3.EncryptionDecorator:1", "caller_meth": "write:1", "callee_obj": "decoratorpatterns3.DataSourceDecorator:1", "callee_meth": "write:2"},
+    {"caller_obj": "decoratorpatterns3.DataSourceDecorator:1", "caller_meth": "write:2", "callee_obj": "decoratorpatterns3.FileDataSource:1", "callee_meth": "write:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns3.DataSourceDecorator:1", "contained_obj": "decoratorpatterns3.FileDataSource:1"},
+    {"container_obj": "decoratorpatterns3.DataSourceDecorator:2", "contained_obj": "decoratorpatterns3.EncryptionDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns3.FileDataSource:1", "creator_meth": "FileDataSource:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.DataSourceDecorator:1", "creator_meth": "decoratorpatterns3.DataSourceDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.EncryptionDecorator:1", "creator_meth": "decoratorpatterns3.EncryptionDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.DataSourceDecorator:2", "creator_meth": "decoratorpatterns3.DataSourceDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.CompressionDecorator:1", "creator_meth": "decoratorpatterns3.CompressionDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.FileDataSource:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.DataSourceDecorator:1", "creator_meth": "write:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.EncryptionDecorator:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.DataSourceDecorator:2", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.CompressionDecorator:1", "creator_meth": "write:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns3.DecoratorDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns3.DataSourceDecorator", "right": "decoratorpatterns3.FileDataSource", "reason": "share_interface:DataSource"},
+    {"left": "decoratorpatterns3.CompressionDecorator", "right": "decoratorpatterns3.EncryptionDecorator", "reason": "share_super:DataSourceDecorator"}
+  ]
+}

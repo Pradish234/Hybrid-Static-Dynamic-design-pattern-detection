@@ -1,0 +1,3 @@
+interface,implementation
+CompressionStrategy,SortingStrategyDemo4.ZipCompressionStrategy
+CompressionStrategy,SortingStrategyDemo4.RarCompressionStrategy

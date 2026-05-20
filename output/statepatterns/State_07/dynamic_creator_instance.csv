@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+statepatterns7.NotStartedState:1,NotStartedState:1,<void>,1
+statepatterns7.DownloadContext:1,statepatterns7.DownloadContext:1,<void>,1
+statepatterns7.InProgressState:1,InProgressState:1,<void>,1
+statepatterns7.DownloadContext:1,setState:1,<void>,1
+statepatterns7.CompletedState:1,CompletedState:1,<void>,1
+statepatterns7.DownloadContext:1,setState:2,<void>,1
+statepatterns7.InProgressState:1,start:1,<void>,1
+statepatterns7.DownloadContext:1,start:2,<void>,1
+statepatterns7.NotStartedState:1,start:1,<void>,1
+statepatterns7.DownloadContext:1,start:1,<void>,1
+statepatterns7.CompletedState:1,start:1,<void>,1
+statepatterns7.DownloadContext:1,start:3,<void>,1
+statepatterns7.CompletedState:1,start:2,<void>,1
+statepatterns7.DownloadContext:1,start:4,<void>,1
+statepatterns7.StateDemo7,main:1,<void>,1

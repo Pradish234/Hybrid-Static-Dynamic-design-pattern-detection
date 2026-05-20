@@ -1,0 +1,75 @@
+{
+  "parent_child": [
+    {"parent": "TicketHandler", "child": "chainpatterns4.NetworkHandler"},
+    {"parent": "TicketHandler", "child": "chainpatterns4.DatabaseHandler"},
+    {"parent": "TicketHandler", "child": "chainpatterns4.GeneralHandler"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns4.ChainDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns4.ChainDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.NetworkHandler:1", "callee_meth": "NetworkHandler:1"},
+    {"caller_obj": "chainpatterns4.NetworkHandler:1", "caller_meth": "NetworkHandler:1", "callee_obj": "chainpatterns4.TicketHandler:1", "callee_meth": "TicketHandler:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.DatabaseHandler:1", "callee_meth": "DatabaseHandler:1"},
+    {"caller_obj": "chainpatterns4.DatabaseHandler:1", "caller_meth": "DatabaseHandler:1", "callee_obj": "chainpatterns4.TicketHandler:2", "callee_meth": "TicketHandler:2"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.GeneralHandler:1", "callee_meth": "GeneralHandler:1"},
+    {"caller_obj": "chainpatterns4.GeneralHandler:1", "caller_meth": "GeneralHandler:1", "callee_obj": "chainpatterns4.TicketHandler:3", "callee_meth": "TicketHandler:3"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.TicketHandler:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.TicketHandler:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.Ticket:1", "callee_meth": "chainpatterns4.Ticket:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.TicketHandler:1", "callee_meth": "handle:1"},
+    {"caller_obj": "chainpatterns4.TicketHandler:1", "caller_meth": "handle:1", "callee_obj": "chainpatterns4.NetworkHandler:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.Ticket:2", "callee_meth": "chainpatterns4.Ticket:2"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.TicketHandler:1", "callee_meth": "handle:2"},
+    {"caller_obj": "chainpatterns4.TicketHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns4.NetworkHandler:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns4.TicketHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns4.TicketHandler:2", "callee_meth": "handle:3"},
+    {"caller_obj": "chainpatterns4.TicketHandler:2", "caller_meth": "handle:3", "callee_obj": "chainpatterns4.DatabaseHandler:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.Ticket:3", "callee_meth": "chainpatterns4.Ticket:3"},
+    {"caller_obj": "chainpatterns4.ChainDemo4", "caller_meth": "main:1", "callee_obj": "chainpatterns4.TicketHandler:1", "callee_meth": "handle:4"},
+    {"caller_obj": "chainpatterns4.TicketHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns4.NetworkHandler:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns4.TicketHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns4.TicketHandler:2", "callee_meth": "handle:5"},
+    {"caller_obj": "chainpatterns4.TicketHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns4.DatabaseHandler:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns4.TicketHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns4.TicketHandler:3", "callee_meth": "handle:6"},
+    {"caller_obj": "chainpatterns4.TicketHandler:3", "caller_meth": "handle:6", "callee_obj": "chainpatterns4.GeneralHandler:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns4.TicketHandler:1", "contained_obj": "chainpatterns4.DatabaseHandler:1"},
+    {"container_obj": "chainpatterns4.TicketHandler:2", "contained_obj": "chainpatterns4.GeneralHandler:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns4.TicketHandler:1", "creator_meth": "TicketHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.NetworkHandler:1", "creator_meth": "NetworkHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:2", "creator_meth": "TicketHandler:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.DatabaseHandler:1", "creator_meth": "DatabaseHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:3", "creator_meth": "TicketHandler:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.GeneralHandler:1", "creator_meth": "GeneralHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.Ticket:1", "creator_meth": "chainpatterns4.Ticket:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.NetworkHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:1", "creator_meth": "handle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.Ticket:2", "creator_meth": "chainpatterns4.Ticket:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.NetworkHandler:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.DatabaseHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:2", "creator_meth": "handle:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:1", "creator_meth": "handle:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.Ticket:3", "creator_meth": "chainpatterns4.Ticket:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.NetworkHandler:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.DatabaseHandler:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.GeneralHandler:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:3", "creator_meth": "handle:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:2", "creator_meth": "handle:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.TicketHandler:1", "creator_meth": "handle:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns4.ChainDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns4.DatabaseHandler", "right": "chainpatterns4.GeneralHandler", "reason": "share_super:TicketHandler"},
+    {"left": "chainpatterns4.DatabaseHandler", "right": "chainpatterns4.NetworkHandler", "reason": "share_super:TicketHandler"},
+    {"left": "chainpatterns4.GeneralHandler", "right": "chainpatterns4.NetworkHandler", "reason": "share_super:TicketHandler"}
+  ]
+}

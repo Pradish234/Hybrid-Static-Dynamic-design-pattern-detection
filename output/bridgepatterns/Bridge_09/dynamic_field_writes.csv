@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns9.Document:1,bridgepatterns9.PdfExporter:1
+bridgepatterns9.Document:2,bridgepatterns9.WordExporter:1

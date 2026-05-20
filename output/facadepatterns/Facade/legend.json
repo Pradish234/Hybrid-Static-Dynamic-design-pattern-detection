@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "facadepatterns.Amplifier": "V",
+    "facadepatterns.DvdPlayer": "W",
+    "facadepatterns.FacadeDemo": "X",
+    "facadepatterns.HomeTheaterFacade": "Y",
+    "facadepatterns.Projector": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns.Amplifier:1": "u",
+    "facadepatterns.DvdPlayer:1": "v",
+    "facadepatterns.Projector:1": "w",
+    "facadepatterns.HomeTheaterFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

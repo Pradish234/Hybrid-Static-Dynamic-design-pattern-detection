@@ -1,0 +1,2 @@
+container_obj,contained_obj
+adapterpatterns1.BankApiAdapter:1,adapterpatterns1.LegacyBankApi:1

@@ -1,0 +1,19 @@
+{
+  "parent_child": [
+    {"parent": "Beverage", "child": "templatemethodpatterns2.Tea"},
+    {"parent": "Beverage", "child": "templatemethodpatterns2.Coffee"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "templatemethodpatterns2.TemplateDemo2", "method": "main"}
+  ],
+  "class_equal": [
+    {"left": "templatemethodpatterns2.Coffee", "right": "templatemethodpatterns2.Tea", "reason": "share_super:Beverage"}
+  ],
+  "dynamic_method_calls": [],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": []
+}

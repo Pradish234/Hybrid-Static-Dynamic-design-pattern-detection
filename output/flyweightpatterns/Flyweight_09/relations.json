@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Font", "implementation": "flyweightpatterns9.BoldFont"},
+    {"interface": "Font", "implementation": "flyweightpatterns9.ItalicFont"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns9.FlyweightDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns9.FlyweightDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.FontFactory:1", "callee_meth": "FontFactory:1"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.FontFactory:1", "callee_meth": "getFont:1"},
+    {"caller_obj": "flyweightpatterns9.FontFactory:1", "caller_meth": "getFont:1", "callee_obj": "flyweightpatterns9.BoldFont:1", "callee_meth": "BoldFont:1"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.FontFactory:1", "callee_meth": "getFont:2"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.FontFactory:1", "callee_meth": "getFont:3"},
+    {"caller_obj": "flyweightpatterns9.FontFactory:1", "caller_meth": "getFont:3", "callee_obj": "flyweightpatterns9.ItalicFont:1", "callee_meth": "ItalicFont:1"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.BoldFont:1", "callee_meth": "apply:1"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.BoldFont:1", "callee_meth": "apply:2"},
+    {"caller_obj": "flyweightpatterns9.FlyweightDemo9", "caller_meth": "main:1", "callee_obj": "flyweightpatterns9.ItalicFont:1", "callee_meth": "apply:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns9.FontFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns9.FontFactory:1", "creator_meth": "FontFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.BoldFont:1", "creator_meth": "BoldFont:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.FontFactory:1", "creator_meth": "getFont:1", "instance_obj": "flyweightpatterns9.BoldFont:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.FontFactory:1", "creator_meth": "getFont:2", "instance_obj": "flyweightpatterns9.BoldFont:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.ItalicFont:1", "creator_meth": "ItalicFont:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.FontFactory:1", "creator_meth": "getFont:3", "instance_obj": "flyweightpatterns9.ItalicFont:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.BoldFont:1", "creator_meth": "apply:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.BoldFont:1", "creator_meth": "apply:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.ItalicFont:1", "creator_meth": "apply:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns9.FlyweightDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns9.BoldFont", "right": "flyweightpatterns9.ItalicFont", "reason": "share_interface:Font"}
+  ]
+}

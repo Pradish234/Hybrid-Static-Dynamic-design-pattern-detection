@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns4.ExpensiveObjectProxy": "V",
+    "proxypatterns4.ProxyDemo4": "W",
+    "proxypatterns4.RealExpensiveObject": "X"
+  },
+  "interfaces": {
+    "ExpensiveObject": "∧Y"
+  },
+  "objects": {
+    "proxypatterns4.ExpensiveObjectProxy:1": "u",
+    "proxypatterns4.RealExpensiveObject:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

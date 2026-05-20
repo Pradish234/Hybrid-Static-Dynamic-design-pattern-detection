@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "10.0": "U",
+    "1000.0": "V",
+    "900.0": "W",
+    "<void>": "X",
+    "interpreterpatterns8.BasePrice": "Y",
+    "interpreterpatterns8.InterpreterDemo8": "Z",
+    "interpreterpatterns8.PercentageDiscount": "A"
+  },
+  "interfaces": {
+    "PriceExpr": "∧B"
+  },
+  "objects": {
+    "interpreterpatterns8.BasePrice:1": "u",
+    "interpreterpatterns8.PercentageDiscount:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

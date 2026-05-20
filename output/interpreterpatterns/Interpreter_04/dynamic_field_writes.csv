@@ -1,0 +1,9 @@
+container_obj,contained_obj
+interpreterpatterns4.ConstExpr:1,3
+interpreterpatterns4.MultiplyExpr:1,interpreterpatterns4.VarExpr:1
+interpreterpatterns4.MultiplyExpr:1,interpreterpatterns4.ConstExpr:1
+interpreterpatterns4.ConstExpr:2,2
+interpreterpatterns4.MultiplyExpr:2,interpreterpatterns4.VarExpr:2
+interpreterpatterns4.MultiplyExpr:2,interpreterpatterns4.ConstExpr:2
+interpreterpatterns4.AddExpr:1,interpreterpatterns4.MultiplyExpr:1
+interpreterpatterns4.AddExpr:1,interpreterpatterns4.MultiplyExpr:2

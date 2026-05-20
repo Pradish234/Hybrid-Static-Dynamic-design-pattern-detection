@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "160.0": "U",
+    "180.0": "V",
+    "200.0": "W",
+    "<void>": "X",
+    "PriceDecorator": "Y",
+    "decoratorpatterns9.BasePriceCalculator": "Z",
+    "decoratorpatterns9.CouponDiscountDecorator": "A",
+    "decoratorpatterns9.DecoratorDemo9": "B",
+    "decoratorpatterns9.PriceDecorator": "C",
+    "decoratorpatterns9.SeasonalDiscountDecorator": "D"
+  },
+  "interfaces": {
+    "PriceCalculator": "∧E"
+  },
+  "objects": {
+    "decoratorpatterns9.BasePriceCalculator:1": "u",
+    "decoratorpatterns9.SeasonalDiscountDecorator:1": "v",
+    "decoratorpatterns9.PriceDecorator:1": "w",
+    "decoratorpatterns9.CouponDiscountDecorator:1": "x",
+    "decoratorpatterns9.PriceDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

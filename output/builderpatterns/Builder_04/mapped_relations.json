@@ -1,0 +1,259 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns4.BuilderDemo4"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.SportsCarBuilder:1",
+      "callee_meth": "SportsCarBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.BuilderDemo4",
+        "callee_obj_raw": "builderpatterns4.SportsCarBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.SportsCarBuilder:1",
+      "caller_meth": "SportsCarBuilder:1",
+      "callee_obj": "v.Car:1",
+      "callee_meth": "Car:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.SportsCarBuilder:1",
+        "callee_obj_raw": "builderpatterns4.Car:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns4.CarDirector:1",
+      "callee_meth": "builderpatterns4.CarDirector:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.BuilderDemo4",
+        "callee_obj_raw": "builderpatterns4.CarDirector:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.constructCar:1",
+      "callee_meth": "constructCar:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.BuilderDemo4",
+        "callee_obj_raw": "builderpatterns4.CarDirector:1"
+      }
+    },
+    {
+      "caller_obj": "w.constructCar:1",
+      "caller_meth": "constructCar:1",
+      "callee_obj": "u.buildEngine:1",
+      "callee_meth": "buildEngine:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.CarDirector:1",
+        "callee_obj_raw": "builderpatterns4.SportsCarBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildEngine:1",
+      "caller_meth": "buildEngine:1",
+      "callee_obj": "v.setEngine:1",
+      "callee_meth": "setEngine:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.SportsCarBuilder:1",
+        "callee_obj_raw": "builderpatterns4.Car:1"
+      }
+    },
+    {
+      "caller_obj": "w.constructCar:1",
+      "caller_meth": "constructCar:1",
+      "callee_obj": "u.buildTransmission:1",
+      "callee_meth": "buildTransmission:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.CarDirector:1",
+        "callee_obj_raw": "builderpatterns4.SportsCarBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildTransmission:1",
+      "caller_meth": "buildTransmission:1",
+      "callee_obj": "v.setTransmission:1",
+      "callee_meth": "setTransmission:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.SportsCarBuilder:1",
+        "callee_obj_raw": "builderpatterns4.Car:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.BuilderDemo4",
+        "callee_obj_raw": "builderpatterns4.SportsCarBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.show:1",
+      "callee_meth": "show:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns4.BuilderDemo4",
+        "callee_obj_raw": "builderpatterns4.Car:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns4.SportsCarBuilder:1",
+        "contained_raw": "builderpatterns4.Car:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns4.CarDirector:1",
+        "contained_raw": "builderpatterns4.SportsCarBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Car:1",
+      "creator_meth": "Car:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.Car:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.SportsCarBuilder:1",
+      "creator_meth": "SportsCarBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.SportsCarBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns4.CarDirector:1",
+      "creator_meth": "builderpatterns4.CarDirector:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.CarDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setEngine:1",
+      "creator_meth": "setEngine:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.Car:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildEngine:1",
+      "creator_meth": "buildEngine:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.SportsCarBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setTransmission:1",
+      "creator_meth": "setTransmission:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.Car:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildTransmission:1",
+      "creator_meth": "buildTransmission:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.SportsCarBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.constructCar:1",
+      "creator_meth": "constructCar:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.CarDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.SportsCarBuilder:1",
+        "instance_raw": "builderpatterns4.Car:1"
+      }
+    },
+    {
+      "creator_obj": "v.show:1",
+      "creator_meth": "show:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.Car:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns4.BuilderDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_04\\relations.json"
+}

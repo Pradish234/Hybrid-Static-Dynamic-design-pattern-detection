@@ -1,0 +1,5 @@
+interface,implementation
+ItemElement,visitorpatterns10.LibraryBook
+ItemElement,visitorpatterns10.Magazine
+ShoppingCartVisitor,visitorpatterns10.ReadingTimeVisitor
+ShoppingCartVisitor,visitorpatterns10.PageCountVisitor

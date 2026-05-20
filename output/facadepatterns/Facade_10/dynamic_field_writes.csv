@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns10.MediaConverterFacade:1,facadepatterns10.AudioDecoder:1
+facadepatterns10.MediaConverterFacade:1,facadepatterns10.VideoDecoder:1
+facadepatterns10.MediaConverterFacade:1,facadepatterns10.Encoder:1

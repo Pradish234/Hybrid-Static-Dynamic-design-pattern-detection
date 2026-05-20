@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns4.BuilderDemo4,main:1
+builderpatterns4.BuilderDemo4,main:1,builderpatterns4.SportsCarBuilder:1,SportsCarBuilder:1
+builderpatterns4.SportsCarBuilder:1,SportsCarBuilder:1,builderpatterns4.Car:1,Car:1
+builderpatterns4.BuilderDemo4,main:1,builderpatterns4.CarDirector:1,builderpatterns4.CarDirector:1
+builderpatterns4.BuilderDemo4,main:1,builderpatterns4.CarDirector:1,constructCar:1
+builderpatterns4.CarDirector:1,constructCar:1,builderpatterns4.SportsCarBuilder:1,buildEngine:1
+builderpatterns4.SportsCarBuilder:1,buildEngine:1,builderpatterns4.Car:1,setEngine:1
+builderpatterns4.CarDirector:1,constructCar:1,builderpatterns4.SportsCarBuilder:1,buildTransmission:1
+builderpatterns4.SportsCarBuilder:1,buildTransmission:1,builderpatterns4.Car:1,setTransmission:1
+builderpatterns4.BuilderDemo4,main:1,builderpatterns4.SportsCarBuilder:1,getResult:1
+builderpatterns4.BuilderDemo4,main:1,builderpatterns4.Car:1,show:1

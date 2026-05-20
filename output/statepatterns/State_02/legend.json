@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns2.NewOrderState": "V",
+    "statepatterns2.OrderContext": "W",
+    "statepatterns2.ProcessingState": "X",
+    "statepatterns2.ShippedState": "Y",
+    "statepatterns2.StateDemo2": "Z"
+  },
+  "interfaces": {
+    "OrderState": "∧A"
+  },
+  "objects": {
+    "statepatterns2.OrderContext:1": "u",
+    "statepatterns2.NewOrderState:1": "v",
+    "statepatterns2.ProcessingState:1": "w",
+    "statepatterns2.ShippedState:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

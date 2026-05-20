@@ -1,0 +1,3 @@
+parent,child
+CharacterDecorator,decoratorpatterns10.SwordDecorator
+CharacterDecorator,decoratorpatterns10.RageDecorator

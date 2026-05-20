@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns6.BudgetPhoneBuilder": "V",
+    "builderpatterns6.BuilderDemo6": "W",
+    "builderpatterns6.Smartphone": "X",
+    "builderpatterns6.SmartphoneDirector": "Y"
+  },
+  "interfaces": {
+    "SmartphoneBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns6.BudgetPhoneBuilder:1": "u",
+    "builderpatterns6.Smartphone:1": "v",
+    "builderpatterns6.SmartphoneDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

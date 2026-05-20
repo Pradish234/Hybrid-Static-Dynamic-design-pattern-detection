@@ -1,0 +1,2 @@
+left,right,reason
+visitorpatterns2.Book,visitorpatterns2.Fruit,share_interface:ItemElement

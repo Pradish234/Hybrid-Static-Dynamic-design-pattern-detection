@@ -1,0 +1,35 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns7.SettingsSingleton", "method": "getInstance"},
+    {"class": "singletonpatterns7.SingletonDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns7.SingletonDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns7.SingletonDemo7", "caller_meth": "main:1", "callee_obj": "singletonpatterns7.SettingsSingleton", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns7.SettingsSingleton", "caller_meth": "getInstance:1", "callee_obj": "singletonpatterns7.SettingsSingleton:1", "callee_meth": "singletonpatterns7.SettingsSingleton:1"},
+    {"caller_obj": "singletonpatterns7.SingletonDemo7", "caller_meth": "main:1", "callee_obj": "singletonpatterns7.SettingsSingleton:1", "callee_meth": "printStatus:1"},
+    {"caller_obj": "singletonpatterns7.SingletonDemo7", "caller_meth": "main:1", "callee_obj": "singletonpatterns7.SettingsSingleton:1", "callee_meth": "enableDarkMode:1"},
+    {"caller_obj": "singletonpatterns7.SingletonDemo7", "caller_meth": "main:1", "callee_obj": "singletonpatterns7.SettingsSingleton", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns7.SingletonDemo7", "caller_meth": "main:1", "callee_obj": "singletonpatterns7.SettingsSingleton:1", "callee_meth": "printStatus:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns7.SettingsSingleton:1", "contained_obj": "false"},
+    {"container_obj": "singletonpatterns7.SettingsSingleton", "contained_obj": "singletonpatterns7.SettingsSingleton:1"},
+    {"container_obj": "singletonpatterns7.SettingsSingleton:1", "contained_obj": "true"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns7.SettingsSingleton:1", "creator_meth": "singletonpatterns7.SettingsSingleton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SettingsSingleton", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns7.SettingsSingleton:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SettingsSingleton:1", "creator_meth": "printStatus:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SettingsSingleton:1", "creator_meth": "enableDarkMode:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SettingsSingleton", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns7.SettingsSingleton:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SettingsSingleton:1", "creator_meth": "printStatus:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns7.SingletonDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

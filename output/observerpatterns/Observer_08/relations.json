@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ISubject", "implementation": "observerpatterns8.ConcreteSubject"},
+    {"interface": "IObserver", "implementation": "observerpatterns8.EmailStudentObserver"},
+    {"interface": "IObserver", "implementation": "observerpatterns8.AppStudentObserver"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "observerpatterns8.ObserverDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "observerpatterns8.ObserverDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "ConcreteSubject:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.EmailStudentObserver:1", "callee_meth": "EmailStudentObserver:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.AppStudentObserver:1", "callee_meth": "AppStudentObserver:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "registerObserver:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "registerObserver:2"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "notifyObservers:1"},
+    {"caller_obj": "observerpatterns8.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns8.EmailStudentObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns8.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns8.AppStudentObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "notifyObservers:2"},
+    {"caller_obj": "observerpatterns8.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns8.EmailStudentObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns8.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns8.AppStudentObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "removeObserver:1"},
+    {"caller_obj": "observerpatterns8.ObserverDemo8", "caller_meth": "main:1", "callee_obj": "observerpatterns8.ConcreteSubject:1", "callee_meth": "notifyObservers:3"},
+    {"caller_obj": "observerpatterns8.ConcreteSubject:1", "caller_meth": "notifyObservers:3", "callee_obj": "observerpatterns8.EmailStudentObserver:1", "callee_meth": "update:3"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "observerpatterns8.ConcreteSubject:1", "contained_obj": "java.util.ArrayList (id=33)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "ConcreteSubject:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.EmailStudentObserver:1", "creator_meth": "EmailStudentObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.AppStudentObserver:1", "creator_meth": "AppStudentObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "registerObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "registerObserver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.EmailStudentObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.AppStudentObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "notifyObservers:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.EmailStudentObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.AppStudentObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "notifyObservers:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "removeObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.EmailStudentObserver:1", "creator_meth": "update:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ConcreteSubject:1", "creator_meth": "notifyObservers:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns8.ObserverDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "observerpatterns8.AppStudentObserver", "right": "observerpatterns8.EmailStudentObserver", "reason": "share_interface:IObserver"}
+  ]
+}

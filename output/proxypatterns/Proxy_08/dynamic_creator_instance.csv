@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns8.RealPayment:1,RealPayment:1,<void>,1
+proxypatterns8.PaymentProxy:1,proxypatterns8.PaymentProxy:1,<void>,1
+proxypatterns8.PaymentProxy:1,pay:1,<void>,1
+proxypatterns8.RealPayment:2,RealPayment:2,<void>,1
+proxypatterns8.PaymentProxy:2,proxypatterns8.PaymentProxy:2,<void>,1
+proxypatterns8.RealPayment:2,pay:1,<void>,1
+proxypatterns8.PaymentProxy:2,pay:2,<void>,1
+proxypatterns8.ProxyDemo8,main:1,<void>,1

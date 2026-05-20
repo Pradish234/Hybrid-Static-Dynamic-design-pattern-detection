@@ -1,0 +1,51 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Prototype", "implementation": "prototypepatterns5.ConcretePrototypeA"},
+    {"interface": "Prototype", "implementation": "prototypepatterns5.ConcretePrototypeB"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "prototypepatterns5.PrototypeDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "prototypepatterns5.PrototypeDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.PrototypeRegistry:1", "callee_meth": "PrototypeRegistry:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.ConcretePrototypeA:1", "callee_meth": "prototypepatterns5.ConcretePrototypeA:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.ConcretePrototypeB:1", "callee_meth": "prototypepatterns5.ConcretePrototypeB:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.PrototypeRegistry:1", "callee_meth": "addPrototype:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.PrototypeRegistry:1", "callee_meth": "addPrototype:2"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.PrototypeRegistry:1", "callee_meth": "getClone:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeRegistry:1", "caller_meth": "getClone:1", "callee_obj": "prototypepatterns5.ConcretePrototypeA:1", "callee_meth": "clonePrototype:1"},
+    {"caller_obj": "prototypepatterns5.ConcretePrototypeA:1", "caller_meth": "clonePrototype:1", "callee_obj": "prototypepatterns5.ConcretePrototypeA:2", "callee_meth": "prototypepatterns5.ConcretePrototypeA:2"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.ConcretePrototypeA:2", "callee_meth": "display:1"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.PrototypeRegistry:1", "callee_meth": "getClone:2"},
+    {"caller_obj": "prototypepatterns5.PrototypeRegistry:1", "caller_meth": "getClone:2", "callee_obj": "prototypepatterns5.ConcretePrototypeB:1", "callee_meth": "clonePrototype:1"},
+    {"caller_obj": "prototypepatterns5.ConcretePrototypeB:1", "caller_meth": "clonePrototype:1", "callee_obj": "prototypepatterns5.ConcretePrototypeB:2", "callee_meth": "prototypepatterns5.ConcretePrototypeB:2"},
+    {"caller_obj": "prototypepatterns5.PrototypeDemo5", "caller_meth": "main:1", "callee_obj": "prototypepatterns5.ConcretePrototypeB:2", "callee_meth": "display:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "prototypepatterns5.PrototypeRegistry:1", "contained_obj": "java.util.HashMap (id=28)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "prototypepatterns5.PrototypeRegistry:1", "creator_meth": "PrototypeRegistry:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeA:1", "creator_meth": "prototypepatterns5.ConcretePrototypeA:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeB:1", "creator_meth": "prototypepatterns5.ConcretePrototypeB:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.PrototypeRegistry:1", "creator_meth": "addPrototype:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.PrototypeRegistry:1", "creator_meth": "addPrototype:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeA:2", "creator_meth": "prototypepatterns5.ConcretePrototypeA:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeA:1", "creator_meth": "clonePrototype:1", "instance_obj": "prototypepatterns5.ConcretePrototypeA:2", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.PrototypeRegistry:1", "creator_meth": "getClone:1", "instance_obj": "prototypepatterns5.ConcretePrototypeA:2", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeA:2", "creator_meth": "display:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeB:2", "creator_meth": "prototypepatterns5.ConcretePrototypeB:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeB:1", "creator_meth": "clonePrototype:1", "instance_obj": "prototypepatterns5.ConcretePrototypeB:2", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.PrototypeRegistry:1", "creator_meth": "getClone:2", "instance_obj": "prototypepatterns5.ConcretePrototypeB:2", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.ConcretePrototypeB:2", "creator_meth": "display:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "prototypepatterns5.PrototypeDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "prototypepatterns5.ConcretePrototypeA", "right": "prototypepatterns5.ConcretePrototypeB", "reason": "share_interface:Prototype"}
+  ]
+}

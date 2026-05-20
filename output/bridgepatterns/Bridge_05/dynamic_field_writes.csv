@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns5.View:1,bridgepatterns5.BookResource:1
+bridgepatterns5.View:2,bridgepatterns5.AuthorResource:1

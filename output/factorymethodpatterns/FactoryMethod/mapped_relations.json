@@ -1,0 +1,408 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧D",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns.FactoryMethodDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ConcreteCreatorA:1",
+      "callee_meth": "ConcreteCreatorA:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteCreatorA:1"
+      }
+    },
+    {
+      "caller_obj": "u.ConcreteCreatorA:1",
+      "caller_meth": "ConcreteCreatorA:1",
+      "callee_obj": "v.Creator:1",
+      "callee_meth": "Creator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.ConcreteCreatorA:1",
+        "callee_obj_raw": "factorymethodpatterns.Creator:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.createProduct:1",
+      "callee_meth": "createProduct:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.Creator:1"
+      }
+    },
+    {
+      "caller_obj": "v.createProduct:1",
+      "caller_meth": "createProduct:1",
+      "callee_obj": "u.factoryMethod:1",
+      "callee_meth": "factoryMethod:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.Creator:1",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteCreatorA:1"
+      }
+    },
+    {
+      "caller_obj": "u.factoryMethod:1",
+      "caller_meth": "factoryMethod:1",
+      "callee_obj": "w.ConcreteProductA:1",
+      "callee_meth": "ConcreteProductA:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.ConcreteCreatorA:1",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.use:1",
+      "callee_meth": "use:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.doSomethingWithProduct:1",
+      "callee_meth": "doSomethingWithProduct:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.Creator:1"
+      }
+    },
+    {
+      "caller_obj": "v.doSomethingWithProduct:1",
+      "caller_meth": "doSomethingWithProduct:1",
+      "callee_obj": "w.use:2",
+      "callee_meth": "use:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.Creator:1",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.ConcreteCreatorB:1",
+      "callee_meth": "ConcreteCreatorB:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteCreatorB:1"
+      }
+    },
+    {
+      "caller_obj": "x.ConcreteCreatorB:1",
+      "caller_meth": "ConcreteCreatorB:1",
+      "callee_obj": "y.Creator:2",
+      "callee_meth": "Creator:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.ConcreteCreatorB:1",
+        "callee_obj_raw": "factorymethodpatterns.Creator:2"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.createProduct:2",
+      "callee_meth": "createProduct:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.Creator:2"
+      }
+    },
+    {
+      "caller_obj": "y.createProduct:2",
+      "caller_meth": "createProduct:2",
+      "callee_obj": "x.factoryMethod:1",
+      "callee_meth": "factoryMethod:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.Creator:2",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteCreatorB:1"
+      }
+    },
+    {
+      "caller_obj": "x.factoryMethod:1",
+      "caller_meth": "factoryMethod:1",
+      "callee_obj": "z.ConcreteProductB:1",
+      "callee_meth": "ConcreteProductB:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.ConcreteCreatorB:1",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.use:1",
+      "callee_meth": "use:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.doSomethingWithProduct:2",
+      "callee_meth": "doSomethingWithProduct:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "callee_obj_raw": "factorymethodpatterns.Creator:2"
+      }
+    },
+    {
+      "caller_obj": "y.doSomethingWithProduct:2",
+      "caller_meth": "doSomethingWithProduct:2",
+      "callee_obj": "z.use:2",
+      "callee_meth": "use:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns.Creator:2",
+        "callee_obj_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "factorymethodpatterns.Creator:1",
+        "contained_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "z",
+      "_raw": {
+        "container_raw": "factorymethodpatterns.Creator:2",
+        "contained_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Creator:1",
+      "creator_meth": "Creator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ConcreteCreatorA:1",
+      "creator_meth": "ConcreteCreatorA:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteCreatorA:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ConcreteProductA:1",
+      "creator_meth": "ConcreteProductA:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductA:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.factoryMethod:1",
+      "creator_meth": "factoryMethod:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteCreatorA:1",
+        "instance_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "creator_obj": "v.createProduct:1",
+      "creator_meth": "createProduct:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:1",
+        "instance_raw": "factorymethodpatterns.ConcreteProductA:1"
+      }
+    },
+    {
+      "creator_obj": "w.use:1",
+      "creator_meth": "use:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductA:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.use:2",
+      "creator_meth": "use:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductA:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.doSomethingWithProduct:1",
+      "creator_meth": "doSomethingWithProduct:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.Creator:2",
+      "creator_meth": "Creator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.ConcreteCreatorB:1",
+      "creator_meth": "ConcreteCreatorB:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteCreatorB:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.ConcreteProductB:1",
+      "creator_meth": "ConcreteProductB:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductB:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.factoryMethod:1",
+      "creator_meth": "factoryMethod:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteCreatorB:1",
+        "instance_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    },
+    {
+      "creator_obj": "y.createProduct:2",
+      "creator_meth": "createProduct:2",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:2",
+        "instance_raw": "factorymethodpatterns.ConcreteProductB:1"
+      }
+    },
+    {
+      "creator_obj": "z.use:1",
+      "creator_meth": "use:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductB:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.use:2",
+      "creator_meth": "use:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.ConcreteProductB:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.doSomethingWithProduct:2",
+      "creator_meth": "doSomethingWithProduct:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.Creator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns.FactoryMethodDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_super:Creator"
+    },
+    {
+      "left": "Y",
+      "right": "Z",
+      "reason": "share_interface:IProduct"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod\\relations.json"
+}

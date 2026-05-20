@@ -1,0 +1,3 @@
+parent,child
+ReportGenerator,templatemethodpatterns3.PdfReport
+ReportGenerator,templatemethodpatterns3.ExcelReport

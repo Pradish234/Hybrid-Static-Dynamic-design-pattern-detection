@@ -1,0 +1,62 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns5.DepositCommand"},
+    {"interface": "Command", "implementation": "commandpatterns5.WithdrawCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns5.CommandDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns5.CommandDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.BankAccount:1", "callee_meth": "BankAccount:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.TransactionInvoker:1", "callee_meth": "TransactionInvoker:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.DepositCommand:1", "callee_meth": "commandpatterns5.DepositCommand:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.TransactionInvoker:1", "callee_meth": "submit:1"},
+    {"caller_obj": "commandpatterns5.TransactionInvoker:1", "caller_meth": "submit:1", "callee_obj": "commandpatterns5.DepositCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns5.DepositCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns5.BankAccount:1", "callee_meth": "deposit:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.WithdrawCommand:1", "callee_meth": "commandpatterns5.WithdrawCommand:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.TransactionInvoker:1", "callee_meth": "submit:2"},
+    {"caller_obj": "commandpatterns5.TransactionInvoker:1", "caller_meth": "submit:2", "callee_obj": "commandpatterns5.WithdrawCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns5.WithdrawCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns5.BankAccount:1", "callee_meth": "withdraw:1"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.DepositCommand:2", "callee_meth": "commandpatterns5.DepositCommand:2"},
+    {"caller_obj": "commandpatterns5.CommandDemo5", "caller_meth": "main:1", "callee_obj": "commandpatterns5.TransactionInvoker:1", "callee_meth": "submit:3"},
+    {"caller_obj": "commandpatterns5.TransactionInvoker:1", "caller_meth": "submit:3", "callee_obj": "commandpatterns5.DepositCommand:2", "callee_meth": "execute:2"},
+    {"caller_obj": "commandpatterns5.DepositCommand:2", "caller_meth": "execute:2", "callee_obj": "commandpatterns5.BankAccount:1", "callee_meth": "deposit:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns5.BankAccount:1", "contained_obj": "0"},
+    {"container_obj": "commandpatterns5.DepositCommand:1", "contained_obj": "commandpatterns5.BankAccount:1"},
+    {"container_obj": "commandpatterns5.DepositCommand:1", "contained_obj": "100"},
+    {"container_obj": "commandpatterns5.BankAccount:1", "contained_obj": "100"},
+    {"container_obj": "commandpatterns5.WithdrawCommand:1", "contained_obj": "commandpatterns5.BankAccount:1"},
+    {"container_obj": "commandpatterns5.WithdrawCommand:1", "contained_obj": "40"},
+    {"container_obj": "commandpatterns5.BankAccount:1", "contained_obj": "60"},
+    {"container_obj": "commandpatterns5.DepositCommand:2", "contained_obj": "commandpatterns5.BankAccount:1"},
+    {"container_obj": "commandpatterns5.DepositCommand:2", "contained_obj": "60"},
+    {"container_obj": "commandpatterns5.BankAccount:1", "contained_obj": "120"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns5.BankAccount:1", "creator_meth": "BankAccount:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.TransactionInvoker:1", "creator_meth": "TransactionInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.DepositCommand:1", "creator_meth": "commandpatterns5.DepositCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.BankAccount:1", "creator_meth": "deposit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.DepositCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.TransactionInvoker:1", "creator_meth": "submit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.WithdrawCommand:1", "creator_meth": "commandpatterns5.WithdrawCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.BankAccount:1", "creator_meth": "withdraw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.WithdrawCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.TransactionInvoker:1", "creator_meth": "submit:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.DepositCommand:2", "creator_meth": "commandpatterns5.DepositCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.BankAccount:1", "creator_meth": "deposit:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.DepositCommand:2", "creator_meth": "execute:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.TransactionInvoker:1", "creator_meth": "submit:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns5.CommandDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns5.DepositCommand", "right": "commandpatterns5.WithdrawCommand", "reason": "share_interface:Command"}
+  ]
+}

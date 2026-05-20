@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "NotificationStrategy", "implementation": "SortingStrategyDemo8.EmailNotificationStrategy"},
+    {"interface": "NotificationStrategy", "implementation": "SortingStrategyDemo8.SmsNotificationStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo8.SortingStrategyDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.EmailNotificationStrategy:1", "callee_meth": "EmailNotificationStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.NotifierContext:1", "callee_meth": "SortingStrategyDemo8.NotifierContext:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.NotifierContext:1", "callee_meth": "notifyUser:1"},
+    {"caller_obj": "SortingStrategyDemo8.NotifierContext:1", "caller_meth": "notifyUser:1", "callee_obj": "SortingStrategyDemo8.EmailNotificationStrategy:1", "callee_meth": "send:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.SmsNotificationStrategy:1", "callee_meth": "SmsNotificationStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.NotifierContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo8.NotifierContext:1", "callee_meth": "notifyUser:2"},
+    {"caller_obj": "SortingStrategyDemo8.NotifierContext:1", "caller_meth": "notifyUser:2", "callee_obj": "SortingStrategyDemo8.SmsNotificationStrategy:1", "callee_meth": "send:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo8.NotifierContext:1", "contained_obj": "SortingStrategyDemo8.EmailNotificationStrategy:1"},
+    {"container_obj": "SortingStrategyDemo8.NotifierContext:1", "contained_obj": "SortingStrategyDemo8.SmsNotificationStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo8.EmailNotificationStrategy:1", "creator_meth": "EmailNotificationStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.NotifierContext:1", "creator_meth": "SortingStrategyDemo8.NotifierContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.EmailNotificationStrategy:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.NotifierContext:1", "creator_meth": "notifyUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.SmsNotificationStrategy:1", "creator_meth": "SmsNotificationStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.NotifierContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.SmsNotificationStrategy:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.NotifierContext:1", "creator_meth": "notifyUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo8.SortingStrategyDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo8.EmailNotificationStrategy", "right": "SortingStrategyDemo8.SmsNotificationStrategy", "reason": "share_interface:NotificationStrategy"}
+  ]
+}

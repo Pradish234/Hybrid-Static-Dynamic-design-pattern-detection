@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ImageViewer", "implementation": "adapterpatterns8.JpegViewer"},
+    {"interface": "ImageViewer", "implementation": "adapterpatterns8.PngViewerAdapter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns8.ImageDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns8.ImageDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns8.ImageDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns8.JpegViewer:1", "callee_meth": "JpegViewer:1"},
+    {"caller_obj": "adapterpatterns8.ImageDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns8.JpegViewer:1", "callee_meth": "show:1"},
+    {"caller_obj": "adapterpatterns8.ImageDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns8.LegacyPngLibrary:1", "callee_meth": "LegacyPngLibrary:1"},
+    {"caller_obj": "adapterpatterns8.ImageDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns8.PngViewerAdapter:1", "callee_meth": "adapterpatterns8.PngViewerAdapter:1"},
+    {"caller_obj": "adapterpatterns8.ImageDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns8.PngViewerAdapter:1", "callee_meth": "show:1"},
+    {"caller_obj": "adapterpatterns8.PngViewerAdapter:1", "caller_meth": "show:1", "callee_obj": "adapterpatterns8.LegacyPngLibrary:1", "callee_meth": "displayPng:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns8.PngViewerAdapter:1", "contained_obj": "adapterpatterns8.LegacyPngLibrary:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns8.JpegViewer:1", "creator_meth": "JpegViewer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.JpegViewer:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.LegacyPngLibrary:1", "creator_meth": "LegacyPngLibrary:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.PngViewerAdapter:1", "creator_meth": "adapterpatterns8.PngViewerAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.LegacyPngLibrary:1", "creator_meth": "displayPng:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.PngViewerAdapter:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns8.ImageDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns8.JpegViewer", "right": "adapterpatterns8.PngViewerAdapter", "reason": "share_interface:ImageViewer"}
+  ]
+}

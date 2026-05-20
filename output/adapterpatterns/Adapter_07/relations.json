@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TemperatureReader", "implementation": "adapterpatterns7.DigitalThermometer"},
+    {"interface": "TemperatureReader", "implementation": "adapterpatterns7.FahrenheitAdapter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns7.TemperatureDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns7.TemperatureDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns7.TemperatureDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns7.DigitalThermometer:1", "callee_meth": "DigitalThermometer:1"},
+    {"caller_obj": "adapterpatterns7.TemperatureDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns7.DigitalThermometer:1", "callee_meth": "readCelsius:1"},
+    {"caller_obj": "adapterpatterns7.TemperatureDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns7.LegacyFahrenheitSensor:1", "callee_meth": "LegacyFahrenheitSensor:1"},
+    {"caller_obj": "adapterpatterns7.TemperatureDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns7.FahrenheitAdapter:1", "callee_meth": "adapterpatterns7.FahrenheitAdapter:1"},
+    {"caller_obj": "adapterpatterns7.TemperatureDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns7.FahrenheitAdapter:1", "callee_meth": "readCelsius:1"},
+    {"caller_obj": "adapterpatterns7.FahrenheitAdapter:1", "caller_meth": "readCelsius:1", "callee_obj": "adapterpatterns7.LegacyFahrenheitSensor:1", "callee_meth": "readFahrenheit:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns7.FahrenheitAdapter:1", "contained_obj": "adapterpatterns7.LegacyFahrenheitSensor:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns7.DigitalThermometer:1", "creator_meth": "DigitalThermometer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.DigitalThermometer:1", "creator_meth": "readCelsius:1", "instance_obj": "25.0", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.LegacyFahrenheitSensor:1", "creator_meth": "LegacyFahrenheitSensor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.FahrenheitAdapter:1", "creator_meth": "adapterpatterns7.FahrenheitAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.LegacyFahrenheitSensor:1", "creator_meth": "readFahrenheit:1", "instance_obj": "77.0", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.FahrenheitAdapter:1", "creator_meth": "readCelsius:1", "instance_obj": "25.0", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns7.TemperatureDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns7.DigitalThermometer", "right": "adapterpatterns7.FahrenheitAdapter", "reason": "share_interface:TemperatureReader"}
+  ]
+}

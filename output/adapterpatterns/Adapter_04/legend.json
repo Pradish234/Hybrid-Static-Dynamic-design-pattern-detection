@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns4.DrawingDemo": "V",
+    "adapterpatterns4.LegacySquare": "W",
+    "adapterpatterns4.RectangleDrawer": "X",
+    "adapterpatterns4.SquareAdapter": "Y"
+  },
+  "interfaces": {
+    "ShapeDrawer": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns4.RectangleDrawer:1": "u",
+    "adapterpatterns4.LegacySquare:1": "v",
+    "adapterpatterns4.SquareAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

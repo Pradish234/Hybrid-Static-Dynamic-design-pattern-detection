@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,statepatterns9.StateDemo9,main:1
+statepatterns9.StateDemo9,main:1,statepatterns9.DoorContext:1,statepatterns9.DoorContext:1
+statepatterns9.DoorContext:1,statepatterns9.DoorContext:1,statepatterns9.ClosedState:1,ClosedState:1
+statepatterns9.StateDemo9,main:1,statepatterns9.DoorContext:1,open:1
+statepatterns9.DoorContext:1,open:1,statepatterns9.ClosedState:1,open:1
+statepatterns9.ClosedState:1,open:1,statepatterns9.OpenState:1,OpenState:1
+statepatterns9.ClosedState:1,open:1,statepatterns9.DoorContext:1,setState:1
+statepatterns9.StateDemo9,main:1,statepatterns9.DoorContext:1,open:2
+statepatterns9.DoorContext:1,open:2,statepatterns9.OpenState:1,open:1
+statepatterns9.StateDemo9,main:1,statepatterns9.DoorContext:1,close:1
+statepatterns9.DoorContext:1,close:1,statepatterns9.OpenState:1,close:1
+statepatterns9.OpenState:1,close:1,statepatterns9.ClosedState:2,ClosedState:2
+statepatterns9.OpenState:1,close:1,statepatterns9.DoorContext:1,setState:2
+statepatterns9.StateDemo9,main:1,statepatterns9.DoorContext:1,close:2
+statepatterns9.DoorContext:1,close:2,statepatterns9.ClosedState:2,close:1

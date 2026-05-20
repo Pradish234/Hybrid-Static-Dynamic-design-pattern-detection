@@ -1,0 +1,37 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)": "V",
+    "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>": "W",
+    "Lsun/misc/PostVMInitHook;.getConfigFilePrivileged()": "X",
+    "Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;)": "Y",
+    "Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath()": "Z",
+    "Lsun/misc/PostVMInitHook;.trackJavaUsage()": "A",
+    "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>": "B",
+    "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>": "C",
+    "Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>": "D",
+    "Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged()": "E",
+    "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)": "F",
+    "Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath()": "G",
+    "Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J)": "H",
+    "compositepatterns.CompositeDemo": "I",
+    "compositepatterns.CompositeNode": "J",
+    "compositepatterns.Leaf": "K",
+    "java.util.ArrayList (id=58)": "L",
+    "java.util.ArrayList (id=63)": "M",
+    "java.util.ArrayList (id=66)": "N",
+    "jdk.internal.util.EnvUtils": "O"
+  },
+  "interfaces": {
+    "Component": "∧P"
+  },
+  "objects": {
+    "compositepatterns.Leaf:1": "u",
+    "compositepatterns.Leaf:2": "v",
+    "compositepatterns.Leaf:3": "w",
+    "compositepatterns.CompositeNode:1": "x",
+    "compositepatterns.CompositeNode:2": "y",
+    "compositepatterns.CompositeNode:3": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

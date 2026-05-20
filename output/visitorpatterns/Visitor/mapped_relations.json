@@ -1,0 +1,959 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧N",
+      "implementation": "I"
+    },
+    {
+      "interface": "∧O",
+      "implementation": "J"
+    },
+    {
+      "interface": "∧N",
+      "implementation": "K"
+    },
+    {
+      "interface": "∧O",
+      "implementation": "L"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "M",
+      "method": "main"
+    },
+    {
+      "class": "M",
+      "method": "calculateTotal"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "M.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns.VisitorDemo"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns.Book:1",
+      "callee_meth": "visitorpatterns.Book:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns.Book:2",
+      "callee_meth": "visitorpatterns.Book:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns.Fruit:1",
+      "callee_meth": "visitorpatterns.Fruit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.visitorpatterns.Fruit:2",
+      "callee_meth": "visitorpatterns.Fruit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.PriceCalculatorVisitor:1",
+      "callee_meth": "PriceCalculatorVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "M.calculateTotal:1",
+      "callee_meth": "calculateTotal:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.VisitorDemo"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:1",
+      "caller_meth": "calculateTotal:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "y.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Book:1",
+        "callee_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getIsbn:1",
+      "callee_meth": "getIsbn:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:1",
+      "caller_meth": "calculateTotal:1",
+      "callee_obj": "v.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "v.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "y.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Book:2",
+        "callee_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getIsbn:2",
+      "callee_meth": "getIsbn:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:1",
+      "caller_meth": "calculateTotal:1",
+      "callee_obj": "w.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "w.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "y.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Fruit:1",
+        "callee_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getPricePerKg:1",
+      "callee_meth": "getPricePerKg:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getWeightInKg:1",
+      "callee_meth": "getWeightInKg:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getName:1",
+      "callee_meth": "getName:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:1",
+      "caller_meth": "calculateTotal:1",
+      "callee_obj": "x.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "x.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "y.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Fruit:2",
+        "callee_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getPricePerKg:2",
+      "callee_meth": "getPricePerKg:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getWeightInKg:2",
+      "callee_meth": "getWeightInKg:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "y.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getName:2",
+      "callee_meth": "getName:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.DiscountVisitor:1",
+      "callee_meth": "DiscountVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.DiscountVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "M.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "M.calculateTotal:2",
+      "callee_meth": "calculateTotal:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.VisitorDemo"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:2",
+      "caller_meth": "calculateTotal:2",
+      "callee_obj": "u.accept:3",
+      "callee_meth": "accept:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:3",
+      "caller_meth": "accept:3",
+      "callee_obj": "z.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Book:1",
+        "callee_obj_raw": "visitorpatterns.DiscountVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:3",
+      "callee_meth": "getPrice:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getIsbn:3",
+      "callee_meth": "getIsbn:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:1"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:2",
+      "caller_meth": "calculateTotal:2",
+      "callee_obj": "v.accept:4",
+      "callee_meth": "accept:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "v.accept:4",
+      "caller_meth": "accept:4",
+      "callee_obj": "z.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Book:2",
+        "callee_obj_raw": "visitorpatterns.DiscountVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getPrice:4",
+      "callee_meth": "getPrice:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "v.getIsbn:4",
+      "callee_meth": "getIsbn:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Book:2"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:2",
+      "caller_meth": "calculateTotal:2",
+      "callee_obj": "w.accept:3",
+      "callee_meth": "accept:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "w.accept:3",
+      "caller_meth": "accept:3",
+      "callee_obj": "z.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Fruit:1",
+        "callee_obj_raw": "visitorpatterns.DiscountVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getPricePerKg:3",
+      "callee_meth": "getPricePerKg:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getWeightInKg:3",
+      "callee_meth": "getWeightInKg:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getWeightInKg:4",
+      "callee_meth": "getWeightInKg:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "w.getName:3",
+      "callee_meth": "getName:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:1"
+      }
+    },
+    {
+      "caller_obj": "M.calculateTotal:2",
+      "caller_meth": "calculateTotal:2",
+      "callee_obj": "x.accept:4",
+      "callee_meth": "accept:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.VisitorDemo",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "x.accept:4",
+      "caller_meth": "accept:4",
+      "callee_obj": "z.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.Fruit:2",
+        "callee_obj_raw": "visitorpatterns.DiscountVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getPricePerKg:4",
+      "callee_meth": "getPricePerKg:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getWeightInKg:5",
+      "callee_meth": "getWeightInKg:5",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getWeightInKg:6",
+      "callee_meth": "getWeightInKg:6",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    },
+    {
+      "caller_obj": "z.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "x.getName:4",
+      "callee_meth": "getName:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns.DiscountVisitor:1",
+        "callee_obj_raw": "visitorpatterns.Fruit:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "D",
+      "_raw": {
+        "container_raw": "visitorpatterns.Book:1",
+        "contained_raw": "400"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "G",
+      "_raw": {
+        "container_raw": "visitorpatterns.Book:2",
+        "contained_raw": "800"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns.Fruit:1",
+        "contained_raw": "100"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "A",
+      "_raw": {
+        "container_raw": "visitorpatterns.Fruit:1",
+        "contained_raw": "2"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "E",
+      "_raw": {
+        "container_raw": "visitorpatterns.Fruit:2",
+        "contained_raw": "50"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "C",
+      "_raw": {
+        "container_raw": "visitorpatterns.Fruit:2",
+        "contained_raw": "3"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns.Book:1",
+      "creator_meth": "visitorpatterns.Book:1",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns.Book:2",
+      "creator_meth": "visitorpatterns.Book:2",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns.Fruit:1",
+      "creator_meth": "visitorpatterns.Fruit:1",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.visitorpatterns.Fruit:2",
+      "creator_meth": "visitorpatterns.Fruit:2",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.PriceCalculatorVisitor:1",
+      "creator_meth": "PriceCalculatorVisitor:1",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "y.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "y.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "v.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "w.getPricePerKg:1",
+      "creator_meth": "getPricePerKg:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "w.getWeightInKg:1",
+      "creator_meth": "getWeightInKg:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "2"
+      }
+    },
+    {
+      "creator_obj": "y.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "w.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "200"
+      }
+    },
+    {
+      "creator_obj": "x.getPricePerKg:2",
+      "creator_meth": "getPricePerKg:2",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "50"
+      }
+    },
+    {
+      "creator_obj": "x.getWeightInKg:2",
+      "creator_meth": "getWeightInKg:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "3"
+      }
+    },
+    {
+      "creator_obj": "y.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.PriceCalculatorVisitor:1",
+        "instance_raw": "150"
+      }
+    },
+    {
+      "creator_obj": "x.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "150"
+      }
+    },
+    {
+      "creator_obj": "M.calculateTotal:1",
+      "creator_meth": "calculateTotal:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.VisitorDemo",
+        "instance_raw": "1550"
+      }
+    },
+    {
+      "creator_obj": "z.DiscountVisitor:1",
+      "creator_meth": "DiscountVisitor:1",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.DiscountVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:3",
+      "creator_meth": "getPrice:3",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "z.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.DiscountVisitor:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "u.accept:3",
+      "creator_meth": "accept:3",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:1",
+        "instance_raw": "400"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:4",
+      "creator_meth": "getPrice:4",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:2",
+        "instance_raw": "800"
+      }
+    },
+    {
+      "creator_obj": "z.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.DiscountVisitor:1",
+        "instance_raw": "750"
+      }
+    },
+    {
+      "creator_obj": "v.accept:4",
+      "creator_meth": "accept:4",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Book:2",
+        "instance_raw": "750"
+      }
+    },
+    {
+      "creator_obj": "w.getPricePerKg:3",
+      "creator_meth": "getPricePerKg:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "w.getWeightInKg:3",
+      "creator_meth": "getWeightInKg:3",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "2"
+      }
+    },
+    {
+      "creator_obj": "w.getWeightInKg:4",
+      "creator_meth": "getWeightInKg:4",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "2"
+      }
+    },
+    {
+      "creator_obj": "z.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.DiscountVisitor:1",
+        "instance_raw": "190"
+      }
+    },
+    {
+      "creator_obj": "w.accept:3",
+      "creator_meth": "accept:3",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:1",
+        "instance_raw": "190"
+      }
+    },
+    {
+      "creator_obj": "x.getPricePerKg:4",
+      "creator_meth": "getPricePerKg:4",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "50"
+      }
+    },
+    {
+      "creator_obj": "x.getWeightInKg:5",
+      "creator_meth": "getWeightInKg:5",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "3"
+      }
+    },
+    {
+      "creator_obj": "x.getWeightInKg:6",
+      "creator_meth": "getWeightInKg:6",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "3"
+      }
+    },
+    {
+      "creator_obj": "z.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.DiscountVisitor:1",
+        "instance_raw": "140"
+      }
+    },
+    {
+      "creator_obj": "x.accept:4",
+      "creator_meth": "accept:4",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.Fruit:2",
+        "instance_raw": "140"
+      }
+    },
+    {
+      "creator_obj": "M.calculateTotal:2",
+      "creator_meth": "calculateTotal:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.VisitorDemo",
+        "instance_raw": "1480"
+      }
+    },
+    {
+      "creator_obj": "M.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns.VisitorDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "J",
+      "right": "L",
+      "reason": "share_interface:ShoppingCartVisitor"
+    },
+    {
+      "left": "I",
+      "right": "K",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor\\relations.json"
+}

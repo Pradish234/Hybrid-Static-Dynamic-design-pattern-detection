@@ -1,0 +1,56 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MyCollection", "implementation": "iteratorpatterns.NameCollection"},
+    {"interface": "MyIterator", "implementation": "iteratorpatterns.NameIterator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "iteratorpatterns.IteratorDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "iteratorpatterns.IteratorDemo", "callee_meth": "main:1"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameCollection:1", "callee_meth": "iteratorpatterns.NameCollection:1"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameCollection:1", "callee_meth": "createIterator:1"},
+    {"caller_obj": "iteratorpatterns.NameCollection:1", "caller_meth": "createIterator:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "iteratorpatterns.NameIterator:1"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:1"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "next:1"},
+    {"caller_obj": "iteratorpatterns.NameIterator:1", "caller_meth": "next:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:2"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:3"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "next:2"},
+    {"caller_obj": "iteratorpatterns.NameIterator:1", "caller_meth": "next:2", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:4"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:5"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "next:3"},
+    {"caller_obj": "iteratorpatterns.NameIterator:1", "caller_meth": "next:3", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:6"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:7"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "next:4"},
+    {"caller_obj": "iteratorpatterns.NameIterator:1", "caller_meth": "next:4", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:8"},
+    {"caller_obj": "iteratorpatterns.IteratorDemo", "caller_meth": "main:1", "callee_obj": "iteratorpatterns.NameIterator:1", "callee_meth": "hasNext:9"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "iteratorpatterns.NameCollection:1", "contained_obj": "java.lang.String[4] (id=25)"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "0"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "java.lang.String[4] (id=25)"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "1"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "2"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "3"},
+    {"container_obj": "iteratorpatterns.NameIterator:1", "contained_obj": "4"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "iteratorpatterns.NameCollection:1", "creator_meth": "iteratorpatterns.NameCollection:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "iteratorpatterns.NameIterator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameCollection:1", "creator_meth": "createIterator:1", "instance_obj": "iteratorpatterns.NameIterator:1", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:2", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:3", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:4", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:5", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:6", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:7", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:8", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.NameIterator:1", "creator_meth": "hasNext:9", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns.IteratorDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

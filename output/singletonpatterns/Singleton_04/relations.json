@@ -1,0 +1,35 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns4.ConfigManager", "method": "getInstance"},
+    {"class": "singletonpatterns4.SingletonDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns4.SingletonDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager", "callee_meth": "<clinit>:1"},
+    {"caller_obj": "singletonpatterns4.ConfigManager", "caller_meth": "<clinit>:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "singletonpatterns4.ConfigManager:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "getAppName:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "getVersion:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "setAppName:1"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "getAppName:2"},
+    {"caller_obj": "singletonpatterns4.SingletonDemo4", "caller_meth": "main:1", "callee_obj": "singletonpatterns4.ConfigManager:1", "callee_meth": "getVersion:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns4.ConfigManager", "contained_obj": "singletonpatterns4.ConfigManager:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns4.ConfigManager:1", "creator_meth": "singletonpatterns4.ConfigManager:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns4.ConfigManager", "creator_meth": "<clinit>:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns4.ConfigManager", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns4.ConfigManager:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns4.ConfigManager:1", "creator_meth": "setAppName:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns4.ConfigManager", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns4.ConfigManager:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns4.SingletonDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

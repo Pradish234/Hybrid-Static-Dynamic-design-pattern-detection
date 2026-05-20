@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "facadepatterns3.AccountService": "V",
+    "facadepatterns3.BankFacade": "W",
+    "facadepatterns3.FacadeDemo3": "X",
+    "facadepatterns3.LedgerService": "Y",
+    "facadepatterns3.NotificationService": "Z",
+    "true": "A"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns3.AccountService:1": "u",
+    "facadepatterns3.LedgerService:1": "v",
+    "facadepatterns3.NotificationService:1": "w",
+    "facadepatterns3.BankFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

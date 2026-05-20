@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns6.CardFactory": "V",
+    "flyweightpatterns6.FlyweightDemo6": "W",
+    "flyweightpatterns6.SuitCard": "X",
+    "java.util.HashMap (id=27)": "Y"
+  },
+  "interfaces": {
+    "Card": "∧Z"
+  },
+  "objects": {
+    "flyweightpatterns6.CardFactory:1": "u",
+    "flyweightpatterns6.SuitCard:1": "v",
+    "flyweightpatterns6.SuitCard:2": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

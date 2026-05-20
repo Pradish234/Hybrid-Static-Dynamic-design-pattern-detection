@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns8.TemplateDemo8"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WordExporter:1",
+      "callee_meth": "WordExporter:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.TemplateDemo8",
+        "callee_obj_raw": "templatemethodpatterns8.WordExporter:1"
+      }
+    },
+    {
+      "caller_obj": "u.WordExporter:1",
+      "caller_meth": "WordExporter:1",
+      "callee_obj": "v.DocumentExporter:1",
+      "callee_meth": "DocumentExporter:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.WordExporter:1",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.TemplateDemo8",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:1"
+      }
+    },
+    {
+      "caller_obj": "v.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "u.loadContent:1",
+      "callee_meth": "loadContent:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "callee_obj_raw": "templatemethodpatterns8.WordExporter:1"
+      }
+    },
+    {
+      "caller_obj": "v.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "u.convertFormat:1",
+      "callee_meth": "convertFormat:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "callee_obj_raw": "templatemethodpatterns8.WordExporter:1"
+      }
+    },
+    {
+      "caller_obj": "v.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "v.saveToFile:1",
+      "callee_meth": "saveToFile:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.MarkdownExporter:1",
+      "callee_meth": "MarkdownExporter:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.TemplateDemo8",
+        "callee_obj_raw": "templatemethodpatterns8.MarkdownExporter:1"
+      }
+    },
+    {
+      "caller_obj": "w.MarkdownExporter:1",
+      "caller_meth": "MarkdownExporter:1",
+      "callee_obj": "x.DocumentExporter:2",
+      "callee_meth": "DocumentExporter:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.MarkdownExporter:1",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.export:2",
+      "callee_meth": "export:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.TemplateDemo8",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:2"
+      }
+    },
+    {
+      "caller_obj": "x.export:2",
+      "caller_meth": "export:2",
+      "callee_obj": "w.loadContent:1",
+      "callee_meth": "loadContent:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "callee_obj_raw": "templatemethodpatterns8.MarkdownExporter:1"
+      }
+    },
+    {
+      "caller_obj": "x.export:2",
+      "caller_meth": "export:2",
+      "callee_obj": "w.convertFormat:1",
+      "callee_meth": "convertFormat:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "callee_obj_raw": "templatemethodpatterns8.MarkdownExporter:1"
+      }
+    },
+    {
+      "caller_obj": "x.export:2",
+      "caller_meth": "export:2",
+      "callee_obj": "x.saveToFile:2",
+      "callee_meth": "saveToFile:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "callee_obj_raw": "templatemethodpatterns8.DocumentExporter:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.DocumentExporter:1",
+      "creator_meth": "DocumentExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.WordExporter:1",
+      "creator_meth": "WordExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.WordExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.loadContent:1",
+      "creator_meth": "loadContent:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.WordExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.convertFormat:1",
+      "creator_meth": "convertFormat:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.WordExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.saveToFile:1",
+      "creator_meth": "saveToFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.DocumentExporter:2",
+      "creator_meth": "DocumentExporter:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.MarkdownExporter:1",
+      "creator_meth": "MarkdownExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.MarkdownExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.loadContent:1",
+      "creator_meth": "loadContent:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.MarkdownExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.convertFormat:1",
+      "creator_meth": "convertFormat:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.MarkdownExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.saveToFile:2",
+      "creator_meth": "saveToFile:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.export:2",
+      "creator_meth": "export:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.DocumentExporter:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns8.TemplateDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Z",
+      "reason": "share_super:DocumentExporter"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_08\\relations.json"
+}

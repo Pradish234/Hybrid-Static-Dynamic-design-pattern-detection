@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,adapterpatterns9.ReportDemo,main:1
+adapterpatterns9.ReportDemo,main:1,adapterpatterns9.HttpReportSender:1,HttpReportSender:1
+adapterpatterns9.ReportDemo,main:1,adapterpatterns9.HttpReportSender:1,sendReport:1
+adapterpatterns9.ReportDemo,main:1,adapterpatterns9.LegacyEmailService:1,LegacyEmailService:1
+adapterpatterns9.ReportDemo,main:1,adapterpatterns9.EmailServiceAdapter:1,adapterpatterns9.EmailServiceAdapter:1
+adapterpatterns9.ReportDemo,main:1,adapterpatterns9.EmailServiceAdapter:1,sendReport:1
+adapterpatterns9.EmailServiceAdapter:1,sendReport:1,adapterpatterns9.LegacyEmailService:1,sendMail:1

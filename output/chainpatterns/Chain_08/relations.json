@@ -1,0 +1,79 @@
+{
+  "parent_child": [
+    {"parent": "AuthStep", "child": "chainpatterns8.TokenCheck"},
+    {"parent": "AuthStep", "child": "chainpatterns8.RoleCheck"},
+    {"parent": "AuthStep", "child": "chainpatterns8.AccessGranted"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns8.ChainDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns8.ChainDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.TokenCheck:1", "callee_meth": "TokenCheck:1"},
+    {"caller_obj": "chainpatterns8.TokenCheck:1", "caller_meth": "TokenCheck:1", "callee_obj": "chainpatterns8.AuthStep:1", "callee_meth": "AuthStep:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.RoleCheck:1", "callee_meth": "RoleCheck:1"},
+    {"caller_obj": "chainpatterns8.RoleCheck:1", "caller_meth": "RoleCheck:1", "callee_obj": "chainpatterns8.AuthStep:2", "callee_meth": "AuthStep:2"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AccessGranted:1", "callee_meth": "AccessGranted:1"},
+    {"caller_obj": "chainpatterns8.AccessGranted:1", "caller_meth": "AccessGranted:1", "callee_obj": "chainpatterns8.AuthStep:3", "callee_meth": "AuthStep:3"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AuthStep:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AuthStep:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.RequestContext:1", "callee_meth": "chainpatterns8.RequestContext:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AuthStep:1", "callee_meth": "authenticate:1"},
+    {"caller_obj": "chainpatterns8.AuthStep:1", "caller_meth": "authenticate:1", "callee_obj": "chainpatterns8.TokenCheck:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.RequestContext:2", "callee_meth": "chainpatterns8.RequestContext:2"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AuthStep:1", "callee_meth": "authenticate:2"},
+    {"caller_obj": "chainpatterns8.AuthStep:1", "caller_meth": "authenticate:2", "callee_obj": "chainpatterns8.TokenCheck:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns8.AuthStep:1", "caller_meth": "authenticate:2", "callee_obj": "chainpatterns8.AuthStep:2", "callee_meth": "authenticate:3"},
+    {"caller_obj": "chainpatterns8.AuthStep:2", "caller_meth": "authenticate:3", "callee_obj": "chainpatterns8.RoleCheck:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.RequestContext:3", "callee_meth": "chainpatterns8.RequestContext:3"},
+    {"caller_obj": "chainpatterns8.ChainDemo8", "caller_meth": "main:1", "callee_obj": "chainpatterns8.AuthStep:1", "callee_meth": "authenticate:4"},
+    {"caller_obj": "chainpatterns8.AuthStep:1", "caller_meth": "authenticate:4", "callee_obj": "chainpatterns8.TokenCheck:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns8.AuthStep:1", "caller_meth": "authenticate:4", "callee_obj": "chainpatterns8.AuthStep:2", "callee_meth": "authenticate:5"},
+    {"caller_obj": "chainpatterns8.AuthStep:2", "caller_meth": "authenticate:5", "callee_obj": "chainpatterns8.RoleCheck:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns8.AuthStep:2", "caller_meth": "authenticate:5", "callee_obj": "chainpatterns8.AuthStep:3", "callee_meth": "authenticate:6"},
+    {"caller_obj": "chainpatterns8.AuthStep:3", "caller_meth": "authenticate:6", "callee_obj": "chainpatterns8.AccessGranted:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns8.AuthStep:1", "contained_obj": "chainpatterns8.RoleCheck:1"},
+    {"container_obj": "chainpatterns8.AuthStep:2", "contained_obj": "chainpatterns8.AccessGranted:1"},
+    {"container_obj": "chainpatterns8.RequestContext:1", "contained_obj": "false"},
+    {"container_obj": "chainpatterns8.RequestContext:2", "contained_obj": "true"},
+    {"container_obj": "chainpatterns8.RequestContext:2", "contained_obj": "false"},
+    {"container_obj": "chainpatterns8.RequestContext:3", "contained_obj": "true"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns8.AuthStep:1", "creator_meth": "AuthStep:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.TokenCheck:1", "creator_meth": "TokenCheck:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:2", "creator_meth": "AuthStep:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RoleCheck:1", "creator_meth": "RoleCheck:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:3", "creator_meth": "AuthStep:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AccessGranted:1", "creator_meth": "AccessGranted:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RequestContext:1", "creator_meth": "chainpatterns8.RequestContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.TokenCheck:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:1", "creator_meth": "authenticate:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RequestContext:2", "creator_meth": "chainpatterns8.RequestContext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.TokenCheck:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RoleCheck:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:2", "creator_meth": "authenticate:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:1", "creator_meth": "authenticate:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RequestContext:3", "creator_meth": "chainpatterns8.RequestContext:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.TokenCheck:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.RoleCheck:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AccessGranted:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:3", "creator_meth": "authenticate:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:2", "creator_meth": "authenticate:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.AuthStep:1", "creator_meth": "authenticate:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns8.ChainDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns8.RoleCheck", "right": "chainpatterns8.TokenCheck", "reason": "share_super:AuthStep"},
+    {"left": "chainpatterns8.AccessGranted", "right": "chainpatterns8.TokenCheck", "reason": "share_super:AuthStep"},
+    {"left": "chainpatterns8.AccessGranted", "right": "chainpatterns8.RoleCheck", "reason": "share_super:AuthStep"}
+  ]
+}

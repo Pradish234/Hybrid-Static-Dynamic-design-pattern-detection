@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns5.BookResource:1,BookResource:1,<void>,1
+bridgepatterns5.View:1,bridgepatterns5.View:1,<void>,1
+bridgepatterns5.SimpleView:1,bridgepatterns5.SimpleView:1,<void>,1
+bridgepatterns5.SimpleView:1,show:1,<void>,1
+bridgepatterns5.AuthorResource:1,AuthorResource:1,<void>,1
+bridgepatterns5.View:2,bridgepatterns5.View:2,<void>,1
+bridgepatterns5.SimpleView:2,bridgepatterns5.SimpleView:2,<void>,1
+bridgepatterns5.SimpleView:2,show:2,<void>,1
+bridgepatterns5.ViewDemo,main:1,<void>,1

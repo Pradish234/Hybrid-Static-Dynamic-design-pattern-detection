@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo9.JpegExportStrategy,SortingStrategyDemo9.PngExportStrategy,share_interface:ImageExportStrategy

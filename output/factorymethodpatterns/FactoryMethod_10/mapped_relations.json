@@ -1,0 +1,307 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    },
+    {
+      "parent": "V",
+      "child": "B"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns10.FactoryMethodDemo10"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.JsonFormatterCreator:1",
+      "callee_meth": "JsonFormatterCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FactoryMethodDemo10",
+        "callee_obj_raw": "factorymethodpatterns10.JsonFormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "u.JsonFormatterCreator:1",
+      "caller_meth": "JsonFormatterCreator:1",
+      "callee_obj": "v.FormatterCreator:1",
+      "callee_meth": "FormatterCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.JsonFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.FormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.XmlFormatterCreator:1",
+      "callee_meth": "XmlFormatterCreator:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FactoryMethodDemo10",
+        "callee_obj_raw": "factorymethodpatterns10.XmlFormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "w.XmlFormatterCreator:1",
+      "caller_meth": "XmlFormatterCreator:1",
+      "callee_obj": "x.FormatterCreator:2",
+      "callee_meth": "FormatterCreator:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.XmlFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.FormatterCreator:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.sendFormatted:1",
+      "callee_meth": "sendFormatted:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FactoryMethodDemo10",
+        "callee_obj_raw": "factorymethodpatterns10.FormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "v.sendFormatted:1",
+      "caller_meth": "sendFormatted:1",
+      "callee_obj": "u.createFormatter:1",
+      "callee_meth": "createFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.JsonFormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "u.createFormatter:1",
+      "caller_meth": "createFormatter:1",
+      "callee_obj": "y.JsonFormatter:1",
+      "callee_meth": "JsonFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.JsonFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.JsonFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "u.createFormatter:1",
+      "caller_meth": "createFormatter:1",
+      "callee_obj": "y.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.JsonFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.JsonFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "v.sendFormatted:1",
+      "caller_meth": "sendFormatted:1",
+      "callee_obj": "y.format:2",
+      "callee_meth": "format:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.JsonFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.sendFormatted:2",
+      "callee_meth": "sendFormatted:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FactoryMethodDemo10",
+        "callee_obj_raw": "factorymethodpatterns10.FormatterCreator:2"
+      }
+    },
+    {
+      "caller_obj": "x.sendFormatted:2",
+      "caller_meth": "sendFormatted:2",
+      "callee_obj": "w.createFormatter:1",
+      "callee_meth": "createFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FormatterCreator:2",
+        "callee_obj_raw": "factorymethodpatterns10.XmlFormatterCreator:1"
+      }
+    },
+    {
+      "caller_obj": "w.createFormatter:1",
+      "caller_meth": "createFormatter:1",
+      "callee_obj": "z.XmlFormatter:1",
+      "callee_meth": "XmlFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.XmlFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.XmlFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "w.createFormatter:1",
+      "caller_meth": "createFormatter:1",
+      "callee_obj": "z.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.XmlFormatterCreator:1",
+        "callee_obj_raw": "factorymethodpatterns10.XmlFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "x.sendFormatted:2",
+      "caller_meth": "sendFormatted:2",
+      "callee_obj": "z.format:2",
+      "callee_meth": "format:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns10.FormatterCreator:2",
+        "callee_obj_raw": "factorymethodpatterns10.XmlFormatter:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.FormatterCreator:1",
+      "creator_meth": "FormatterCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.FormatterCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.JsonFormatterCreator:1",
+      "creator_meth": "JsonFormatterCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.JsonFormatterCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.FormatterCreator:2",
+      "creator_meth": "FormatterCreator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.FormatterCreator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.XmlFormatterCreator:1",
+      "creator_meth": "XmlFormatterCreator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.XmlFormatterCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.JsonFormatter:1",
+      "creator_meth": "JsonFormatter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.JsonFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createFormatter:1",
+      "creator_meth": "createFormatter:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.JsonFormatterCreator:1",
+        "instance_raw": "factorymethodpatterns10.JsonFormatter:1"
+      }
+    },
+    {
+      "creator_obj": "v.sendFormatted:1",
+      "creator_meth": "sendFormatted:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.FormatterCreator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.XmlFormatter:1",
+      "creator_meth": "XmlFormatter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.XmlFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createFormatter:1",
+      "creator_meth": "createFormatter:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.XmlFormatterCreator:1",
+        "instance_raw": "factorymethodpatterns10.XmlFormatter:1"
+      }
+    },
+    {
+      "creator_obj": "x.sendFormatted:2",
+      "creator_meth": "sendFormatted:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.FormatterCreator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns10.FactoryMethodDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "B",
+      "reason": "share_super:FormatterCreator"
+    },
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:MessageFormatter"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_10\\relations.json"
+}

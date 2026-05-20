@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,adapterpatterns10.MetricsDemo,main:1
+adapterpatterns10.MetricsDemo,main:1,adapterpatterns10.SimpleMetricsReporter:1,SimpleMetricsReporter:1
+adapterpatterns10.MetricsDemo,main:1,adapterpatterns10.SimpleMetricsReporter:1,recordCounter:1
+adapterpatterns10.MetricsDemo,main:1,adapterpatterns10.LegacyMetricsClient:1,LegacyMetricsClient:1
+adapterpatterns10.MetricsDemo,main:1,adapterpatterns10.PrometheusAdapter:1,adapterpatterns10.PrometheusAdapter:1
+adapterpatterns10.MetricsDemo,main:1,adapterpatterns10.PrometheusAdapter:1,recordCounter:1
+adapterpatterns10.PrometheusAdapter:1,recordCounter:1,adapterpatterns10.LegacyMetricsClient:1,increment:1

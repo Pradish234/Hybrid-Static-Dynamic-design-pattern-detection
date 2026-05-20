@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns2.ShapeDemo,main:1
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.RedColor:1,RedColor:1
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.Circle:1,bridgepatterns2.Circle:1
+bridgepatterns2.Circle:1,bridgepatterns2.Circle:1,bridgepatterns2.Shape:1,bridgepatterns2.Shape:1
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.Circle:1,draw:1
+bridgepatterns2.Circle:1,draw:1,bridgepatterns2.RedColor:1,fill:1
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.BlueColor:1,BlueColor:1
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.Rectangle:1,bridgepatterns2.Rectangle:1
+bridgepatterns2.Rectangle:1,bridgepatterns2.Rectangle:1,bridgepatterns2.Shape:2,bridgepatterns2.Shape:2
+bridgepatterns2.ShapeDemo,main:1,bridgepatterns2.Rectangle:1,draw:1
+bridgepatterns2.Rectangle:1,draw:1,bridgepatterns2.BlueColor:1,fill:1

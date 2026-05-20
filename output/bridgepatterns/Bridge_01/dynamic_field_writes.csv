@@ -1,0 +1,8 @@
+container_obj,contained_obj
+bridgepatterns1.RemoteControl:1,bridgepatterns1.TV:1
+bridgepatterns1.SimpleRemote:1,false
+bridgepatterns1.SimpleRemote:1,true
+bridgepatterns1.SimpleRemote:1,false
+bridgepatterns1.RemoteControl:2,bridgepatterns1.Radio:1
+bridgepatterns1.SimpleRemote:2,false
+bridgepatterns1.SimpleRemote:2,true

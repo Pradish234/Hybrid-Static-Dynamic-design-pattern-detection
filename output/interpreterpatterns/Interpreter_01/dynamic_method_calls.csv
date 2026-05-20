@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,interpreterpatterns1.InterpreterDemo1,main:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.VariableExpression:1,interpreterpatterns1.VariableExpression:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.NumberExpression:1,interpreterpatterns1.NumberExpression:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.AddExpression:1,interpreterpatterns1.AddExpression:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.VariableExpression:2,interpreterpatterns1.VariableExpression:2
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.VariableExpression:3,interpreterpatterns1.VariableExpression:3
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.SubtractExpression:1,interpreterpatterns1.SubtractExpression:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.AddExpression:1,interpret:1
+interpreterpatterns1.AddExpression:1,interpret:1,interpreterpatterns1.VariableExpression:1,interpret:1
+interpreterpatterns1.AddExpression:1,interpret:1,interpreterpatterns1.NumberExpression:1,interpret:1
+interpreterpatterns1.InterpreterDemo1,main:1,interpreterpatterns1.SubtractExpression:1,interpret:1
+interpreterpatterns1.SubtractExpression:1,interpret:1,interpreterpatterns1.VariableExpression:2,interpret:2
+interpreterpatterns1.SubtractExpression:1,interpret:1,interpreterpatterns1.VariableExpression:3,interpret:3

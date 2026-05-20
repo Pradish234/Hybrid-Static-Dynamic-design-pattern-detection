@@ -1,0 +1,4 @@
+container_obj,contained_obj
+visitorpatterns6.Cpu:1,10000
+visitorpatterns6.Keyboard:1,1500
+visitorpatterns6.Keyboard:2,1200

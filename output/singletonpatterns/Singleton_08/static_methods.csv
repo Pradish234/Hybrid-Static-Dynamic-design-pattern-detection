@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns8.ConnectionPool,getInstance
+singletonpatterns8.SingletonDemo8,main

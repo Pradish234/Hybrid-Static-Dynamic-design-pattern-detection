@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns5.EmailNotifier:1,EmailNotifier:1,<void>,1
+adapterpatterns5.EmailNotifier:1,send:1,<void>,1
+adapterpatterns5.LegacySlackClient:1,LegacySlackClient:1,<void>,1
+adapterpatterns5.SlackAdapter:1,adapterpatterns5.SlackAdapter:1,<void>,1
+adapterpatterns5.LegacySlackClient:1,postToChannel:1,<void>,1
+adapterpatterns5.SlackAdapter:1,send:1,<void>,1
+adapterpatterns5.NotificationDemo,main:1,<void>,1

@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ReportBuilder", "implementation": "builderpatterns5.SimpleReportBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns5.BuilderDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns5.BuilderDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns5.BuilderDemo5", "caller_meth": "main:1", "callee_obj": "builderpatterns5.SimpleReportBuilder:1", "callee_meth": "SimpleReportBuilder:1"},
+    {"caller_obj": "builderpatterns5.SimpleReportBuilder:1", "caller_meth": "SimpleReportBuilder:1", "callee_obj": "builderpatterns5.Report:1", "callee_meth": "Report:1"},
+    {"caller_obj": "builderpatterns5.BuilderDemo5", "caller_meth": "main:1", "callee_obj": "builderpatterns5.ReportDirector:1", "callee_meth": "builderpatterns5.ReportDirector:1"},
+    {"caller_obj": "builderpatterns5.BuilderDemo5", "caller_meth": "main:1", "callee_obj": "builderpatterns5.ReportDirector:1", "callee_meth": "createReport:1"},
+    {"caller_obj": "builderpatterns5.ReportDirector:1", "caller_meth": "createReport:1", "callee_obj": "builderpatterns5.SimpleReportBuilder:1", "callee_meth": "buildTitle:1"},
+    {"caller_obj": "builderpatterns5.SimpleReportBuilder:1", "caller_meth": "buildTitle:1", "callee_obj": "builderpatterns5.Report:1", "callee_meth": "setTitle:1"},
+    {"caller_obj": "builderpatterns5.ReportDirector:1", "caller_meth": "createReport:1", "callee_obj": "builderpatterns5.SimpleReportBuilder:1", "callee_meth": "buildBody:1"},
+    {"caller_obj": "builderpatterns5.SimpleReportBuilder:1", "caller_meth": "buildBody:1", "callee_obj": "builderpatterns5.Report:1", "callee_meth": "setBody:1"},
+    {"caller_obj": "builderpatterns5.BuilderDemo5", "caller_meth": "main:1", "callee_obj": "builderpatterns5.SimpleReportBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns5.BuilderDemo5", "caller_meth": "main:1", "callee_obj": "builderpatterns5.Report:1", "callee_meth": "print:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns5.SimpleReportBuilder:1", "contained_obj": "builderpatterns5.Report:1"},
+    {"container_obj": "builderpatterns5.ReportDirector:1", "contained_obj": "builderpatterns5.SimpleReportBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns5.Report:1", "creator_meth": "Report:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.SimpleReportBuilder:1", "creator_meth": "SimpleReportBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.ReportDirector:1", "creator_meth": "builderpatterns5.ReportDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.Report:1", "creator_meth": "setTitle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.SimpleReportBuilder:1", "creator_meth": "buildTitle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.Report:1", "creator_meth": "setBody:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.SimpleReportBuilder:1", "creator_meth": "buildBody:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.ReportDirector:1", "creator_meth": "createReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.SimpleReportBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns5.Report:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.Report:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns5.BuilderDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

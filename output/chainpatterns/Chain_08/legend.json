@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "<void>": "U",
+    "AuthStep": "V",
+    "chainpatterns8.AccessGranted": "W",
+    "chainpatterns8.AuthStep": "X",
+    "chainpatterns8.ChainDemo8": "Y",
+    "chainpatterns8.RequestContext": "Z",
+    "chainpatterns8.RoleCheck": "A",
+    "chainpatterns8.TokenCheck": "B",
+    "false": "C",
+    "true": "D"
+  },
+  "interfaces": {},
+  "objects": {
+    "chainpatterns8.TokenCheck:1": "u",
+    "chainpatterns8.AuthStep:1": "v",
+    "chainpatterns8.RoleCheck:1": "w",
+    "chainpatterns8.AuthStep:2": "x",
+    "chainpatterns8.AccessGranted:1": "y",
+    "chainpatterns8.AuthStep:3": "z",
+    "chainpatterns8.RequestContext:1": "a",
+    "chainpatterns8.RequestContext:2": "b",
+    "chainpatterns8.RequestContext:3": "c"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,4 @@
+left,right,reason
+commandpatterns2.PlayCommand,commandpatterns2.StopCommand,share_interface:Command
+commandpatterns2.PauseCommand,commandpatterns2.PlayCommand,share_interface:Command
+commandpatterns2.PauseCommand,commandpatterns2.StopCommand,share_interface:Command

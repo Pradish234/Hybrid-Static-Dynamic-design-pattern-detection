@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TravelStrategy", "implementation": "SortingStrategyDemo5.BusTravelStrategy"},
+    {"interface": "TravelStrategy", "implementation": "SortingStrategyDemo5.TrainTravelStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo5.SortingStrategyDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.BusTravelStrategy:1", "callee_meth": "BusTravelStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.TravelContext:1", "callee_meth": "SortingStrategyDemo5.TravelContext:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.TravelContext:1", "callee_meth": "go:1"},
+    {"caller_obj": "SortingStrategyDemo5.TravelContext:1", "caller_meth": "go:1", "callee_obj": "SortingStrategyDemo5.BusTravelStrategy:1", "callee_meth": "travel:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.TrainTravelStrategy:1", "callee_meth": "TrainTravelStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.TravelContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo5.TravelContext:1", "callee_meth": "go:2"},
+    {"caller_obj": "SortingStrategyDemo5.TravelContext:1", "caller_meth": "go:2", "callee_obj": "SortingStrategyDemo5.TrainTravelStrategy:1", "callee_meth": "travel:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo5.TravelContext:1", "contained_obj": "SortingStrategyDemo5.BusTravelStrategy:1"},
+    {"container_obj": "SortingStrategyDemo5.TravelContext:1", "contained_obj": "SortingStrategyDemo5.TrainTravelStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo5.BusTravelStrategy:1", "creator_meth": "BusTravelStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TravelContext:1", "creator_meth": "SortingStrategyDemo5.TravelContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.BusTravelStrategy:1", "creator_meth": "travel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TravelContext:1", "creator_meth": "go:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TrainTravelStrategy:1", "creator_meth": "TrainTravelStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TravelContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TrainTravelStrategy:1", "creator_meth": "travel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.TravelContext:1", "creator_meth": "go:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo5.SortingStrategyDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo5.BusTravelStrategy", "right": "SortingStrategyDemo5.TrainTravelStrategy", "reason": "share_interface:TravelStrategy"}
+  ]
+}

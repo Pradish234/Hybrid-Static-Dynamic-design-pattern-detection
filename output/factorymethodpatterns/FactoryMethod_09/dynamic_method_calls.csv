@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,factorymethodpatterns9.FactoryMethodDemo9,main:1
+factorymethodpatterns9.FactoryMethodDemo9,main:1,factorymethodpatterns9.SummaryReportCreator:1,SummaryReportCreator:1
+factorymethodpatterns9.SummaryReportCreator:1,SummaryReportCreator:1,factorymethodpatterns9.ReportCreator:1,ReportCreator:1
+factorymethodpatterns9.FactoryMethodDemo9,main:1,factorymethodpatterns9.DetailedReportCreator:1,DetailedReportCreator:1
+factorymethodpatterns9.DetailedReportCreator:1,DetailedReportCreator:1,factorymethodpatterns9.ReportCreator:2,ReportCreator:2
+factorymethodpatterns9.FactoryMethodDemo9,main:1,factorymethodpatterns9.ReportCreator:1,showReport:1
+factorymethodpatterns9.ReportCreator:1,showReport:1,factorymethodpatterns9.SummaryReportCreator:1,createReport:1
+factorymethodpatterns9.SummaryReportCreator:1,createReport:1,factorymethodpatterns9.SummaryReport:1,SummaryReport:1
+factorymethodpatterns9.SummaryReportCreator:1,createReport:1,factorymethodpatterns9.SummaryReport:1,print:1
+factorymethodpatterns9.ReportCreator:1,showReport:1,factorymethodpatterns9.SummaryReport:1,print:2
+factorymethodpatterns9.FactoryMethodDemo9,main:1,factorymethodpatterns9.ReportCreator:2,showReport:2
+factorymethodpatterns9.ReportCreator:2,showReport:2,factorymethodpatterns9.DetailedReportCreator:1,createReport:1
+factorymethodpatterns9.DetailedReportCreator:1,createReport:1,factorymethodpatterns9.DetailedReport:1,DetailedReport:1
+factorymethodpatterns9.DetailedReportCreator:1,createReport:1,factorymethodpatterns9.DetailedReport:1,print:1
+factorymethodpatterns9.ReportCreator:2,showReport:2,factorymethodpatterns9.DetailedReport:1,print:2

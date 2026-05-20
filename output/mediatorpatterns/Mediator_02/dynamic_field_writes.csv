@@ -1,0 +1,5 @@
+container_obj,contained_obj
+mediatorpatterns2.SupportChatMediator:1,java.util.ArrayList (id=32)
+mediatorpatterns2.User:1,mediatorpatterns2.SupportChatMediator:1
+mediatorpatterns2.User:2,mediatorpatterns2.SupportChatMediator:1
+mediatorpatterns2.User:3,mediatorpatterns2.SupportChatMediator:1

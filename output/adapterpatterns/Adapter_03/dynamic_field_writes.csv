@@ -1,0 +1,2 @@
+container_obj,contained_obj
+adapterpatterns3.FileLoggerAdapter:1,adapterpatterns3.LegacyFileWriter:1

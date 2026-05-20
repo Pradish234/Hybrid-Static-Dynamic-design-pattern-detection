@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns10.DecoratorDemo10,main:1
+decoratorpatterns10.DecoratorDemo10,main:1,decoratorpatterns10.BasicWarrior:1,BasicWarrior:1
+decoratorpatterns10.DecoratorDemo10,main:1,decoratorpatterns10.SwordDecorator:1,decoratorpatterns10.SwordDecorator:1
+decoratorpatterns10.SwordDecorator:1,decoratorpatterns10.SwordDecorator:1,decoratorpatterns10.CharacterDecorator:1,decoratorpatterns10.CharacterDecorator:1
+decoratorpatterns10.DecoratorDemo10,main:1,decoratorpatterns10.RageDecorator:1,decoratorpatterns10.RageDecorator:1
+decoratorpatterns10.RageDecorator:1,decoratorpatterns10.RageDecorator:1,decoratorpatterns10.CharacterDecorator:2,decoratorpatterns10.CharacterDecorator:2
+decoratorpatterns10.DecoratorDemo10,main:1,decoratorpatterns10.RageDecorator:1,getAttack:1
+decoratorpatterns10.RageDecorator:1,getAttack:1,decoratorpatterns10.CharacterDecorator:2,getAttack:1
+decoratorpatterns10.CharacterDecorator:2,getAttack:1,decoratorpatterns10.SwordDecorator:1,getAttack:1
+decoratorpatterns10.SwordDecorator:1,getAttack:1,decoratorpatterns10.CharacterDecorator:1,getAttack:2
+decoratorpatterns10.CharacterDecorator:1,getAttack:2,decoratorpatterns10.BasicWarrior:1,getAttack:1

@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+statepatterns1.DraftState:1,DraftState:1,<void>,1
+statepatterns1.DocumentContext:1,statepatterns1.DocumentContext:1,<void>,1
+statepatterns1.ModerationState:1,ModerationState:1,<void>,1
+statepatterns1.DocumentContext:1,setState:1,<void>,1
+statepatterns1.DraftState:1,publish:1,<void>,1
+statepatterns1.DocumentContext:1,requestPublish:1,<void>,1
+statepatterns1.PublishedState:1,PublishedState:1,<void>,1
+statepatterns1.DocumentContext:1,setState:2,<void>,1
+statepatterns1.ModerationState:1,publish:1,<void>,1
+statepatterns1.DocumentContext:1,requestPublish:2,<void>,1
+statepatterns1.PublishedState:1,publish:1,<void>,1
+statepatterns1.DocumentContext:1,requestPublish:3,<void>,1
+statepatterns1.StateDemo1,main:1,<void>,1

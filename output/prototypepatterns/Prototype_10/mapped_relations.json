@@ -1,0 +1,354 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "prototypepatterns10.PrototypeDemo10"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PrototypeRegistry:1",
+      "callee_meth": "PrototypeRegistry:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.PrototypeRegistry:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.prototypepatterns10.ConcretePrototypeA:1",
+      "callee_meth": "prototypepatterns10.ConcretePrototypeA:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeA:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.prototypepatterns10.ConcretePrototypeB:1",
+      "callee_meth": "prototypepatterns10.ConcretePrototypeB:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeB:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.addPrototype:1",
+      "callee_meth": "addPrototype:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.PrototypeRegistry:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.addPrototype:2",
+      "callee_meth": "addPrototype:2",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.PrototypeRegistry:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getClone:1",
+      "callee_meth": "getClone:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.PrototypeRegistry:1"
+      }
+    },
+    {
+      "caller_obj": "u.getClone:1",
+      "caller_meth": "getClone:1",
+      "callee_obj": "v.clonePrototype:1",
+      "callee_meth": "clonePrototype:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeA:1"
+      }
+    },
+    {
+      "caller_obj": "v.clonePrototype:1",
+      "caller_meth": "clonePrototype:1",
+      "callee_obj": "x.prototypepatterns10.ConcretePrototypeA:2",
+      "callee_meth": "prototypepatterns10.ConcretePrototypeA:2",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.ConcretePrototypeA:1",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeA:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.display:1",
+      "callee_meth": "display:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeA:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getClone:2",
+      "callee_meth": "getClone:2",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.PrototypeRegistry:1"
+      }
+    },
+    {
+      "caller_obj": "u.getClone:2",
+      "caller_meth": "getClone:2",
+      "callee_obj": "w.clonePrototype:1",
+      "callee_meth": "clonePrototype:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeB:1"
+      }
+    },
+    {
+      "caller_obj": "w.clonePrototype:1",
+      "caller_meth": "clonePrototype:1",
+      "callee_obj": "y.prototypepatterns10.ConcretePrototypeB:2",
+      "callee_meth": "prototypepatterns10.ConcretePrototypeB:2",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.ConcretePrototypeB:1",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeB:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.display:1",
+      "callee_meth": "display:1",
+      "_raw": {
+        "caller_obj_raw": "prototypepatterns10.PrototypeDemo10",
+        "callee_obj_raw": "prototypepatterns10.ConcretePrototypeB:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "contained_raw": "java.util.HashMap (id=28)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "B",
+      "_raw": {
+        "container_raw": "prototypepatterns10.ConcretePrototypeA:1",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "prototypepatterns10.ConcretePrototypeB:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "B",
+      "_raw": {
+        "container_raw": "prototypepatterns10.ConcretePrototypeA:2",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "prototypepatterns10.ConcretePrototypeB:2",
+        "contained_raw": "false"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PrototypeRegistry:1",
+      "creator_meth": "PrototypeRegistry:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.prototypepatterns10.ConcretePrototypeA:1",
+      "creator_meth": "prototypepatterns10.ConcretePrototypeA:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeA:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.prototypepatterns10.ConcretePrototypeB:1",
+      "creator_meth": "prototypepatterns10.ConcretePrototypeB:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeB:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.addPrototype:1",
+      "creator_meth": "addPrototype:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.addPrototype:2",
+      "creator_meth": "addPrototype:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.prototypepatterns10.ConcretePrototypeA:2",
+      "creator_meth": "prototypepatterns10.ConcretePrototypeA:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeA:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.clonePrototype:1",
+      "creator_meth": "clonePrototype:1",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeA:1",
+        "instance_raw": "prototypepatterns10.ConcretePrototypeA:2"
+      }
+    },
+    {
+      "creator_obj": "u.getClone:1",
+      "creator_meth": "getClone:1",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "instance_raw": "prototypepatterns10.ConcretePrototypeA:2"
+      }
+    },
+    {
+      "creator_obj": "x.display:1",
+      "creator_meth": "display:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeA:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.prototypepatterns10.ConcretePrototypeB:2",
+      "creator_meth": "prototypepatterns10.ConcretePrototypeB:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeB:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.clonePrototype:1",
+      "creator_meth": "clonePrototype:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeB:1",
+        "instance_raw": "prototypepatterns10.ConcretePrototypeB:2"
+      }
+    },
+    {
+      "creator_obj": "u.getClone:2",
+      "creator_meth": "getClone:2",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeRegistry:1",
+        "instance_raw": "prototypepatterns10.ConcretePrototypeB:2"
+      }
+    },
+    {
+      "creator_obj": "y.display:1",
+      "creator_meth": "display:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.ConcretePrototypeB:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "prototypepatterns10.PrototypeDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Prototype"
+    }
+  ],
+  "_source_file": "output\\prototypepatterns\\Prototype_10\\relations.json"
+}

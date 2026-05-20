@@ -1,0 +1,38 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns6.FacadeDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns6.FacadeDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns6.FacadeDemo6", "caller_meth": "main:1", "callee_obj": "facadepatterns6.CartService:1", "callee_meth": "CartService:1"},
+    {"caller_obj": "facadepatterns6.FacadeDemo6", "caller_meth": "main:1", "callee_obj": "facadepatterns6.PaymentService:1", "callee_meth": "PaymentService:1"},
+    {"caller_obj": "facadepatterns6.FacadeDemo6", "caller_meth": "main:1", "callee_obj": "facadepatterns6.ShippingService:1", "callee_meth": "ShippingService:1"},
+    {"caller_obj": "facadepatterns6.FacadeDemo6", "caller_meth": "main:1", "callee_obj": "facadepatterns6.CheckoutFacade:1", "callee_meth": "facadepatterns6.CheckoutFacade:1"},
+    {"caller_obj": "facadepatterns6.FacadeDemo6", "caller_meth": "main:1", "callee_obj": "facadepatterns6.CheckoutFacade:1", "callee_meth": "checkout:1"},
+    {"caller_obj": "facadepatterns6.CheckoutFacade:1", "caller_meth": "checkout:1", "callee_obj": "facadepatterns6.CartService:1", "callee_meth": "validateCart:1"},
+    {"caller_obj": "facadepatterns6.CheckoutFacade:1", "caller_meth": "checkout:1", "callee_obj": "facadepatterns6.PaymentService:1", "callee_meth": "processPayment:1"},
+    {"caller_obj": "facadepatterns6.CheckoutFacade:1", "caller_meth": "checkout:1", "callee_obj": "facadepatterns6.ShippingService:1", "callee_meth": "arrangeShipping:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns6.CheckoutFacade:1", "contained_obj": "facadepatterns6.CartService:1"},
+    {"container_obj": "facadepatterns6.CheckoutFacade:1", "contained_obj": "facadepatterns6.PaymentService:1"},
+    {"container_obj": "facadepatterns6.CheckoutFacade:1", "contained_obj": "facadepatterns6.ShippingService:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns6.CartService:1", "creator_meth": "CartService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.PaymentService:1", "creator_meth": "PaymentService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.ShippingService:1", "creator_meth": "ShippingService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.CheckoutFacade:1", "creator_meth": "facadepatterns6.CheckoutFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.CartService:1", "creator_meth": "validateCart:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.PaymentService:1", "creator_meth": "processPayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.ShippingService:1", "creator_meth": "arrangeShipping:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.CheckoutFacade:1", "creator_meth": "checkout:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns6.FacadeDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

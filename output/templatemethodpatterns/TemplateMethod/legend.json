@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Game": "V",
+    "templatemethodpatterns.ChessGame": "W",
+    "templatemethodpatterns.FootballGame": "X",
+    "templatemethodpatterns.Game": "Y",
+    "templatemethodpatterns.TemplateMethodDemo": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns.ChessGame:1": "u",
+    "templatemethodpatterns.Game:1": "v",
+    "templatemethodpatterns.FootballGame:1": "w",
+    "templatemethodpatterns.Game:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo7.FlatDiscountStrategy,SortingStrategyDemo7.PercentageDiscountStrategy,share_interface:DiscountStrategy

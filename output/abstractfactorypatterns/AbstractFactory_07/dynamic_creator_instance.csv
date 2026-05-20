@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns7.MySqlFactory:1,MySqlFactory:1,<void>,1
+abstractfactorypatterns7.MySqlConnection:1,MySqlConnection:1,<void>,1
+abstractfactorypatterns7.MySqlFactory:1,createConnection:1,abstractfactorypatterns7.MySqlConnection:1,1
+abstractfactorypatterns7.MySqlCommand:1,MySqlCommand:1,<void>,1
+abstractfactorypatterns7.MySqlFactory:1,createCommand:1,abstractfactorypatterns7.MySqlCommand:1,1
+abstractfactorypatterns7.MySqlConnection:1,connect:1,<void>,1
+abstractfactorypatterns7.MySqlCommand:1,execute:1,<void>,1
+abstractfactorypatterns7.DatabaseDemo,main:1,<void>,1

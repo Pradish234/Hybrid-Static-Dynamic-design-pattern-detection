@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BubbleSortStrategy:1",
+      "callee_meth": "BubbleSortStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo1.SortContext:1",
+      "callee_meth": "SortingStrategyDemo1.SortContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeSort:1",
+      "callee_meth": "executeSort:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeSort:1",
+      "caller_meth": "executeSort:1",
+      "callee_obj": "u.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortContext:1",
+        "callee_obj_raw": "SortingStrategyDemo1.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.QuickSortStrategy:1",
+      "callee_meth": "QuickSortStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.QuickSortStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.executeSort:2",
+      "callee_meth": "executeSort:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "callee_obj_raw": "SortingStrategyDemo1.SortContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.executeSort:2",
+      "caller_meth": "executeSort:2",
+      "callee_obj": "w.sort:1",
+      "callee_meth": "sort:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo1.SortContext:1",
+        "callee_obj_raw": "SortingStrategyDemo1.QuickSortStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo1.SortContext:1",
+        "contained_raw": "SortingStrategyDemo1.BubbleSortStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo1.SortContext:1",
+        "contained_raw": "SortingStrategyDemo1.QuickSortStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BubbleSortStrategy:1",
+      "creator_meth": "BubbleSortStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.BubbleSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo1.SortContext:1",
+      "creator_meth": "SortingStrategyDemo1.SortContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.BubbleSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeSort:1",
+      "creator_meth": "executeSort:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.QuickSortStrategy:1",
+      "creator_meth": "QuickSortStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.sort:1",
+      "creator_meth": "sort:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.QuickSortStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.executeSort:2",
+      "creator_meth": "executeSort:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.SortContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo1.SortingStrategyDemo1",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:SortStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_01\\relations.json"
+}

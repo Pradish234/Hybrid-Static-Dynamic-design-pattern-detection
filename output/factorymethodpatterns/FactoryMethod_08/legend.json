@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "AnimalShelter": "V",
+    "factorymethodpatterns8.AnimalShelter": "W",
+    "factorymethodpatterns8.Cat": "X",
+    "factorymethodpatterns8.CatShelter": "Y",
+    "factorymethodpatterns8.Dog": "Z",
+    "factorymethodpatterns8.DogShelter": "A",
+    "factorymethodpatterns8.FactoryMethodDemo8": "B"
+  },
+  "interfaces": {
+    "Animal": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns8.DogShelter:1": "u",
+    "factorymethodpatterns8.AnimalShelter:1": "v",
+    "factorymethodpatterns8.CatShelter:1": "w",
+    "factorymethodpatterns8.AnimalShelter:2": "x",
+    "factorymethodpatterns8.Dog:1": "y",
+    "factorymethodpatterns8.Cat:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "DocumentCreator", "child": "factorymethodpatterns4.PdfCreator"},
+    {"parent": "DocumentCreator", "child": "factorymethodpatterns4.WordCreator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Document", "implementation": "factorymethodpatterns4.PdfDocument"},
+    {"interface": "Document", "implementation": "factorymethodpatterns4.WordDocument"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns4.FactoryMethodDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns4.FactoryMethodDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns4.FactoryMethodDemo4", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns4.PdfCreator:1", "callee_meth": "PdfCreator:1"},
+    {"caller_obj": "factorymethodpatterns4.PdfCreator:1", "caller_meth": "PdfCreator:1", "callee_obj": "factorymethodpatterns4.DocumentCreator:1", "callee_meth": "DocumentCreator:1"},
+    {"caller_obj": "factorymethodpatterns4.FactoryMethodDemo4", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns4.WordCreator:1", "callee_meth": "WordCreator:1"},
+    {"caller_obj": "factorymethodpatterns4.WordCreator:1", "caller_meth": "WordCreator:1", "callee_obj": "factorymethodpatterns4.DocumentCreator:2", "callee_meth": "DocumentCreator:2"},
+    {"caller_obj": "factorymethodpatterns4.FactoryMethodDemo4", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns4.DocumentCreator:1", "callee_meth": "openDocument:1"},
+    {"caller_obj": "factorymethodpatterns4.DocumentCreator:1", "caller_meth": "openDocument:1", "callee_obj": "factorymethodpatterns4.PdfCreator:1", "callee_meth": "createDocument:1"},
+    {"caller_obj": "factorymethodpatterns4.PdfCreator:1", "caller_meth": "createDocument:1", "callee_obj": "factorymethodpatterns4.PdfDocument:1", "callee_meth": "PdfDocument:1"},
+    {"caller_obj": "factorymethodpatterns4.PdfCreator:1", "caller_meth": "createDocument:1", "callee_obj": "factorymethodpatterns4.PdfDocument:1", "callee_meth": "open:1"},
+    {"caller_obj": "factorymethodpatterns4.DocumentCreator:1", "caller_meth": "openDocument:1", "callee_obj": "factorymethodpatterns4.PdfDocument:1", "callee_meth": "open:2"},
+    {"caller_obj": "factorymethodpatterns4.FactoryMethodDemo4", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns4.DocumentCreator:2", "callee_meth": "openDocument:2"},
+    {"caller_obj": "factorymethodpatterns4.DocumentCreator:2", "caller_meth": "openDocument:2", "callee_obj": "factorymethodpatterns4.WordCreator:1", "callee_meth": "createDocument:1"},
+    {"caller_obj": "factorymethodpatterns4.WordCreator:1", "caller_meth": "createDocument:1", "callee_obj": "factorymethodpatterns4.WordDocument:1", "callee_meth": "WordDocument:1"},
+    {"caller_obj": "factorymethodpatterns4.WordCreator:1", "caller_meth": "createDocument:1", "callee_obj": "factorymethodpatterns4.WordDocument:1", "callee_meth": "open:1"},
+    {"caller_obj": "factorymethodpatterns4.DocumentCreator:2", "caller_meth": "openDocument:2", "callee_obj": "factorymethodpatterns4.WordDocument:1", "callee_meth": "open:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns4.DocumentCreator:1", "creator_meth": "DocumentCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.PdfCreator:1", "creator_meth": "PdfCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.DocumentCreator:2", "creator_meth": "DocumentCreator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.WordCreator:1", "creator_meth": "WordCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.PdfDocument:1", "creator_meth": "PdfDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.PdfDocument:1", "creator_meth": "open:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.PdfCreator:1", "creator_meth": "createDocument:1", "instance_obj": "factorymethodpatterns4.PdfDocument:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.PdfDocument:1", "creator_meth": "open:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.DocumentCreator:1", "creator_meth": "openDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.WordDocument:1", "creator_meth": "WordDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.WordDocument:1", "creator_meth": "open:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.WordCreator:1", "creator_meth": "createDocument:1", "instance_obj": "factorymethodpatterns4.WordDocument:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.WordDocument:1", "creator_meth": "open:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.DocumentCreator:2", "creator_meth": "openDocument:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns4.FactoryMethodDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns4.PdfCreator", "right": "factorymethodpatterns4.WordCreator", "reason": "share_super:DocumentCreator"},
+    {"left": "factorymethodpatterns4.PdfDocument", "right": "factorymethodpatterns4.WordDocument", "reason": "share_interface:Document"}
+  ]
+}

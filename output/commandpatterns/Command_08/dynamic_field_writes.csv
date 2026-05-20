@@ -1,0 +1,4 @@
+container_obj,contained_obj
+commandpatterns8.TvOnCommand:1,commandpatterns8.SmartTv:1
+commandpatterns8.TvMuteCommand:1,commandpatterns8.SmartTv:1
+commandpatterns8.TvOffCommand:1,commandpatterns8.SmartTv:1

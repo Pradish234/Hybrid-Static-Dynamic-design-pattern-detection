@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo3.CardPaymentStrategy": "V",
+    "SortingStrategyDemo3.CheckoutContext": "W",
+    "SortingStrategyDemo3.SortingStrategyDemo3": "X",
+    "SortingStrategyDemo3.UpiPaymentStrategy": "Y"
+  },
+  "interfaces": {
+    "PaymentStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo3.CardPaymentStrategy:1": "u",
+    "SortingStrategyDemo3.CheckoutContext:1": "v",
+    "SortingStrategyDemo3.UpiPaymentStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

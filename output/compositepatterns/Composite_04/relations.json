@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Component", "implementation": "compositepatterns4.Leaf"},
+    {"interface": "Component", "implementation": "compositepatterns4.CompositeNode"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "compositepatterns4.CompositeDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "compositepatterns4.CompositeDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:1", "callee_meth": "compositepatterns4.CompositeNode:1"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:2", "callee_meth": "compositepatterns4.CompositeNode:2"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.Leaf:1", "callee_meth": "compositepatterns4.Leaf:1"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.Leaf:2", "callee_meth": "compositepatterns4.Leaf:2"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.Leaf:3", "callee_meth": "compositepatterns4.Leaf:3"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:2", "callee_meth": "add:1"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:2", "callee_meth": "add:2"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:1", "callee_meth": "add:3"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:1", "callee_meth": "add:4"},
+    {"caller_obj": "compositepatterns4.CompositeDemo4", "caller_meth": "main:1", "callee_obj": "compositepatterns4.CompositeNode:1", "callee_meth": "operation:1"},
+    {"caller_obj": "compositepatterns4.CompositeNode:1", "caller_meth": "operation:1", "callee_obj": "compositepatterns4.CompositeNode:2", "callee_meth": "operation:2"},
+    {"caller_obj": "compositepatterns4.CompositeNode:2", "caller_meth": "operation:2", "callee_obj": "compositepatterns4.Leaf:1", "callee_meth": "operation:1"},
+    {"caller_obj": "compositepatterns4.CompositeNode:2", "caller_meth": "operation:2", "callee_obj": "compositepatterns4.Leaf:2", "callee_meth": "operation:2"},
+    {"caller_obj": "compositepatterns4.CompositeNode:1", "caller_meth": "operation:1", "callee_obj": "compositepatterns4.Leaf:3", "callee_meth": "operation:3"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "compositepatterns4.CompositeNode:1", "contained_obj": "java.util.ArrayList (id=31)"},
+    {"container_obj": "compositepatterns4.CompositeNode:2", "contained_obj": "java.util.ArrayList (id=36)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "compositepatterns4.CompositeNode:1", "creator_meth": "compositepatterns4.CompositeNode:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:2", "creator_meth": "compositepatterns4.CompositeNode:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:1", "creator_meth": "compositepatterns4.Leaf:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:2", "creator_meth": "compositepatterns4.Leaf:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:3", "creator_meth": "compositepatterns4.Leaf:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:2", "creator_meth": "add:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:2", "creator_meth": "add:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:1", "creator_meth": "add:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:1", "creator_meth": "add:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:1", "creator_meth": "operation:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:2", "creator_meth": "operation:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:2", "creator_meth": "operation:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.Leaf:3", "creator_meth": "operation:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeNode:1", "creator_meth": "operation:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "compositepatterns4.CompositeDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "compositepatterns4.CompositeNode", "right": "compositepatterns4.Leaf", "reason": "share_interface:Component"}
+  ]
+}

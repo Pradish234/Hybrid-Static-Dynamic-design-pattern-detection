@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns7.DownloadContext:1,statepatterns7.NotStartedState:1
+statepatterns7.DownloadContext:1,statepatterns7.InProgressState:1
+statepatterns7.DownloadContext:1,statepatterns7.CompletedState:1

@@ -1,0 +1,3 @@
+interface,implementation
+Formatter,bridgepatterns3.HtmlFormatter
+Formatter,bridgepatterns3.PlainTextFormatter

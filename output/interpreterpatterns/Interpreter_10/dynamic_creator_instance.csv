@@ -1,0 +1,15 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+interpreterpatterns10.ScoreVar:1,interpreterpatterns10.ScoreVar:1,<void>,1
+interpreterpatterns10.ScoreVar:2,interpreterpatterns10.ScoreVar:2,<void>,1
+interpreterpatterns10.ScoreAdd:1,interpreterpatterns10.ScoreAdd:1,<void>,1
+interpreterpatterns10.ScoreConst:1,interpreterpatterns10.ScoreConst:1,<void>,1
+interpreterpatterns10.ScoreGreaterThan:1,interpreterpatterns10.ScoreGreaterThan:1,<void>,1
+interpreterpatterns10.ScoreVar:1,interpret:1,30,1
+interpreterpatterns10.ScoreVar:2,interpret:2,60,1
+interpreterpatterns10.ScoreAdd:1,interpret:1,90,1
+interpreterpatterns10.ScoreVar:1,interpret:3,30,1
+interpreterpatterns10.ScoreVar:2,interpret:4,60,1
+interpreterpatterns10.ScoreAdd:1,interpret:2,90,1
+interpreterpatterns10.ScoreConst:1,interpret:1,50,1
+interpreterpatterns10.ScoreGreaterThan:1,interpret:1,true,1
+interpreterpatterns10.InterpreterDemo10,main:1,<void>,1

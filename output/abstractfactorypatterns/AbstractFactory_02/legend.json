@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns2.DocumentExportDemo": "V",
+    "abstractfactorypatterns2.PdfFactory": "W",
+    "abstractfactorypatterns2.PdfImageDocument": "X",
+    "abstractfactorypatterns2.PdfTextDocument": "Y",
+    "abstractfactorypatterns2.WordFactory": "Z",
+    "abstractfactorypatterns2.WordImageDocument": "A",
+    "abstractfactorypatterns2.WordTextDocument": "B"
+  },
+  "interfaces": {
+    "DocumentFactory": "∧C",
+    "ImageDocument": "∧D",
+    "TextDocument": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns2.PdfFactory:1": "u",
+    "abstractfactorypatterns2.PdfTextDocument:1": "v",
+    "abstractfactorypatterns2.PdfImageDocument:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,275 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns9.ExportDemo"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PdfExporter:1",
+      "callee_meth": "PdfExporter:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.PdfExporter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns9.InvoiceDocument:1",
+      "callee_meth": "bridgepatterns9.InvoiceDocument:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.InvoiceDocument:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns9.InvoiceDocument:1",
+      "caller_meth": "bridgepatterns9.InvoiceDocument:1",
+      "callee_obj": "w.bridgepatterns9.Document:1",
+      "callee_meth": "bridgepatterns9.Document:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.InvoiceDocument:1",
+        "callee_obj_raw": "bridgepatterns9.Document:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.InvoiceDocument:1"
+      }
+    },
+    {
+      "caller_obj": "v.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "u.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.InvoiceDocument:1",
+        "callee_obj_raw": "bridgepatterns9.PdfExporter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.WordExporter:1",
+      "callee_meth": "WordExporter:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.WordExporter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns9.InvoiceDocument:2",
+      "callee_meth": "bridgepatterns9.InvoiceDocument:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.InvoiceDocument:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns9.InvoiceDocument:2",
+      "caller_meth": "bridgepatterns9.InvoiceDocument:2",
+      "callee_obj": "z.bridgepatterns9.Document:2",
+      "callee_meth": "bridgepatterns9.Document:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.InvoiceDocument:2",
+        "callee_obj_raw": "bridgepatterns9.Document:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.export:2",
+      "callee_meth": "export:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.ExportDemo",
+        "callee_obj_raw": "bridgepatterns9.InvoiceDocument:2"
+      }
+    },
+    {
+      "caller_obj": "y.export:2",
+      "caller_meth": "export:2",
+      "callee_obj": "x.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns9.InvoiceDocument:2",
+        "callee_obj_raw": "bridgepatterns9.WordExporter:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns9.Document:1",
+        "contained_raw": "bridgepatterns9.PdfExporter:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns9.Document:2",
+        "contained_raw": "bridgepatterns9.WordExporter:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PdfExporter:1",
+      "creator_meth": "PdfExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.PdfExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns9.Document:1",
+      "creator_meth": "bridgepatterns9.Document:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.Document:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns9.InvoiceDocument:1",
+      "creator_meth": "bridgepatterns9.InvoiceDocument:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.InvoiceDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.PdfExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.InvoiceDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.WordExporter:1",
+      "creator_meth": "WordExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.WordExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns9.Document:2",
+      "creator_meth": "bridgepatterns9.Document:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.Document:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns9.InvoiceDocument:2",
+      "creator_meth": "bridgepatterns9.InvoiceDocument:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.InvoiceDocument:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.WordExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.export:2",
+      "creator_meth": "export:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.InvoiceDocument:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns9.ExportDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "A",
+      "reason": "share_interface:Exporter"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_09\\relations.json"
+}

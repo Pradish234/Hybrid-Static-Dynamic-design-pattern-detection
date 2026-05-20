@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Engine", "implementation": "abstractfactorypatterns6.BikeEngine"},
+    {"interface": "VehicleFactory", "implementation": "abstractfactorypatterns6.BikeFactory"},
+    {"interface": "Tire", "implementation": "abstractfactorypatterns6.BikeTire"},
+    {"interface": "Engine", "implementation": "abstractfactorypatterns6.CarEngine"},
+    {"interface": "VehicleFactory", "implementation": "abstractfactorypatterns6.CarFactory"},
+    {"interface": "Tire", "implementation": "abstractfactorypatterns6.CarTire"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns6.VehicleDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns6.VehicleDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns6.VehicleDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns6.CarFactory:1", "callee_meth": "CarFactory:1"},
+    {"caller_obj": "abstractfactorypatterns6.VehicleDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns6.CarFactory:1", "callee_meth": "createEngine:1"},
+    {"caller_obj": "abstractfactorypatterns6.CarFactory:1", "caller_meth": "createEngine:1", "callee_obj": "abstractfactorypatterns6.CarEngine:1", "callee_meth": "CarEngine:1"},
+    {"caller_obj": "abstractfactorypatterns6.VehicleDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns6.CarFactory:1", "callee_meth": "createTire:1"},
+    {"caller_obj": "abstractfactorypatterns6.CarFactory:1", "caller_meth": "createTire:1", "callee_obj": "abstractfactorypatterns6.CarTire:1", "callee_meth": "CarTire:1"},
+    {"caller_obj": "abstractfactorypatterns6.VehicleDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns6.CarEngine:1", "callee_meth": "start:1"},
+    {"caller_obj": "abstractfactorypatterns6.VehicleDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns6.CarTire:1", "callee_meth": "rotate:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns6.CarFactory:1", "creator_meth": "CarFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarEngine:1", "creator_meth": "CarEngine:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarFactory:1", "creator_meth": "createEngine:1", "instance_obj": "abstractfactorypatterns6.CarEngine:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarTire:1", "creator_meth": "CarTire:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarFactory:1", "creator_meth": "createTire:1", "instance_obj": "abstractfactorypatterns6.CarTire:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarEngine:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.CarTire:1", "creator_meth": "rotate:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns6.VehicleDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns6.BikeFactory", "right": "abstractfactorypatterns6.CarFactory", "reason": "share_interface:VehicleFactory"},
+    {"left": "abstractfactorypatterns6.BikeEngine", "right": "abstractfactorypatterns6.CarEngine", "reason": "share_interface:Engine"},
+    {"left": "abstractfactorypatterns6.BikeTire", "right": "abstractfactorypatterns6.CarTire", "reason": "share_interface:Tire"}
+  ]
+}

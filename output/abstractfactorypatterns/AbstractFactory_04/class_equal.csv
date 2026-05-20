@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns4.Shape2DFactory,abstractfactorypatterns4.Shape3DFactory,share_interface:ShapeFactory
+abstractfactorypatterns4.Circle2D,abstractfactorypatterns4.Circle3D,share_interface:Shape
+abstractfactorypatterns4.Renderer2D,abstractfactorypatterns4.Renderer3D,share_interface:ShapeRenderer

@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "5.0": "U",
+    "8.0": "V",
+    "<void>": "W",
+    "Shape": "X",
+    "bridgepatterns6.CircleShape": "Y",
+    "bridgepatterns6.RasterRenderer": "Z",
+    "bridgepatterns6.RendererDemo": "A",
+    "bridgepatterns6.Shape": "B",
+    "bridgepatterns6.VectorRenderer": "C"
+  },
+  "interfaces": {
+    "Renderer": "∧D"
+  },
+  "objects": {
+    "bridgepatterns6.VectorRenderer:1": "u",
+    "bridgepatterns6.CircleShape:1": "v",
+    "bridgepatterns6.Shape:1": "w",
+    "bridgepatterns6.RasterRenderer:1": "x",
+    "bridgepatterns6.CircleShape:2": "y",
+    "bridgepatterns6.Shape:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

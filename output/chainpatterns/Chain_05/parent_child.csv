@@ -1,0 +1,4 @@
+parent,child
+PurchaseApprover,chainpatterns5.Supervisor
+PurchaseApprover,chainpatterns5.DepartmentHead
+PurchaseApprover,chainpatterns5.CEO

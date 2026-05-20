@@ -1,0 +1,21 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns3.ClearCommand": "V",
+    "commandpatterns3.CommandDemo3": "W",
+    "commandpatterns3.EditorInvoker": "X",
+    "commandpatterns3.TextEditor": "Y",
+    "commandpatterns3.WriteCommand": "Z"
+  },
+  "interfaces": {
+    "Command": "∧A"
+  },
+  "objects": {
+    "commandpatterns3.TextEditor:1": "u",
+    "commandpatterns3.EditorInvoker:1": "v",
+    "commandpatterns3.WriteCommand:1": "w",
+    "commandpatterns3.WriteCommand:2": "x",
+    "commandpatterns3.ClearCommand:1": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

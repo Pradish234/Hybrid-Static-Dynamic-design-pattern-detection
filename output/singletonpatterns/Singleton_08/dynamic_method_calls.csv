@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,singletonpatterns8.SingletonDemo8,main:1
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool,<clinit>:1
+singletonpatterns8.ConnectionPool,<clinit>:1,singletonpatterns8.ConnectionPool:1,singletonpatterns8.ConnectionPool:1
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool,getInstance:1
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool:1,getConnection:1
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool:1,getConnection:2
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool,getInstance:2
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool:1,getConnection:3
+singletonpatterns8.SingletonDemo8,main:1,singletonpatterns8.ConnectionPool:1,releaseConnection:1

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns1.BuilderDemo1": "V",
+    "builderpatterns1.Meal": "W",
+    "builderpatterns1.MealDirector": "X",
+    "builderpatterns1.VegMealBuilder": "Y"
+  },
+  "interfaces": {
+    "MealBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns1.VegMealBuilder:1": "u",
+    "builderpatterns1.Meal:1": "v",
+    "builderpatterns1.MealDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

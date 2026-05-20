@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns7.CloudStorage,bridgepatterns7.DiskStorage,share_interface:Storage

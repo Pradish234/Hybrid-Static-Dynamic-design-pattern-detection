@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns4.TravelFacade:1,facadepatterns4.FlightService:1
+facadepatterns4.TravelFacade:1,facadepatterns4.HotelService:1
+facadepatterns4.TravelFacade:1,facadepatterns4.TaxiService:1

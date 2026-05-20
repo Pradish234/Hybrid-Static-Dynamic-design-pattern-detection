@@ -1,0 +1,38 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns9.FacadeDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns9.FacadeDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns9.FacadeDemo9", "caller_meth": "main:1", "callee_obj": "facadepatterns9.DataFetcher:1", "callee_meth": "DataFetcher:1"},
+    {"caller_obj": "facadepatterns9.FacadeDemo9", "caller_meth": "main:1", "callee_obj": "facadepatterns9.DataFormatter:1", "callee_meth": "DataFormatter:1"},
+    {"caller_obj": "facadepatterns9.FacadeDemo9", "caller_meth": "main:1", "callee_obj": "facadepatterns9.PdfExporter:1", "callee_meth": "PdfExporter:1"},
+    {"caller_obj": "facadepatterns9.FacadeDemo9", "caller_meth": "main:1", "callee_obj": "facadepatterns9.ReportFacade:1", "callee_meth": "facadepatterns9.ReportFacade:1"},
+    {"caller_obj": "facadepatterns9.FacadeDemo9", "caller_meth": "main:1", "callee_obj": "facadepatterns9.ReportFacade:1", "callee_meth": "generateReport:1"},
+    {"caller_obj": "facadepatterns9.ReportFacade:1", "caller_meth": "generateReport:1", "callee_obj": "facadepatterns9.DataFetcher:1", "callee_meth": "fetch:1"},
+    {"caller_obj": "facadepatterns9.ReportFacade:1", "caller_meth": "generateReport:1", "callee_obj": "facadepatterns9.DataFormatter:1", "callee_meth": "format:1"},
+    {"caller_obj": "facadepatterns9.ReportFacade:1", "caller_meth": "generateReport:1", "callee_obj": "facadepatterns9.PdfExporter:1", "callee_meth": "export:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns9.ReportFacade:1", "contained_obj": "facadepatterns9.DataFetcher:1"},
+    {"container_obj": "facadepatterns9.ReportFacade:1", "contained_obj": "facadepatterns9.DataFormatter:1"},
+    {"container_obj": "facadepatterns9.ReportFacade:1", "contained_obj": "facadepatterns9.PdfExporter:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns9.DataFetcher:1", "creator_meth": "DataFetcher:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.DataFormatter:1", "creator_meth": "DataFormatter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.PdfExporter:1", "creator_meth": "PdfExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.ReportFacade:1", "creator_meth": "facadepatterns9.ReportFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.DataFetcher:1", "creator_meth": "fetch:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.DataFormatter:1", "creator_meth": "format:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.PdfExporter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.ReportFacade:1", "creator_meth": "generateReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns9.FacadeDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

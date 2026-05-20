@@ -1,0 +1,478 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "compositepatterns5.CompositeDemo5"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.compositepatterns5.CompositeNode:1",
+      "callee_meth": "compositepatterns5.CompositeNode:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.compositepatterns5.CompositeNode:2",
+      "callee_meth": "compositepatterns5.CompositeNode:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.compositepatterns5.CompositeNode:3",
+      "callee_meth": "compositepatterns5.CompositeNode:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.compositepatterns5.Leaf:1",
+      "callee_meth": "compositepatterns5.Leaf:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.Leaf:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.compositepatterns5.Leaf:2",
+      "callee_meth": "compositepatterns5.Leaf:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.Leaf:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.compositepatterns5.Leaf:3",
+      "callee_meth": "compositepatterns5.Leaf:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.Leaf:3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.compositepatterns5.Leaf:4",
+      "callee_meth": "compositepatterns5.Leaf:4",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.Leaf:4"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.add:1",
+      "callee_meth": "add:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.add:2",
+      "callee_meth": "add:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.add:3",
+      "callee_meth": "add:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.add:4",
+      "callee_meth": "add:4",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.add:5",
+      "callee_meth": "add:5",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.add:6",
+      "callee_meth": "add:6",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.operation:1",
+      "callee_meth": "operation:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeDemo5",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "w.operation:1",
+      "caller_meth": "operation:1",
+      "callee_obj": "u.operation:2",
+      "callee_meth": "operation:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:3",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "u.operation:2",
+      "caller_meth": "operation:2",
+      "callee_obj": "x.operation:1",
+      "callee_meth": "operation:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:1",
+        "callee_obj_raw": "compositepatterns5.Leaf:1"
+      }
+    },
+    {
+      "caller_obj": "u.operation:2",
+      "caller_meth": "operation:2",
+      "callee_obj": "y.operation:2",
+      "callee_meth": "operation:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:1",
+        "callee_obj_raw": "compositepatterns5.Leaf:2"
+      }
+    },
+    {
+      "caller_obj": "w.operation:1",
+      "caller_meth": "operation:1",
+      "callee_obj": "v.operation:3",
+      "callee_meth": "operation:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:3",
+        "callee_obj_raw": "compositepatterns5.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "v.operation:3",
+      "caller_meth": "operation:3",
+      "callee_obj": "z.operation:3",
+      "callee_meth": "operation:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:2",
+        "callee_obj_raw": "compositepatterns5.Leaf:3"
+      }
+    },
+    {
+      "caller_obj": "v.operation:3",
+      "caller_meth": "operation:3",
+      "callee_obj": "a.operation:4",
+      "callee_meth": "operation:4",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns5.CompositeNode:2",
+        "callee_obj_raw": "compositepatterns5.Leaf:4"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "compositepatterns5.CompositeNode:1",
+        "contained_raw": "java.util.ArrayList (id=31)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "compositepatterns5.CompositeNode:2",
+        "contained_raw": "java.util.ArrayList (id=36)"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "A",
+      "_raw": {
+        "container_raw": "compositepatterns5.CompositeNode:3",
+        "contained_raw": "java.util.ArrayList (id=39)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.compositepatterns5.CompositeNode:1",
+      "creator_meth": "compositepatterns5.CompositeNode:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.compositepatterns5.CompositeNode:2",
+      "creator_meth": "compositepatterns5.CompositeNode:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.compositepatterns5.CompositeNode:3",
+      "creator_meth": "compositepatterns5.CompositeNode:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.compositepatterns5.Leaf:1",
+      "creator_meth": "compositepatterns5.Leaf:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.compositepatterns5.Leaf:2",
+      "creator_meth": "compositepatterns5.Leaf:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.compositepatterns5.Leaf:3",
+      "creator_meth": "compositepatterns5.Leaf:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.compositepatterns5.Leaf:4",
+      "creator_meth": "compositepatterns5.Leaf:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:4",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.add:1",
+      "creator_meth": "add:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.add:2",
+      "creator_meth": "add:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.add:3",
+      "creator_meth": "add:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.add:4",
+      "creator_meth": "add:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.add:5",
+      "creator_meth": "add:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.add:6",
+      "creator_meth": "add:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.operation:1",
+      "creator_meth": "operation:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.operation:2",
+      "creator_meth": "operation:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.operation:2",
+      "creator_meth": "operation:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.operation:3",
+      "creator_meth": "operation:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.operation:4",
+      "creator_meth": "operation:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.Leaf:4",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.operation:3",
+      "creator_meth": "operation:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.operation:1",
+      "creator_meth": "operation:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns5.CompositeDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:Component"
+    }
+  ],
+  "_source_file": "output\\compositepatterns\\Composite_05\\relations.json"
+}

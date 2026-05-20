@@ -1,0 +1,7 @@
+interface,implementation
+ThemeButton,abstractfactorypatterns3.DarkButton
+ThemePanel,abstractfactorypatterns3.DarkPanel
+ThemeFactory,abstractfactorypatterns3.DarkThemeFactory
+ThemeButton,abstractfactorypatterns3.LightButton
+ThemePanel,abstractfactorypatterns3.LightPanel
+ThemeFactory,abstractfactorypatterns3.LightThemeFactory

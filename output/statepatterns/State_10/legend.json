@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns10.EasyLevel": "V",
+    "statepatterns10.GameContext": "W",
+    "statepatterns10.HardLevel": "X",
+    "statepatterns10.MediumLevel": "Y",
+    "statepatterns10.StateDemo10": "Z"
+  },
+  "interfaces": {
+    "LevelState": "∧A"
+  },
+  "objects": {
+    "statepatterns10.GameContext:1": "u",
+    "statepatterns10.EasyLevel:1": "v",
+    "statepatterns10.MediumLevel:1": "w",
+    "statepatterns10.HardLevel:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

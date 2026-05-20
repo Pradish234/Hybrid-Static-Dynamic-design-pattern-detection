@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "Notification", "child": "bridgepatterns4.AlertNotification"}
+  ],
+  "interface_implementation": [
+    {"interface": "MessageSender", "implementation": "bridgepatterns4.EmailSender"},
+    {"interface": "MessageSender", "implementation": "bridgepatterns4.SmsSender"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns4.NotificationDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns4.NotificationDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.EmailSender:1", "callee_meth": "EmailSender:1"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.AlertNotification:1", "callee_meth": "bridgepatterns4.AlertNotification:1"},
+    {"caller_obj": "bridgepatterns4.AlertNotification:1", "caller_meth": "bridgepatterns4.AlertNotification:1", "callee_obj": "bridgepatterns4.Notification:1", "callee_meth": "bridgepatterns4.Notification:1"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.AlertNotification:1", "callee_meth": "notifyUser:1"},
+    {"caller_obj": "bridgepatterns4.AlertNotification:1", "caller_meth": "notifyUser:1", "callee_obj": "bridgepatterns4.EmailSender:1", "callee_meth": "sendMessage:1"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.SmsSender:1", "callee_meth": "SmsSender:1"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.AlertNotification:2", "callee_meth": "bridgepatterns4.AlertNotification:2"},
+    {"caller_obj": "bridgepatterns4.AlertNotification:2", "caller_meth": "bridgepatterns4.AlertNotification:2", "callee_obj": "bridgepatterns4.Notification:2", "callee_meth": "bridgepatterns4.Notification:2"},
+    {"caller_obj": "bridgepatterns4.NotificationDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns4.AlertNotification:2", "callee_meth": "notifyUser:2"},
+    {"caller_obj": "bridgepatterns4.AlertNotification:2", "caller_meth": "notifyUser:2", "callee_obj": "bridgepatterns4.SmsSender:1", "callee_meth": "sendMessage:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns4.Notification:1", "contained_obj": "bridgepatterns4.EmailSender:1"},
+    {"container_obj": "bridgepatterns4.Notification:2", "contained_obj": "bridgepatterns4.SmsSender:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns4.EmailSender:1", "creator_meth": "EmailSender:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.Notification:1", "creator_meth": "bridgepatterns4.Notification:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.AlertNotification:1", "creator_meth": "bridgepatterns4.AlertNotification:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.EmailSender:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.AlertNotification:1", "creator_meth": "notifyUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.SmsSender:1", "creator_meth": "SmsSender:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.Notification:2", "creator_meth": "bridgepatterns4.Notification:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.AlertNotification:2", "creator_meth": "bridgepatterns4.AlertNotification:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.SmsSender:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.AlertNotification:2", "creator_meth": "notifyUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns4.NotificationDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns4.EmailSender", "right": "bridgepatterns4.SmsSender", "reason": "share_interface:MessageSender"}
+  ]
+}

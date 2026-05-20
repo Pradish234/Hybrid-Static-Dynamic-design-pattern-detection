@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns3.ShapeFactory:1,ShapeFactory:1,<void>,1
+factorymethodpatterns3.CircleFactory:1,CircleFactory:1,<void>,1
+factorymethodpatterns3.ShapeFactory:2,ShapeFactory:2,<void>,1
+factorymethodpatterns3.RectangleFactory:1,RectangleFactory:1,<void>,1
+factorymethodpatterns3.Circle:1,Circle:1,<void>,1
+factorymethodpatterns3.Circle:1,draw:1,<void>,1
+factorymethodpatterns3.CircleFactory:1,createShape:1,factorymethodpatterns3.Circle:1,1
+factorymethodpatterns3.Circle:1,draw:2,<void>,1
+factorymethodpatterns3.ShapeFactory:1,render:1,<void>,1
+factorymethodpatterns3.Rectangle:1,Rectangle:1,<void>,1
+factorymethodpatterns3.Rectangle:1,draw:1,<void>,1
+factorymethodpatterns3.RectangleFactory:1,createShape:1,factorymethodpatterns3.Rectangle:1,1
+factorymethodpatterns3.Rectangle:1,draw:2,<void>,1
+factorymethodpatterns3.ShapeFactory:2,render:2,<void>,1
+factorymethodpatterns3.FactoryMethodDemo3,main:1,<void>,1

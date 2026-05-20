@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo7.PercentageDiscountStrategy:1,PercentageDiscountStrategy:1,<void>,1
+SortingStrategyDemo7.BillingContext:1,SortingStrategyDemo7.BillingContext:1,<void>,1
+SortingStrategyDemo7.PercentageDiscountStrategy:1,applyDiscount:1,900.0,1
+SortingStrategyDemo7.BillingContext:1,printBill:1,<void>,1
+SortingStrategyDemo7.FlatDiscountStrategy:1,FlatDiscountStrategy:1,<void>,1
+SortingStrategyDemo7.BillingContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo7.FlatDiscountStrategy:1,applyDiscount:1,900.0,1
+SortingStrategyDemo7.BillingContext:1,printBill:2,<void>,1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,<void>,1

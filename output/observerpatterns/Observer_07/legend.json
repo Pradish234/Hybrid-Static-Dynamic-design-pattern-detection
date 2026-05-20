@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "java.util.ArrayList (id=33)": "V",
+    "observerpatterns7.ConcreteSubject": "W",
+    "observerpatterns7.LightObserver": "X",
+    "observerpatterns7.ObserverDemo7": "Y",
+    "observerpatterns7.SirenObserver": "Z"
+  },
+  "interfaces": {
+    "IObserver": "∧A",
+    "ISubject": "∧B"
+  },
+  "objects": {
+    "observerpatterns7.ConcreteSubject:1": "u",
+    "observerpatterns7.SirenObserver:1": "v",
+    "observerpatterns7.LightObserver:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

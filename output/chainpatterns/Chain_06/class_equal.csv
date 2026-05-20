@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns6.DefaultInbox,chainpatterns6.KeywordFilter,share_super:EmailFilter
+chainpatterns6.KeywordFilter,chainpatterns6.LinkFilter,share_super:EmailFilter
+chainpatterns6.DefaultInbox,chainpatterns6.LinkFilter,share_super:EmailFilter

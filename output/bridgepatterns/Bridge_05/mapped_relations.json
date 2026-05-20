@@ -1,0 +1,275 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns5.ViewDemo"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BookResource:1",
+      "callee_meth": "BookResource:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.BookResource:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns5.SimpleView:1",
+      "callee_meth": "bridgepatterns5.SimpleView:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.SimpleView:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns5.SimpleView:1",
+      "caller_meth": "bridgepatterns5.SimpleView:1",
+      "callee_obj": "w.bridgepatterns5.View:1",
+      "callee_meth": "bridgepatterns5.View:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:1",
+        "callee_obj_raw": "bridgepatterns5.View:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.show:1",
+      "callee_meth": "show:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.SimpleView:1"
+      }
+    },
+    {
+      "caller_obj": "v.show:1",
+      "caller_meth": "show:1",
+      "callee_obj": "u.title:1",
+      "callee_meth": "title:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:1",
+        "callee_obj_raw": "bridgepatterns5.BookResource:1"
+      }
+    },
+    {
+      "caller_obj": "v.show:1",
+      "caller_meth": "show:1",
+      "callee_obj": "u.snippet:1",
+      "callee_meth": "snippet:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:1",
+        "callee_obj_raw": "bridgepatterns5.BookResource:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.AuthorResource:1",
+      "callee_meth": "AuthorResource:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.AuthorResource:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns5.SimpleView:2",
+      "callee_meth": "bridgepatterns5.SimpleView:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.SimpleView:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns5.SimpleView:2",
+      "caller_meth": "bridgepatterns5.SimpleView:2",
+      "callee_obj": "z.bridgepatterns5.View:2",
+      "callee_meth": "bridgepatterns5.View:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:2",
+        "callee_obj_raw": "bridgepatterns5.View:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.show:2",
+      "callee_meth": "show:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.ViewDemo",
+        "callee_obj_raw": "bridgepatterns5.SimpleView:2"
+      }
+    },
+    {
+      "caller_obj": "y.show:2",
+      "caller_meth": "show:2",
+      "callee_obj": "x.title:1",
+      "callee_meth": "title:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:2",
+        "callee_obj_raw": "bridgepatterns5.AuthorResource:1"
+      }
+    },
+    {
+      "caller_obj": "y.show:2",
+      "caller_meth": "show:2",
+      "callee_obj": "x.snippet:1",
+      "callee_meth": "snippet:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns5.SimpleView:2",
+        "callee_obj_raw": "bridgepatterns5.AuthorResource:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns5.View:1",
+        "contained_raw": "bridgepatterns5.BookResource:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns5.View:2",
+        "contained_raw": "bridgepatterns5.AuthorResource:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BookResource:1",
+      "creator_meth": "BookResource:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.BookResource:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns5.View:1",
+      "creator_meth": "bridgepatterns5.View:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.View:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns5.SimpleView:1",
+      "creator_meth": "bridgepatterns5.SimpleView:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.SimpleView:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.show:1",
+      "creator_meth": "show:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.SimpleView:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.AuthorResource:1",
+      "creator_meth": "AuthorResource:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.AuthorResource:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns5.View:2",
+      "creator_meth": "bridgepatterns5.View:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.View:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns5.SimpleView:2",
+      "creator_meth": "bridgepatterns5.SimpleView:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.SimpleView:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.show:2",
+      "creator_meth": "show:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.SimpleView:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns5.ViewDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:Resource"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_05\\relations.json"
+}

@@ -1,0 +1,23 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ISubject", "implementation": "observerpatterns2.ConcreteSubject"},
+    {"interface": "IObserver", "implementation": "observerpatterns2.MobileAppObserver"},
+    {"interface": "IObserver", "implementation": "observerpatterns2.DisplayBoardObserver"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "observerpatterns2.ObserverDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+  ],
+  "class_equal": [
+    {"left": "observerpatterns2.DisplayBoardObserver", "right": "observerpatterns2.MobileAppObserver", "reason": "share_interface:IObserver"}
+  ]
+}

@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns8.AnimalShelter:1,AnimalShelter:1,<void>,1
+factorymethodpatterns8.DogShelter:1,DogShelter:1,<void>,1
+factorymethodpatterns8.AnimalShelter:2,AnimalShelter:2,<void>,1
+factorymethodpatterns8.CatShelter:1,CatShelter:1,<void>,1
+factorymethodpatterns8.Dog:1,Dog:1,<void>,1
+factorymethodpatterns8.Dog:1,speak:1,<void>,1
+factorymethodpatterns8.DogShelter:1,createAnimal:1,factorymethodpatterns8.Dog:1,1
+factorymethodpatterns8.Dog:1,speak:2,<void>,1
+factorymethodpatterns8.AnimalShelter:1,introduceAnimal:1,<void>,1
+factorymethodpatterns8.Cat:1,Cat:1,<void>,1
+factorymethodpatterns8.Cat:1,speak:1,<void>,1
+factorymethodpatterns8.CatShelter:1,createAnimal:1,factorymethodpatterns8.Cat:1,1
+factorymethodpatterns8.Cat:1,speak:2,<void>,1
+factorymethodpatterns8.AnimalShelter:2,introduceAnimal:2,<void>,1
+factorymethodpatterns8.FactoryMethodDemo8,main:1,<void>,1

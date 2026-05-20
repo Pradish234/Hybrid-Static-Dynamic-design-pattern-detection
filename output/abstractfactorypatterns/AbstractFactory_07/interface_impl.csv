@@ -1,0 +1,7 @@
+interface,implementation
+DbCommand,abstractfactorypatterns7.MySqlCommand
+DbConnection,abstractfactorypatterns7.MySqlConnection
+DbFactory,abstractfactorypatterns7.MySqlFactory
+DbCommand,abstractfactorypatterns7.PostgresCommand
+DbConnection,abstractfactorypatterns7.PostgresConnection
+DbFactory,abstractfactorypatterns7.PostgresFactory

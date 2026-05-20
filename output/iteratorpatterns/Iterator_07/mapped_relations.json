@@ -1,0 +1,695 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Q",
+      "implementation": "J"
+    },
+    {
+      "interface": "∧R",
+      "implementation": "K"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "L",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "L.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "iteratorpatterns7.IteratorDemo7"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.iteratorpatterns7.CharCollection:1",
+      "callee_meth": "iteratorpatterns7.CharCollection:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharCollection:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createIterator:1",
+      "callee_meth": "createIterator:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharCollection:1"
+      }
+    },
+    {
+      "caller_obj": "u.createIterator:1",
+      "caller_meth": "createIterator:1",
+      "callee_obj": "v.iteratorpatterns7.CharIterator:1",
+      "callee_meth": "iteratorpatterns7.CharIterator:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharCollection:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:1",
+      "callee_meth": "hasNext:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:1",
+      "callee_meth": "next:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "v.hasNext:2",
+      "callee_meth": "hasNext:2",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:3",
+      "callee_meth": "hasNext:3",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:2",
+      "callee_meth": "next:2",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:2",
+      "caller_meth": "next:2",
+      "callee_obj": "v.hasNext:4",
+      "callee_meth": "hasNext:4",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:5",
+      "callee_meth": "hasNext:5",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:3",
+      "callee_meth": "next:3",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:3",
+      "caller_meth": "next:3",
+      "callee_obj": "v.hasNext:6",
+      "callee_meth": "hasNext:6",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:7",
+      "callee_meth": "hasNext:7",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:4",
+      "callee_meth": "next:4",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:4",
+      "caller_meth": "next:4",
+      "callee_obj": "v.hasNext:8",
+      "callee_meth": "hasNext:8",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:9",
+      "callee_meth": "hasNext:9",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:5",
+      "callee_meth": "next:5",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:5",
+      "caller_meth": "next:5",
+      "callee_obj": "v.hasNext:10",
+      "callee_meth": "hasNext:10",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:11",
+      "callee_meth": "hasNext:11",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:6",
+      "callee_meth": "next:6",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:6",
+      "caller_meth": "next:6",
+      "callee_obj": "v.hasNext:12",
+      "callee_meth": "hasNext:12",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:13",
+      "callee_meth": "hasNext:13",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:7",
+      "callee_meth": "next:7",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:7",
+      "caller_meth": "next:7",
+      "callee_obj": "v.hasNext:14",
+      "callee_meth": "hasNext:14",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:15",
+      "callee_meth": "hasNext:15",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:8",
+      "callee_meth": "next:8",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:8",
+      "caller_meth": "next:8",
+      "callee_obj": "v.hasNext:16",
+      "callee_meth": "hasNext:16",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.CharIterator:1",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "caller_obj": "L.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:17",
+      "callee_meth": "hasNext:17",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns7.IteratorDemo7",
+        "callee_obj_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "G",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharCollection:1",
+        "contained_raw": "char[8] (id=32)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "0"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "G",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "char[8] (id=32)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "2"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "3"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "4"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "5"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "A",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "6"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "B",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "7"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "C",
+      "_raw": {
+        "container_raw": "iteratorpatterns7.CharIterator:1",
+        "contained_raw": "8"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.iteratorpatterns7.CharCollection:1",
+      "creator_meth": "iteratorpatterns7.CharCollection:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharCollection:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.iteratorpatterns7.CharIterator:1",
+      "creator_meth": "iteratorpatterns7.CharIterator:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createIterator:1",
+      "creator_meth": "createIterator:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharCollection:1",
+        "instance_raw": "iteratorpatterns7.CharIterator:1"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:1",
+      "creator_meth": "hasNext:1",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:2",
+      "creator_meth": "hasNext:2",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:1",
+      "creator_meth": "next:1",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "I (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:3",
+      "creator_meth": "hasNext:3",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:4",
+      "creator_meth": "hasNext:4",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:2",
+      "creator_meth": "next:2",
+      "instance_obj": "O",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "t (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:5",
+      "creator_meth": "hasNext:5",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:6",
+      "creator_meth": "hasNext:6",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:3",
+      "creator_meth": "next:3",
+      "instance_obj": "H",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "e (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:7",
+      "creator_meth": "hasNext:7",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:8",
+      "creator_meth": "hasNext:8",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:4",
+      "creator_meth": "next:4",
+      "instance_obj": "N",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "r (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:9",
+      "creator_meth": "hasNext:9",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:10",
+      "creator_meth": "hasNext:10",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:5",
+      "creator_meth": "next:5",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "a (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:11",
+      "creator_meth": "hasNext:11",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:12",
+      "creator_meth": "hasNext:12",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:6",
+      "creator_meth": "next:6",
+      "instance_obj": "O",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "t (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:13",
+      "creator_meth": "hasNext:13",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:14",
+      "creator_meth": "hasNext:14",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:7",
+      "creator_meth": "next:7",
+      "instance_obj": "M",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "o (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:15",
+      "creator_meth": "hasNext:15",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:16",
+      "creator_meth": "hasNext:16",
+      "instance_obj": "P",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.next:8",
+      "creator_meth": "next:8",
+      "instance_obj": "N",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "r (Character)"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:17",
+      "creator_meth": "hasNext:17",
+      "instance_obj": "I",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.CharIterator:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "L.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns7.IteratorDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\iteratorpatterns\\Iterator_07\\relations.json"
+}

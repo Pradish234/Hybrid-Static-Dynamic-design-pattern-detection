@@ -1,0 +1,3 @@
+interface,implementation
+MyCollection,iteratorpatterns4.EvenNumberCollection
+MyIterator,iteratorpatterns4.EvenNumberIterator

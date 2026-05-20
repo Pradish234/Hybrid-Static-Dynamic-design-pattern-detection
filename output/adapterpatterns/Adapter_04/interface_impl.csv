@@ -1,0 +1,3 @@
+interface,implementation
+ShapeDrawer,adapterpatterns4.RectangleDrawer
+ShapeDrawer,adapterpatterns4.SquareAdapter

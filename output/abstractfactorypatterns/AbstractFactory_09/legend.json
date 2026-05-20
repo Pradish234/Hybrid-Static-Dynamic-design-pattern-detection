@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns9.DesertEnemy": "V",
+    "abstractfactorypatterns9.DesertTerrain": "W",
+    "abstractfactorypatterns9.DesertWorldFactory": "X",
+    "abstractfactorypatterns9.ForestEnemy": "Y",
+    "abstractfactorypatterns9.ForestTerrain": "Z",
+    "abstractfactorypatterns9.ForestWorldFactory": "A",
+    "abstractfactorypatterns9.WorldDemo": "B"
+  },
+  "interfaces": {
+    "Enemy": "∧C",
+    "Terrain": "∧D",
+    "WorldFactory": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns9.ForestWorldFactory:1": "u",
+    "abstractfactorypatterns9.ForestTerrain:1": "v",
+    "abstractfactorypatterns9.ForestEnemy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

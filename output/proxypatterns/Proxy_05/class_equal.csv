@@ -1,0 +1,2 @@
+left,right,reason
+proxypatterns5.FileReaderProxy,proxypatterns5.RealFileReader,share_interface:Reader

@@ -1,0 +1,67 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Expr", "implementation": "interpreterpatterns4.ConstExpr"},
+    {"interface": "Expr", "implementation": "interpreterpatterns4.VarExpr"},
+    {"interface": "Expr", "implementation": "interpreterpatterns4.MultiplyExpr"},
+    {"interface": "Expr", "implementation": "interpreterpatterns4.AddExpr"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns4.InterpreterDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns4.InterpreterDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.VarExpr:1", "callee_meth": "interpreterpatterns4.VarExpr:1"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.ConstExpr:1", "callee_meth": "interpreterpatterns4.ConstExpr:1"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.MultiplyExpr:1", "callee_meth": "interpreterpatterns4.MultiplyExpr:1"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.VarExpr:2", "callee_meth": "interpreterpatterns4.VarExpr:2"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.ConstExpr:2", "callee_meth": "interpreterpatterns4.ConstExpr:2"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.MultiplyExpr:2", "callee_meth": "interpreterpatterns4.MultiplyExpr:2"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.AddExpr:1", "callee_meth": "interpreterpatterns4.AddExpr:1"},
+    {"caller_obj": "interpreterpatterns4.InterpreterDemo4", "caller_meth": "main:1", "callee_obj": "interpreterpatterns4.AddExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns4.AddExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns4.MultiplyExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns4.MultiplyExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns4.VarExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns4.MultiplyExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns4.ConstExpr:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns4.AddExpr:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns4.MultiplyExpr:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns4.MultiplyExpr:2", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns4.VarExpr:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns4.MultiplyExpr:2", "caller_meth": "interpret:2", "callee_obj": "interpreterpatterns4.ConstExpr:2", "callee_meth": "interpret:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns4.ConstExpr:1", "contained_obj": "3"},
+    {"container_obj": "interpreterpatterns4.MultiplyExpr:1", "contained_obj": "interpreterpatterns4.VarExpr:1"},
+    {"container_obj": "interpreterpatterns4.MultiplyExpr:1", "contained_obj": "interpreterpatterns4.ConstExpr:1"},
+    {"container_obj": "interpreterpatterns4.ConstExpr:2", "contained_obj": "2"},
+    {"container_obj": "interpreterpatterns4.MultiplyExpr:2", "contained_obj": "interpreterpatterns4.VarExpr:2"},
+    {"container_obj": "interpreterpatterns4.MultiplyExpr:2", "contained_obj": "interpreterpatterns4.ConstExpr:2"},
+    {"container_obj": "interpreterpatterns4.AddExpr:1", "contained_obj": "interpreterpatterns4.MultiplyExpr:1"},
+    {"container_obj": "interpreterpatterns4.AddExpr:1", "contained_obj": "interpreterpatterns4.MultiplyExpr:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns4.VarExpr:1", "creator_meth": "interpreterpatterns4.VarExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.ConstExpr:1", "creator_meth": "interpreterpatterns4.ConstExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.MultiplyExpr:1", "creator_meth": "interpreterpatterns4.MultiplyExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.VarExpr:2", "creator_meth": "interpreterpatterns4.VarExpr:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.ConstExpr:2", "creator_meth": "interpreterpatterns4.ConstExpr:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.MultiplyExpr:2", "creator_meth": "interpreterpatterns4.MultiplyExpr:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.AddExpr:1", "creator_meth": "interpreterpatterns4.AddExpr:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.VarExpr:1", "creator_meth": "interpret:1", "instance_obj": "2", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.ConstExpr:1", "creator_meth": "interpret:1", "instance_obj": "3", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.MultiplyExpr:1", "creator_meth": "interpret:1", "instance_obj": "6", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.VarExpr:2", "creator_meth": "interpret:2", "instance_obj": "3", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.ConstExpr:2", "creator_meth": "interpret:2", "instance_obj": "2", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.MultiplyExpr:2", "creator_meth": "interpret:2", "instance_obj": "6", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.AddExpr:1", "creator_meth": "interpret:1", "instance_obj": "12", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns4.InterpreterDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns4.ConstExpr", "right": "interpreterpatterns4.MultiplyExpr", "reason": "share_interface:Expr"},
+    {"left": "interpreterpatterns4.AddExpr", "right": "interpreterpatterns4.MultiplyExpr", "reason": "share_interface:Expr"},
+    {"left": "interpreterpatterns4.AddExpr", "right": "interpreterpatterns4.VarExpr", "reason": "share_interface:Expr"},
+    {"left": "interpreterpatterns4.MultiplyExpr", "right": "interpreterpatterns4.VarExpr", "reason": "share_interface:Expr"},
+    {"left": "interpreterpatterns4.AddExpr", "right": "interpreterpatterns4.ConstExpr", "reason": "share_interface:Expr"},
+    {"left": "interpreterpatterns4.ConstExpr", "right": "interpreterpatterns4.VarExpr", "reason": "share_interface:Expr"}
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns9.FlyweightDemo9"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.FontFactory:1",
+      "callee_meth": "FontFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.FontFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getFont:1",
+      "callee_meth": "getFont:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.FontFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getFont:1",
+      "caller_meth": "getFont:1",
+      "callee_obj": "v.BoldFont:1",
+      "callee_meth": "BoldFont:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FontFactory:1",
+        "callee_obj_raw": "flyweightpatterns9.BoldFont:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getFont:2",
+      "callee_meth": "getFont:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.FontFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getFont:3",
+      "callee_meth": "getFont:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.FontFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getFont:3",
+      "caller_meth": "getFont:3",
+      "callee_obj": "w.ItalicFont:1",
+      "callee_meth": "ItalicFont:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FontFactory:1",
+        "callee_obj_raw": "flyweightpatterns9.ItalicFont:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.apply:1",
+      "callee_meth": "apply:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.BoldFont:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.apply:2",
+      "callee_meth": "apply:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.BoldFont:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.apply:1",
+      "callee_meth": "apply:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns9.FlyweightDemo9",
+        "callee_obj_raw": "flyweightpatterns9.ItalicFont:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns9.FontFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.FontFactory:1",
+      "creator_meth": "FontFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.FontFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.BoldFont:1",
+      "creator_meth": "BoldFont:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.BoldFont:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getFont:1",
+      "creator_meth": "getFont:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.FontFactory:1",
+        "instance_raw": "flyweightpatterns9.BoldFont:1"
+      }
+    },
+    {
+      "creator_obj": "u.getFont:2",
+      "creator_meth": "getFont:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.FontFactory:1",
+        "instance_raw": "flyweightpatterns9.BoldFont:1"
+      }
+    },
+    {
+      "creator_obj": "w.ItalicFont:1",
+      "creator_meth": "ItalicFont:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.ItalicFont:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getFont:3",
+      "creator_meth": "getFont:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.FontFactory:1",
+        "instance_raw": "flyweightpatterns9.ItalicFont:1"
+      }
+    },
+    {
+      "creator_obj": "v.apply:1",
+      "creator_meth": "apply:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.BoldFont:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.apply:2",
+      "creator_meth": "apply:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.BoldFont:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.apply:1",
+      "creator_meth": "apply:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.ItalicFont:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns9.FlyweightDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:Font"
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_09\\relations.json"
+}

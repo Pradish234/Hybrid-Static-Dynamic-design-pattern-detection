@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns5.BrushFactory:1,BrushFactory:1,<void>,1
+flyweightpatterns5.ThickBrush:1,flyweightpatterns5.ThickBrush:1,<void>,1
+flyweightpatterns5.BrushFactory:1,getBrush:1,flyweightpatterns5.ThickBrush:1,1
+flyweightpatterns5.BrushFactory:1,getBrush:2,flyweightpatterns5.ThickBrush:1,1
+flyweightpatterns5.ThinBrush:1,flyweightpatterns5.ThinBrush:1,<void>,1
+flyweightpatterns5.BrushFactory:1,getBrush:3,flyweightpatterns5.ThinBrush:1,1
+flyweightpatterns5.ThickBrush:1,paint:1,<void>,1
+flyweightpatterns5.ThickBrush:1,paint:2,<void>,1
+flyweightpatterns5.ThinBrush:1,paint:1,<void>,1
+flyweightpatterns5.FlyweightDemo5,main:1,<void>,1

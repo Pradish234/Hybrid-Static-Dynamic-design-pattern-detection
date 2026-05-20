@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns8.OutOfPaperState": "V",
+    "statepatterns8.PrinterContext": "W",
+    "statepatterns8.PrintingState": "X",
+    "statepatterns8.ReadyState": "Y",
+    "statepatterns8.StateDemo8": "Z"
+  },
+  "interfaces": {
+    "PrinterState": "∧A"
+  },
+  "objects": {
+    "statepatterns8.PrinterContext:1": "u",
+    "statepatterns8.ReadyState:1": "v",
+    "statepatterns8.PrintingState:1": "w",
+    "statepatterns8.OutOfPaperState:1": "x",
+    "statepatterns8.ReadyState:2": "y",
+    "statepatterns8.PrintingState:2": "z",
+    "statepatterns8.OutOfPaperState:2": "a"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

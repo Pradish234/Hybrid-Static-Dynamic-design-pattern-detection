@@ -1,0 +1,2 @@
+left,right,reason
+mediatorpatterns4.StudentUser,mediatorpatterns4.TeacherUser,share_super:User

@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns1.ShapeFactory:1,ShapeFactory:1,<void>,1
+flyweightpatterns1.Circle:1,flyweightpatterns1.Circle:1,<void>,1
+flyweightpatterns1.ShapeFactory:1,getCircle:1,flyweightpatterns1.Circle:1,1
+flyweightpatterns1.ShapeFactory:1,getCircle:2,flyweightpatterns1.Circle:1,1
+flyweightpatterns1.Circle:2,flyweightpatterns1.Circle:2,<void>,1
+flyweightpatterns1.ShapeFactory:1,getCircle:3,flyweightpatterns1.Circle:2,1
+flyweightpatterns1.Circle:1,draw:1,<void>,1
+flyweightpatterns1.Circle:1,draw:2,<void>,1
+flyweightpatterns1.Circle:2,draw:3,<void>,1
+flyweightpatterns1.FlyweightDemo1,main:1,<void>,1

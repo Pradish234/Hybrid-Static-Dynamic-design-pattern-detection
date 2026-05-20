@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns.DecoratorDemo,main:1
+decoratorpatterns.DecoratorDemo,main:1,decoratorpatterns.BasicNotifier:1,BasicNotifier:1
+decoratorpatterns.DecoratorDemo,main:1,decoratorpatterns.EmailNotifierDecorator:1,decoratorpatterns.EmailNotifierDecorator:1
+decoratorpatterns.EmailNotifierDecorator:1,decoratorpatterns.EmailNotifierDecorator:1,decoratorpatterns.NotifierDecorator:1,decoratorpatterns.NotifierDecorator:1
+decoratorpatterns.DecoratorDemo,main:1,decoratorpatterns.SmsNotifierDecorator:1,decoratorpatterns.SmsNotifierDecorator:1
+decoratorpatterns.SmsNotifierDecorator:1,decoratorpatterns.SmsNotifierDecorator:1,decoratorpatterns.NotifierDecorator:2,decoratorpatterns.NotifierDecorator:2
+decoratorpatterns.DecoratorDemo,main:1,decoratorpatterns.SmsNotifierDecorator:1,send:1
+decoratorpatterns.SmsNotifierDecorator:1,send:1,decoratorpatterns.NotifierDecorator:2,send:1
+decoratorpatterns.NotifierDecorator:2,send:1,decoratorpatterns.EmailNotifierDecorator:1,send:1
+decoratorpatterns.EmailNotifierDecorator:1,send:1,decoratorpatterns.NotifierDecorator:1,send:2
+decoratorpatterns.NotifierDecorator:1,send:2,decoratorpatterns.BasicNotifier:1,send:1

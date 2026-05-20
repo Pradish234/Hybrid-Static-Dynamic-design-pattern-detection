@@ -1,0 +1,436 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns7.CommandDemo7"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.FileSystemReceiver:1",
+      "callee_meth": "FileSystemReceiver:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.commandpatterns7.OpenFileCommand:1",
+      "callee_meth": "commandpatterns7.OpenFileCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.OpenFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns7.FileInvoker:1",
+      "callee_meth": "commandpatterns7.FileInvoker:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "v.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.FileInvoker:1",
+        "callee_obj_raw": "commandpatterns7.OpenFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "v.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.openFile:1",
+      "callee_meth": "openFile:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.OpenFileCommand:1",
+        "callee_obj_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns7.WriteFileCommand:1",
+      "callee_meth": "commandpatterns7.WriteFileCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.WriteFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.commandpatterns7.FileInvoker:2",
+      "callee_meth": "commandpatterns7.FileInvoker:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:2"
+      }
+    },
+    {
+      "caller_obj": "y.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.FileInvoker:2",
+        "callee_obj_raw": "commandpatterns7.WriteFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.writeFile:1",
+      "callee_meth": "writeFile:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.WriteFileCommand:1",
+        "callee_obj_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.commandpatterns7.CloseFileCommand:1",
+      "callee_meth": "commandpatterns7.CloseFileCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.CloseFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.commandpatterns7.FileInvoker:3",
+      "callee_meth": "commandpatterns7.FileInvoker:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:3"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.execute:3",
+      "callee_meth": "execute:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CommandDemo7",
+        "callee_obj_raw": "commandpatterns7.FileInvoker:3"
+      }
+    },
+    {
+      "caller_obj": "a.execute:3",
+      "caller_meth": "execute:3",
+      "callee_obj": "z.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.FileInvoker:3",
+        "callee_obj_raw": "commandpatterns7.CloseFileCommand:1"
+      }
+    },
+    {
+      "caller_obj": "z.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.closeFile:1",
+      "callee_meth": "closeFile:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns7.CloseFileCommand:1",
+        "callee_obj_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns7.OpenFileCommand:1",
+        "contained_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "commandpatterns7.FileInvoker:1",
+        "contained_raw": "commandpatterns7.OpenFileCommand:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns7.WriteFileCommand:1",
+        "contained_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "commandpatterns7.FileInvoker:2",
+        "contained_raw": "commandpatterns7.WriteFileCommand:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns7.CloseFileCommand:1",
+        "contained_raw": "commandpatterns7.FileSystemReceiver:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "z",
+      "_raw": {
+        "container_raw": "commandpatterns7.FileInvoker:3",
+        "contained_raw": "commandpatterns7.CloseFileCommand:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.FileSystemReceiver:1",
+      "creator_meth": "FileSystemReceiver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileSystemReceiver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.commandpatterns7.OpenFileCommand:1",
+      "creator_meth": "commandpatterns7.OpenFileCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.OpenFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns7.FileInvoker:1",
+      "creator_meth": "commandpatterns7.FileInvoker:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.openFile:1",
+      "creator_meth": "openFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileSystemReceiver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.OpenFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns7.WriteFileCommand:1",
+      "creator_meth": "commandpatterns7.WriteFileCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.WriteFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.commandpatterns7.FileInvoker:2",
+      "creator_meth": "commandpatterns7.FileInvoker:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.writeFile:1",
+      "creator_meth": "writeFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileSystemReceiver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.WriteFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.commandpatterns7.CloseFileCommand:1",
+      "creator_meth": "commandpatterns7.CloseFileCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.CloseFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.commandpatterns7.FileInvoker:3",
+      "creator_meth": "commandpatterns7.FileInvoker:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.closeFile:1",
+      "creator_meth": "closeFile:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileSystemReceiver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.CloseFileCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.execute:3",
+      "creator_meth": "execute:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.FileInvoker:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns7.CommandDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "A",
+      "reason": "share_interface:Command"
+    },
+    {
+      "left": "V",
+      "right": "Z",
+      "reason": "share_interface:Command"
+    },
+    {
+      "left": "Z",
+      "right": "A",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_07\\relations.json"
+}

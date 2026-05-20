@@ -1,0 +1,5 @@
+container_obj,contained_obj
+mediatorpatterns4.ClassroomMediator:1,java.util.ArrayList (id=32)
+mediatorpatterns4.User:1,mediatorpatterns4.ClassroomMediator:1
+mediatorpatterns4.User:2,mediatorpatterns4.ClassroomMediator:1
+mediatorpatterns4.User:3,mediatorpatterns4.ClassroomMediator:1

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "facadepatterns9.DataFetcher": "V",
+    "facadepatterns9.DataFormatter": "W",
+    "facadepatterns9.FacadeDemo9": "X",
+    "facadepatterns9.PdfExporter": "Y",
+    "facadepatterns9.ReportFacade": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "facadepatterns9.DataFetcher:1": "u",
+    "facadepatterns9.DataFormatter:1": "v",
+    "facadepatterns9.PdfExporter:1": "w",
+    "facadepatterns9.ReportFacade:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

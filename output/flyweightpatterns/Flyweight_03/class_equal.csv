@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns3.OakTree,flyweightpatterns3.PineTree,share_interface:TreeType

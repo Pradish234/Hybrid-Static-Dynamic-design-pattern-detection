@@ -1,0 +1,7 @@
+interface,implementation
+Enemy,abstractfactorypatterns9.DesertEnemy
+Terrain,abstractfactorypatterns9.DesertTerrain
+WorldFactory,abstractfactorypatterns9.DesertWorldFactory
+Enemy,abstractfactorypatterns9.ForestEnemy
+Terrain,abstractfactorypatterns9.ForestTerrain
+WorldFactory,abstractfactorypatterns9.ForestWorldFactory

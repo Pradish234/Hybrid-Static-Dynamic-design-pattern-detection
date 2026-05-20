@@ -1,0 +1,284 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "A"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "decoratorpatterns5.DecoratorDemo5"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ConsoleLogger:1",
+      "callee_meth": "ConsoleLogger:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.DecoratorDemo5",
+        "callee_obj_raw": "decoratorpatterns5.ConsoleLogger:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.decoratorpatterns5.TimestampLogger:1",
+      "callee_meth": "decoratorpatterns5.TimestampLogger:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.DecoratorDemo5",
+        "callee_obj_raw": "decoratorpatterns5.TimestampLogger:1"
+      }
+    },
+    {
+      "caller_obj": "v.decoratorpatterns5.TimestampLogger:1",
+      "caller_meth": "decoratorpatterns5.TimestampLogger:1",
+      "callee_obj": "w.decoratorpatterns5.LoggerDecorator:1",
+      "callee_meth": "decoratorpatterns5.LoggerDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.TimestampLogger:1",
+        "callee_obj_raw": "decoratorpatterns5.LoggerDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.decoratorpatterns5.LevelLogger:1",
+      "callee_meth": "decoratorpatterns5.LevelLogger:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.DecoratorDemo5",
+        "callee_obj_raw": "decoratorpatterns5.LevelLogger:1"
+      }
+    },
+    {
+      "caller_obj": "x.decoratorpatterns5.LevelLogger:1",
+      "caller_meth": "decoratorpatterns5.LevelLogger:1",
+      "callee_obj": "y.decoratorpatterns5.LoggerDecorator:2",
+      "callee_meth": "decoratorpatterns5.LoggerDecorator:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.LevelLogger:1",
+        "callee_obj_raw": "decoratorpatterns5.LoggerDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.DecoratorDemo5",
+        "callee_obj_raw": "decoratorpatterns5.LevelLogger:1"
+      }
+    },
+    {
+      "caller_obj": "x.log:1",
+      "caller_meth": "log:1",
+      "callee_obj": "y.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.LevelLogger:1",
+        "callee_obj_raw": "decoratorpatterns5.LoggerDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "y.log:1",
+      "caller_meth": "log:1",
+      "callee_obj": "v.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.LoggerDecorator:2",
+        "callee_obj_raw": "decoratorpatterns5.TimestampLogger:1"
+      }
+    },
+    {
+      "caller_obj": "v.log:1",
+      "caller_meth": "log:1",
+      "callee_obj": "w.log:2",
+      "callee_meth": "log:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.TimestampLogger:1",
+        "callee_obj_raw": "decoratorpatterns5.LoggerDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "w.log:2",
+      "caller_meth": "log:2",
+      "callee_obj": "u.log:1",
+      "callee_meth": "log:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns5.LoggerDecorator:1",
+        "callee_obj_raw": "decoratorpatterns5.ConsoleLogger:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "decoratorpatterns5.LoggerDecorator:1",
+        "contained_raw": "decoratorpatterns5.ConsoleLogger:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "decoratorpatterns5.LoggerDecorator:2",
+        "contained_raw": "decoratorpatterns5.TimestampLogger:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ConsoleLogger:1",
+      "creator_meth": "ConsoleLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.decoratorpatterns5.LoggerDecorator:1",
+      "creator_meth": "decoratorpatterns5.LoggerDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LoggerDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decoratorpatterns5.TimestampLogger:1",
+      "creator_meth": "decoratorpatterns5.TimestampLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.TimestampLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.decoratorpatterns5.LoggerDecorator:2",
+      "creator_meth": "decoratorpatterns5.LoggerDecorator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LoggerDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.decoratorpatterns5.LevelLogger:1",
+      "creator_meth": "decoratorpatterns5.LevelLogger:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LevelLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.ConsoleLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.log:2",
+      "creator_meth": "log:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LoggerDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.TimestampLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LoggerDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.log:1",
+      "creator_meth": "log:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.LevelLogger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns5.DecoratorDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Logger"
+    },
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_super:LoggerDecorator"
+    }
+  ],
+  "_source_file": "output\\decoratorpatterns\\Decorator_05\\relations.json"
+}

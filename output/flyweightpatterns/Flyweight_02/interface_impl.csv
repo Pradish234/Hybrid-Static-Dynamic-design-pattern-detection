@@ -1,0 +1,3 @@
+interface,implementation
+Icon,flyweightpatterns2.SaveIcon
+Icon,flyweightpatterns2.OpenIcon

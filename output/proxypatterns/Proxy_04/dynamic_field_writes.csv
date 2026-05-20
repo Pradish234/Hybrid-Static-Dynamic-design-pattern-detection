@@ -1,0 +1,2 @@
+container_obj,contained_obj
+proxypatterns4.ExpensiveObjectProxy:1,proxypatterns4.RealExpensiveObject:1

@@ -1,0 +1,2 @@
+left,right,reason
+proxypatterns10.ChatServerProxy,proxypatterns10.RealChatServer,share_interface:ChatServer

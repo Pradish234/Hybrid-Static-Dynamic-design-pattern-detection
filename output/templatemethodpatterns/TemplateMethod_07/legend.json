@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "PaymentProcess": "V",
+    "templatemethodpatterns7.CreditCardPayment": "W",
+    "templatemethodpatterns7.PaymentProcess": "X",
+    "templatemethodpatterns7.TemplateDemo7": "Y",
+    "templatemethodpatterns7.UpiPayment": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns7.CreditCardPayment:1": "u",
+    "templatemethodpatterns7.PaymentProcess:1": "v",
+    "templatemethodpatterns7.UpiPayment:1": "w",
+    "templatemethodpatterns7.PaymentProcess:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

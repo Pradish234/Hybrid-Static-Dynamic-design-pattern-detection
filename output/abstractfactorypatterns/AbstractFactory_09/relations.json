@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Enemy", "implementation": "abstractfactorypatterns9.DesertEnemy"},
+    {"interface": "Terrain", "implementation": "abstractfactorypatterns9.DesertTerrain"},
+    {"interface": "WorldFactory", "implementation": "abstractfactorypatterns9.DesertWorldFactory"},
+    {"interface": "Enemy", "implementation": "abstractfactorypatterns9.ForestEnemy"},
+    {"interface": "Terrain", "implementation": "abstractfactorypatterns9.ForestTerrain"},
+    {"interface": "WorldFactory", "implementation": "abstractfactorypatterns9.ForestWorldFactory"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns9.WorldDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns9.WorldDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns9.WorldDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "callee_meth": "ForestWorldFactory:1"},
+    {"caller_obj": "abstractfactorypatterns9.WorldDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "callee_meth": "createTerrain:1"},
+    {"caller_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "caller_meth": "createTerrain:1", "callee_obj": "abstractfactorypatterns9.ForestTerrain:1", "callee_meth": "ForestTerrain:1"},
+    {"caller_obj": "abstractfactorypatterns9.WorldDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "callee_meth": "createEnemy:1"},
+    {"caller_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "caller_meth": "createEnemy:1", "callee_obj": "abstractfactorypatterns9.ForestEnemy:1", "callee_meth": "ForestEnemy:1"},
+    {"caller_obj": "abstractfactorypatterns9.WorldDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns9.ForestTerrain:1", "callee_meth": "describe:1"},
+    {"caller_obj": "abstractfactorypatterns9.WorldDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns9.ForestEnemy:1", "callee_meth": "attack:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "creator_meth": "ForestWorldFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestTerrain:1", "creator_meth": "ForestTerrain:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "creator_meth": "createTerrain:1", "instance_obj": "abstractfactorypatterns9.ForestTerrain:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestEnemy:1", "creator_meth": "ForestEnemy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestWorldFactory:1", "creator_meth": "createEnemy:1", "instance_obj": "abstractfactorypatterns9.ForestEnemy:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestTerrain:1", "creator_meth": "describe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.ForestEnemy:1", "creator_meth": "attack:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns9.WorldDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns9.DesertWorldFactory", "right": "abstractfactorypatterns9.ForestWorldFactory", "reason": "share_interface:WorldFactory"},
+    {"left": "abstractfactorypatterns9.DesertEnemy", "right": "abstractfactorypatterns9.ForestEnemy", "reason": "share_interface:Enemy"},
+    {"left": "abstractfactorypatterns9.DesertTerrain", "right": "abstractfactorypatterns9.ForestTerrain", "reason": "share_interface:Terrain"}
+  ]
+}

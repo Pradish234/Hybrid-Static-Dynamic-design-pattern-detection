@@ -1,0 +1,4 @@
+interface,implementation
+Command,commandpatterns7.OpenFileCommand
+Command,commandpatterns7.WriteFileCommand
+Command,commandpatterns7.CloseFileCommand

@@ -1,0 +1,15 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,iteratorpatterns8.IteratorDemo8,main:1
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistCollection:1,PlaylistCollection:1
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistCollection:1,createIterator:1
+iteratorpatterns8.PlaylistCollection:1,createIterator:1,iteratorpatterns8.PlaylistIterator:1,iteratorpatterns8.PlaylistIterator:1
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,hasNext:1
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,next:1
+iteratorpatterns8.PlaylistIterator:1,next:1,iteratorpatterns8.PlaylistIterator:1,hasNext:2
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,hasNext:3
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,next:2
+iteratorpatterns8.PlaylistIterator:1,next:2,iteratorpatterns8.PlaylistIterator:1,hasNext:4
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,hasNext:5
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,next:3
+iteratorpatterns8.PlaylistIterator:1,next:3,iteratorpatterns8.PlaylistIterator:1,hasNext:6
+iteratorpatterns8.IteratorDemo8,main:1,iteratorpatterns8.PlaylistIterator:1,hasNext:7

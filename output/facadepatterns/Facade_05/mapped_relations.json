@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns5.FacadeDemo5"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Kitchen:1",
+      "callee_meth": "Kitchen:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.FacadeDemo5",
+        "callee_obj_raw": "facadepatterns5.Kitchen:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.Billing:1",
+      "callee_meth": "Billing:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.FacadeDemo5",
+        "callee_obj_raw": "facadepatterns5.Billing:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.Serving:1",
+      "callee_meth": "Serving:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.FacadeDemo5",
+        "callee_obj_raw": "facadepatterns5.Serving:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns5.RestaurantFacade:1",
+      "callee_meth": "facadepatterns5.RestaurantFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.FacadeDemo5",
+        "callee_obj_raw": "facadepatterns5.RestaurantFacade:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.placeOrder:1",
+      "callee_meth": "placeOrder:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.FacadeDemo5",
+        "callee_obj_raw": "facadepatterns5.RestaurantFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.placeOrder:1",
+      "caller_meth": "placeOrder:1",
+      "callee_obj": "u.prepareFood:1",
+      "callee_meth": "prepareFood:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.RestaurantFacade:1",
+        "callee_obj_raw": "facadepatterns5.Kitchen:1"
+      }
+    },
+    {
+      "caller_obj": "x.placeOrder:1",
+      "caller_meth": "placeOrder:1",
+      "callee_obj": "v.generateBill:1",
+      "callee_meth": "generateBill:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.RestaurantFacade:1",
+        "callee_obj_raw": "facadepatterns5.Billing:1"
+      }
+    },
+    {
+      "caller_obj": "x.placeOrder:1",
+      "caller_meth": "placeOrder:1",
+      "callee_obj": "w.serve:1",
+      "callee_meth": "serve:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns5.RestaurantFacade:1",
+        "callee_obj_raw": "facadepatterns5.Serving:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns5.RestaurantFacade:1",
+        "contained_raw": "facadepatterns5.Kitchen:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns5.RestaurantFacade:1",
+        "contained_raw": "facadepatterns5.Billing:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns5.RestaurantFacade:1",
+        "contained_raw": "facadepatterns5.Serving:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Kitchen:1",
+      "creator_meth": "Kitchen:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Kitchen:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.Billing:1",
+      "creator_meth": "Billing:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Billing:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.Serving:1",
+      "creator_meth": "Serving:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Serving:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns5.RestaurantFacade:1",
+      "creator_meth": "facadepatterns5.RestaurantFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.RestaurantFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.prepareFood:1",
+      "creator_meth": "prepareFood:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Kitchen:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.generateBill:1",
+      "creator_meth": "generateBill:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Billing:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.serve:1",
+      "creator_meth": "serve:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.Serving:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.placeOrder:1",
+      "creator_meth": "placeOrder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.RestaurantFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns5.FacadeDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_05\\relations.json"
+}

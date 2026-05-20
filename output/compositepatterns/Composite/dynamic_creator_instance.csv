@@ -1,0 +1,44 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,,<void>,1
+Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,,<void>,1
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,<void>,1
+Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;),,<void>,1
+Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath(),,<void>,1
+Lsun/misc/PostVMInitHook;.getConfigFilePrivileged(),,<void>,1
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,<void>,1
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,<void>,1
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath(),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged(),,<void>,1
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,<void>,1
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,<void>,1
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J),,<void>,1
+Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>,,<void>,1
+Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,,<void>,1
+Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,,<void>,1
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,<void>,1
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,<void>,1
+Lsun/misc/PostVMInitHook;.trackJavaUsage(),,<void>,1
+Lsun/misc/PostVMInitHook;.trackJavaUsage(),,<void>,1
+compositepatterns.Leaf:1,compositepatterns.Leaf:1,<void>,1
+compositepatterns.Leaf:2,compositepatterns.Leaf:2,<void>,1
+compositepatterns.Leaf:3,compositepatterns.Leaf:3,<void>,1
+compositepatterns.CompositeNode:1,compositepatterns.CompositeNode:1,<void>,1
+compositepatterns.CompositeNode:2,compositepatterns.CompositeNode:2,<void>,1
+compositepatterns.CompositeNode:3,compositepatterns.CompositeNode:3,<void>,1
+compositepatterns.CompositeNode:1,add:1,<void>,1
+compositepatterns.CompositeNode:1,add:2,<void>,1
+compositepatterns.CompositeNode:2,add:3,<void>,1
+compositepatterns.CompositeNode:3,add:4,<void>,1
+compositepatterns.CompositeNode:3,add:5,<void>,1
+compositepatterns.Leaf:1,operation:1,<void>,1
+compositepatterns.Leaf:2,operation:2,<void>,1
+compositepatterns.CompositeNode:1,operation:2,<void>,1
+compositepatterns.Leaf:3,operation:3,<void>,1
+compositepatterns.CompositeNode:2,operation:3,<void>,1
+compositepatterns.CompositeNode:3,operation:1,<void>,1
+compositepatterns.CompositeDemo,main:1,<void>,1

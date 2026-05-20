@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TravelBuilder", "implementation": "builderpatterns9.BudgetTravelBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns9.BuilderDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns9.BuilderDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns9.BuilderDemo9", "caller_meth": "main:1", "callee_obj": "builderpatterns9.BudgetTravelBuilder:1", "callee_meth": "BudgetTravelBuilder:1"},
+    {"caller_obj": "builderpatterns9.BudgetTravelBuilder:1", "caller_meth": "BudgetTravelBuilder:1", "callee_obj": "builderpatterns9.TravelPackage:1", "callee_meth": "TravelPackage:1"},
+    {"caller_obj": "builderpatterns9.BuilderDemo9", "caller_meth": "main:1", "callee_obj": "builderpatterns9.TravelAgent:1", "callee_meth": "builderpatterns9.TravelAgent:1"},
+    {"caller_obj": "builderpatterns9.BuilderDemo9", "caller_meth": "main:1", "callee_obj": "builderpatterns9.TravelAgent:1", "callee_meth": "createPackage:1"},
+    {"caller_obj": "builderpatterns9.TravelAgent:1", "caller_meth": "createPackage:1", "callee_obj": "builderpatterns9.BudgetTravelBuilder:1", "callee_meth": "selectTransport:1"},
+    {"caller_obj": "builderpatterns9.BudgetTravelBuilder:1", "caller_meth": "selectTransport:1", "callee_obj": "builderpatterns9.TravelPackage:1", "callee_meth": "setTransport:1"},
+    {"caller_obj": "builderpatterns9.TravelAgent:1", "caller_meth": "createPackage:1", "callee_obj": "builderpatterns9.BudgetTravelBuilder:1", "callee_meth": "selectHotel:1"},
+    {"caller_obj": "builderpatterns9.BudgetTravelBuilder:1", "caller_meth": "selectHotel:1", "callee_obj": "builderpatterns9.TravelPackage:1", "callee_meth": "setHotel:1"},
+    {"caller_obj": "builderpatterns9.BuilderDemo9", "caller_meth": "main:1", "callee_obj": "builderpatterns9.BudgetTravelBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns9.BuilderDemo9", "caller_meth": "main:1", "callee_obj": "builderpatterns9.TravelPackage:1", "callee_meth": "details:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns9.BudgetTravelBuilder:1", "contained_obj": "builderpatterns9.TravelPackage:1"},
+    {"container_obj": "builderpatterns9.TravelAgent:1", "contained_obj": "builderpatterns9.BudgetTravelBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns9.TravelPackage:1", "creator_meth": "TravelPackage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.BudgetTravelBuilder:1", "creator_meth": "BudgetTravelBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.TravelAgent:1", "creator_meth": "builderpatterns9.TravelAgent:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.TravelPackage:1", "creator_meth": "setTransport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.BudgetTravelBuilder:1", "creator_meth": "selectTransport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.TravelPackage:1", "creator_meth": "setHotel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.BudgetTravelBuilder:1", "creator_meth": "selectHotel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.TravelAgent:1", "creator_meth": "createPackage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.BudgetTravelBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns9.TravelPackage:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.TravelPackage:1", "creator_meth": "details:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns9.BuilderDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

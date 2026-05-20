@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DbCommand", "implementation": "abstractfactorypatterns7.MySqlCommand"},
+    {"interface": "DbConnection", "implementation": "abstractfactorypatterns7.MySqlConnection"},
+    {"interface": "DbFactory", "implementation": "abstractfactorypatterns7.MySqlFactory"},
+    {"interface": "DbCommand", "implementation": "abstractfactorypatterns7.PostgresCommand"},
+    {"interface": "DbConnection", "implementation": "abstractfactorypatterns7.PostgresConnection"},
+    {"interface": "DbFactory", "implementation": "abstractfactorypatterns7.PostgresFactory"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns7.DatabaseDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns7.DatabaseDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns7.DatabaseDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns7.MySqlFactory:1", "callee_meth": "MySqlFactory:1"},
+    {"caller_obj": "abstractfactorypatterns7.DatabaseDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns7.MySqlFactory:1", "callee_meth": "createConnection:1"},
+    {"caller_obj": "abstractfactorypatterns7.MySqlFactory:1", "caller_meth": "createConnection:1", "callee_obj": "abstractfactorypatterns7.MySqlConnection:1", "callee_meth": "MySqlConnection:1"},
+    {"caller_obj": "abstractfactorypatterns7.DatabaseDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns7.MySqlFactory:1", "callee_meth": "createCommand:1"},
+    {"caller_obj": "abstractfactorypatterns7.MySqlFactory:1", "caller_meth": "createCommand:1", "callee_obj": "abstractfactorypatterns7.MySqlCommand:1", "callee_meth": "MySqlCommand:1"},
+    {"caller_obj": "abstractfactorypatterns7.DatabaseDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns7.MySqlConnection:1", "callee_meth": "connect:1"},
+    {"caller_obj": "abstractfactorypatterns7.DatabaseDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns7.MySqlCommand:1", "callee_meth": "execute:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns7.MySqlFactory:1", "creator_meth": "MySqlFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlConnection:1", "creator_meth": "MySqlConnection:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlFactory:1", "creator_meth": "createConnection:1", "instance_obj": "abstractfactorypatterns7.MySqlConnection:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlCommand:1", "creator_meth": "MySqlCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlFactory:1", "creator_meth": "createCommand:1", "instance_obj": "abstractfactorypatterns7.MySqlCommand:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlConnection:1", "creator_meth": "connect:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.MySqlCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns7.DatabaseDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns7.MySqlFactory", "right": "abstractfactorypatterns7.PostgresFactory", "reason": "share_interface:DbFactory"},
+    {"left": "abstractfactorypatterns7.MySqlConnection", "right": "abstractfactorypatterns7.PostgresConnection", "reason": "share_interface:DbConnection"},
+    {"left": "abstractfactorypatterns7.MySqlCommand", "right": "abstractfactorypatterns7.PostgresCommand", "reason": "share_interface:DbCommand"}
+  ]
+}

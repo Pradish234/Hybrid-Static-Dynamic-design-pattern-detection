@@ -1,0 +1,7 @@
+container_obj,contained_obj
+iteratorpatterns5.BookCollection:1,java.lang.String[3] (id=30)
+iteratorpatterns5.BookIterator:1,0
+iteratorpatterns5.BookIterator:1,java.lang.String[3] (id=30)
+iteratorpatterns5.BookIterator:1,1
+iteratorpatterns5.BookIterator:1,2
+iteratorpatterns5.BookIterator:1,3

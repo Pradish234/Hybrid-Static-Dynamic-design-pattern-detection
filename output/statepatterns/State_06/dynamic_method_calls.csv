@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,statepatterns6.StateDemo6,main:1
+statepatterns6.StateDemo6,main:1,statepatterns6.SessionContext:1,statepatterns6.SessionContext:1
+statepatterns6.SessionContext:1,statepatterns6.SessionContext:1,statepatterns6.LoggedOutState:1,LoggedOutState:1
+statepatterns6.StateDemo6,main:1,statepatterns6.SessionContext:1,logout:1
+statepatterns6.SessionContext:1,logout:1,statepatterns6.LoggedOutState:1,logout:1
+statepatterns6.StateDemo6,main:1,statepatterns6.SessionContext:1,login:1
+statepatterns6.SessionContext:1,login:1,statepatterns6.LoggedOutState:1,login:1
+statepatterns6.LoggedOutState:1,login:1,statepatterns6.LoggedInState:1,LoggedInState:1
+statepatterns6.LoggedOutState:1,login:1,statepatterns6.SessionContext:1,setState:1
+statepatterns6.StateDemo6,main:1,statepatterns6.SessionContext:1,login:2
+statepatterns6.SessionContext:1,login:2,statepatterns6.LoggedInState:1,login:1
+statepatterns6.StateDemo6,main:1,statepatterns6.SessionContext:1,logout:2
+statepatterns6.SessionContext:1,logout:2,statepatterns6.LoggedInState:1,logout:1
+statepatterns6.LoggedInState:1,logout:1,statepatterns6.LoggedOutState:2,LoggedOutState:2
+statepatterns6.LoggedInState:1,logout:1,statepatterns6.SessionContext:1,setState:2

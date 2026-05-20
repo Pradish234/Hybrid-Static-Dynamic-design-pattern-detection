@@ -1,0 +1,332 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "mediatorpatterns7.MediatorDemo7"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.TeamMediator:1",
+      "callee_meth": "TeamMediator:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.mediatorpatterns7.TeamMemberUser:1",
+      "callee_meth": "mediatorpatterns7.TeamMemberUser:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:1"
+      }
+    },
+    {
+      "caller_obj": "v.mediatorpatterns7.TeamMemberUser:1",
+      "caller_meth": "mediatorpatterns7.TeamMemberUser:1",
+      "callee_obj": "w.mediatorpatterns7.User:1",
+      "callee_meth": "mediatorpatterns7.User:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMemberUser:1",
+        "callee_obj_raw": "mediatorpatterns7.User:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.mediatorpatterns7.TeamMemberUser:2",
+      "callee_meth": "mediatorpatterns7.TeamMemberUser:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:2"
+      }
+    },
+    {
+      "caller_obj": "x.mediatorpatterns7.TeamMemberUser:2",
+      "caller_meth": "mediatorpatterns7.TeamMemberUser:2",
+      "callee_obj": "y.mediatorpatterns7.User:2",
+      "callee_meth": "mediatorpatterns7.User:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMemberUser:2",
+        "callee_obj_raw": "mediatorpatterns7.User:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerUser:1",
+      "callee_meth": "registerUser:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerUser:2",
+      "callee_meth": "registerUser:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:1"
+      }
+    },
+    {
+      "caller_obj": "v.send:1",
+      "caller_meth": "send:1",
+      "callee_obj": "u.sendMessage:1",
+      "callee_meth": "sendMessage:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMemberUser:1",
+        "callee_obj_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:1",
+      "caller_meth": "sendMessage:1",
+      "callee_obj": "x.receive:1",
+      "callee_meth": "receive:1",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMediator:1",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.send:2",
+      "callee_meth": "send:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.MediatorDemo7",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:2"
+      }
+    },
+    {
+      "caller_obj": "x.send:2",
+      "caller_meth": "send:2",
+      "callee_obj": "u.sendMessage:2",
+      "callee_meth": "sendMessage:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMemberUser:2",
+        "callee_obj_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "caller_obj": "u.sendMessage:2",
+      "caller_meth": "sendMessage:2",
+      "callee_obj": "v.receive:2",
+      "callee_meth": "receive:2",
+      "_raw": {
+        "caller_obj_raw": "mediatorpatterns7.TeamMediator:1",
+        "callee_obj_raw": "mediatorpatterns7.TeamMemberUser:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "mediatorpatterns7.TeamMediator:1",
+        "contained_raw": "java.util.ArrayList (id=31)"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "mediatorpatterns7.User:1",
+        "contained_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "mediatorpatterns7.User:2",
+        "contained_raw": "mediatorpatterns7.TeamMediator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.TeamMediator:1",
+      "creator_meth": "TeamMediator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.mediatorpatterns7.User:1",
+      "creator_meth": "mediatorpatterns7.User:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.User:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.mediatorpatterns7.TeamMemberUser:1",
+      "creator_meth": "mediatorpatterns7.TeamMemberUser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.mediatorpatterns7.User:2",
+      "creator_meth": "mediatorpatterns7.User:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.User:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.mediatorpatterns7.TeamMemberUser:2",
+      "creator_meth": "mediatorpatterns7.TeamMemberUser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerUser:1",
+      "creator_meth": "registerUser:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerUser:2",
+      "creator_meth": "registerUser:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.receive:1",
+      "creator_meth": "receive:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:1",
+      "creator_meth": "sendMessage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.receive:2",
+      "creator_meth": "receive:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.sendMessage:2",
+      "creator_meth": "sendMessage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMediator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.send:2",
+      "creator_meth": "send:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.TeamMemberUser:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "mediatorpatterns7.MediatorDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\mediatorpatterns\\Mediator_07\\relations.json"
+}

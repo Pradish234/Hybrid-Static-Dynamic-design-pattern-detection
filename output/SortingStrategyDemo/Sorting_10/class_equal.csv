@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo10.NormalTaxStrategy,SortingStrategyDemo10.ReducedTaxStrategy,share_interface:TaxStrategy

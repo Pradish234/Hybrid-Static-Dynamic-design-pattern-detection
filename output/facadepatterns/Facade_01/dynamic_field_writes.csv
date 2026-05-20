@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns1.HomeTheaterFacade:1,facadepatterns1.Amplifier:1
+facadepatterns1.HomeTheaterFacade:1,facadepatterns1.DvdPlayer:1
+facadepatterns1.HomeTheaterFacade:1,facadepatterns1.Projector:1

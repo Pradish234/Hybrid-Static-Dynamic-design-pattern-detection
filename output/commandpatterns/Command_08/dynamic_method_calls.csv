@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,commandpatterns8.CommandDemo8,main:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.SmartTv:1,SmartTv:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvRemote:1,TvRemote:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvOnCommand:1,commandpatterns8.TvOnCommand:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvRemote:1,press:1
+commandpatterns8.TvRemote:1,press:1,commandpatterns8.TvOnCommand:1,execute:1
+commandpatterns8.TvOnCommand:1,execute:1,commandpatterns8.SmartTv:1,turnOn:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvMuteCommand:1,commandpatterns8.TvMuteCommand:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvRemote:1,press:2
+commandpatterns8.TvRemote:1,press:2,commandpatterns8.TvMuteCommand:1,execute:1
+commandpatterns8.TvMuteCommand:1,execute:1,commandpatterns8.SmartTv:1,mute:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvOffCommand:1,commandpatterns8.TvOffCommand:1
+commandpatterns8.CommandDemo8,main:1,commandpatterns8.TvRemote:1,press:3
+commandpatterns8.TvRemote:1,press:3,commandpatterns8.TvOffCommand:1,execute:1
+commandpatterns8.TvOffCommand:1,execute:1,commandpatterns8.SmartTv:1,turnOff:1

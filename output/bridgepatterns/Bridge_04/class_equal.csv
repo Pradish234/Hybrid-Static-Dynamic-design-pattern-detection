@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns4.EmailSender,bridgepatterns4.SmsSender,share_interface:MessageSender

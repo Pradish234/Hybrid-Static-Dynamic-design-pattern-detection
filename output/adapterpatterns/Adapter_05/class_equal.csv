@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns5.EmailNotifier,adapterpatterns5.SlackAdapter,share_interface:Notifier

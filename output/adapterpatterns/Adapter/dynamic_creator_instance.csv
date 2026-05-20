@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns.LegacyRectangle:1,LegacyRectangle:1,<void>,1
+adapterpatterns.RectangleAdapter:1,adapterpatterns.RectangleAdapter:1,<void>,1
+adapterpatterns.LegacyRectangle:1,draw:1,<void>,1
+adapterpatterns.RectangleAdapter:1,request:1,<void>,1
+adapterpatterns.LegacyRectangle:1,draw:2,<void>,1
+adapterpatterns.RectangleAdapter:1,request:2,<void>,1
+adapterpatterns.AdapterDemo,main:1,<void>,1

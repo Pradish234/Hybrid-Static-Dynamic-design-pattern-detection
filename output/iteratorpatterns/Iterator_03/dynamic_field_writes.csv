@@ -1,0 +1,9 @@
+container_obj,contained_obj
+iteratorpatterns3.IntCollection:1,int[5] (id=30)
+iteratorpatterns3.IntIterator:1,0
+iteratorpatterns3.IntIterator:1,int[5] (id=30)
+iteratorpatterns3.IntIterator:1,1
+iteratorpatterns3.IntIterator:1,2
+iteratorpatterns3.IntIterator:1,3
+iteratorpatterns3.IntIterator:1,4
+iteratorpatterns3.IntIterator:1,5

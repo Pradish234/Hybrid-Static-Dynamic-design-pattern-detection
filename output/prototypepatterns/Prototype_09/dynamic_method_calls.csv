@@ -1,0 +1,15 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,prototypepatterns9.PrototypeDemo9,main:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.PrototypeRegistry:1,PrototypeRegistry:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.ConcretePrototypeA:1,prototypepatterns9.ConcretePrototypeA:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.ConcretePrototypeB:1,prototypepatterns9.ConcretePrototypeB:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.PrototypeRegistry:1,addPrototype:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.PrototypeRegistry:1,addPrototype:2
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.PrototypeRegistry:1,getClone:1
+prototypepatterns9.PrototypeRegistry:1,getClone:1,prototypepatterns9.ConcretePrototypeA:1,clonePrototype:1
+prototypepatterns9.ConcretePrototypeA:1,clonePrototype:1,prototypepatterns9.ConcretePrototypeA:2,prototypepatterns9.ConcretePrototypeA:2
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.ConcretePrototypeA:2,display:1
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.PrototypeRegistry:1,getClone:2
+prototypepatterns9.PrototypeRegistry:1,getClone:2,prototypepatterns9.ConcretePrototypeB:1,clonePrototype:1
+prototypepatterns9.ConcretePrototypeB:1,clonePrototype:1,prototypepatterns9.ConcretePrototypeB:2,prototypepatterns9.ConcretePrototypeB:2
+prototypepatterns9.PrototypeDemo9,main:1,prototypepatterns9.ConcretePrototypeB:2,display:1

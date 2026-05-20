@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns4.FacadeDemo4"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.FlightService:1",
+      "callee_meth": "FlightService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.FacadeDemo4",
+        "callee_obj_raw": "facadepatterns4.FlightService:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.HotelService:1",
+      "callee_meth": "HotelService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.FacadeDemo4",
+        "callee_obj_raw": "facadepatterns4.HotelService:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.TaxiService:1",
+      "callee_meth": "TaxiService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.FacadeDemo4",
+        "callee_obj_raw": "facadepatterns4.TaxiService:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns4.TravelFacade:1",
+      "callee_meth": "facadepatterns4.TravelFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.FacadeDemo4",
+        "callee_obj_raw": "facadepatterns4.TravelFacade:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.bookTrip:1",
+      "callee_meth": "bookTrip:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.FacadeDemo4",
+        "callee_obj_raw": "facadepatterns4.TravelFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.bookTrip:1",
+      "caller_meth": "bookTrip:1",
+      "callee_obj": "u.bookFlight:1",
+      "callee_meth": "bookFlight:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.TravelFacade:1",
+        "callee_obj_raw": "facadepatterns4.FlightService:1"
+      }
+    },
+    {
+      "caller_obj": "x.bookTrip:1",
+      "caller_meth": "bookTrip:1",
+      "callee_obj": "v.bookHotel:1",
+      "callee_meth": "bookHotel:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.TravelFacade:1",
+        "callee_obj_raw": "facadepatterns4.HotelService:1"
+      }
+    },
+    {
+      "caller_obj": "x.bookTrip:1",
+      "caller_meth": "bookTrip:1",
+      "callee_obj": "w.bookTaxi:1",
+      "callee_meth": "bookTaxi:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns4.TravelFacade:1",
+        "callee_obj_raw": "facadepatterns4.TaxiService:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns4.TravelFacade:1",
+        "contained_raw": "facadepatterns4.FlightService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns4.TravelFacade:1",
+        "contained_raw": "facadepatterns4.HotelService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns4.TravelFacade:1",
+        "contained_raw": "facadepatterns4.TaxiService:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.FlightService:1",
+      "creator_meth": "FlightService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.FlightService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.HotelService:1",
+      "creator_meth": "HotelService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.HotelService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.TaxiService:1",
+      "creator_meth": "TaxiService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.TaxiService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns4.TravelFacade:1",
+      "creator_meth": "facadepatterns4.TravelFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.TravelFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.bookFlight:1",
+      "creator_meth": "bookFlight:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.FlightService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bookHotel:1",
+      "creator_meth": "bookHotel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.HotelService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bookTaxi:1",
+      "creator_meth": "bookTaxi:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.TaxiService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.bookTrip:1",
+      "creator_meth": "bookTrip:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.TravelFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns4.FacadeDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_04\\relations.json"
+}

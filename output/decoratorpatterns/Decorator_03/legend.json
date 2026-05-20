@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "DataSourceDecorator": "V",
+    "decoratorpatterns3.CompressionDecorator": "W",
+    "decoratorpatterns3.DataSourceDecorator": "X",
+    "decoratorpatterns3.DecoratorDemo3": "Y",
+    "decoratorpatterns3.EncryptionDecorator": "Z",
+    "decoratorpatterns3.FileDataSource": "A"
+  },
+  "interfaces": {
+    "DataSource": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns3.FileDataSource:1": "u",
+    "decoratorpatterns3.EncryptionDecorator:1": "v",
+    "decoratorpatterns3.DataSourceDecorator:1": "w",
+    "decoratorpatterns3.CompressionDecorator:1": "x",
+    "decoratorpatterns3.DataSourceDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

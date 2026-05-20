@@ -1,0 +1,14 @@
+{
+  "classes": {
+    "observerpatterns2.ConcreteSubject": "U",
+    "observerpatterns2.DisplayBoardObserver": "V",
+    "observerpatterns2.MobileAppObserver": "W",
+    "observerpatterns2.ObserverDemo2": "X"
+  },
+  "interfaces": {
+    "IObserver": "∧Y",
+    "ISubject": "∧Z"
+  },
+  "objects": {},
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

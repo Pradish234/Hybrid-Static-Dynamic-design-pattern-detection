@@ -1,0 +1,5 @@
+interface,implementation
+Expr,interpreterpatterns4.ConstExpr
+Expr,interpreterpatterns4.VarExpr
+Expr,interpreterpatterns4.MultiplyExpr
+Expr,interpreterpatterns4.AddExpr

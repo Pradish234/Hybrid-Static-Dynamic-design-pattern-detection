@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MetricsReporter", "implementation": "adapterpatterns10.PrometheusAdapter"},
+    {"interface": "MetricsReporter", "implementation": "adapterpatterns10.SimpleMetricsReporter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns10.MetricsDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns10.MetricsDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns10.MetricsDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns10.SimpleMetricsReporter:1", "callee_meth": "SimpleMetricsReporter:1"},
+    {"caller_obj": "adapterpatterns10.MetricsDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns10.SimpleMetricsReporter:1", "callee_meth": "recordCounter:1"},
+    {"caller_obj": "adapterpatterns10.MetricsDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns10.LegacyMetricsClient:1", "callee_meth": "LegacyMetricsClient:1"},
+    {"caller_obj": "adapterpatterns10.MetricsDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns10.PrometheusAdapter:1", "callee_meth": "adapterpatterns10.PrometheusAdapter:1"},
+    {"caller_obj": "adapterpatterns10.MetricsDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns10.PrometheusAdapter:1", "callee_meth": "recordCounter:1"},
+    {"caller_obj": "adapterpatterns10.PrometheusAdapter:1", "caller_meth": "recordCounter:1", "callee_obj": "adapterpatterns10.LegacyMetricsClient:1", "callee_meth": "increment:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns10.PrometheusAdapter:1", "contained_obj": "adapterpatterns10.LegacyMetricsClient:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns10.SimpleMetricsReporter:1", "creator_meth": "SimpleMetricsReporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.SimpleMetricsReporter:1", "creator_meth": "recordCounter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.LegacyMetricsClient:1", "creator_meth": "LegacyMetricsClient:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.PrometheusAdapter:1", "creator_meth": "adapterpatterns10.PrometheusAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.LegacyMetricsClient:1", "creator_meth": "increment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.PrometheusAdapter:1", "creator_meth": "recordCounter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns10.MetricsDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns10.PrometheusAdapter", "right": "adapterpatterns10.SimpleMetricsReporter", "reason": "share_interface:MetricsReporter"}
+  ]
+}

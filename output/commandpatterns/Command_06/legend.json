@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns6.Chef": "V",
+    "commandpatterns6.CommandDemo6": "W",
+    "commandpatterns6.PastaOrderCommand": "X",
+    "commandpatterns6.PizzaOrderCommand": "Y",
+    "commandpatterns6.Waiter": "Z"
+  },
+  "interfaces": {
+    "Command": "∧A"
+  },
+  "objects": {
+    "commandpatterns6.Chef:1": "u",
+    "commandpatterns6.Waiter:1": "v",
+    "commandpatterns6.PizzaOrderCommand:1": "w",
+    "commandpatterns6.PastaOrderCommand:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

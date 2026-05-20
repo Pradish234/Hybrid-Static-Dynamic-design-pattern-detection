@@ -1,0 +1,2 @@
+left,right,reason
+observerpatterns7.LightObserver,observerpatterns7.SirenObserver,share_interface:IObserver

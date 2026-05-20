@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns6.PrinterProxy:1,PrinterProxy:1,<void>,1
+proxypatterns6.RealPrinter:1,proxypatterns6.RealPrinter:1,<void>,1
+proxypatterns6.RealPrinter:1,print:1,<void>,1
+proxypatterns6.PrinterProxy:1,print:1,<void>,1
+proxypatterns6.RealPrinter:1,print:2,<void>,1
+proxypatterns6.PrinterProxy:1,print:2,<void>,1
+proxypatterns6.ProxyDemo6,main:1,<void>,1

@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "0": "U",
+    "1": "V",
+    "2": "W",
+    "3": "X",
+    "<void>": "Y",
+    "singletonpatterns8.ConnectionPool": "Z",
+    "singletonpatterns8.SingletonDemo8": "A"
+  },
+  "interfaces": {},
+  "objects": {
+    "singletonpatterns8.ConnectionPool:1": "u"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns2.MediaDemo"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BasicAudioPlayer:1",
+      "callee_meth": "BasicAudioPlayer:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.MediaDemo",
+        "callee_obj_raw": "adapterpatterns2.BasicAudioPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.play:1",
+      "callee_meth": "play:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.MediaDemo",
+        "callee_obj_raw": "adapterpatterns2.BasicAudioPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LegacyVideoLibrary:1",
+      "callee_meth": "LegacyVideoLibrary:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.MediaDemo",
+        "callee_obj_raw": "adapterpatterns2.LegacyVideoLibrary:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.adapterpatterns2.VideoToMediaAdapter:1",
+      "callee_meth": "adapterpatterns2.VideoToMediaAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.MediaDemo",
+        "callee_obj_raw": "adapterpatterns2.VideoToMediaAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.play:1",
+      "callee_meth": "play:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.MediaDemo",
+        "callee_obj_raw": "adapterpatterns2.VideoToMediaAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "w.play:1",
+      "caller_meth": "play:1",
+      "callee_obj": "v.playMp4:1",
+      "callee_meth": "playMp4:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns2.VideoToMediaAdapter:1",
+        "callee_obj_raw": "adapterpatterns2.LegacyVideoLibrary:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "adapterpatterns2.VideoToMediaAdapter:1",
+        "contained_raw": "adapterpatterns2.LegacyVideoLibrary:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BasicAudioPlayer:1",
+      "creator_meth": "BasicAudioPlayer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.BasicAudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.play:1",
+      "creator_meth": "play:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.BasicAudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LegacyVideoLibrary:1",
+      "creator_meth": "LegacyVideoLibrary:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.LegacyVideoLibrary:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.adapterpatterns2.VideoToMediaAdapter:1",
+      "creator_meth": "adapterpatterns2.VideoToMediaAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.VideoToMediaAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.playMp4:1",
+      "creator_meth": "playMp4:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.LegacyVideoLibrary:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.play:1",
+      "creator_meth": "play:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.VideoToMediaAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns2.MediaDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:MediaPlayer"
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter_02\\relations.json"
+}

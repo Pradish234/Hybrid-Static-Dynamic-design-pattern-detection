@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo7.SortingStrategyDemo7,main:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.PercentageDiscountStrategy:1,PercentageDiscountStrategy:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.BillingContext:1,SortingStrategyDemo7.BillingContext:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.BillingContext:1,printBill:1
+SortingStrategyDemo7.BillingContext:1,printBill:1,SortingStrategyDemo7.PercentageDiscountStrategy:1,applyDiscount:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.FlatDiscountStrategy:1,FlatDiscountStrategy:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.BillingContext:1,setStrategy:1
+SortingStrategyDemo7.SortingStrategyDemo7,main:1,SortingStrategyDemo7.BillingContext:1,printBill:2
+SortingStrategyDemo7.BillingContext:1,printBill:2,SortingStrategyDemo7.FlatDiscountStrategy:1,applyDiscount:1

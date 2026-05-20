@@ -1,0 +1,7 @@
+interface,implementation
+Shape,abstractfactorypatterns4.Circle2D
+Shape,abstractfactorypatterns4.Circle3D
+ShapeRenderer,abstractfactorypatterns4.Renderer2D
+ShapeRenderer,abstractfactorypatterns4.Renderer3D
+ShapeFactory,abstractfactorypatterns4.Shape2DFactory
+ShapeFactory,abstractfactorypatterns4.Shape3DFactory

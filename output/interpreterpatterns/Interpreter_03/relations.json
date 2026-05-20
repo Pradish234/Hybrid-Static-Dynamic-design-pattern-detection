@@ -1,0 +1,57 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "IntExpression", "implementation": "interpreterpatterns3.IntNumber"},
+    {"interface": "IntExpression", "implementation": "interpreterpatterns3.IntVariable"},
+    {"interface": "ConditionExpression", "implementation": "interpreterpatterns3.GreaterThan"},
+    {"interface": "ConditionExpression", "implementation": "interpreterpatterns3.LessThan"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns3.InterpreterDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns3.InterpreterDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.IntVariable:1", "callee_meth": "interpreterpatterns3.IntVariable:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.IntNumber:1", "callee_meth": "interpreterpatterns3.IntNumber:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.GreaterThan:1", "callee_meth": "interpreterpatterns3.GreaterThan:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.IntVariable:2", "callee_meth": "interpreterpatterns3.IntVariable:2"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.IntNumber:2", "callee_meth": "interpreterpatterns3.IntNumber:2"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.LessThan:1", "callee_meth": "interpreterpatterns3.LessThan:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.GreaterThan:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns3.GreaterThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns3.IntVariable:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns3.GreaterThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns3.IntNumber:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns3.InterpreterDemo3", "caller_meth": "main:1", "callee_obj": "interpreterpatterns3.LessThan:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns3.LessThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns3.IntVariable:2", "callee_meth": "interpret:2"},
+    {"caller_obj": "interpreterpatterns3.LessThan:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns3.IntNumber:2", "callee_meth": "interpret:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns3.IntNumber:1", "contained_obj": "17"},
+    {"container_obj": "interpreterpatterns3.GreaterThan:1", "contained_obj": "interpreterpatterns3.IntVariable:1"},
+    {"container_obj": "interpreterpatterns3.GreaterThan:1", "contained_obj": "interpreterpatterns3.IntNumber:1"},
+    {"container_obj": "interpreterpatterns3.IntNumber:2", "contained_obj": "13"},
+    {"container_obj": "interpreterpatterns3.LessThan:1", "contained_obj": "interpreterpatterns3.IntVariable:2"},
+    {"container_obj": "interpreterpatterns3.LessThan:1", "contained_obj": "interpreterpatterns3.IntNumber:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns3.IntVariable:1", "creator_meth": "interpreterpatterns3.IntVariable:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntNumber:1", "creator_meth": "interpreterpatterns3.IntNumber:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.GreaterThan:1", "creator_meth": "interpreterpatterns3.GreaterThan:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntVariable:2", "creator_meth": "interpreterpatterns3.IntVariable:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntNumber:2", "creator_meth": "interpreterpatterns3.IntNumber:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.LessThan:1", "creator_meth": "interpreterpatterns3.LessThan:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntVariable:1", "creator_meth": "interpret:1", "instance_obj": "20", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntNumber:1", "creator_meth": "interpret:1", "instance_obj": "17", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.GreaterThan:1", "creator_meth": "interpret:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntVariable:2", "creator_meth": "interpret:2", "instance_obj": "20", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.IntNumber:2", "creator_meth": "interpret:2", "instance_obj": "13", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.LessThan:1", "creator_meth": "interpret:1", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns3.InterpreterDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns3.IntNumber", "right": "interpreterpatterns3.IntVariable", "reason": "share_interface:IntExpression"},
+    {"left": "interpreterpatterns3.GreaterThan", "right": "interpreterpatterns3.LessThan", "reason": "share_interface:ConditionExpression"}
+  ]
+}

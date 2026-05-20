@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns2.BasicAudioPlayer,adapterpatterns2.VideoToMediaAdapter,share_interface:MediaPlayer

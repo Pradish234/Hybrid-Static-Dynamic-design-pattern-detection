@@ -1,0 +1,57 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ItemElement", "implementation": "visitorpatterns5.CarPolicy"},
+    {"interface": "ItemElement", "implementation": "visitorpatterns5.HealthPolicy"},
+    {"interface": "ShoppingCartVisitor", "implementation": "visitorpatterns5.RiskAssessmentVisitor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "visitorpatterns5.VisitorDemo5", "method": "totalRisk"},
+    {"class": "visitorpatterns5.VisitorDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "visitorpatterns5.VisitorDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "main:1", "callee_obj": "visitorpatterns5.CarPolicy:1", "callee_meth": "visitorpatterns5.CarPolicy:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "main:1", "callee_obj": "visitorpatterns5.HealthPolicy:1", "callee_meth": "visitorpatterns5.HealthPolicy:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "main:1", "callee_obj": "visitorpatterns5.CarPolicy:2", "callee_meth": "visitorpatterns5.CarPolicy:2"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "main:1", "callee_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "callee_meth": "RiskAssessmentVisitor:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "main:1", "callee_obj": "visitorpatterns5.VisitorDemo5", "callee_meth": "totalRisk:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "totalRisk:1", "callee_obj": "visitorpatterns5.CarPolicy:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns5.CarPolicy:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns5.CarPolicy:1", "callee_meth": "getPremium:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "totalRisk:1", "callee_obj": "visitorpatterns5.HealthPolicy:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns5.HealthPolicy:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns5.HealthPolicy:1", "callee_meth": "getPremium:1"},
+    {"caller_obj": "visitorpatterns5.VisitorDemo5", "caller_meth": "totalRisk:1", "callee_obj": "visitorpatterns5.CarPolicy:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns5.CarPolicy:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns5.CarPolicy:2", "callee_meth": "getPremium:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "visitorpatterns5.CarPolicy:1", "contained_obj": "10000"},
+    {"container_obj": "visitorpatterns5.HealthPolicy:1", "contained_obj": "15000"},
+    {"container_obj": "visitorpatterns5.CarPolicy:2", "contained_obj": "8000"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "visitorpatterns5.CarPolicy:1", "creator_meth": "visitorpatterns5.CarPolicy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.HealthPolicy:1", "creator_meth": "visitorpatterns5.HealthPolicy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.CarPolicy:2", "creator_meth": "visitorpatterns5.CarPolicy:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "creator_meth": "RiskAssessmentVisitor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.CarPolicy:1", "creator_meth": "getPremium:1", "instance_obj": "10000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "creator_meth": "visit:1", "instance_obj": "100", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.CarPolicy:1", "creator_meth": "accept:1", "instance_obj": "100", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.HealthPolicy:1", "creator_meth": "getPremium:1", "instance_obj": "15000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "creator_meth": "visit:1", "instance_obj": "187", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.HealthPolicy:1", "creator_meth": "accept:1", "instance_obj": "187", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.CarPolicy:2", "creator_meth": "getPremium:2", "instance_obj": "8000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.RiskAssessmentVisitor:1", "creator_meth": "visit:2", "instance_obj": "80", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.CarPolicy:2", "creator_meth": "accept:2", "instance_obj": "80", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.VisitorDemo5", "creator_meth": "totalRisk:1", "instance_obj": "367", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns5.VisitorDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "visitorpatterns5.CarPolicy", "right": "visitorpatterns5.HealthPolicy", "reason": "share_interface:ItemElement"}
+  ]
+}

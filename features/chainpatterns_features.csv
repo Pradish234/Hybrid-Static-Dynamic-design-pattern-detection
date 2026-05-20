@@ -1,0 +1,2 @@
+pattern_name,n_class_equal,n_dyn_calls,n_dyn_creator,n_dyn_field_writes,n_interface_extends,n_interface_impl,n_parent_child,n_static_methods,n_unique_callees,n_unique_callers,n_unique_classes,n_unique_interfaces
+Chain,0.0,33.0,30.0,5.0,0.0,0.0,3.0,1.0,10.0,8.0,22.0,0.0

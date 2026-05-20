@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns1.BasicNotifier:1,BasicNotifier:1,<void>,1
+decoratorpatterns1.NotifierDecorator:1,decoratorpatterns1.NotifierDecorator:1,<void>,1
+decoratorpatterns1.EmailNotifier:1,decoratorpatterns1.EmailNotifier:1,<void>,1
+decoratorpatterns1.NotifierDecorator:2,decoratorpatterns1.NotifierDecorator:2,<void>,1
+decoratorpatterns1.SmsNotifier:1,decoratorpatterns1.SmsNotifier:1,<void>,1
+decoratorpatterns1.BasicNotifier:1,send:1,<void>,1
+decoratorpatterns1.NotifierDecorator:1,send:2,<void>,1
+decoratorpatterns1.EmailNotifier:1,send:1,<void>,1
+decoratorpatterns1.NotifierDecorator:2,send:1,<void>,1
+decoratorpatterns1.SmsNotifier:1,send:1,<void>,1
+decoratorpatterns1.DecoratorDemo1,main:1,<void>,1

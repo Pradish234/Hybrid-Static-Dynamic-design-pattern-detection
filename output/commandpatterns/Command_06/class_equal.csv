@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns6.PastaOrderCommand,commandpatterns6.PizzaOrderCommand,share_interface:Command

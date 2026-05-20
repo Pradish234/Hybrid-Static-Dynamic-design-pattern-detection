@@ -1,0 +1,4 @@
+left,right,reason
+commandpatterns7.CloseFileCommand,commandpatterns7.WriteFileCommand,share_interface:Command
+commandpatterns7.CloseFileCommand,commandpatterns7.OpenFileCommand,share_interface:Command
+commandpatterns7.OpenFileCommand,commandpatterns7.WriteFileCommand,share_interface:Command

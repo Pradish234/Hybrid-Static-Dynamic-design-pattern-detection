@@ -1,0 +1,7 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns10.ProxyDemo10,main:1
+proxypatterns10.ProxyDemo10,main:1,proxypatterns10.ChatServerProxy:1,ChatServerProxy:1
+proxypatterns10.ChatServerProxy:1,ChatServerProxy:1,proxypatterns10.RealChatServer:1,RealChatServer:1
+proxypatterns10.ProxyDemo10,main:1,proxypatterns10.ChatServerProxy:1,sendMessage:1
+proxypatterns10.ChatServerProxy:1,sendMessage:1,proxypatterns10.RealChatServer:1,sendMessage:1
+proxypatterns10.ProxyDemo10,main:1,proxypatterns10.ChatServerProxy:1,sendMessage:2

@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns8.OutOfPaperState,statepatterns8.ReadyState,share_interface:PrinterState
+statepatterns8.PrintingState,statepatterns8.ReadyState,share_interface:PrinterState
+statepatterns8.OutOfPaperState,statepatterns8.PrintingState,share_interface:PrinterState

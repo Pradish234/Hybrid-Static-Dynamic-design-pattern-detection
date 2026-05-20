@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "Document", "child": "bridgepatterns9.InvoiceDocument"}
+  ],
+  "interface_implementation": [
+    {"interface": "Exporter", "implementation": "bridgepatterns9.PdfExporter"},
+    {"interface": "Exporter", "implementation": "bridgepatterns9.WordExporter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns9.ExportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns9.ExportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.PdfExporter:1", "callee_meth": "PdfExporter:1"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.InvoiceDocument:1", "callee_meth": "bridgepatterns9.InvoiceDocument:1"},
+    {"caller_obj": "bridgepatterns9.InvoiceDocument:1", "caller_meth": "bridgepatterns9.InvoiceDocument:1", "callee_obj": "bridgepatterns9.Document:1", "callee_meth": "bridgepatterns9.Document:1"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.InvoiceDocument:1", "callee_meth": "export:1"},
+    {"caller_obj": "bridgepatterns9.InvoiceDocument:1", "caller_meth": "export:1", "callee_obj": "bridgepatterns9.PdfExporter:1", "callee_meth": "export:1"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.WordExporter:1", "callee_meth": "WordExporter:1"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.InvoiceDocument:2", "callee_meth": "bridgepatterns9.InvoiceDocument:2"},
+    {"caller_obj": "bridgepatterns9.InvoiceDocument:2", "caller_meth": "bridgepatterns9.InvoiceDocument:2", "callee_obj": "bridgepatterns9.Document:2", "callee_meth": "bridgepatterns9.Document:2"},
+    {"caller_obj": "bridgepatterns9.ExportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns9.InvoiceDocument:2", "callee_meth": "export:2"},
+    {"caller_obj": "bridgepatterns9.InvoiceDocument:2", "caller_meth": "export:2", "callee_obj": "bridgepatterns9.WordExporter:1", "callee_meth": "export:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns9.Document:1", "contained_obj": "bridgepatterns9.PdfExporter:1"},
+    {"container_obj": "bridgepatterns9.Document:2", "contained_obj": "bridgepatterns9.WordExporter:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns9.PdfExporter:1", "creator_meth": "PdfExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.Document:1", "creator_meth": "bridgepatterns9.Document:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.InvoiceDocument:1", "creator_meth": "bridgepatterns9.InvoiceDocument:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.PdfExporter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.InvoiceDocument:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.WordExporter:1", "creator_meth": "WordExporter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.Document:2", "creator_meth": "bridgepatterns9.Document:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.InvoiceDocument:2", "creator_meth": "bridgepatterns9.InvoiceDocument:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.WordExporter:1", "creator_meth": "export:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.InvoiceDocument:2", "creator_meth": "export:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns9.ExportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns9.PdfExporter", "right": "bridgepatterns9.WordExporter", "reason": "share_interface:Exporter"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Payment", "implementation": "proxypatterns8.RealPayment"},
+    {"interface": "Payment", "implementation": "proxypatterns8.PaymentProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns8.ProxyDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns8.ProxyDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns8.ProxyDemo8", "caller_meth": "main:1", "callee_obj": "proxypatterns8.PaymentProxy:1", "callee_meth": "proxypatterns8.PaymentProxy:1"},
+    {"caller_obj": "proxypatterns8.PaymentProxy:1", "caller_meth": "proxypatterns8.PaymentProxy:1", "callee_obj": "proxypatterns8.RealPayment:1", "callee_meth": "RealPayment:1"},
+    {"caller_obj": "proxypatterns8.ProxyDemo8", "caller_meth": "main:1", "callee_obj": "proxypatterns8.PaymentProxy:1", "callee_meth": "pay:1"},
+    {"caller_obj": "proxypatterns8.ProxyDemo8", "caller_meth": "main:1", "callee_obj": "proxypatterns8.PaymentProxy:2", "callee_meth": "proxypatterns8.PaymentProxy:2"},
+    {"caller_obj": "proxypatterns8.PaymentProxy:2", "caller_meth": "proxypatterns8.PaymentProxy:2", "callee_obj": "proxypatterns8.RealPayment:2", "callee_meth": "RealPayment:2"},
+    {"caller_obj": "proxypatterns8.ProxyDemo8", "caller_meth": "main:1", "callee_obj": "proxypatterns8.PaymentProxy:2", "callee_meth": "pay:2"},
+    {"caller_obj": "proxypatterns8.PaymentProxy:2", "caller_meth": "pay:2", "callee_obj": "proxypatterns8.RealPayment:2", "callee_meth": "pay:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns8.PaymentProxy:1", "contained_obj": "proxypatterns8.RealPayment:1"},
+    {"container_obj": "proxypatterns8.PaymentProxy:1", "contained_obj": "false"},
+    {"container_obj": "proxypatterns8.PaymentProxy:2", "contained_obj": "proxypatterns8.RealPayment:2"},
+    {"container_obj": "proxypatterns8.PaymentProxy:2", "contained_obj": "true"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns8.RealPayment:1", "creator_meth": "RealPayment:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.PaymentProxy:1", "creator_meth": "proxypatterns8.PaymentProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.PaymentProxy:1", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.RealPayment:2", "creator_meth": "RealPayment:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.PaymentProxy:2", "creator_meth": "proxypatterns8.PaymentProxy:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.RealPayment:2", "creator_meth": "pay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.PaymentProxy:2", "creator_meth": "pay:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns8.ProxyDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns8.PaymentProxy", "right": "proxypatterns8.RealPayment", "reason": "share_interface:Payment"}
+  ]
+}

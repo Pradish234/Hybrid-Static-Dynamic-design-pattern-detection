@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "Logistics", "child": "factorymethodpatterns2.RoadLogistics"},
+    {"parent": "Logistics", "child": "factorymethodpatterns2.SeaLogistics"}
+  ],
+  "interface_implementation": [
+    {"interface": "Transport", "implementation": "factorymethodpatterns2.Truck"},
+    {"interface": "Transport", "implementation": "factorymethodpatterns2.Ship"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns2.FactoryMethodDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns2.FactoryMethodDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns2.FactoryMethodDemo2", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns2.RoadLogistics:1", "callee_meth": "RoadLogistics:1"},
+    {"caller_obj": "factorymethodpatterns2.RoadLogistics:1", "caller_meth": "RoadLogistics:1", "callee_obj": "factorymethodpatterns2.Logistics:1", "callee_meth": "Logistics:1"},
+    {"caller_obj": "factorymethodpatterns2.FactoryMethodDemo2", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns2.SeaLogistics:1", "callee_meth": "SeaLogistics:1"},
+    {"caller_obj": "factorymethodpatterns2.SeaLogistics:1", "caller_meth": "SeaLogistics:1", "callee_obj": "factorymethodpatterns2.Logistics:2", "callee_meth": "Logistics:2"},
+    {"caller_obj": "factorymethodpatterns2.FactoryMethodDemo2", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns2.Logistics:1", "callee_meth": "planDelivery:1"},
+    {"caller_obj": "factorymethodpatterns2.Logistics:1", "caller_meth": "planDelivery:1", "callee_obj": "factorymethodpatterns2.RoadLogistics:1", "callee_meth": "createTransport:1"},
+    {"caller_obj": "factorymethodpatterns2.RoadLogistics:1", "caller_meth": "createTransport:1", "callee_obj": "factorymethodpatterns2.Truck:1", "callee_meth": "Truck:1"},
+    {"caller_obj": "factorymethodpatterns2.RoadLogistics:1", "caller_meth": "createTransport:1", "callee_obj": "factorymethodpatterns2.Truck:1", "callee_meth": "deliver:1"},
+    {"caller_obj": "factorymethodpatterns2.Logistics:1", "caller_meth": "planDelivery:1", "callee_obj": "factorymethodpatterns2.Truck:1", "callee_meth": "deliver:2"},
+    {"caller_obj": "factorymethodpatterns2.FactoryMethodDemo2", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns2.Logistics:2", "callee_meth": "planDelivery:2"},
+    {"caller_obj": "factorymethodpatterns2.Logistics:2", "caller_meth": "planDelivery:2", "callee_obj": "factorymethodpatterns2.SeaLogistics:1", "callee_meth": "createTransport:1"},
+    {"caller_obj": "factorymethodpatterns2.SeaLogistics:1", "caller_meth": "createTransport:1", "callee_obj": "factorymethodpatterns2.Ship:1", "callee_meth": "Ship:1"},
+    {"caller_obj": "factorymethodpatterns2.SeaLogistics:1", "caller_meth": "createTransport:1", "callee_obj": "factorymethodpatterns2.Ship:1", "callee_meth": "deliver:1"},
+    {"caller_obj": "factorymethodpatterns2.Logistics:2", "caller_meth": "planDelivery:2", "callee_obj": "factorymethodpatterns2.Ship:1", "callee_meth": "deliver:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns2.Logistics:1", "creator_meth": "Logistics:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.RoadLogistics:1", "creator_meth": "RoadLogistics:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Logistics:2", "creator_meth": "Logistics:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.SeaLogistics:1", "creator_meth": "SeaLogistics:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Truck:1", "creator_meth": "Truck:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Truck:1", "creator_meth": "deliver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.RoadLogistics:1", "creator_meth": "createTransport:1", "instance_obj": "factorymethodpatterns2.Truck:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Truck:1", "creator_meth": "deliver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Logistics:1", "creator_meth": "planDelivery:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Ship:1", "creator_meth": "Ship:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Ship:1", "creator_meth": "deliver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.SeaLogistics:1", "creator_meth": "createTransport:1", "instance_obj": "factorymethodpatterns2.Ship:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Ship:1", "creator_meth": "deliver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.Logistics:2", "creator_meth": "planDelivery:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns2.FactoryMethodDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns2.Ship", "right": "factorymethodpatterns2.Truck", "reason": "share_interface:Transport"},
+    {"left": "factorymethodpatterns2.RoadLogistics", "right": "factorymethodpatterns2.SeaLogistics", "reason": "share_super:Logistics"}
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "showUI"
+    },
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns3.ThemeDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.DarkThemeFactory:1",
+      "callee_meth": "DarkThemeFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkThemeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "B.showUI:1",
+      "callee_meth": "showUI:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.ThemeDemo"
+      }
+    },
+    {
+      "caller_obj": "B.showUI:1",
+      "caller_meth": "showUI:1",
+      "callee_obj": "u.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkThemeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "v.DarkButton:1",
+      "callee_meth": "DarkButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.DarkThemeFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkButton:1"
+      }
+    },
+    {
+      "caller_obj": "B.showUI:1",
+      "caller_meth": "showUI:1",
+      "callee_obj": "u.createPanel:1",
+      "callee_meth": "createPanel:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkThemeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createPanel:1",
+      "caller_meth": "createPanel:1",
+      "callee_obj": "w.DarkPanel:1",
+      "callee_meth": "DarkPanel:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.DarkThemeFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkPanel:1"
+      }
+    },
+    {
+      "caller_obj": "B.showUI:1",
+      "caller_meth": "showUI:1",
+      "callee_obj": "w.show:1",
+      "callee_meth": "show:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkPanel:1"
+      }
+    },
+    {
+      "caller_obj": "B.showUI:1",
+      "caller_meth": "showUI:1",
+      "callee_obj": "v.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns3.ThemeDemo",
+        "callee_obj_raw": "abstractfactorypatterns3.DarkButton:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.DarkThemeFactory:1",
+      "creator_meth": "DarkThemeFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkThemeFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.DarkButton:1",
+      "creator_meth": "DarkButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkThemeFactory:1",
+        "instance_raw": "abstractfactorypatterns3.DarkButton:1"
+      }
+    },
+    {
+      "creator_obj": "w.DarkPanel:1",
+      "creator_meth": "DarkPanel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkPanel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createPanel:1",
+      "creator_meth": "createPanel:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkThemeFactory:1",
+        "instance_raw": "abstractfactorypatterns3.DarkPanel:1"
+      }
+    },
+    {
+      "creator_obj": "w.show:1",
+      "creator_meth": "show:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkPanel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.DarkButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.showUI:1",
+      "creator_meth": "showUI:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.ThemeDemo",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns3.ThemeDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:ThemePanel"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:ThemeFactory"
+    },
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:ThemeButton"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_03\\relations.json"
+}

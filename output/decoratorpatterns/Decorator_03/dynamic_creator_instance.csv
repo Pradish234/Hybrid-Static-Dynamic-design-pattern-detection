@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns3.FileDataSource:1,FileDataSource:1,<void>,1
+decoratorpatterns3.DataSourceDecorator:1,decoratorpatterns3.DataSourceDecorator:1,<void>,1
+decoratorpatterns3.EncryptionDecorator:1,decoratorpatterns3.EncryptionDecorator:1,<void>,1
+decoratorpatterns3.DataSourceDecorator:2,decoratorpatterns3.DataSourceDecorator:2,<void>,1
+decoratorpatterns3.CompressionDecorator:1,decoratorpatterns3.CompressionDecorator:1,<void>,1
+decoratorpatterns3.FileDataSource:1,write:1,<void>,1
+decoratorpatterns3.DataSourceDecorator:1,write:2,<void>,1
+decoratorpatterns3.EncryptionDecorator:1,write:1,<void>,1
+decoratorpatterns3.DataSourceDecorator:2,write:1,<void>,1
+decoratorpatterns3.CompressionDecorator:1,write:1,<void>,1
+decoratorpatterns3.DecoratorDemo3,main:1,<void>,1

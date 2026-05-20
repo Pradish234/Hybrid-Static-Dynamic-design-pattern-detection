@@ -1,0 +1,7 @@
+container_obj,contained_obj
+commandpatterns2.PlayCommand:1,commandpatterns2.AudioPlayer:1
+commandpatterns2.PlayerInvoker:1,commandpatterns2.PlayCommand:1
+commandpatterns2.PauseCommand:1,commandpatterns2.AudioPlayer:1
+commandpatterns2.PlayerInvoker:1,commandpatterns2.PauseCommand:1
+commandpatterns2.StopCommand:1,commandpatterns2.AudioPlayer:1
+commandpatterns2.PlayerInvoker:1,commandpatterns2.StopCommand:1

@@ -1,0 +1,3 @@
+parent,child
+User,mediatorpatterns9.AnnouncerUser
+User,mediatorpatterns9.ListenerUser

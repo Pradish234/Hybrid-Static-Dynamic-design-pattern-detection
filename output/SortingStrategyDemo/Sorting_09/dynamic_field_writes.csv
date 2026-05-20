@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo9.ImageEditorContext:1,SortingStrategyDemo9.PngExportStrategy:1
+SortingStrategyDemo9.ImageEditorContext:1,SortingStrategyDemo9.JpegExportStrategy:1

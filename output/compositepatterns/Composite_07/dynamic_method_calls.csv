@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,compositepatterns7.CompositeDemo7,main:1
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:1,compositepatterns7.CompositeNode:1
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:2,compositepatterns7.CompositeNode:2
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:3,compositepatterns7.CompositeNode:3
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.Leaf:1,compositepatterns7.Leaf:1
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.Leaf:2,compositepatterns7.Leaf:2
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:3,add:1
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:3,add:2
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:2,add:3
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:1,add:4
+compositepatterns7.CompositeDemo7,main:1,compositepatterns7.CompositeNode:1,operation:1
+compositepatterns7.CompositeNode:1,operation:1,compositepatterns7.CompositeNode:2,operation:2
+compositepatterns7.CompositeNode:2,operation:2,compositepatterns7.CompositeNode:3,operation:3
+compositepatterns7.CompositeNode:3,operation:3,compositepatterns7.Leaf:1,operation:1
+compositepatterns7.CompositeNode:3,operation:3,compositepatterns7.Leaf:2,operation:2

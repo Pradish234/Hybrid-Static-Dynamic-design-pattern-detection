@@ -1,0 +1,3 @@
+parent,child
+CoffeeDecorator,decoratorpatterns2.MilkDecorator
+CoffeeDecorator,decoratorpatterns2.SugarDecorator

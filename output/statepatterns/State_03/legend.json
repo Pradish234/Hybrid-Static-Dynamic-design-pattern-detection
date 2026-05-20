@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns3.GreenState": "V",
+    "statepatterns3.RedState": "W",
+    "statepatterns3.StateDemo3": "X",
+    "statepatterns3.TrafficLightContext": "Y",
+    "statepatterns3.YellowState": "Z"
+  },
+  "interfaces": {
+    "LightState": "∧A"
+  },
+  "objects": {
+    "statepatterns3.TrafficLightContext:1": "u",
+    "statepatterns3.RedState:1": "v",
+    "statepatterns3.GreenState:1": "w",
+    "statepatterns3.YellowState:1": "x",
+    "statepatterns3.RedState:2": "y",
+    "statepatterns3.GreenState:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

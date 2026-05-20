@@ -1,0 +1,31 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns10.SimpleCache", "method": "getInstance"},
+    {"class": "singletonpatterns10.SingletonDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns10.SingletonDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns10.SingletonDemo10", "caller_meth": "main:1", "callee_obj": "singletonpatterns10.SimpleCache", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns10.SimpleCache", "caller_meth": "getInstance:1", "callee_obj": "singletonpatterns10.SimpleCache:1", "callee_meth": "singletonpatterns10.SimpleCache:1"},
+    {"caller_obj": "singletonpatterns10.SingletonDemo10", "caller_meth": "main:1", "callee_obj": "singletonpatterns10.SimpleCache:1", "callee_meth": "put:1"},
+    {"caller_obj": "singletonpatterns10.SingletonDemo10", "caller_meth": "main:1", "callee_obj": "singletonpatterns10.SimpleCache", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns10.SingletonDemo10", "caller_meth": "main:1", "callee_obj": "singletonpatterns10.SimpleCache:1", "callee_meth": "printCache:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns10.SimpleCache", "contained_obj": "singletonpatterns10.SimpleCache:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns10.SimpleCache:1", "creator_meth": "singletonpatterns10.SimpleCache:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns10.SimpleCache", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns10.SimpleCache:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns10.SimpleCache:1", "creator_meth": "put:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns10.SimpleCache", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns10.SimpleCache:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns10.SimpleCache:1", "creator_meth": "printCache:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns10.SingletonDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

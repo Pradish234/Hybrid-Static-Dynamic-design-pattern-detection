@@ -1,0 +1,3 @@
+interface,implementation
+MessageSender,bridgepatterns4.EmailSender
+MessageSender,bridgepatterns4.SmsSender

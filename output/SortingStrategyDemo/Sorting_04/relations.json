@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "CompressionStrategy", "implementation": "SortingStrategyDemo4.ZipCompressionStrategy"},
+    {"interface": "CompressionStrategy", "implementation": "SortingStrategyDemo4.RarCompressionStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo4.SortingStrategyDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.ZipCompressionStrategy:1", "callee_meth": "ZipCompressionStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.CompressionContext:1", "callee_meth": "SortingStrategyDemo4.CompressionContext:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.CompressionContext:1", "callee_meth": "createArchive:1"},
+    {"caller_obj": "SortingStrategyDemo4.CompressionContext:1", "caller_meth": "createArchive:1", "callee_obj": "SortingStrategyDemo4.ZipCompressionStrategy:1", "callee_meth": "compress:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.RarCompressionStrategy:1", "callee_meth": "RarCompressionStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.CompressionContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo4.CompressionContext:1", "callee_meth": "createArchive:2"},
+    {"caller_obj": "SortingStrategyDemo4.CompressionContext:1", "caller_meth": "createArchive:2", "callee_obj": "SortingStrategyDemo4.RarCompressionStrategy:1", "callee_meth": "compress:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo4.CompressionContext:1", "contained_obj": "SortingStrategyDemo4.ZipCompressionStrategy:1"},
+    {"container_obj": "SortingStrategyDemo4.CompressionContext:1", "contained_obj": "SortingStrategyDemo4.RarCompressionStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo4.ZipCompressionStrategy:1", "creator_meth": "ZipCompressionStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.CompressionContext:1", "creator_meth": "SortingStrategyDemo4.CompressionContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.ZipCompressionStrategy:1", "creator_meth": "compress:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.CompressionContext:1", "creator_meth": "createArchive:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.RarCompressionStrategy:1", "creator_meth": "RarCompressionStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.CompressionContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.RarCompressionStrategy:1", "creator_meth": "compress:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.CompressionContext:1", "creator_meth": "createArchive:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo4.SortingStrategyDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo4.RarCompressionStrategy", "right": "SortingStrategyDemo4.ZipCompressionStrategy", "reason": "share_interface:CompressionStrategy"}
+  ]
+}

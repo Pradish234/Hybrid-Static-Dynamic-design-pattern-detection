@@ -1,0 +1,3 @@
+interface,implementation
+Font,flyweightpatterns9.BoldFont
+Font,flyweightpatterns9.ItalicFont

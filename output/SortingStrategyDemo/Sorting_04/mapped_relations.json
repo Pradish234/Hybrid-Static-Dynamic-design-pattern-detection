@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ZipCompressionStrategy:1",
+      "callee_meth": "ZipCompressionStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.ZipCompressionStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo4.CompressionContext:1",
+      "callee_meth": "SortingStrategyDemo4.CompressionContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.CompressionContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.createArchive:1",
+      "callee_meth": "createArchive:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.CompressionContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.createArchive:1",
+      "caller_meth": "createArchive:1",
+      "callee_obj": "u.compress:1",
+      "callee_meth": "compress:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "callee_obj_raw": "SortingStrategyDemo4.ZipCompressionStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.RarCompressionStrategy:1",
+      "callee_meth": "RarCompressionStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.RarCompressionStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.CompressionContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.createArchive:2",
+      "callee_meth": "createArchive:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "callee_obj_raw": "SortingStrategyDemo4.CompressionContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.createArchive:2",
+      "caller_meth": "createArchive:2",
+      "callee_obj": "w.compress:1",
+      "callee_meth": "compress:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "callee_obj_raw": "SortingStrategyDemo4.RarCompressionStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "contained_raw": "SortingStrategyDemo4.ZipCompressionStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "contained_raw": "SortingStrategyDemo4.RarCompressionStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ZipCompressionStrategy:1",
+      "creator_meth": "ZipCompressionStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.ZipCompressionStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo4.CompressionContext:1",
+      "creator_meth": "SortingStrategyDemo4.CompressionContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.compress:1",
+      "creator_meth": "compress:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.ZipCompressionStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.createArchive:1",
+      "creator_meth": "createArchive:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.RarCompressionStrategy:1",
+      "creator_meth": "RarCompressionStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.RarCompressionStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.compress:1",
+      "creator_meth": "compress:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.RarCompressionStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.createArchive:2",
+      "creator_meth": "createArchive:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.CompressionContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo4.SortingStrategyDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_interface:CompressionStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_04\\relations.json"
+}

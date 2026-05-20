@@ -1,0 +1,6 @@
+container_obj,contained_obj
+chainpatterns.Handler:1,chainpatterns.Level2Support:1
+chainpatterns.Handler:2,chainpatterns.ManagerSupport:1
+chainpatterns.SupportRequest:1,1
+chainpatterns.SupportRequest:2,2
+chainpatterns.SupportRequest:3,3

@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns9.AuditTrail:1,singletonpatterns9.AuditTrail:1,<void>,1
+singletonpatterns9.AuditTrail,<clinit>:1,<void>,1
+singletonpatterns9.AuditTrail,getInstance:1,singletonpatterns9.AuditTrail:1,1
+singletonpatterns9.AuditTrail:1,record:1,<void>,1
+singletonpatterns9.AuditTrail:1,record:2,<void>,1
+singletonpatterns9.AuditTrail,getInstance:2,singletonpatterns9.AuditTrail:1,1
+singletonpatterns9.AuditTrail:1,record:3,<void>,1
+singletonpatterns9.SingletonDemo9,main:1,<void>,1

@@ -1,0 +1,3 @@
+left,right,reason
+bridgepatterns2.BlueColor,bridgepatterns2.RedColor,share_interface:Color
+bridgepatterns2.Circle,bridgepatterns2.Rectangle,share_super:Shape

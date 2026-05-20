@@ -1,0 +1,199 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns8.ReportDemo"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.HtmlReportFactory:1",
+      "callee_meth": "HtmlReportFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.ReportDemo",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlReportFactory:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createTitle:1",
+      "callee_meth": "createTitle:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.ReportDemo",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlReportFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createTitle:1",
+      "caller_meth": "createTitle:1",
+      "callee_obj": "v.HtmlTitle:1",
+      "callee_meth": "HtmlTitle:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.HtmlReportFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlTitle:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createBody:1",
+      "callee_meth": "createBody:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.ReportDemo",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlReportFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createBody:1",
+      "caller_meth": "createBody:1",
+      "callee_obj": "w.HtmlBody:1",
+      "callee_meth": "HtmlBody:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.HtmlReportFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlBody:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.ReportDemo",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlTitle:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns8.ReportDemo",
+        "callee_obj_raw": "abstractfactorypatterns8.HtmlBody:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.HtmlReportFactory:1",
+      "creator_meth": "HtmlReportFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.HtmlReportFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.HtmlTitle:1",
+      "creator_meth": "HtmlTitle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.HtmlTitle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createTitle:1",
+      "creator_meth": "createTitle:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.HtmlReportFactory:1",
+        "instance_raw": "abstractfactorypatterns8.HtmlTitle:1"
+      }
+    },
+    {
+      "creator_obj": "w.HtmlBody:1",
+      "creator_meth": "HtmlBody:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.HtmlBody:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createBody:1",
+      "creator_meth": "createBody:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.HtmlReportFactory:1",
+        "instance_raw": "abstractfactorypatterns8.HtmlBody:1"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns8.ReportDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "A",
+      "reason": "share_interface:ReportFactory"
+    },
+    {
+      "left": "X",
+      "right": "B",
+      "reason": "share_interface:Title"
+    },
+    {
+      "left": "V",
+      "right": "Z",
+      "reason": "share_interface:Body"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_08\\relations.json"
+}

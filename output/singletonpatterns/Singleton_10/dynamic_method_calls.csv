@@ -1,0 +1,7 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,singletonpatterns10.SingletonDemo10,main:1
+singletonpatterns10.SingletonDemo10,main:1,singletonpatterns10.SimpleCache,getInstance:1
+singletonpatterns10.SimpleCache,getInstance:1,singletonpatterns10.SimpleCache:1,singletonpatterns10.SimpleCache:1
+singletonpatterns10.SingletonDemo10,main:1,singletonpatterns10.SimpleCache:1,put:1
+singletonpatterns10.SingletonDemo10,main:1,singletonpatterns10.SimpleCache,getInstance:2
+singletonpatterns10.SingletonDemo10,main:1,singletonpatterns10.SimpleCache:1,printCache:1

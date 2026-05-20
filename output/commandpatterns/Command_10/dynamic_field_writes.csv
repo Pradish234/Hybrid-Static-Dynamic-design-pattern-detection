@@ -1,0 +1,3 @@
+container_obj,contained_obj
+commandpatterns10.PrintCommand:1,commandpatterns10.Printer:1
+commandpatterns10.PrintCommand:2,commandpatterns10.Printer:1

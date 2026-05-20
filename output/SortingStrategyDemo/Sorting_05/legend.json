@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo5.BusTravelStrategy": "V",
+    "SortingStrategyDemo5.SortingStrategyDemo5": "W",
+    "SortingStrategyDemo5.TrainTravelStrategy": "X",
+    "SortingStrategyDemo5.TravelContext": "Y"
+  },
+  "interfaces": {
+    "TravelStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo5.BusTravelStrategy:1": "u",
+    "SortingStrategyDemo5.TravelContext:1": "v",
+    "SortingStrategyDemo5.TrainTravelStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

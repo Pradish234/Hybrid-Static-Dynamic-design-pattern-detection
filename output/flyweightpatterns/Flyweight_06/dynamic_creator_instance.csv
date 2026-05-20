@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns6.CardFactory:1,CardFactory:1,<void>,1
+flyweightpatterns6.SuitCard:1,flyweightpatterns6.SuitCard:1,<void>,1
+flyweightpatterns6.CardFactory:1,getCard:1,flyweightpatterns6.SuitCard:1,1
+flyweightpatterns6.CardFactory:1,getCard:2,flyweightpatterns6.SuitCard:1,1
+flyweightpatterns6.SuitCard:2,flyweightpatterns6.SuitCard:2,<void>,1
+flyweightpatterns6.CardFactory:1,getCard:3,flyweightpatterns6.SuitCard:2,1
+flyweightpatterns6.SuitCard:1,show:1,<void>,1
+flyweightpatterns6.SuitCard:1,show:2,<void>,1
+flyweightpatterns6.SuitCard:2,show:3,<void>,1
+flyweightpatterns6.FlyweightDemo6,main:1,<void>,1

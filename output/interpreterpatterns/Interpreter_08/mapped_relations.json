@@ -1,0 +1,150 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "interpreterpatterns8.InterpreterDemo8"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.interpreterpatterns8.BasePrice:1",
+      "callee_meth": "interpreterpatterns8.BasePrice:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns8.InterpreterDemo8",
+        "callee_obj_raw": "interpreterpatterns8.BasePrice:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.interpreterpatterns8.PercentageDiscount:1",
+      "callee_meth": "interpreterpatterns8.PercentageDiscount:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns8.InterpreterDemo8",
+        "callee_obj_raw": "interpreterpatterns8.PercentageDiscount:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.interpret:1",
+      "callee_meth": "interpret:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns8.InterpreterDemo8",
+        "callee_obj_raw": "interpreterpatterns8.PercentageDiscount:1"
+      }
+    },
+    {
+      "caller_obj": "v.interpret:1",
+      "caller_meth": "interpret:1",
+      "callee_obj": "u.interpret:1",
+      "callee_meth": "interpret:1",
+      "_raw": {
+        "caller_obj_raw": "interpreterpatterns8.PercentageDiscount:1",
+        "callee_obj_raw": "interpreterpatterns8.BasePrice:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "interpreterpatterns8.PercentageDiscount:1",
+        "contained_raw": "interpreterpatterns8.BasePrice:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "interpreterpatterns8.PercentageDiscount:1",
+        "contained_raw": "10.0"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.interpreterpatterns8.BasePrice:1",
+      "creator_meth": "interpreterpatterns8.BasePrice:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns8.BasePrice:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.interpreterpatterns8.PercentageDiscount:1",
+      "creator_meth": "interpreterpatterns8.PercentageDiscount:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns8.PercentageDiscount:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.interpret:1",
+      "creator_meth": "interpret:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns8.BasePrice:1",
+        "instance_raw": "1000.0"
+      }
+    },
+    {
+      "creator_obj": "v.interpret:1",
+      "creator_meth": "interpret:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns8.PercentageDiscount:1",
+        "instance_raw": "900.0"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "interpreterpatterns8.InterpreterDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:PriceExpr"
+    }
+  ],
+  "_source_file": "output\\interpreterpatterns\\Interpreter_08\\relations.json"
+}

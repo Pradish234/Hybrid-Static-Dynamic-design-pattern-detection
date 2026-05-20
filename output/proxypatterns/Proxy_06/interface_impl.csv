@@ -1,0 +1,3 @@
+interface,implementation
+Printer,proxypatterns6.RealPrinter
+Printer,proxypatterns6.PrinterProxy

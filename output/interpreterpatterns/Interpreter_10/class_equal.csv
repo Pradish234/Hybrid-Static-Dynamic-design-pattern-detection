@@ -1,0 +1,4 @@
+left,right,reason
+interpreterpatterns10.ScoreAdd,interpreterpatterns10.ScoreVar,share_interface:ScoreExpr
+interpreterpatterns10.ScoreConst,interpreterpatterns10.ScoreVar,share_interface:ScoreExpr
+interpreterpatterns10.ScoreAdd,interpreterpatterns10.ScoreConst,share_interface:ScoreExpr

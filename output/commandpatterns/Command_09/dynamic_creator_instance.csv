@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns9.Notifier:1,Notifier:1,<void>,1
+commandpatterns9.NotificationInvoker:1,NotificationInvoker:1,<void>,1
+commandpatterns9.EmailCommand:1,commandpatterns9.EmailCommand:1,<void>,1
+commandpatterns9.Notifier:1,sendEmail:1,<void>,1
+commandpatterns9.EmailCommand:1,execute:1,<void>,1
+commandpatterns9.NotificationInvoker:1,trigger:1,<void>,1
+commandpatterns9.SmsCommand:1,commandpatterns9.SmsCommand:1,<void>,1
+commandpatterns9.Notifier:1,sendSms:1,<void>,1
+commandpatterns9.SmsCommand:1,execute:1,<void>,1
+commandpatterns9.NotificationInvoker:1,trigger:2,<void>,1
+commandpatterns9.CommandDemo9,main:1,<void>,1

@@ -1,0 +1,15 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+mediatorpatterns3.ProjectChatMediator:1,ProjectChatMediator:1,<void>,1
+mediatorpatterns3.User:1,mediatorpatterns3.User:1,<void>,1
+mediatorpatterns3.DeveloperUser:1,mediatorpatterns3.DeveloperUser:1,<void>,1
+mediatorpatterns3.User:2,mediatorpatterns3.User:2,<void>,1
+mediatorpatterns3.TesterUser:1,mediatorpatterns3.TesterUser:1,<void>,1
+mediatorpatterns3.ProjectChatMediator:1,registerUser:1,<void>,1
+mediatorpatterns3.ProjectChatMediator:1,registerUser:2,<void>,1
+mediatorpatterns3.TesterUser:1,receive:1,<void>,1
+mediatorpatterns3.ProjectChatMediator:1,sendMessage:1,<void>,1
+mediatorpatterns3.DeveloperUser:1,send:1,<void>,1
+mediatorpatterns3.DeveloperUser:1,receive:1,<void>,1
+mediatorpatterns3.ProjectChatMediator:1,sendMessage:2,<void>,1
+mediatorpatterns3.TesterUser:1,send:1,<void>,1
+mediatorpatterns3.MediatorDemo3,main:1,<void>,1

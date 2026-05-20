@@ -1,0 +1,68 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "LightState", "implementation": "statepatterns3.RedState"},
+    {"interface": "LightState", "implementation": "statepatterns3.GreenState"},
+    {"interface": "LightState", "implementation": "statepatterns3.YellowState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns3.StateDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns3.StateDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns3.StateDemo3", "caller_meth": "main:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "statepatterns3.TrafficLightContext:1"},
+    {"caller_obj": "statepatterns3.TrafficLightContext:1", "caller_meth": "statepatterns3.TrafficLightContext:1", "callee_obj": "statepatterns3.RedState:1", "callee_meth": "RedState:1"},
+    {"caller_obj": "statepatterns3.StateDemo3", "caller_meth": "main:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "change:1"},
+    {"caller_obj": "statepatterns3.TrafficLightContext:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.RedState:1", "callee_meth": "change:1"},
+    {"caller_obj": "statepatterns3.RedState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.GreenState:1", "callee_meth": "GreenState:1"},
+    {"caller_obj": "statepatterns3.RedState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns3.StateDemo3", "caller_meth": "main:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "change:2"},
+    {"caller_obj": "statepatterns3.TrafficLightContext:1", "caller_meth": "change:2", "callee_obj": "statepatterns3.GreenState:1", "callee_meth": "change:1"},
+    {"caller_obj": "statepatterns3.GreenState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.YellowState:1", "callee_meth": "YellowState:1"},
+    {"caller_obj": "statepatterns3.GreenState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns3.StateDemo3", "caller_meth": "main:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "change:3"},
+    {"caller_obj": "statepatterns3.TrafficLightContext:1", "caller_meth": "change:3", "callee_obj": "statepatterns3.YellowState:1", "callee_meth": "change:1"},
+    {"caller_obj": "statepatterns3.YellowState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.RedState:2", "callee_meth": "RedState:2"},
+    {"caller_obj": "statepatterns3.YellowState:1", "caller_meth": "change:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "setState:3"},
+    {"caller_obj": "statepatterns3.StateDemo3", "caller_meth": "main:1", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "change:4"},
+    {"caller_obj": "statepatterns3.TrafficLightContext:1", "caller_meth": "change:4", "callee_obj": "statepatterns3.RedState:2", "callee_meth": "change:2"},
+    {"caller_obj": "statepatterns3.RedState:2", "caller_meth": "change:2", "callee_obj": "statepatterns3.GreenState:2", "callee_meth": "GreenState:2"},
+    {"caller_obj": "statepatterns3.RedState:2", "caller_meth": "change:2", "callee_obj": "statepatterns3.TrafficLightContext:1", "callee_meth": "setState:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns3.TrafficLightContext:1", "contained_obj": "statepatterns3.RedState:1"},
+    {"container_obj": "statepatterns3.TrafficLightContext:1", "contained_obj": "statepatterns3.GreenState:1"},
+    {"container_obj": "statepatterns3.TrafficLightContext:1", "contained_obj": "statepatterns3.YellowState:1"},
+    {"container_obj": "statepatterns3.TrafficLightContext:1", "contained_obj": "statepatterns3.RedState:2"},
+    {"container_obj": "statepatterns3.TrafficLightContext:1", "contained_obj": "statepatterns3.GreenState:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns3.RedState:1", "creator_meth": "RedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "statepatterns3.TrafficLightContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.GreenState:1", "creator_meth": "GreenState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.RedState:1", "creator_meth": "change:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "change:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.YellowState:1", "creator_meth": "YellowState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.GreenState:1", "creator_meth": "change:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "change:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.RedState:2", "creator_meth": "RedState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "setState:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.YellowState:1", "creator_meth": "change:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "change:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.GreenState:2", "creator_meth": "GreenState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "setState:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.RedState:2", "creator_meth": "change:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.TrafficLightContext:1", "creator_meth": "change:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns3.StateDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns3.GreenState", "right": "statepatterns3.RedState", "reason": "share_interface:LightState"},
+    {"left": "statepatterns3.GreenState", "right": "statepatterns3.YellowState", "reason": "share_interface:LightState"},
+    {"left": "statepatterns3.RedState", "right": "statepatterns3.YellowState", "reason": "share_interface:LightState"}
+  ]
+}

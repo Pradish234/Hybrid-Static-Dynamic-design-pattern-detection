@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns6.BasicTicket:1,BasicTicket:1,<void>,1
+decoratorpatterns6.TicketDecorator:1,decoratorpatterns6.TicketDecorator:1,<void>,1
+decoratorpatterns6.MealDecorator:1,decoratorpatterns6.MealDecorator:1,<void>,1
+decoratorpatterns6.TicketDecorator:2,decoratorpatterns6.TicketDecorator:2,<void>,1
+decoratorpatterns6.SeatUpgradeDecorator:1,decoratorpatterns6.SeatUpgradeDecorator:1,<void>,1
+decoratorpatterns6.BasicTicket:1,price:1,100.0,1
+decoratorpatterns6.TicketDecorator:1,price:2,100.0,1
+decoratorpatterns6.MealDecorator:1,price:1,130.0,1
+decoratorpatterns6.TicketDecorator:2,price:1,130.0,1
+decoratorpatterns6.SeatUpgradeDecorator:1,price:1,180.0,1
+decoratorpatterns6.DecoratorDemo6,main:1,<void>,1

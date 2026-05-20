@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns2.ProcessingState,statepatterns2.ShippedState,share_interface:OrderState
+statepatterns2.NewOrderState,statepatterns2.ShippedState,share_interface:OrderState
+statepatterns2.NewOrderState,statepatterns2.ProcessingState,share_interface:OrderState

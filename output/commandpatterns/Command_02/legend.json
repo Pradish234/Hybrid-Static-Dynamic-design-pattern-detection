@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns2.AudioPlayer": "V",
+    "commandpatterns2.CommandDemo2": "W",
+    "commandpatterns2.PauseCommand": "X",
+    "commandpatterns2.PlayCommand": "Y",
+    "commandpatterns2.PlayerInvoker": "Z",
+    "commandpatterns2.StopCommand": "A"
+  },
+  "interfaces": {
+    "Command": "∧B"
+  },
+  "objects": {
+    "commandpatterns2.AudioPlayer:1": "u",
+    "commandpatterns2.PlayerInvoker:1": "v",
+    "commandpatterns2.PlayCommand:1": "w",
+    "commandpatterns2.PauseCommand:1": "x",
+    "commandpatterns2.StopCommand:1": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,4 @@
+interface,implementation
+OrderState,statepatterns2.NewOrderState
+OrderState,statepatterns2.ProcessingState
+OrderState,statepatterns2.ShippedState

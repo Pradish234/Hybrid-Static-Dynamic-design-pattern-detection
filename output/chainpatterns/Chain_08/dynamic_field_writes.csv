@@ -1,0 +1,9 @@
+container_obj,contained_obj
+chainpatterns8.AuthStep:1,chainpatterns8.RoleCheck:1
+chainpatterns8.AuthStep:2,chainpatterns8.AccessGranted:1
+chainpatterns8.RequestContext:1,false
+chainpatterns8.RequestContext:1,false
+chainpatterns8.RequestContext:2,true
+chainpatterns8.RequestContext:2,false
+chainpatterns8.RequestContext:3,true
+chainpatterns8.RequestContext:3,true

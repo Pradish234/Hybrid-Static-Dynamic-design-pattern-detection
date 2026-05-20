@@ -1,0 +1,15 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+mediatorpatterns6.NotificationMediator:1,NotificationMediator:1,<void>,1
+mediatorpatterns6.User:1,mediatorpatterns6.User:1,<void>,1
+mediatorpatterns6.MobileUser:1,mediatorpatterns6.MobileUser:1,<void>,1
+mediatorpatterns6.User:2,mediatorpatterns6.User:2,<void>,1
+mediatorpatterns6.WebUser:1,mediatorpatterns6.WebUser:1,<void>,1
+mediatorpatterns6.NotificationMediator:1,registerUser:1,<void>,1
+mediatorpatterns6.NotificationMediator:1,registerUser:2,<void>,1
+mediatorpatterns6.WebUser:1,receive:1,<void>,1
+mediatorpatterns6.NotificationMediator:1,sendMessage:1,<void>,1
+mediatorpatterns6.MobileUser:1,send:1,<void>,1
+mediatorpatterns6.MobileUser:1,receive:1,<void>,1
+mediatorpatterns6.NotificationMediator:1,sendMessage:2,<void>,1
+mediatorpatterns6.WebUser:1,send:1,<void>,1
+mediatorpatterns6.MediatorDemo6,main:1,<void>,1

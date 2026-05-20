@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns10.ObserverDemo10,main:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.DeveloperObserver:1,DeveloperObserver:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.TesterObserver:1,TesterObserver:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,registerObserver:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,registerObserver:2
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,notifyObservers:1
+observerpatterns10.ConcreteSubject:1,notifyObservers:1,observerpatterns10.DeveloperObserver:1,update:1
+observerpatterns10.ConcreteSubject:1,notifyObservers:1,observerpatterns10.TesterObserver:1,update:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,notifyObservers:2
+observerpatterns10.ConcreteSubject:1,notifyObservers:2,observerpatterns10.DeveloperObserver:1,update:2
+observerpatterns10.ConcreteSubject:1,notifyObservers:2,observerpatterns10.TesterObserver:1,update:2
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,removeObserver:1
+observerpatterns10.ObserverDemo10,main:1,observerpatterns10.ConcreteSubject:1,notifyObservers:3
+observerpatterns10.ConcreteSubject:1,notifyObservers:3,observerpatterns10.TesterObserver:1,update:3

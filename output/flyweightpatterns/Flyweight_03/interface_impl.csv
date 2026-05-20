@@ -1,0 +1,3 @@
+interface,implementation
+TreeType,flyweightpatterns3.PineTree
+TreeType,flyweightpatterns3.OakTree

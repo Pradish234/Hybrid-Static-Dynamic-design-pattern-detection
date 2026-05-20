@@ -1,0 +1,3 @@
+interface,implementation
+Calculator,proxypatterns9.RealCalculator
+Calculator,proxypatterns9.CalculatorProxy

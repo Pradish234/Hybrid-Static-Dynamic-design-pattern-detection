@@ -1,0 +1,3 @@
+interface,implementation
+TextFormatStrategy,SortingStrategyDemo2.UpperCaseStrategy
+TextFormatStrategy,SortingStrategyDemo2.LowerCaseStrategy

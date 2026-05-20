@@ -1,0 +1,3 @@
+parent,child
+LoggerCreator,factorymethodpatterns6.FileLoggerCreator
+LoggerCreator,factorymethodpatterns6.ConsoleLoggerCreator

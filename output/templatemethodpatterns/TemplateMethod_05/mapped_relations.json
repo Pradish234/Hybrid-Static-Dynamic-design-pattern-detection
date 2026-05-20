@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns5.TemplateDemo5"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.EasyLevel:1",
+      "callee_meth": "EasyLevel:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.TemplateDemo5",
+        "callee_obj_raw": "templatemethodpatterns5.EasyLevel:1"
+      }
+    },
+    {
+      "caller_obj": "u.EasyLevel:1",
+      "caller_meth": "EasyLevel:1",
+      "callee_obj": "v.Level:1",
+      "callee_meth": "Level:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.EasyLevel:1",
+        "callee_obj_raw": "templatemethodpatterns5.Level:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.startLevel:1",
+      "callee_meth": "startLevel:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.TemplateDemo5",
+        "callee_obj_raw": "templatemethodpatterns5.Level:1"
+      }
+    },
+    {
+      "caller_obj": "v.startLevel:1",
+      "caller_meth": "startLevel:1",
+      "callee_obj": "u.showIntro:1",
+      "callee_meth": "showIntro:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:1",
+        "callee_obj_raw": "templatemethodpatterns5.EasyLevel:1"
+      }
+    },
+    {
+      "caller_obj": "v.startLevel:1",
+      "caller_meth": "startLevel:1",
+      "callee_obj": "u.startMission:1",
+      "callee_meth": "startMission:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:1",
+        "callee_obj_raw": "templatemethodpatterns5.EasyLevel:1"
+      }
+    },
+    {
+      "caller_obj": "v.startLevel:1",
+      "caller_meth": "startLevel:1",
+      "callee_obj": "u.endLevel:1",
+      "callee_meth": "endLevel:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:1",
+        "callee_obj_raw": "templatemethodpatterns5.EasyLevel:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.HardLevel:1",
+      "callee_meth": "HardLevel:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.TemplateDemo5",
+        "callee_obj_raw": "templatemethodpatterns5.HardLevel:1"
+      }
+    },
+    {
+      "caller_obj": "w.HardLevel:1",
+      "caller_meth": "HardLevel:1",
+      "callee_obj": "x.Level:2",
+      "callee_meth": "Level:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.HardLevel:1",
+        "callee_obj_raw": "templatemethodpatterns5.Level:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.startLevel:2",
+      "callee_meth": "startLevel:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.TemplateDemo5",
+        "callee_obj_raw": "templatemethodpatterns5.Level:2"
+      }
+    },
+    {
+      "caller_obj": "x.startLevel:2",
+      "caller_meth": "startLevel:2",
+      "callee_obj": "w.showIntro:1",
+      "callee_meth": "showIntro:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:2",
+        "callee_obj_raw": "templatemethodpatterns5.HardLevel:1"
+      }
+    },
+    {
+      "caller_obj": "x.startLevel:2",
+      "caller_meth": "startLevel:2",
+      "callee_obj": "w.startMission:1",
+      "callee_meth": "startMission:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:2",
+        "callee_obj_raw": "templatemethodpatterns5.HardLevel:1"
+      }
+    },
+    {
+      "caller_obj": "x.startLevel:2",
+      "caller_meth": "startLevel:2",
+      "callee_obj": "w.endLevel:1",
+      "callee_meth": "endLevel:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns5.Level:2",
+        "callee_obj_raw": "templatemethodpatterns5.HardLevel:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Level:1",
+      "creator_meth": "Level:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.Level:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.EasyLevel:1",
+      "creator_meth": "EasyLevel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.EasyLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.showIntro:1",
+      "creator_meth": "showIntro:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.EasyLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.startMission:1",
+      "creator_meth": "startMission:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.EasyLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.endLevel:1",
+      "creator_meth": "endLevel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.EasyLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.startLevel:1",
+      "creator_meth": "startLevel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.Level:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Level:2",
+      "creator_meth": "Level:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.Level:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.HardLevel:1",
+      "creator_meth": "HardLevel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.HardLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.showIntro:1",
+      "creator_meth": "showIntro:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.HardLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.startMission:1",
+      "creator_meth": "startMission:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.HardLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.endLevel:1",
+      "creator_meth": "endLevel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.HardLevel:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.startLevel:2",
+      "creator_meth": "startLevel:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.Level:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns5.TemplateDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_super:Level"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_05\\relations.json"
+}

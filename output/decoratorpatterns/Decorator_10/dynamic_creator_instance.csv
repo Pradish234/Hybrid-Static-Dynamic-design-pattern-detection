@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns10.BasicWarrior:1,BasicWarrior:1,<void>,1
+decoratorpatterns10.CharacterDecorator:1,decoratorpatterns10.CharacterDecorator:1,<void>,1
+decoratorpatterns10.SwordDecorator:1,decoratorpatterns10.SwordDecorator:1,<void>,1
+decoratorpatterns10.CharacterDecorator:2,decoratorpatterns10.CharacterDecorator:2,<void>,1
+decoratorpatterns10.RageDecorator:1,decoratorpatterns10.RageDecorator:1,<void>,1
+decoratorpatterns10.BasicWarrior:1,getAttack:1,10,1
+decoratorpatterns10.CharacterDecorator:1,getAttack:2,10,1
+decoratorpatterns10.SwordDecorator:1,getAttack:1,15,1
+decoratorpatterns10.CharacterDecorator:2,getAttack:1,15,1
+decoratorpatterns10.RageDecorator:1,getAttack:1,22,1
+decoratorpatterns10.DecoratorDemo10,main:1,<void>,1

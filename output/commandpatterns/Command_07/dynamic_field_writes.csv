@@ -1,0 +1,7 @@
+container_obj,contained_obj
+commandpatterns7.OpenFileCommand:1,commandpatterns7.FileSystemReceiver:1
+commandpatterns7.FileInvoker:1,commandpatterns7.OpenFileCommand:1
+commandpatterns7.WriteFileCommand:1,commandpatterns7.FileSystemReceiver:1
+commandpatterns7.FileInvoker:2,commandpatterns7.WriteFileCommand:1
+commandpatterns7.CloseFileCommand:1,commandpatterns7.FileSystemReceiver:1
+commandpatterns7.FileInvoker:3,commandpatterns7.CloseFileCommand:1

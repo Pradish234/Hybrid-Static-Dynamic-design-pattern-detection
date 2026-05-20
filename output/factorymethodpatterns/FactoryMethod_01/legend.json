@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "NotificationCreator": "V",
+    "factorymethodpatterns1.EmailNotification": "W",
+    "factorymethodpatterns1.EmailNotificationCreator": "X",
+    "factorymethodpatterns1.FactoryMethodDemo1": "Y",
+    "factorymethodpatterns1.NotificationCreator": "Z",
+    "factorymethodpatterns1.SmsNotification": "A",
+    "factorymethodpatterns1.SmsNotificationCreator": "B"
+  },
+  "interfaces": {
+    "Notification": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns1.EmailNotificationCreator:1": "u",
+    "factorymethodpatterns1.NotificationCreator:1": "v",
+    "factorymethodpatterns1.EmailNotification:1": "w",
+    "factorymethodpatterns1.SmsNotificationCreator:1": "x",
+    "factorymethodpatterns1.NotificationCreator:2": "y",
+    "factorymethodpatterns1.SmsNotification:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

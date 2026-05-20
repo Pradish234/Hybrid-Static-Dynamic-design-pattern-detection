@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns6.FacadeDemo6"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CartService:1",
+      "callee_meth": "CartService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.FacadeDemo6",
+        "callee_obj_raw": "facadepatterns6.CartService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.PaymentService:1",
+      "callee_meth": "PaymentService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.FacadeDemo6",
+        "callee_obj_raw": "facadepatterns6.PaymentService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.ShippingService:1",
+      "callee_meth": "ShippingService:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.FacadeDemo6",
+        "callee_obj_raw": "facadepatterns6.ShippingService:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns6.CheckoutFacade:1",
+      "callee_meth": "facadepatterns6.CheckoutFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.FacadeDemo6",
+        "callee_obj_raw": "facadepatterns6.CheckoutFacade:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.checkout:1",
+      "callee_meth": "checkout:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.FacadeDemo6",
+        "callee_obj_raw": "facadepatterns6.CheckoutFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.checkout:1",
+      "caller_meth": "checkout:1",
+      "callee_obj": "u.validateCart:1",
+      "callee_meth": "validateCart:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.CheckoutFacade:1",
+        "callee_obj_raw": "facadepatterns6.CartService:1"
+      }
+    },
+    {
+      "caller_obj": "x.checkout:1",
+      "caller_meth": "checkout:1",
+      "callee_obj": "v.processPayment:1",
+      "callee_meth": "processPayment:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.CheckoutFacade:1",
+        "callee_obj_raw": "facadepatterns6.PaymentService:1"
+      }
+    },
+    {
+      "caller_obj": "x.checkout:1",
+      "caller_meth": "checkout:1",
+      "callee_obj": "w.arrangeShipping:1",
+      "callee_meth": "arrangeShipping:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns6.CheckoutFacade:1",
+        "callee_obj_raw": "facadepatterns6.ShippingService:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns6.CheckoutFacade:1",
+        "contained_raw": "facadepatterns6.CartService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns6.CheckoutFacade:1",
+        "contained_raw": "facadepatterns6.PaymentService:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns6.CheckoutFacade:1",
+        "contained_raw": "facadepatterns6.ShippingService:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.CartService:1",
+      "creator_meth": "CartService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.CartService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.PaymentService:1",
+      "creator_meth": "PaymentService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.PaymentService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ShippingService:1",
+      "creator_meth": "ShippingService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.ShippingService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns6.CheckoutFacade:1",
+      "creator_meth": "facadepatterns6.CheckoutFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.CheckoutFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.validateCart:1",
+      "creator_meth": "validateCart:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.CartService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.processPayment:1",
+      "creator_meth": "processPayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.PaymentService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.arrangeShipping:1",
+      "creator_meth": "arrangeShipping:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.ShippingService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.checkout:1",
+      "creator_meth": "checkout:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.CheckoutFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns6.FacadeDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_06\\relations.json"
+}

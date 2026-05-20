@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Button": "V",
+    "bridgepatterns10.Button": "W",
+    "bridgepatterns10.ButtonDemo": "X",
+    "bridgepatterns10.LinuxPlatform": "Y",
+    "bridgepatterns10.SubmitButton": "Z",
+    "bridgepatterns10.WindowsPlatform": "A"
+  },
+  "interfaces": {
+    "Platform": "∧B"
+  },
+  "objects": {
+    "bridgepatterns10.WindowsPlatform:1": "u",
+    "bridgepatterns10.SubmitButton:1": "v",
+    "bridgepatterns10.Button:1": "w",
+    "bridgepatterns10.LinuxPlatform:1": "x",
+    "bridgepatterns10.SubmitButton:2": "y",
+    "bridgepatterns10.Button:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

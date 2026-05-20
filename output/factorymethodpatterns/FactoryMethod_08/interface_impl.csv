@@ -1,0 +1,3 @@
+interface,implementation
+Animal,factorymethodpatterns8.Dog
+Animal,factorymethodpatterns8.Cat

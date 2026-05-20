@@ -1,0 +1,332 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "statepatterns.StateDemo"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.statepatterns.DocumentContext:1",
+      "callee_meth": "statepatterns.DocumentContext:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.StateDemo",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.statepatterns.DocumentContext:1",
+      "caller_meth": "statepatterns.DocumentContext:1",
+      "callee_obj": "v.DraftState:1",
+      "callee_meth": "DraftState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DocumentContext:1",
+        "callee_obj_raw": "statepatterns.DraftState:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.requestPublish:1",
+      "callee_meth": "requestPublish:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.StateDemo",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.requestPublish:1",
+      "caller_meth": "requestPublish:1",
+      "callee_obj": "v.publish:1",
+      "callee_meth": "publish:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DocumentContext:1",
+        "callee_obj_raw": "statepatterns.DraftState:1"
+      }
+    },
+    {
+      "caller_obj": "v.publish:1",
+      "caller_meth": "publish:1",
+      "callee_obj": "w.ModerationState:1",
+      "callee_meth": "ModerationState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DraftState:1",
+        "callee_obj_raw": "statepatterns.ModerationState:1"
+      }
+    },
+    {
+      "caller_obj": "v.publish:1",
+      "caller_meth": "publish:1",
+      "callee_obj": "u.setState:1",
+      "callee_meth": "setState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DraftState:1",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.requestPublish:2",
+      "callee_meth": "requestPublish:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.StateDemo",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.requestPublish:2",
+      "caller_meth": "requestPublish:2",
+      "callee_obj": "w.publish:1",
+      "callee_meth": "publish:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DocumentContext:1",
+        "callee_obj_raw": "statepatterns.ModerationState:1"
+      }
+    },
+    {
+      "caller_obj": "w.publish:1",
+      "caller_meth": "publish:1",
+      "callee_obj": "x.PublishedState:1",
+      "callee_meth": "PublishedState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.ModerationState:1",
+        "callee_obj_raw": "statepatterns.PublishedState:1"
+      }
+    },
+    {
+      "caller_obj": "w.publish:1",
+      "caller_meth": "publish:1",
+      "callee_obj": "u.setState:2",
+      "callee_meth": "setState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.ModerationState:1",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.requestPublish:3",
+      "callee_meth": "requestPublish:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.StateDemo",
+        "callee_obj_raw": "statepatterns.DocumentContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.requestPublish:3",
+      "caller_meth": "requestPublish:3",
+      "callee_obj": "x.publish:1",
+      "callee_meth": "publish:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns.DocumentContext:1",
+        "callee_obj_raw": "statepatterns.PublishedState:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "statepatterns.DocumentContext:1",
+        "contained_raw": "statepatterns.DraftState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "statepatterns.DocumentContext:1",
+        "contained_raw": "statepatterns.ModerationState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "statepatterns.DocumentContext:1",
+        "contained_raw": "statepatterns.PublishedState:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.DraftState:1",
+      "creator_meth": "DraftState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DraftState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.statepatterns.DocumentContext:1",
+      "creator_meth": "statepatterns.DocumentContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.ModerationState:1",
+      "creator_meth": "ModerationState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.ModerationState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:1",
+      "creator_meth": "setState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.publish:1",
+      "creator_meth": "publish:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DraftState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.requestPublish:1",
+      "creator_meth": "requestPublish:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.PublishedState:1",
+      "creator_meth": "PublishedState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.PublishedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:2",
+      "creator_meth": "setState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.publish:1",
+      "creator_meth": "publish:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.ModerationState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.requestPublish:2",
+      "creator_meth": "requestPublish:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.publish:1",
+      "creator_meth": "publish:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.PublishedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.requestPublish:3",
+      "creator_meth": "requestPublish:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.DocumentContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns.StateDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:DocumentState"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:DocumentState"
+    },
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_interface:DocumentState"
+    }
+  ],
+  "_source_file": "output\\statepatterns\\State\\relations.json"
+}

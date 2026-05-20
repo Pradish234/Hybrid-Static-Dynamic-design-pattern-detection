@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+    {"parent": "CoffeeDecorator", "child": "decoratorpatterns2.MilkDecorator"},
+    {"parent": "CoffeeDecorator", "child": "decoratorpatterns2.SugarDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Coffee", "implementation": "decoratorpatterns2.BasicCoffee"},
+    {"interface": "Coffee", "implementation": "decoratorpatterns2.CoffeeDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns2.DecoratorDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns2.DecoratorDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns2.DecoratorDemo2", "caller_meth": "main:1", "callee_obj": "decoratorpatterns2.BasicCoffee:1", "callee_meth": "BasicCoffee:1"},
+    {"caller_obj": "decoratorpatterns2.DecoratorDemo2", "caller_meth": "main:1", "callee_obj": "decoratorpatterns2.MilkDecorator:1", "callee_meth": "decoratorpatterns2.MilkDecorator:1"},
+    {"caller_obj": "decoratorpatterns2.MilkDecorator:1", "caller_meth": "decoratorpatterns2.MilkDecorator:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:1", "callee_meth": "decoratorpatterns2.CoffeeDecorator:1"},
+    {"caller_obj": "decoratorpatterns2.DecoratorDemo2", "caller_meth": "main:1", "callee_obj": "decoratorpatterns2.SugarDecorator:1", "callee_meth": "decoratorpatterns2.SugarDecorator:1"},
+    {"caller_obj": "decoratorpatterns2.SugarDecorator:1", "caller_meth": "decoratorpatterns2.SugarDecorator:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:2", "callee_meth": "decoratorpatterns2.CoffeeDecorator:2"},
+    {"caller_obj": "decoratorpatterns2.DecoratorDemo2", "caller_meth": "main:1", "callee_obj": "decoratorpatterns2.SugarDecorator:1", "callee_meth": "getDescription:1"},
+    {"caller_obj": "decoratorpatterns2.SugarDecorator:1", "caller_meth": "getDescription:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:2", "callee_meth": "getDescription:1"},
+    {"caller_obj": "decoratorpatterns2.CoffeeDecorator:2", "caller_meth": "getDescription:1", "callee_obj": "decoratorpatterns2.MilkDecorator:1", "callee_meth": "getDescription:1"},
+    {"caller_obj": "decoratorpatterns2.MilkDecorator:1", "caller_meth": "getDescription:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:1", "callee_meth": "getDescription:2"},
+    {"caller_obj": "decoratorpatterns2.CoffeeDecorator:1", "caller_meth": "getDescription:2", "callee_obj": "decoratorpatterns2.BasicCoffee:1", "callee_meth": "getDescription:1"},
+    {"caller_obj": "decoratorpatterns2.DecoratorDemo2", "caller_meth": "main:1", "callee_obj": "decoratorpatterns2.SugarDecorator:1", "callee_meth": "cost:1"},
+    {"caller_obj": "decoratorpatterns2.SugarDecorator:1", "caller_meth": "cost:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:2", "callee_meth": "cost:1"},
+    {"caller_obj": "decoratorpatterns2.CoffeeDecorator:2", "caller_meth": "cost:1", "callee_obj": "decoratorpatterns2.MilkDecorator:1", "callee_meth": "cost:1"},
+    {"caller_obj": "decoratorpatterns2.MilkDecorator:1", "caller_meth": "cost:1", "callee_obj": "decoratorpatterns2.CoffeeDecorator:1", "callee_meth": "cost:2"},
+    {"caller_obj": "decoratorpatterns2.CoffeeDecorator:1", "caller_meth": "cost:2", "callee_obj": "decoratorpatterns2.BasicCoffee:1", "callee_meth": "cost:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns2.CoffeeDecorator:1", "contained_obj": "decoratorpatterns2.BasicCoffee:1"},
+    {"container_obj": "decoratorpatterns2.CoffeeDecorator:2", "contained_obj": "decoratorpatterns2.MilkDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns2.BasicCoffee:1", "creator_meth": "BasicCoffee:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.CoffeeDecorator:1", "creator_meth": "decoratorpatterns2.CoffeeDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.MilkDecorator:1", "creator_meth": "decoratorpatterns2.MilkDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.CoffeeDecorator:2", "creator_meth": "decoratorpatterns2.CoffeeDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.SugarDecorator:1", "creator_meth": "decoratorpatterns2.SugarDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.BasicCoffee:1", "creator_meth": "cost:1", "instance_obj": "20.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.CoffeeDecorator:1", "creator_meth": "cost:2", "instance_obj": "20.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.MilkDecorator:1", "creator_meth": "cost:1", "instance_obj": "25.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.CoffeeDecorator:2", "creator_meth": "cost:1", "instance_obj": "25.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.SugarDecorator:1", "creator_meth": "cost:1", "instance_obj": "27.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns2.DecoratorDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns2.BasicCoffee", "right": "decoratorpatterns2.CoffeeDecorator", "reason": "share_interface:Coffee"},
+    {"left": "decoratorpatterns2.MilkDecorator", "right": "decoratorpatterns2.SugarDecorator", "reason": "share_super:CoffeeDecorator"}
+  ]
+}

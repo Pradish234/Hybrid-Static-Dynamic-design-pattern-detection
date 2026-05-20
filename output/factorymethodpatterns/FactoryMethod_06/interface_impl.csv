@@ -1,0 +1,3 @@
+interface,implementation
+Logger,factorymethodpatterns6.FileLogger
+Logger,factorymethodpatterns6.ConsoleLogger

@@ -1,0 +1,219 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns10.CloudDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.AwsCloudFactory:1",
+      "callee_meth": "AwsCloudFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.CloudDemo",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsCloudFactory:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createBlobStorage:1",
+      "callee_meth": "createBlobStorage:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.CloudDemo",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsCloudFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createBlobStorage:1",
+      "caller_meth": "createBlobStorage:1",
+      "callee_obj": "v.AwsBlobStorage:1",
+      "callee_meth": "AwsBlobStorage:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.AwsCloudFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsBlobStorage:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createQueueService:1",
+      "callee_meth": "createQueueService:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.CloudDemo",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsCloudFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createQueueService:1",
+      "caller_meth": "createQueueService:1",
+      "callee_obj": "w.AwsQueueService:1",
+      "callee_meth": "AwsQueueService:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.AwsCloudFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsQueueService:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.upload:1",
+      "callee_meth": "upload:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.CloudDemo",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsBlobStorage:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.send:1",
+      "callee_meth": "send:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns10.CloudDemo",
+        "callee_obj_raw": "abstractfactorypatterns10.AwsQueueService:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.AwsCloudFactory:1",
+      "creator_meth": "AwsCloudFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsCloudFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.AwsBlobStorage:1",
+      "creator_meth": "AwsBlobStorage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsBlobStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createBlobStorage:1",
+      "creator_meth": "createBlobStorage:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsCloudFactory:1",
+        "instance_raw": "abstractfactorypatterns10.AwsBlobStorage:1"
+      }
+    },
+    {
+      "creator_obj": "w.AwsQueueService:1",
+      "creator_meth": "AwsQueueService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsQueueService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createQueueService:1",
+      "creator_meth": "createQueueService:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsCloudFactory:1",
+        "instance_raw": "abstractfactorypatterns10.AwsQueueService:1"
+      }
+    },
+    {
+      "creator_obj": "v.upload:1",
+      "creator_meth": "upload:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsBlobStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.send:1",
+      "creator_meth": "send:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.AwsQueueService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns10.CloudDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:CloudFactory"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:QueueService"
+    },
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:BlobStorage"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_10\\relations.json"
+}

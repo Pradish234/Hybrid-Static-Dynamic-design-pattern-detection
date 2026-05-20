@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns7.ObserverDemo7,main:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.SirenObserver:1,SirenObserver:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.LightObserver:1,LightObserver:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,registerObserver:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,registerObserver:2
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,notifyObservers:1
+observerpatterns7.ConcreteSubject:1,notifyObservers:1,observerpatterns7.SirenObserver:1,update:1
+observerpatterns7.ConcreteSubject:1,notifyObservers:1,observerpatterns7.LightObserver:1,update:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,notifyObservers:2
+observerpatterns7.ConcreteSubject:1,notifyObservers:2,observerpatterns7.SirenObserver:1,update:2
+observerpatterns7.ConcreteSubject:1,notifyObservers:2,observerpatterns7.LightObserver:1,update:2
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,removeObserver:1
+observerpatterns7.ObserverDemo7,main:1,observerpatterns7.ConcreteSubject:1,notifyObservers:3
+observerpatterns7.ConcreteSubject:1,notifyObservers:3,observerpatterns7.LightObserver:1,update:3

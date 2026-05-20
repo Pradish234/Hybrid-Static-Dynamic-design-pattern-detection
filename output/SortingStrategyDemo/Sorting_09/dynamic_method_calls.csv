@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo9.SortingStrategyDemo9,main:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.PngExportStrategy:1,PngExportStrategy:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.ImageEditorContext:1,SortingStrategyDemo9.ImageEditorContext:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.ImageEditorContext:1,exportImage:1
+SortingStrategyDemo9.ImageEditorContext:1,exportImage:1,SortingStrategyDemo9.PngExportStrategy:1,export:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.JpegExportStrategy:1,JpegExportStrategy:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.ImageEditorContext:1,setStrategy:1
+SortingStrategyDemo9.SortingStrategyDemo9,main:1,SortingStrategyDemo9.ImageEditorContext:1,exportImage:2
+SortingStrategyDemo9.ImageEditorContext:1,exportImage:2,SortingStrategyDemo9.JpegExportStrategy:1,export:1

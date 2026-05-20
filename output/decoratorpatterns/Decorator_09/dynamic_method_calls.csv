@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns9.DecoratorDemo9,main:1
+decoratorpatterns9.DecoratorDemo9,main:1,decoratorpatterns9.BasePriceCalculator:1,BasePriceCalculator:1
+decoratorpatterns9.DecoratorDemo9,main:1,decoratorpatterns9.SeasonalDiscountDecorator:1,decoratorpatterns9.SeasonalDiscountDecorator:1
+decoratorpatterns9.SeasonalDiscountDecorator:1,decoratorpatterns9.SeasonalDiscountDecorator:1,decoratorpatterns9.PriceDecorator:1,decoratorpatterns9.PriceDecorator:1
+decoratorpatterns9.DecoratorDemo9,main:1,decoratorpatterns9.CouponDiscountDecorator:1,decoratorpatterns9.CouponDiscountDecorator:1
+decoratorpatterns9.CouponDiscountDecorator:1,decoratorpatterns9.CouponDiscountDecorator:1,decoratorpatterns9.PriceDecorator:2,decoratorpatterns9.PriceDecorator:2
+decoratorpatterns9.DecoratorDemo9,main:1,decoratorpatterns9.CouponDiscountDecorator:1,calculate:1
+decoratorpatterns9.CouponDiscountDecorator:1,calculate:1,decoratorpatterns9.PriceDecorator:2,calculate:1
+decoratorpatterns9.PriceDecorator:2,calculate:1,decoratorpatterns9.SeasonalDiscountDecorator:1,calculate:1
+decoratorpatterns9.SeasonalDiscountDecorator:1,calculate:1,decoratorpatterns9.PriceDecorator:1,calculate:2
+decoratorpatterns9.PriceDecorator:1,calculate:2,decoratorpatterns9.BasePriceCalculator:1,calculate:1

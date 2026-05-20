@@ -1,0 +1,65 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns7.OpenFileCommand"},
+    {"interface": "Command", "implementation": "commandpatterns7.WriteFileCommand"},
+    {"interface": "Command", "implementation": "commandpatterns7.CloseFileCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns7.CommandDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns7.CommandDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileSystemReceiver:1", "callee_meth": "FileSystemReceiver:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.OpenFileCommand:1", "callee_meth": "commandpatterns7.OpenFileCommand:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:1", "callee_meth": "commandpatterns7.FileInvoker:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns7.FileInvoker:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns7.OpenFileCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns7.OpenFileCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns7.FileSystemReceiver:1", "callee_meth": "openFile:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.WriteFileCommand:1", "callee_meth": "commandpatterns7.WriteFileCommand:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:2", "callee_meth": "commandpatterns7.FileInvoker:2"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:2", "callee_meth": "execute:2"},
+    {"caller_obj": "commandpatterns7.FileInvoker:2", "caller_meth": "execute:2", "callee_obj": "commandpatterns7.WriteFileCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns7.WriteFileCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns7.FileSystemReceiver:1", "callee_meth": "writeFile:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.CloseFileCommand:1", "callee_meth": "commandpatterns7.CloseFileCommand:1"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:3", "callee_meth": "commandpatterns7.FileInvoker:3"},
+    {"caller_obj": "commandpatterns7.CommandDemo7", "caller_meth": "main:1", "callee_obj": "commandpatterns7.FileInvoker:3", "callee_meth": "execute:3"},
+    {"caller_obj": "commandpatterns7.FileInvoker:3", "caller_meth": "execute:3", "callee_obj": "commandpatterns7.CloseFileCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns7.CloseFileCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns7.FileSystemReceiver:1", "callee_meth": "closeFile:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns7.OpenFileCommand:1", "contained_obj": "commandpatterns7.FileSystemReceiver:1"},
+    {"container_obj": "commandpatterns7.FileInvoker:1", "contained_obj": "commandpatterns7.OpenFileCommand:1"},
+    {"container_obj": "commandpatterns7.WriteFileCommand:1", "contained_obj": "commandpatterns7.FileSystemReceiver:1"},
+    {"container_obj": "commandpatterns7.FileInvoker:2", "contained_obj": "commandpatterns7.WriteFileCommand:1"},
+    {"container_obj": "commandpatterns7.CloseFileCommand:1", "contained_obj": "commandpatterns7.FileSystemReceiver:1"},
+    {"container_obj": "commandpatterns7.FileInvoker:3", "contained_obj": "commandpatterns7.CloseFileCommand:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns7.FileSystemReceiver:1", "creator_meth": "FileSystemReceiver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.OpenFileCommand:1", "creator_meth": "commandpatterns7.OpenFileCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:1", "creator_meth": "commandpatterns7.FileInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileSystemReceiver:1", "creator_meth": "openFile:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.OpenFileCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.WriteFileCommand:1", "creator_meth": "commandpatterns7.WriteFileCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:2", "creator_meth": "commandpatterns7.FileInvoker:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileSystemReceiver:1", "creator_meth": "writeFile:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.WriteFileCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:2", "creator_meth": "execute:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.CloseFileCommand:1", "creator_meth": "commandpatterns7.CloseFileCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:3", "creator_meth": "commandpatterns7.FileInvoker:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileSystemReceiver:1", "creator_meth": "closeFile:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.CloseFileCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.FileInvoker:3", "creator_meth": "execute:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns7.CommandDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns7.CloseFileCommand", "right": "commandpatterns7.WriteFileCommand", "reason": "share_interface:Command"},
+    {"left": "commandpatterns7.CloseFileCommand", "right": "commandpatterns7.OpenFileCommand", "reason": "share_interface:Command"},
+    {"left": "commandpatterns7.OpenFileCommand", "right": "commandpatterns7.WriteFileCommand", "reason": "share_interface:Command"}
+  ]
+}

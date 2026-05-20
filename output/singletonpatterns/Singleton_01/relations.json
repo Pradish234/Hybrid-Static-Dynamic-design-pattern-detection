@@ -1,0 +1,33 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns1.LoggerSingleton", "method": "getInstance"},
+    {"class": "singletonpatterns1.SingletonDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns1.SingletonDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns1.SingletonDemo1", "caller_meth": "main:1", "callee_obj": "singletonpatterns1.LoggerSingleton", "callee_meth": "<clinit>:1"},
+    {"caller_obj": "singletonpatterns1.LoggerSingleton", "caller_meth": "<clinit>:1", "callee_obj": "singletonpatterns1.LoggerSingleton:1", "callee_meth": "singletonpatterns1.LoggerSingleton:1"},
+    {"caller_obj": "singletonpatterns1.SingletonDemo1", "caller_meth": "main:1", "callee_obj": "singletonpatterns1.LoggerSingleton", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns1.SingletonDemo1", "caller_meth": "main:1", "callee_obj": "singletonpatterns1.LoggerSingleton:1", "callee_meth": "log:1"},
+    {"caller_obj": "singletonpatterns1.SingletonDemo1", "caller_meth": "main:1", "callee_obj": "singletonpatterns1.LoggerSingleton", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns1.SingletonDemo1", "caller_meth": "main:1", "callee_obj": "singletonpatterns1.LoggerSingleton:1", "callee_meth": "log:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns1.LoggerSingleton", "contained_obj": "singletonpatterns1.LoggerSingleton:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns1.LoggerSingleton:1", "creator_meth": "singletonpatterns1.LoggerSingleton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.LoggerSingleton", "creator_meth": "<clinit>:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.LoggerSingleton", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns1.LoggerSingleton:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.LoggerSingleton:1", "creator_meth": "log:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.LoggerSingleton", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns1.LoggerSingleton:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.LoggerSingleton:1", "creator_meth": "log:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns1.SingletonDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

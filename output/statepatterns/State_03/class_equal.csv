@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns3.GreenState,statepatterns3.RedState,share_interface:LightState
+statepatterns3.GreenState,statepatterns3.YellowState,share_interface:LightState
+statepatterns3.RedState,statepatterns3.YellowState,share_interface:LightState

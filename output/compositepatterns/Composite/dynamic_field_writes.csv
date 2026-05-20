@@ -1,0 +1,4 @@
+container_obj,contained_obj
+compositepatterns.CompositeNode:1,java.util.ArrayList (id=58)
+compositepatterns.CompositeNode:2,java.util.ArrayList (id=63)
+compositepatterns.CompositeNode:3,java.util.ArrayList (id=66)

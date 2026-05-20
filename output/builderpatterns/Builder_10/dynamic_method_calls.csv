@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns10.BuilderDemo10,main:1
+builderpatterns10.BuilderDemo10,main:1,builderpatterns10.ErrorNotificationBuilder:1,ErrorNotificationBuilder:1
+builderpatterns10.ErrorNotificationBuilder:1,ErrorNotificationBuilder:1,builderpatterns10.Notification:1,Notification:1
+builderpatterns10.BuilderDemo10,main:1,builderpatterns10.NotificationDirector:1,builderpatterns10.NotificationDirector:1
+builderpatterns10.BuilderDemo10,main:1,builderpatterns10.NotificationDirector:1,createNotification:1
+builderpatterns10.NotificationDirector:1,createNotification:1,builderpatterns10.ErrorNotificationBuilder:1,buildHeader:1
+builderpatterns10.ErrorNotificationBuilder:1,buildHeader:1,builderpatterns10.Notification:1,setHeader:1
+builderpatterns10.NotificationDirector:1,createNotification:1,builderpatterns10.ErrorNotificationBuilder:1,buildMessage:1
+builderpatterns10.ErrorNotificationBuilder:1,buildMessage:1,builderpatterns10.Notification:1,setMessage:1
+builderpatterns10.BuilderDemo10,main:1,builderpatterns10.ErrorNotificationBuilder:1,getResult:1
+builderpatterns10.BuilderDemo10,main:1,builderpatterns10.Notification:1,send:1

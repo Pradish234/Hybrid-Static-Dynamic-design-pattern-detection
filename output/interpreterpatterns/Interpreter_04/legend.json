@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "12": "U",
+    "2": "V",
+    "3": "W",
+    "6": "X",
+    "<void>": "Y",
+    "interpreterpatterns4.AddExpr": "Z",
+    "interpreterpatterns4.ConstExpr": "A",
+    "interpreterpatterns4.InterpreterDemo4": "B",
+    "interpreterpatterns4.MultiplyExpr": "C",
+    "interpreterpatterns4.VarExpr": "D"
+  },
+  "interfaces": {
+    "Expr": "∧E"
+  },
+  "objects": {
+    "interpreterpatterns4.VarExpr:1": "u",
+    "interpreterpatterns4.ConstExpr:1": "v",
+    "interpreterpatterns4.MultiplyExpr:1": "w",
+    "interpreterpatterns4.VarExpr:2": "x",
+    "interpreterpatterns4.ConstExpr:2": "y",
+    "interpreterpatterns4.MultiplyExpr:2": "z",
+    "interpreterpatterns4.AddExpr:1": "a"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

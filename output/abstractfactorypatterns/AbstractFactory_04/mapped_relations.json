@@ -1,0 +1,219 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns4.ShapeDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Shape3DFactory:1",
+      "callee_meth": "Shape3DFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.ShapeDemo",
+        "callee_obj_raw": "abstractfactorypatterns4.Shape3DFactory:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createShape:1",
+      "callee_meth": "createShape:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.ShapeDemo",
+        "callee_obj_raw": "abstractfactorypatterns4.Shape3DFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createShape:1",
+      "caller_meth": "createShape:1",
+      "callee_obj": "v.Circle3D:1",
+      "callee_meth": "Circle3D:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.Shape3DFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns4.Circle3D:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createRenderer:1",
+      "callee_meth": "createRenderer:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.ShapeDemo",
+        "callee_obj_raw": "abstractfactorypatterns4.Shape3DFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createRenderer:1",
+      "caller_meth": "createRenderer:1",
+      "callee_obj": "w.Renderer3D:1",
+      "callee_meth": "Renderer3D:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.Shape3DFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns4.Renderer3D:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.ShapeDemo",
+        "callee_obj_raw": "abstractfactorypatterns4.Renderer3D:1"
+      }
+    },
+    {
+      "caller_obj": "w.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns4.Renderer3D:1",
+        "callee_obj_raw": "abstractfactorypatterns4.Circle3D:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Shape3DFactory:1",
+      "creator_meth": "Shape3DFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Shape3DFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.Circle3D:1",
+      "creator_meth": "Circle3D:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Circle3D:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createShape:1",
+      "creator_meth": "createShape:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Shape3DFactory:1",
+        "instance_raw": "abstractfactorypatterns4.Circle3D:1"
+      }
+    },
+    {
+      "creator_obj": "w.Renderer3D:1",
+      "creator_meth": "Renderer3D:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Renderer3D:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createRenderer:1",
+      "creator_meth": "createRenderer:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Shape3DFactory:1",
+        "instance_raw": "abstractfactorypatterns4.Renderer3D:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Circle3D:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.render:1",
+      "creator_meth": "render:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.Renderer3D:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns4.ShapeDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "A",
+      "reason": "share_interface:ShapeFactory"
+    },
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:Shape"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:ShapeRenderer"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_04\\relations.json"
+}

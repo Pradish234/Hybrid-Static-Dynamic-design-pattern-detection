@@ -1,0 +1,234 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "A"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "Z"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "decoratorpatterns7.DecoratorDemo7"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.decoratorpatterns7.PlainText:1",
+      "callee_meth": "decoratorpatterns7.PlainText:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.DecoratorDemo7",
+        "callee_obj_raw": "decoratorpatterns7.PlainText:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.decoratorpatterns7.UnderlineDecorator:1",
+      "callee_meth": "decoratorpatterns7.UnderlineDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.DecoratorDemo7",
+        "callee_obj_raw": "decoratorpatterns7.UnderlineDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.decoratorpatterns7.UnderlineDecorator:1",
+      "caller_meth": "decoratorpatterns7.UnderlineDecorator:1",
+      "callee_obj": "w.decoratorpatterns7.TextDecorator:1",
+      "callee_meth": "decoratorpatterns7.TextDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.UnderlineDecorator:1",
+        "callee_obj_raw": "decoratorpatterns7.TextDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.decoratorpatterns7.BoldDecorator:1",
+      "callee_meth": "decoratorpatterns7.BoldDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.DecoratorDemo7",
+        "callee_obj_raw": "decoratorpatterns7.BoldDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.decoratorpatterns7.BoldDecorator:1",
+      "caller_meth": "decoratorpatterns7.BoldDecorator:1",
+      "callee_obj": "y.decoratorpatterns7.TextDecorator:2",
+      "callee_meth": "decoratorpatterns7.TextDecorator:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.BoldDecorator:1",
+        "callee_obj_raw": "decoratorpatterns7.TextDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.DecoratorDemo7",
+        "callee_obj_raw": "decoratorpatterns7.BoldDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "y.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.BoldDecorator:1",
+        "callee_obj_raw": "decoratorpatterns7.TextDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "y.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "v.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.TextDecorator:2",
+        "callee_obj_raw": "decoratorpatterns7.UnderlineDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.render:1",
+      "caller_meth": "render:1",
+      "callee_obj": "w.render:2",
+      "callee_meth": "render:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.UnderlineDecorator:1",
+        "callee_obj_raw": "decoratorpatterns7.TextDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "w.render:2",
+      "caller_meth": "render:2",
+      "callee_obj": "u.render:1",
+      "callee_meth": "render:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns7.TextDecorator:1",
+        "callee_obj_raw": "decoratorpatterns7.PlainText:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "decoratorpatterns7.TextDecorator:1",
+        "contained_raw": "decoratorpatterns7.PlainText:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "decoratorpatterns7.TextDecorator:2",
+        "contained_raw": "decoratorpatterns7.UnderlineDecorator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.decoratorpatterns7.PlainText:1",
+      "creator_meth": "decoratorpatterns7.PlainText:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.PlainText:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.decoratorpatterns7.TextDecorator:1",
+      "creator_meth": "decoratorpatterns7.TextDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.TextDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decoratorpatterns7.UnderlineDecorator:1",
+      "creator_meth": "decoratorpatterns7.UnderlineDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.UnderlineDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.decoratorpatterns7.TextDecorator:2",
+      "creator_meth": "decoratorpatterns7.TextDecorator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.TextDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.decoratorpatterns7.BoldDecorator:1",
+      "creator_meth": "decoratorpatterns7.BoldDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.BoldDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns7.DecoratorDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "Z",
+      "reason": "share_interface:Text"
+    },
+    {
+      "left": "W",
+      "right": "A",
+      "reason": "share_super:TextDecorator"
+    }
+  ],
+  "_source_file": "output\\decoratorpatterns\\Decorator_07\\relations.json"
+}

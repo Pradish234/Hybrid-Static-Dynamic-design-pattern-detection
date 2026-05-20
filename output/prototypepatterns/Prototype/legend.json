@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "10": "U",
+    "50.0": "V",
+    "99": "W",
+    "<void>": "X",
+    "java.util.HashMap (id=28)": "Y",
+    "prototypepatterns.ConcretePrototypeA": "Z",
+    "prototypepatterns.ConcretePrototypeB": "A",
+    "prototypepatterns.PrototypeDemo": "B",
+    "prototypepatterns.PrototypeRegistry": "C"
+  },
+  "interfaces": {
+    "Prototype": "∧D"
+  },
+  "objects": {
+    "prototypepatterns.PrototypeRegistry:1": "u",
+    "prototypepatterns.ConcretePrototypeA:1": "v",
+    "prototypepatterns.ConcretePrototypeB:1": "w",
+    "prototypepatterns.ConcretePrototypeA:2": "x",
+    "prototypepatterns.ConcretePrototypeA:3": "y",
+    "prototypepatterns.ConcretePrototypeB:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

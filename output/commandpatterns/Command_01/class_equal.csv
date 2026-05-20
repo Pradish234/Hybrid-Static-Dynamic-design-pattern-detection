@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns1.LightOffCommand,commandpatterns1.LightOnCommand,share_interface:Command

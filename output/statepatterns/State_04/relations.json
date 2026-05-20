@@ -1,0 +1,68 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "PlayerState", "implementation": "statepatterns4.StoppedState"},
+    {"interface": "PlayerState", "implementation": "statepatterns4.PlayingState"},
+    {"interface": "PlayerState", "implementation": "statepatterns4.PausedState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns4.StateDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns4.StateDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns4.StateDemo4", "caller_meth": "main:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "statepatterns4.AudioPlayerContext:1"},
+    {"caller_obj": "statepatterns4.AudioPlayerContext:1", "caller_meth": "statepatterns4.AudioPlayerContext:1", "callee_obj": "statepatterns4.StoppedState:1", "callee_meth": "StoppedState:1"},
+    {"caller_obj": "statepatterns4.StateDemo4", "caller_meth": "main:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "pressPlay:1"},
+    {"caller_obj": "statepatterns4.AudioPlayerContext:1", "caller_meth": "pressPlay:1", "callee_obj": "statepatterns4.StoppedState:1", "callee_meth": "play:1"},
+    {"caller_obj": "statepatterns4.StoppedState:1", "caller_meth": "play:1", "callee_obj": "statepatterns4.PlayingState:1", "callee_meth": "PlayingState:1"},
+    {"caller_obj": "statepatterns4.StoppedState:1", "caller_meth": "play:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns4.StateDemo4", "caller_meth": "main:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "pressPause:1"},
+    {"caller_obj": "statepatterns4.AudioPlayerContext:1", "caller_meth": "pressPause:1", "callee_obj": "statepatterns4.PlayingState:1", "callee_meth": "pause:1"},
+    {"caller_obj": "statepatterns4.PlayingState:1", "caller_meth": "pause:1", "callee_obj": "statepatterns4.PausedState:1", "callee_meth": "PausedState:1"},
+    {"caller_obj": "statepatterns4.PlayingState:1", "caller_meth": "pause:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns4.StateDemo4", "caller_meth": "main:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "pressPlay:2"},
+    {"caller_obj": "statepatterns4.AudioPlayerContext:1", "caller_meth": "pressPlay:2", "callee_obj": "statepatterns4.PausedState:1", "callee_meth": "play:1"},
+    {"caller_obj": "statepatterns4.PausedState:1", "caller_meth": "play:1", "callee_obj": "statepatterns4.PlayingState:2", "callee_meth": "PlayingState:2"},
+    {"caller_obj": "statepatterns4.PausedState:1", "caller_meth": "play:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "setState:3"},
+    {"caller_obj": "statepatterns4.StateDemo4", "caller_meth": "main:1", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "pressPause:2"},
+    {"caller_obj": "statepatterns4.AudioPlayerContext:1", "caller_meth": "pressPause:2", "callee_obj": "statepatterns4.PlayingState:2", "callee_meth": "pause:2"},
+    {"caller_obj": "statepatterns4.PlayingState:2", "caller_meth": "pause:2", "callee_obj": "statepatterns4.PausedState:2", "callee_meth": "PausedState:2"},
+    {"caller_obj": "statepatterns4.PlayingState:2", "caller_meth": "pause:2", "callee_obj": "statepatterns4.AudioPlayerContext:1", "callee_meth": "setState:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns4.AudioPlayerContext:1", "contained_obj": "statepatterns4.StoppedState:1"},
+    {"container_obj": "statepatterns4.AudioPlayerContext:1", "contained_obj": "statepatterns4.PlayingState:1"},
+    {"container_obj": "statepatterns4.AudioPlayerContext:1", "contained_obj": "statepatterns4.PausedState:1"},
+    {"container_obj": "statepatterns4.AudioPlayerContext:1", "contained_obj": "statepatterns4.PlayingState:2"},
+    {"container_obj": "statepatterns4.AudioPlayerContext:1", "contained_obj": "statepatterns4.PausedState:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns4.StoppedState:1", "creator_meth": "StoppedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "statepatterns4.AudioPlayerContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PlayingState:1", "creator_meth": "PlayingState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.StoppedState:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "pressPlay:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PausedState:1", "creator_meth": "PausedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PlayingState:1", "creator_meth": "pause:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "pressPause:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PlayingState:2", "creator_meth": "PlayingState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "setState:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PausedState:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "pressPlay:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PausedState:2", "creator_meth": "PausedState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "setState:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.PlayingState:2", "creator_meth": "pause:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.AudioPlayerContext:1", "creator_meth": "pressPause:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns4.StateDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns4.PausedState", "right": "statepatterns4.StoppedState", "reason": "share_interface:PlayerState"},
+    {"left": "statepatterns4.PlayingState", "right": "statepatterns4.StoppedState", "reason": "share_interface:PlayerState"},
+    {"left": "statepatterns4.PausedState", "right": "statepatterns4.PlayingState", "reason": "share_interface:PlayerState"}
+  ]
+}

@@ -1,0 +1,5 @@
+container_obj,contained_obj
+mediatorpatterns5.GameLobbyMediator:1,java.util.ArrayList (id=31)
+mediatorpatterns5.User:1,mediatorpatterns5.GameLobbyMediator:1
+mediatorpatterns5.User:2,mediatorpatterns5.GameLobbyMediator:1
+mediatorpatterns5.User:3,mediatorpatterns5.GameLobbyMediator:1

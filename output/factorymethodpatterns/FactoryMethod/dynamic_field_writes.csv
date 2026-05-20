@@ -1,0 +1,3 @@
+container_obj,contained_obj
+factorymethodpatterns.Creator:1,factorymethodpatterns.ConcreteProductA:1
+factorymethodpatterns.Creator:2,factorymethodpatterns.ConcreteProductB:1

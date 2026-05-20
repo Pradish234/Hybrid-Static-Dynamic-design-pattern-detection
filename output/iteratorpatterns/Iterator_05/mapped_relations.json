@@ -1,0 +1,325 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧F",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧G",
+      "implementation": "B"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "C",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "C.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "iteratorpatterns5.IteratorDemo5"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BookCollection:1",
+      "callee_meth": "BookCollection:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookCollection:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createIterator:1",
+      "callee_meth": "createIterator:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookCollection:1"
+      }
+    },
+    {
+      "caller_obj": "u.createIterator:1",
+      "caller_meth": "createIterator:1",
+      "callee_obj": "v.iteratorpatterns5.BookIterator:1",
+      "callee_meth": "iteratorpatterns5.BookIterator:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.BookCollection:1",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:1",
+      "callee_meth": "hasNext:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:1",
+      "callee_meth": "next:1",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:1",
+      "caller_meth": "next:1",
+      "callee_obj": "v.hasNext:2",
+      "callee_meth": "hasNext:2",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.BookIterator:1",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:3",
+      "callee_meth": "hasNext:3",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:2",
+      "callee_meth": "next:2",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:2",
+      "caller_meth": "next:2",
+      "callee_obj": "v.hasNext:4",
+      "callee_meth": "hasNext:4",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.BookIterator:1",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:5",
+      "callee_meth": "hasNext:5",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.next:3",
+      "callee_meth": "next:3",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "v.next:3",
+      "caller_meth": "next:3",
+      "callee_obj": "v.hasNext:6",
+      "callee_meth": "hasNext:6",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.BookIterator:1",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "caller_obj": "C.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.hasNext:7",
+      "callee_meth": "hasNext:7",
+      "_raw": {
+        "caller_obj_raw": "iteratorpatterns5.IteratorDemo5",
+        "callee_obj_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "D",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookCollection:1",
+        "contained_raw": "java.lang.String[3] (id=30)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookIterator:1",
+        "contained_raw": "0"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "D",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookIterator:1",
+        "contained_raw": "java.lang.String[3] (id=30)"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookIterator:1",
+        "contained_raw": "1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookIterator:1",
+        "contained_raw": "2"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "iteratorpatterns5.BookIterator:1",
+        "contained_raw": "3"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BookCollection:1",
+      "creator_meth": "BookCollection:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookCollection:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.iteratorpatterns5.BookIterator:1",
+      "creator_meth": "iteratorpatterns5.BookIterator:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createIterator:1",
+      "creator_meth": "createIterator:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookCollection:1",
+        "instance_raw": "iteratorpatterns5.BookIterator:1"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:1",
+      "creator_meth": "hasNext:1",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:2",
+      "creator_meth": "hasNext:2",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:3",
+      "creator_meth": "hasNext:3",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:4",
+      "creator_meth": "hasNext:4",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:5",
+      "creator_meth": "hasNext:5",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:6",
+      "creator_meth": "hasNext:6",
+      "instance_obj": "E",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.hasNext:7",
+      "creator_meth": "hasNext:7",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.BookIterator:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "C.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "iteratorpatterns5.IteratorDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\iteratorpatterns\\Iterator_05\\relations.json"
+}

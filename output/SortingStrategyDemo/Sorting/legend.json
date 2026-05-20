@@ -1,0 +1,42 @@
+{
+  "classes": {
+    "1": "U",
+    "2": "V",
+    "3": "W",
+    "5": "X",
+    "<void>": "Y",
+    "Ljava/lang/invoke/CallSite;.makeSite(Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;Ljava/lang/Class;)": "Z",
+    "Ljava/lang/invoke/InnerClassLambdaMetafactory;.buildCallSite()": "A",
+    "Ljava/lang/invoke/LambdaForm$BMH/705265961;.reinvoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)": "B",
+    "Ljava/lang/invoke/LambdaForm$DMH/991505714;.invokeStatic_L6_L(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)": "C",
+    "Ljava/lang/invoke/LambdaForm$MH/1761061602;.invoke_MT(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)": "D",
+    "Ljava/lang/invoke/LambdaMetafactory;.metafactory(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)": "E",
+    "Ljava/lang/invoke/MethodHandleNatives;.linkCallSiteImpl(Ljava/lang/Class;Ljava/lang/invoke/MethodHandle;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/Object;[Ljava/lang/Object;)": "F",
+    "Ljava/lang/reflect/Constructor;.newInstance([Ljava/lang/Object;)": "G",
+    "Lsortingstrategy/SortingStrategyDemo;.lambda$0([I) <SYNTHETIC>": "H",
+    "Lsun/reflect/DelegatingConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)": "I",
+    "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance([Ljava/lang/Object;)": "J",
+    "Lsun/reflect/NativeConstructorAccessorImpl;.newInstance0(Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)": "K",
+    "SortingStrategyDemo.BubbleSortStrategy": "L",
+    "SortingStrategyDemo.MergeSortStrategy": "M",
+    "SortingStrategyDemo.QuickSortStrategy": "N",
+    "SortingStrategyDemo.SortingStrategyDemo": "O",
+    "sortingstrategy.BubbleSortStrategy": "P",
+    "sortingstrategy.MergeSortStrategy": "Q",
+    "sortingstrategy.QuickSortStrategy": "R",
+    "sortingstrategy.SortContext": "S",
+    "sortingstrategy.SortingStrategyDemo": "T",
+    "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415": "U26"
+  },
+  "interfaces": {
+    "SortStrategy": "∧U27"
+  },
+  "objects": {
+    "sortingstrategy.BubbleSortStrategy:1": "u",
+    "sortingstrategy.SortContext:1": "v",
+    "sortingstrategy.QuickSortStrategy:1": "w",
+    "sortingstrategy.MergeSortStrategy:1": "x",
+    "sortingstrategy.SortingStrategyDemo$$Lambda$1.1590550415:1": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

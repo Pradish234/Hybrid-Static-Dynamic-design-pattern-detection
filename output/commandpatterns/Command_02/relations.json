@@ -1,0 +1,67 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns2.PlayCommand"},
+    {"interface": "Command", "implementation": "commandpatterns2.PauseCommand"},
+    {"interface": "Command", "implementation": "commandpatterns2.StopCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns2.CommandDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns2.CommandDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.AudioPlayer:1", "callee_meth": "AudioPlayer:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "PlayerInvoker:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayCommand:1", "callee_meth": "commandpatterns2.PlayCommand:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "setCommand:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "press:1"},
+    {"caller_obj": "commandpatterns2.PlayerInvoker:1", "caller_meth": "press:1", "callee_obj": "commandpatterns2.PlayCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns2.PlayCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns2.AudioPlayer:1", "callee_meth": "play:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PauseCommand:1", "callee_meth": "commandpatterns2.PauseCommand:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "setCommand:2"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "press:2"},
+    {"caller_obj": "commandpatterns2.PlayerInvoker:1", "caller_meth": "press:2", "callee_obj": "commandpatterns2.PauseCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns2.PauseCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns2.AudioPlayer:1", "callee_meth": "pause:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.StopCommand:1", "callee_meth": "commandpatterns2.StopCommand:1"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "setCommand:3"},
+    {"caller_obj": "commandpatterns2.CommandDemo2", "caller_meth": "main:1", "callee_obj": "commandpatterns2.PlayerInvoker:1", "callee_meth": "press:3"},
+    {"caller_obj": "commandpatterns2.PlayerInvoker:1", "caller_meth": "press:3", "callee_obj": "commandpatterns2.StopCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns2.StopCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns2.AudioPlayer:1", "callee_meth": "stop:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns2.PlayCommand:1", "contained_obj": "commandpatterns2.AudioPlayer:1"},
+    {"container_obj": "commandpatterns2.PlayerInvoker:1", "contained_obj": "commandpatterns2.PlayCommand:1"},
+    {"container_obj": "commandpatterns2.PauseCommand:1", "contained_obj": "commandpatterns2.AudioPlayer:1"},
+    {"container_obj": "commandpatterns2.PlayerInvoker:1", "contained_obj": "commandpatterns2.PauseCommand:1"},
+    {"container_obj": "commandpatterns2.StopCommand:1", "contained_obj": "commandpatterns2.AudioPlayer:1"},
+    {"container_obj": "commandpatterns2.PlayerInvoker:1", "contained_obj": "commandpatterns2.StopCommand:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns2.AudioPlayer:1", "creator_meth": "AudioPlayer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "PlayerInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayCommand:1", "creator_meth": "commandpatterns2.PlayCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "setCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.AudioPlayer:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "press:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PauseCommand:1", "creator_meth": "commandpatterns2.PauseCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "setCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.AudioPlayer:1", "creator_meth": "pause:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PauseCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "press:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.StopCommand:1", "creator_meth": "commandpatterns2.StopCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "setCommand:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.AudioPlayer:1", "creator_meth": "stop:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.StopCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.PlayerInvoker:1", "creator_meth": "press:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns2.CommandDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns2.PlayCommand", "right": "commandpatterns2.StopCommand", "reason": "share_interface:Command"},
+    {"left": "commandpatterns2.PauseCommand", "right": "commandpatterns2.PlayCommand", "reason": "share_interface:Command"},
+    {"left": "commandpatterns2.PauseCommand", "right": "commandpatterns2.StopCommand", "reason": "share_interface:Command"}
+  ]
+}

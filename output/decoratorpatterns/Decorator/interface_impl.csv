@@ -1,0 +1,3 @@
+interface,implementation
+INotifier,decoratorpatterns.BasicNotifier
+INotifier,decoratorpatterns.NotifierDecorator

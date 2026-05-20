@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns1.CommandDemo1": "V",
+    "commandpatterns1.Light": "W",
+    "commandpatterns1.LightOffCommand": "X",
+    "commandpatterns1.LightOnCommand": "Y",
+    "commandpatterns1.RemoteControl": "Z"
+  },
+  "interfaces": {
+    "Command": "∧A"
+  },
+  "objects": {
+    "commandpatterns1.Light:1": "u",
+    "commandpatterns1.RemoteControl:1": "v",
+    "commandpatterns1.LightOnCommand:1": "w",
+    "commandpatterns1.LightOffCommand:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

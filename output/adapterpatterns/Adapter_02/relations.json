@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MediaPlayer", "implementation": "adapterpatterns2.BasicAudioPlayer"},
+    {"interface": "MediaPlayer", "implementation": "adapterpatterns2.VideoToMediaAdapter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "adapterpatterns2.MediaDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "adapterpatterns2.MediaDemo", "callee_meth": "main:1"},
+    {"caller_obj": "adapterpatterns2.MediaDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns2.BasicAudioPlayer:1", "callee_meth": "BasicAudioPlayer:1"},
+    {"caller_obj": "adapterpatterns2.MediaDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns2.BasicAudioPlayer:1", "callee_meth": "play:1"},
+    {"caller_obj": "adapterpatterns2.MediaDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns2.LegacyVideoLibrary:1", "callee_meth": "LegacyVideoLibrary:1"},
+    {"caller_obj": "adapterpatterns2.MediaDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns2.VideoToMediaAdapter:1", "callee_meth": "adapterpatterns2.VideoToMediaAdapter:1"},
+    {"caller_obj": "adapterpatterns2.MediaDemo", "caller_meth": "main:1", "callee_obj": "adapterpatterns2.VideoToMediaAdapter:1", "callee_meth": "play:1"},
+    {"caller_obj": "adapterpatterns2.VideoToMediaAdapter:1", "caller_meth": "play:1", "callee_obj": "adapterpatterns2.LegacyVideoLibrary:1", "callee_meth": "playMp4:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "adapterpatterns2.VideoToMediaAdapter:1", "contained_obj": "adapterpatterns2.LegacyVideoLibrary:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "adapterpatterns2.BasicAudioPlayer:1", "creator_meth": "BasicAudioPlayer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.BasicAudioPlayer:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.LegacyVideoLibrary:1", "creator_meth": "LegacyVideoLibrary:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.VideoToMediaAdapter:1", "creator_meth": "adapterpatterns2.VideoToMediaAdapter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.LegacyVideoLibrary:1", "creator_meth": "playMp4:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.VideoToMediaAdapter:1", "creator_meth": "play:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "adapterpatterns2.MediaDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "adapterpatterns2.BasicAudioPlayer", "right": "adapterpatterns2.VideoToMediaAdapter", "reason": "share_interface:MediaPlayer"}
+  ]
+}

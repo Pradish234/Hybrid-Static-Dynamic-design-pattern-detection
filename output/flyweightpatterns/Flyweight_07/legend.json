@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns7.FireParticle": "V",
+    "flyweightpatterns7.FlyweightDemo7": "W",
+    "flyweightpatterns7.ParticleFactory": "X",
+    "flyweightpatterns7.SmokeParticle": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "ParticleType": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns7.ParticleFactory:1": "u",
+    "flyweightpatterns7.SmokeParticle:1": "v",
+    "flyweightpatterns7.FireParticle:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

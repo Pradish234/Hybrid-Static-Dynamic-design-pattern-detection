@@ -1,0 +1,456 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns2.CommandDemo2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.AudioPlayer:1",
+      "callee_meth": "AudioPlayer:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.PlayerInvoker:1",
+      "callee_meth": "PlayerInvoker:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns2.PlayCommand:1",
+      "callee_meth": "commandpatterns2.PlayCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:1",
+      "callee_meth": "setCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.press:1",
+      "callee_meth": "press:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.press:1",
+      "caller_meth": "press:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.PlayerInvoker:1",
+        "callee_obj_raw": "commandpatterns2.PlayCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.play:1",
+      "callee_meth": "play:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.PlayCommand:1",
+        "callee_obj_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns2.PauseCommand:1",
+      "callee_meth": "commandpatterns2.PauseCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PauseCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:2",
+      "callee_meth": "setCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.press:2",
+      "callee_meth": "press:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.press:2",
+      "caller_meth": "press:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.PlayerInvoker:1",
+        "callee_obj_raw": "commandpatterns2.PauseCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.pause:1",
+      "callee_meth": "pause:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.PauseCommand:1",
+        "callee_obj_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.commandpatterns2.StopCommand:1",
+      "callee_meth": "commandpatterns2.StopCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.StopCommand:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setCommand:3",
+      "callee_meth": "setCommand:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.press:3",
+      "callee_meth": "press:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.CommandDemo2",
+        "callee_obj_raw": "commandpatterns2.PlayerInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.press:3",
+      "caller_meth": "press:3",
+      "callee_obj": "y.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.PlayerInvoker:1",
+        "callee_obj_raw": "commandpatterns2.StopCommand:1"
+      }
+    },
+    {
+      "caller_obj": "y.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.stop:1",
+      "callee_meth": "stop:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns2.StopCommand:1",
+        "callee_obj_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns2.PlayCommand:1",
+        "contained_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "commandpatterns2.PlayerInvoker:1",
+        "contained_raw": "commandpatterns2.PlayCommand:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns2.PauseCommand:1",
+        "contained_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "commandpatterns2.PlayerInvoker:1",
+        "contained_raw": "commandpatterns2.PauseCommand:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns2.StopCommand:1",
+        "contained_raw": "commandpatterns2.AudioPlayer:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "commandpatterns2.PlayerInvoker:1",
+        "contained_raw": "commandpatterns2.StopCommand:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.AudioPlayer:1",
+      "creator_meth": "AudioPlayer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.AudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.PlayerInvoker:1",
+      "creator_meth": "PlayerInvoker:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns2.PlayCommand:1",
+      "creator_meth": "commandpatterns2.PlayCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:1",
+      "creator_meth": "setCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.play:1",
+      "creator_meth": "play:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.AudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.press:1",
+      "creator_meth": "press:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns2.PauseCommand:1",
+      "creator_meth": "commandpatterns2.PauseCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PauseCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:2",
+      "creator_meth": "setCommand:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.pause:1",
+      "creator_meth": "pause:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.AudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PauseCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.press:2",
+      "creator_meth": "press:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.commandpatterns2.StopCommand:1",
+      "creator_meth": "commandpatterns2.StopCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.StopCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCommand:3",
+      "creator_meth": "setCommand:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.stop:1",
+      "creator_meth": "stop:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.AudioPlayer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.StopCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.press:3",
+      "creator_meth": "press:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.PlayerInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns2.CommandDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "A",
+      "reason": "share_interface:Command"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Command"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_02\\relations.json"
+}

@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns5.FileReaderProxy:1,proxypatterns5.FileReaderProxy:1,<void>,1
+proxypatterns5.RealFileReader:1,proxypatterns5.RealFileReader:1,<void>,1
+proxypatterns5.RealFileReader:1,read:1,<void>,1
+proxypatterns5.FileReaderProxy:1,read:1,<void>,1
+proxypatterns5.RealFileReader:1,read:2,<void>,1
+proxypatterns5.FileReaderProxy:1,read:2,<void>,1
+proxypatterns5.ProxyDemo5,main:1,<void>,1

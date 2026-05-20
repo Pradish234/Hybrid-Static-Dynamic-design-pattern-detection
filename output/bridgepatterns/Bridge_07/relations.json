@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+    {"parent": "FileUploader", "child": "bridgepatterns7.ImageUploader"}
+  ],
+  "interface_implementation": [
+    {"interface": "Storage", "implementation": "bridgepatterns7.CloudStorage"},
+    {"interface": "Storage", "implementation": "bridgepatterns7.DiskStorage"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns7.UploadDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns7.UploadDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.DiskStorage:1", "callee_meth": "DiskStorage:1"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.ImageUploader:1", "callee_meth": "bridgepatterns7.ImageUploader:1"},
+    {"caller_obj": "bridgepatterns7.ImageUploader:1", "caller_meth": "bridgepatterns7.ImageUploader:1", "callee_obj": "bridgepatterns7.FileUploader:1", "callee_meth": "bridgepatterns7.FileUploader:1"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.ImageUploader:1", "callee_meth": "upload:1"},
+    {"caller_obj": "bridgepatterns7.ImageUploader:1", "caller_meth": "upload:1", "callee_obj": "bridgepatterns7.DiskStorage:1", "callee_meth": "store:1"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.CloudStorage:1", "callee_meth": "CloudStorage:1"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.ImageUploader:2", "callee_meth": "bridgepatterns7.ImageUploader:2"},
+    {"caller_obj": "bridgepatterns7.ImageUploader:2", "caller_meth": "bridgepatterns7.ImageUploader:2", "callee_obj": "bridgepatterns7.FileUploader:2", "callee_meth": "bridgepatterns7.FileUploader:2"},
+    {"caller_obj": "bridgepatterns7.UploadDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns7.ImageUploader:2", "callee_meth": "upload:2"},
+    {"caller_obj": "bridgepatterns7.ImageUploader:2", "caller_meth": "upload:2", "callee_obj": "bridgepatterns7.CloudStorage:1", "callee_meth": "store:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns7.FileUploader:1", "contained_obj": "bridgepatterns7.DiskStorage:1"},
+    {"container_obj": "bridgepatterns7.FileUploader:2", "contained_obj": "bridgepatterns7.CloudStorage:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns7.DiskStorage:1", "creator_meth": "DiskStorage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.FileUploader:1", "creator_meth": "bridgepatterns7.FileUploader:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.ImageUploader:1", "creator_meth": "bridgepatterns7.ImageUploader:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.DiskStorage:1", "creator_meth": "store:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.ImageUploader:1", "creator_meth": "upload:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.CloudStorage:1", "creator_meth": "CloudStorage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.FileUploader:2", "creator_meth": "bridgepatterns7.FileUploader:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.ImageUploader:2", "creator_meth": "bridgepatterns7.ImageUploader:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.CloudStorage:1", "creator_meth": "store:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.ImageUploader:2", "creator_meth": "upload:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns7.UploadDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns7.CloudStorage", "right": "bridgepatterns7.DiskStorage", "reason": "share_interface:Storage"}
+  ]
+}

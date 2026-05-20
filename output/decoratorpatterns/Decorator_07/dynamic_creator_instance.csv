@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns7.PlainText:1,decoratorpatterns7.PlainText:1,<void>,1
+decoratorpatterns7.TextDecorator:1,decoratorpatterns7.TextDecorator:1,<void>,1
+decoratorpatterns7.UnderlineDecorator:1,decoratorpatterns7.UnderlineDecorator:1,<void>,1
+decoratorpatterns7.TextDecorator:2,decoratorpatterns7.TextDecorator:2,<void>,1
+decoratorpatterns7.BoldDecorator:1,decoratorpatterns7.BoldDecorator:1,<void>,1
+decoratorpatterns7.DecoratorDemo7,main:1,<void>,1

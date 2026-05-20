@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "FileUploader": "V",
+    "bridgepatterns7.CloudStorage": "W",
+    "bridgepatterns7.DiskStorage": "X",
+    "bridgepatterns7.FileUploader": "Y",
+    "bridgepatterns7.ImageUploader": "Z",
+    "bridgepatterns7.UploadDemo": "A"
+  },
+  "interfaces": {
+    "Storage": "∧B"
+  },
+  "objects": {
+    "bridgepatterns7.DiskStorage:1": "u",
+    "bridgepatterns7.ImageUploader:1": "v",
+    "bridgepatterns7.FileUploader:1": "w",
+    "bridgepatterns7.CloudStorage:1": "x",
+    "bridgepatterns7.ImageUploader:2": "y",
+    "bridgepatterns7.FileUploader:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

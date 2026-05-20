@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns3.FlyweightDemo3,main:1
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.TreeFactory:1,TreeFactory:1
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.TreeFactory:1,getTree:1
+flyweightpatterns3.TreeFactory:1,getTree:1,flyweightpatterns3.PineTree:1,PineTree:1
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.TreeFactory:1,getTree:2
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.TreeFactory:1,getTree:3
+flyweightpatterns3.TreeFactory:1,getTree:3,flyweightpatterns3.OakTree:1,OakTree:1
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.PineTree:1,draw:1
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.PineTree:1,draw:2
+flyweightpatterns3.FlyweightDemo3,main:1,flyweightpatterns3.OakTree:1,draw:1

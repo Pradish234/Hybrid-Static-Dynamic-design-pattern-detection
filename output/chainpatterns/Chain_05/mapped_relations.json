@@ -1,0 +1,568 @@
+{
+  "parent_child": [
+    {
+      "parent": "Y",
+      "child": "E"
+    },
+    {
+      "parent": "Y",
+      "child": "B"
+    },
+    {
+      "parent": "Y",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "chainpatterns5.ChainDemo5"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Supervisor:1",
+      "callee_meth": "Supervisor:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.Supervisor:1"
+      }
+    },
+    {
+      "caller_obj": "u.Supervisor:1",
+      "caller_meth": "Supervisor:1",
+      "callee_obj": "v.PurchaseApprover:1",
+      "callee_meth": "PurchaseApprover:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.Supervisor:1",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.DepartmentHead:1",
+      "callee_meth": "DepartmentHead:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.DepartmentHead:1"
+      }
+    },
+    {
+      "caller_obj": "w.DepartmentHead:1",
+      "caller_meth": "DepartmentHead:1",
+      "callee_obj": "x.PurchaseApprover:2",
+      "callee_meth": "PurchaseApprover:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.DepartmentHead:1",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.CEO:1",
+      "callee_meth": "CEO:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.CEO:1"
+      }
+    },
+    {
+      "caller_obj": "y.CEO:1",
+      "caller_meth": "CEO:1",
+      "callee_obj": "z.PurchaseApprover:3",
+      "callee_meth": "PurchaseApprover:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.CEO:1",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:3"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setNext:1",
+      "callee_meth": "setNext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.setNext:2",
+      "callee_meth": "setNext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.chainpatterns5.PurchaseRequest:1",
+      "callee_meth": "chainpatterns5.PurchaseRequest:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseRequest:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.approve:1",
+      "callee_meth": "approve:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:1"
+      }
+    },
+    {
+      "caller_obj": "v.approve:1",
+      "caller_meth": "approve:1",
+      "callee_obj": "u.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:1",
+        "callee_obj_raw": "chainpatterns5.Supervisor:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "b.chainpatterns5.PurchaseRequest:2",
+      "callee_meth": "chainpatterns5.PurchaseRequest:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseRequest:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.approve:2",
+      "callee_meth": "approve:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:1"
+      }
+    },
+    {
+      "caller_obj": "v.approve:2",
+      "caller_meth": "approve:2",
+      "callee_obj": "u.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:1",
+        "callee_obj_raw": "chainpatterns5.Supervisor:1"
+      }
+    },
+    {
+      "caller_obj": "v.approve:2",
+      "caller_meth": "approve:2",
+      "callee_obj": "x.approve:3",
+      "callee_meth": "approve:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:1",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:2"
+      }
+    },
+    {
+      "caller_obj": "x.approve:3",
+      "caller_meth": "approve:3",
+      "callee_obj": "w.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:2",
+        "callee_obj_raw": "chainpatterns5.DepartmentHead:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "c.chainpatterns5.PurchaseRequest:3",
+      "callee_meth": "chainpatterns5.PurchaseRequest:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseRequest:3"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.approve:4",
+      "callee_meth": "approve:4",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.ChainDemo5",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:1"
+      }
+    },
+    {
+      "caller_obj": "v.approve:4",
+      "caller_meth": "approve:4",
+      "callee_obj": "u.process:3",
+      "callee_meth": "process:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:1",
+        "callee_obj_raw": "chainpatterns5.Supervisor:1"
+      }
+    },
+    {
+      "caller_obj": "v.approve:4",
+      "caller_meth": "approve:4",
+      "callee_obj": "x.approve:5",
+      "callee_meth": "approve:5",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:1",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:2"
+      }
+    },
+    {
+      "caller_obj": "x.approve:5",
+      "caller_meth": "approve:5",
+      "callee_obj": "w.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:2",
+        "callee_obj_raw": "chainpatterns5.DepartmentHead:1"
+      }
+    },
+    {
+      "caller_obj": "x.approve:5",
+      "caller_meth": "approve:5",
+      "callee_obj": "z.approve:6",
+      "callee_meth": "approve:6",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:2",
+        "callee_obj_raw": "chainpatterns5.PurchaseApprover:3"
+      }
+    },
+    {
+      "caller_obj": "z.approve:6",
+      "caller_meth": "approve:6",
+      "callee_obj": "y.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns5.PurchaseApprover:3",
+        "callee_obj_raw": "chainpatterns5.CEO:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "chainpatterns5.PurchaseApprover:1",
+        "contained_raw": "chainpatterns5.DepartmentHead:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "chainpatterns5.PurchaseApprover:2",
+        "contained_raw": "chainpatterns5.CEO:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "chainpatterns5.PurchaseRequest:1",
+        "contained_raw": "300.0"
+      }
+    },
+    {
+      "container_obj": "b",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "chainpatterns5.PurchaseRequest:2",
+        "contained_raw": "3200.0"
+      }
+    },
+    {
+      "container_obj": "c",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "chainpatterns5.PurchaseRequest:3",
+        "contained_raw": "12000.0"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.PurchaseApprover:1",
+      "creator_meth": "PurchaseApprover:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.Supervisor:1",
+      "creator_meth": "Supervisor:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.Supervisor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.PurchaseApprover:2",
+      "creator_meth": "PurchaseApprover:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.DepartmentHead:1",
+      "creator_meth": "DepartmentHead:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.DepartmentHead:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.PurchaseApprover:3",
+      "creator_meth": "PurchaseApprover:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.CEO:1",
+      "creator_meth": "CEO:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.CEO:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setNext:1",
+      "creator_meth": "setNext:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.setNext:2",
+      "creator_meth": "setNext:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.chainpatterns5.PurchaseRequest:1",
+      "creator_meth": "chainpatterns5.PurchaseRequest:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseRequest:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.Supervisor:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.approve:1",
+      "creator_meth": "approve:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.chainpatterns5.PurchaseRequest:2",
+      "creator_meth": "chainpatterns5.PurchaseRequest:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseRequest:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.Supervisor:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.DepartmentHead:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "x.approve:3",
+      "creator_meth": "approve:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.approve:2",
+      "creator_meth": "approve:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "c.chainpatterns5.PurchaseRequest:3",
+      "creator_meth": "chainpatterns5.PurchaseRequest:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseRequest:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:3",
+      "creator_meth": "process:3",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.Supervisor:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "F",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.DepartmentHead:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "y.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "G",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.CEO:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "z.approve:6",
+      "creator_meth": "approve:6",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.approve:5",
+      "creator_meth": "approve:5",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.approve:4",
+      "creator_meth": "approve:4",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.PurchaseApprover:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns5.ChainDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "E",
+      "reason": "share_super:PurchaseApprover"
+    },
+    {
+      "left": "Z",
+      "right": "B",
+      "reason": "share_super:PurchaseApprover"
+    },
+    {
+      "left": "B",
+      "right": "E",
+      "reason": "share_super:PurchaseApprover"
+    }
+  ],
+  "_source_file": "output\\chainpatterns\\Chain_05\\relations.json"
+}

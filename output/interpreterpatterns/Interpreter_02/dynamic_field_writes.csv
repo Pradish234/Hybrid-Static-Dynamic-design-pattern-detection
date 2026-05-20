@@ -1,0 +1,6 @@
+container_obj,contained_obj
+interpreterpatterns2.OrExpression:1,interpreterpatterns2.BoolVariable:1
+interpreterpatterns2.OrExpression:1,interpreterpatterns2.BoolVariable:2
+interpreterpatterns2.BoolConstant:1,true
+interpreterpatterns2.AndExpression:1,interpreterpatterns2.BoolVariable:3
+interpreterpatterns2.AndExpression:1,interpreterpatterns2.BoolConstant:1

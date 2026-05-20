@@ -1,0 +1,299 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns3.BuilderDemo3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.GamingComputerBuilder:1",
+      "callee_meth": "GamingComputerBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.BuilderDemo3",
+        "callee_obj_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.GamingComputerBuilder:1",
+      "caller_meth": "GamingComputerBuilder:1",
+      "callee_obj": "v.Computer:1",
+      "callee_meth": "Computer:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "callee_obj_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns3.ComputerDirector:1",
+      "callee_meth": "builderpatterns3.ComputerDirector:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.BuilderDemo3",
+        "callee_obj_raw": "builderpatterns3.ComputerDirector:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.assembleComputer:1",
+      "callee_meth": "assembleComputer:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.BuilderDemo3",
+        "callee_obj_raw": "builderpatterns3.ComputerDirector:1"
+      }
+    },
+    {
+      "caller_obj": "w.assembleComputer:1",
+      "caller_meth": "assembleComputer:1",
+      "callee_obj": "u.buildCpu:1",
+      "callee_meth": "buildCpu:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.ComputerDirector:1",
+        "callee_obj_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildCpu:1",
+      "caller_meth": "buildCpu:1",
+      "callee_obj": "v.setCpu:1",
+      "callee_meth": "setCpu:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "callee_obj_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "caller_obj": "w.assembleComputer:1",
+      "caller_meth": "assembleComputer:1",
+      "callee_obj": "u.buildRam:1",
+      "callee_meth": "buildRam:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.ComputerDirector:1",
+        "callee_obj_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildRam:1",
+      "caller_meth": "buildRam:1",
+      "callee_obj": "v.setRam:1",
+      "callee_meth": "setRam:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "callee_obj_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "caller_obj": "w.assembleComputer:1",
+      "caller_meth": "assembleComputer:1",
+      "callee_obj": "u.buildStorage:1",
+      "callee_meth": "buildStorage:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.ComputerDirector:1",
+        "callee_obj_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildStorage:1",
+      "caller_meth": "buildStorage:1",
+      "callee_obj": "v.setStorage:1",
+      "callee_meth": "setStorage:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "callee_obj_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.BuilderDemo3",
+        "callee_obj_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.printConfig:1",
+      "callee_meth": "printConfig:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns3.BuilderDemo3",
+        "callee_obj_raw": "builderpatterns3.Computer:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "contained_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns3.ComputerDirector:1",
+        "contained_raw": "builderpatterns3.GamingComputerBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Computer:1",
+      "creator_meth": "Computer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.Computer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.GamingComputerBuilder:1",
+      "creator_meth": "GamingComputerBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns3.ComputerDirector:1",
+      "creator_meth": "builderpatterns3.ComputerDirector:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.ComputerDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setCpu:1",
+      "creator_meth": "setCpu:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.Computer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildCpu:1",
+      "creator_meth": "buildCpu:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setRam:1",
+      "creator_meth": "setRam:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.Computer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildRam:1",
+      "creator_meth": "buildRam:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStorage:1",
+      "creator_meth": "setStorage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.Computer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildStorage:1",
+      "creator_meth": "buildStorage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.assembleComputer:1",
+      "creator_meth": "assembleComputer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.ComputerDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.GamingComputerBuilder:1",
+        "instance_raw": "builderpatterns3.Computer:1"
+      }
+    },
+    {
+      "creator_obj": "v.printConfig:1",
+      "creator_meth": "printConfig:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.Computer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns3.BuilderDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_03\\relations.json"
+}

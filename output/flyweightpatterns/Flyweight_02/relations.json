@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Icon", "implementation": "flyweightpatterns2.SaveIcon"},
+    {"interface": "Icon", "implementation": "flyweightpatterns2.OpenIcon"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns2.FlyweightDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns2.FlyweightDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.IconFactory:1", "callee_meth": "IconFactory:1"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.IconFactory:1", "callee_meth": "getIcon:1"},
+    {"caller_obj": "flyweightpatterns2.IconFactory:1", "caller_meth": "getIcon:1", "callee_obj": "flyweightpatterns2.SaveIcon:1", "callee_meth": "SaveIcon:1"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.IconFactory:1", "callee_meth": "getIcon:2"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.IconFactory:1", "callee_meth": "getIcon:3"},
+    {"caller_obj": "flyweightpatterns2.IconFactory:1", "caller_meth": "getIcon:3", "callee_obj": "flyweightpatterns2.OpenIcon:1", "callee_meth": "OpenIcon:1"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.SaveIcon:1", "callee_meth": "render:1"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.SaveIcon:1", "callee_meth": "render:2"},
+    {"caller_obj": "flyweightpatterns2.FlyweightDemo2", "caller_meth": "main:1", "callee_obj": "flyweightpatterns2.OpenIcon:1", "callee_meth": "render:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns2.IconFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns2.IconFactory:1", "creator_meth": "IconFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.SaveIcon:1", "creator_meth": "SaveIcon:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.IconFactory:1", "creator_meth": "getIcon:1", "instance_obj": "flyweightpatterns2.SaveIcon:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.IconFactory:1", "creator_meth": "getIcon:2", "instance_obj": "flyweightpatterns2.SaveIcon:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.OpenIcon:1", "creator_meth": "OpenIcon:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.IconFactory:1", "creator_meth": "getIcon:3", "instance_obj": "flyweightpatterns2.OpenIcon:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.SaveIcon:1", "creator_meth": "render:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.SaveIcon:1", "creator_meth": "render:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.OpenIcon:1", "creator_meth": "render:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns2.FlyweightDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns2.OpenIcon", "right": "flyweightpatterns2.SaveIcon", "reason": "share_interface:Icon"}
+  ]
+}

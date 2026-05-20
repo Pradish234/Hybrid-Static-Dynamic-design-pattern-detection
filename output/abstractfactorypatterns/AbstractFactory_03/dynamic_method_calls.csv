@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns3.ThemeDemo,main:1
+abstractfactorypatterns3.ThemeDemo,main:1,abstractfactorypatterns3.DarkThemeFactory:1,DarkThemeFactory:1
+abstractfactorypatterns3.ThemeDemo,main:1,abstractfactorypatterns3.ThemeDemo,showUI:1
+abstractfactorypatterns3.ThemeDemo,showUI:1,abstractfactorypatterns3.DarkThemeFactory:1,createButton:1
+abstractfactorypatterns3.DarkThemeFactory:1,createButton:1,abstractfactorypatterns3.DarkButton:1,DarkButton:1
+abstractfactorypatterns3.ThemeDemo,showUI:1,abstractfactorypatterns3.DarkThemeFactory:1,createPanel:1
+abstractfactorypatterns3.DarkThemeFactory:1,createPanel:1,abstractfactorypatterns3.DarkPanel:1,DarkPanel:1
+abstractfactorypatterns3.ThemeDemo,showUI:1,abstractfactorypatterns3.DarkPanel:1,show:1
+abstractfactorypatterns3.ThemeDemo,showUI:1,abstractfactorypatterns3.DarkButton:1,render:1

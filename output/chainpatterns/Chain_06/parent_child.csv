@@ -1,0 +1,4 @@
+parent,child
+EmailFilter,chainpatterns6.KeywordFilter
+EmailFilter,chainpatterns6.LinkFilter
+EmailFilter,chainpatterns6.DefaultInbox

@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns5.BrushFactory": "V",
+    "flyweightpatterns5.FlyweightDemo5": "W",
+    "flyweightpatterns5.ThickBrush": "X",
+    "flyweightpatterns5.ThinBrush": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "Brush": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns5.BrushFactory:1": "u",
+    "flyweightpatterns5.ThickBrush:1": "v",
+    "flyweightpatterns5.ThinBrush:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

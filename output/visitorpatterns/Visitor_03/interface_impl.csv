@@ -1,0 +1,4 @@
+interface,implementation
+ItemElement,visitorpatterns3.Electronics
+ItemElement,visitorpatterns3.Grocery
+ShoppingCartVisitor,visitorpatterns3.InvoiceVisitor

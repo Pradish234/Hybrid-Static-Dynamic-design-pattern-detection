@@ -1,0 +1,242 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns5.FlyweightDemo5"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BrushFactory:1",
+      "callee_meth": "BrushFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.BrushFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getBrush:1",
+      "callee_meth": "getBrush:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.BrushFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getBrush:1",
+      "caller_meth": "getBrush:1",
+      "callee_obj": "v.flyweightpatterns5.ThickBrush:1",
+      "callee_meth": "flyweightpatterns5.ThickBrush:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.BrushFactory:1",
+        "callee_obj_raw": "flyweightpatterns5.ThickBrush:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getBrush:2",
+      "callee_meth": "getBrush:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.BrushFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getBrush:3",
+      "callee_meth": "getBrush:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.BrushFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getBrush:3",
+      "caller_meth": "getBrush:3",
+      "callee_obj": "w.flyweightpatterns5.ThinBrush:1",
+      "callee_meth": "flyweightpatterns5.ThinBrush:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.BrushFactory:1",
+        "callee_obj_raw": "flyweightpatterns5.ThinBrush:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.paint:1",
+      "callee_meth": "paint:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.ThickBrush:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.paint:2",
+      "callee_meth": "paint:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.ThickBrush:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.paint:1",
+      "callee_meth": "paint:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns5.FlyweightDemo5",
+        "callee_obj_raw": "flyweightpatterns5.ThinBrush:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns5.BrushFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BrushFactory:1",
+      "creator_meth": "BrushFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.BrushFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.flyweightpatterns5.ThickBrush:1",
+      "creator_meth": "flyweightpatterns5.ThickBrush:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.ThickBrush:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getBrush:1",
+      "creator_meth": "getBrush:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.BrushFactory:1",
+        "instance_raw": "flyweightpatterns5.ThickBrush:1"
+      }
+    },
+    {
+      "creator_obj": "u.getBrush:2",
+      "creator_meth": "getBrush:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.BrushFactory:1",
+        "instance_raw": "flyweightpatterns5.ThickBrush:1"
+      }
+    },
+    {
+      "creator_obj": "w.flyweightpatterns5.ThinBrush:1",
+      "creator_meth": "flyweightpatterns5.ThinBrush:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.ThinBrush:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getBrush:3",
+      "creator_meth": "getBrush:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.BrushFactory:1",
+        "instance_raw": "flyweightpatterns5.ThinBrush:1"
+      }
+    },
+    {
+      "creator_obj": "v.paint:1",
+      "creator_meth": "paint:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.ThickBrush:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.paint:2",
+      "creator_meth": "paint:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.ThickBrush:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.paint:1",
+      "creator_meth": "paint:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.ThinBrush:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns5.FlyweightDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Brush"
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_05\\relations.json"
+}

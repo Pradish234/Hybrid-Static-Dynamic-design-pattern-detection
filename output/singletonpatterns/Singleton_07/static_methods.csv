@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns7.SettingsSingleton,getInstance
+singletonpatterns7.SingletonDemo7,main

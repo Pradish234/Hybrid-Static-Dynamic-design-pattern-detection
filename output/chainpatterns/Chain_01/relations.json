@@ -1,0 +1,69 @@
+{
+  "parent_child": [
+    {"parent": "SupportHandler", "child": "chainpatterns1.BasicSupport"},
+    {"parent": "SupportHandler", "child": "chainpatterns1.AdvancedSupport"},
+    {"parent": "SupportHandler", "child": "chainpatterns1.ManagerSupport"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns1.ChainDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns1.ChainDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.BasicSupport:1", "callee_meth": "BasicSupport:1"},
+    {"caller_obj": "chainpatterns1.BasicSupport:1", "caller_meth": "BasicSupport:1", "callee_obj": "chainpatterns1.SupportHandler:1", "callee_meth": "SupportHandler:1"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.AdvancedSupport:1", "callee_meth": "AdvancedSupport:1"},
+    {"caller_obj": "chainpatterns1.AdvancedSupport:1", "caller_meth": "AdvancedSupport:1", "callee_obj": "chainpatterns1.SupportHandler:2", "callee_meth": "SupportHandler:2"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.ManagerSupport:1", "callee_meth": "ManagerSupport:1"},
+    {"caller_obj": "chainpatterns1.ManagerSupport:1", "caller_meth": "ManagerSupport:1", "callee_obj": "chainpatterns1.SupportHandler:3", "callee_meth": "SupportHandler:3"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.SupportHandler:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.SupportHandler:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.SupportHandler:1", "callee_meth": "handle:1"},
+    {"caller_obj": "chainpatterns1.SupportHandler:1", "caller_meth": "handle:1", "callee_obj": "chainpatterns1.BasicSupport:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.SupportHandler:1", "callee_meth": "handle:2"},
+    {"caller_obj": "chainpatterns1.SupportHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns1.BasicSupport:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns1.SupportHandler:1", "caller_meth": "handle:2", "callee_obj": "chainpatterns1.SupportHandler:2", "callee_meth": "handle:3"},
+    {"caller_obj": "chainpatterns1.SupportHandler:2", "caller_meth": "handle:3", "callee_obj": "chainpatterns1.AdvancedSupport:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns1.ChainDemo1", "caller_meth": "main:1", "callee_obj": "chainpatterns1.SupportHandler:1", "callee_meth": "handle:4"},
+    {"caller_obj": "chainpatterns1.SupportHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns1.BasicSupport:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns1.SupportHandler:1", "caller_meth": "handle:4", "callee_obj": "chainpatterns1.SupportHandler:2", "callee_meth": "handle:5"},
+    {"caller_obj": "chainpatterns1.SupportHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns1.AdvancedSupport:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns1.SupportHandler:2", "caller_meth": "handle:5", "callee_obj": "chainpatterns1.SupportHandler:3", "callee_meth": "handle:6"},
+    {"caller_obj": "chainpatterns1.SupportHandler:3", "caller_meth": "handle:6", "callee_obj": "chainpatterns1.ManagerSupport:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns1.SupportHandler:1", "contained_obj": "chainpatterns1.AdvancedSupport:1"},
+    {"container_obj": "chainpatterns1.SupportHandler:2", "contained_obj": "chainpatterns1.ManagerSupport:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns1.SupportHandler:1", "creator_meth": "SupportHandler:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.BasicSupport:1", "creator_meth": "BasicSupport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:2", "creator_meth": "SupportHandler:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.AdvancedSupport:1", "creator_meth": "AdvancedSupport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:3", "creator_meth": "SupportHandler:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.ManagerSupport:1", "creator_meth": "ManagerSupport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.BasicSupport:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:1", "creator_meth": "handle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.BasicSupport:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.AdvancedSupport:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:2", "creator_meth": "handle:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:1", "creator_meth": "handle:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.BasicSupport:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.AdvancedSupport:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.ManagerSupport:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:3", "creator_meth": "handle:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:2", "creator_meth": "handle:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.SupportHandler:1", "creator_meth": "handle:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns1.ChainDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns1.AdvancedSupport", "right": "chainpatterns1.ManagerSupport", "reason": "share_super:SupportHandler"},
+    {"left": "chainpatterns1.BasicSupport", "right": "chainpatterns1.ManagerSupport", "reason": "share_super:SupportHandler"},
+    {"left": "chainpatterns1.AdvancedSupport", "right": "chainpatterns1.BasicSupport", "reason": "share_super:SupportHandler"}
+  ]
+}

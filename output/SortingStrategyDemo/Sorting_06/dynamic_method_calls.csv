@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo6.SortingStrategyDemo6,main:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.ConsoleLogStrategy:1,ConsoleLogStrategy:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.LoggerContext:1,SortingStrategyDemo6.LoggerContext:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.LoggerContext:1,logMessage:1
+SortingStrategyDemo6.LoggerContext:1,logMessage:1,SortingStrategyDemo6.ConsoleLogStrategy:1,log:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.FileLogStrategy:1,FileLogStrategy:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.LoggerContext:1,setStrategy:1
+SortingStrategyDemo6.SortingStrategyDemo6,main:1,SortingStrategyDemo6.LoggerContext:1,logMessage:2
+SortingStrategyDemo6.LoggerContext:1,logMessage:2,SortingStrategyDemo6.FileLogStrategy:1,log:1

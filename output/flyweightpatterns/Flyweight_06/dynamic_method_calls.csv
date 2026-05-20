@@ -1,0 +1,11 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,flyweightpatterns6.FlyweightDemo6,main:1
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.CardFactory:1,CardFactory:1
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.CardFactory:1,getCard:1
+flyweightpatterns6.CardFactory:1,getCard:1,flyweightpatterns6.SuitCard:1,flyweightpatterns6.SuitCard:1
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.CardFactory:1,getCard:2
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.CardFactory:1,getCard:3
+flyweightpatterns6.CardFactory:1,getCard:3,flyweightpatterns6.SuitCard:2,flyweightpatterns6.SuitCard:2
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.SuitCard:1,show:1
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.SuitCard:1,show:2
+flyweightpatterns6.FlyweightDemo6,main:1,flyweightpatterns6.SuitCard:2,show:3

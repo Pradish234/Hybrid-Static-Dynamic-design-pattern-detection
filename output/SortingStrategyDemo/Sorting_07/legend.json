@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "900.0": "U",
+    "<void>": "V",
+    "SortingStrategyDemo7.BillingContext": "W",
+    "SortingStrategyDemo7.FlatDiscountStrategy": "X",
+    "SortingStrategyDemo7.PercentageDiscountStrategy": "Y",
+    "SortingStrategyDemo7.SortingStrategyDemo7": "Z"
+  },
+  "interfaces": {
+    "DiscountStrategy": "∧A"
+  },
+  "objects": {
+    "SortingStrategyDemo7.PercentageDiscountStrategy:1": "u",
+    "SortingStrategyDemo7.BillingContext:1": "v",
+    "SortingStrategyDemo7.FlatDiscountStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns6.SessionContext:1,statepatterns6.LoggedOutState:1
+statepatterns6.SessionContext:1,statepatterns6.LoggedInState:1
+statepatterns6.SessionContext:1,statepatterns6.LoggedOutState:2

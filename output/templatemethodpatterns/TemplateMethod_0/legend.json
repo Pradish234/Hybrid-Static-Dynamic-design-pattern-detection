@@ -1,0 +1,17 @@
+{
+  "classes": {
+    "<void>": "U",
+    "templatemethodpatterns2.Beverage": "V",
+    "templatemethodpatterns2.Coffee": "W",
+    "templatemethodpatterns2.Tea": "X",
+    "templatemethodpatterns2.TemplateDemo2": "Y"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns2.Tea:1": "u",
+    "templatemethodpatterns2.Beverage:1": "v",
+    "templatemethodpatterns2.Coffee:1": "w",
+    "templatemethodpatterns2.Beverage:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

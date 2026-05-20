@@ -1,0 +1,242 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns7.FlyweightDemo7"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ParticleFactory:1",
+      "callee_meth": "ParticleFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.ParticleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getParticle:1",
+      "callee_meth": "getParticle:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.ParticleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getParticle:1",
+      "caller_meth": "getParticle:1",
+      "callee_obj": "v.SmokeParticle:1",
+      "callee_meth": "SmokeParticle:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.ParticleFactory:1",
+        "callee_obj_raw": "flyweightpatterns7.SmokeParticle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getParticle:2",
+      "callee_meth": "getParticle:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.ParticleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getParticle:3",
+      "callee_meth": "getParticle:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.ParticleFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getParticle:3",
+      "caller_meth": "getParticle:3",
+      "callee_obj": "w.FireParticle:1",
+      "callee_meth": "FireParticle:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.ParticleFactory:1",
+        "callee_obj_raw": "flyweightpatterns7.FireParticle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.SmokeParticle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.SmokeParticle:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns7.FlyweightDemo7",
+        "callee_obj_raw": "flyweightpatterns7.FireParticle:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns7.ParticleFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ParticleFactory:1",
+      "creator_meth": "ParticleFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.ParticleFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SmokeParticle:1",
+      "creator_meth": "SmokeParticle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.SmokeParticle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getParticle:1",
+      "creator_meth": "getParticle:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.ParticleFactory:1",
+        "instance_raw": "flyweightpatterns7.SmokeParticle:1"
+      }
+    },
+    {
+      "creator_obj": "u.getParticle:2",
+      "creator_meth": "getParticle:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.ParticleFactory:1",
+        "instance_raw": "flyweightpatterns7.SmokeParticle:1"
+      }
+    },
+    {
+      "creator_obj": "w.FireParticle:1",
+      "creator_meth": "FireParticle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.FireParticle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getParticle:3",
+      "creator_meth": "getParticle:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.ParticleFactory:1",
+        "instance_raw": "flyweightpatterns7.FireParticle:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.SmokeParticle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.SmokeParticle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.FireParticle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns7.FlyweightDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:ParticleType"
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_07\\relations.json"
+}

@@ -1,0 +1,275 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns8.PaymentDemo"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.StripeGateway:1",
+      "callee_meth": "StripeGateway:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.StripeGateway:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns8.OnlinePayment:1",
+      "callee_meth": "bridgepatterns8.OnlinePayment:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.OnlinePayment:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns8.OnlinePayment:1",
+      "caller_meth": "bridgepatterns8.OnlinePayment:1",
+      "callee_obj": "w.bridgepatterns8.Payment:1",
+      "callee_meth": "bridgepatterns8.Payment:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.OnlinePayment:1",
+        "callee_obj_raw": "bridgepatterns8.Payment:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.make:1",
+      "callee_meth": "make:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.OnlinePayment:1"
+      }
+    },
+    {
+      "caller_obj": "v.make:1",
+      "caller_meth": "make:1",
+      "callee_obj": "u.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.OnlinePayment:1",
+        "callee_obj_raw": "bridgepatterns8.StripeGateway:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.PaypalGateway:1",
+      "callee_meth": "PaypalGateway:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.PaypalGateway:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns8.OnlinePayment:2",
+      "callee_meth": "bridgepatterns8.OnlinePayment:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.OnlinePayment:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns8.OnlinePayment:2",
+      "caller_meth": "bridgepatterns8.OnlinePayment:2",
+      "callee_obj": "z.bridgepatterns8.Payment:2",
+      "callee_meth": "bridgepatterns8.Payment:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.OnlinePayment:2",
+        "callee_obj_raw": "bridgepatterns8.Payment:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.make:2",
+      "callee_meth": "make:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.PaymentDemo",
+        "callee_obj_raw": "bridgepatterns8.OnlinePayment:2"
+      }
+    },
+    {
+      "caller_obj": "y.make:2",
+      "caller_meth": "make:2",
+      "callee_obj": "x.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns8.OnlinePayment:2",
+        "callee_obj_raw": "bridgepatterns8.PaypalGateway:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns8.Payment:1",
+        "contained_raw": "bridgepatterns8.StripeGateway:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns8.Payment:2",
+        "contained_raw": "bridgepatterns8.PaypalGateway:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.StripeGateway:1",
+      "creator_meth": "StripeGateway:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.StripeGateway:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns8.Payment:1",
+      "creator_meth": "bridgepatterns8.Payment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.Payment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns8.OnlinePayment:1",
+      "creator_meth": "bridgepatterns8.OnlinePayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.OnlinePayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.StripeGateway:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.make:1",
+      "creator_meth": "make:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.OnlinePayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.PaypalGateway:1",
+      "creator_meth": "PaypalGateway:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.PaypalGateway:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns8.Payment:2",
+      "creator_meth": "bridgepatterns8.Payment:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.Payment:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns8.OnlinePayment:2",
+      "creator_meth": "bridgepatterns8.OnlinePayment:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.OnlinePayment:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.PaypalGateway:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.make:2",
+      "creator_meth": "make:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.OnlinePayment:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns8.PaymentDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Z",
+      "right": "A",
+      "reason": "share_interface:PaymentGateway"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_08\\relations.json"
+}

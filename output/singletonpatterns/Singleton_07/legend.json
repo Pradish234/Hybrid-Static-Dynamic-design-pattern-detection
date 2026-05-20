@@ -1,0 +1,14 @@
+{
+  "classes": {
+    "<void>": "U",
+    "false": "V",
+    "singletonpatterns7.SettingsSingleton": "W",
+    "singletonpatterns7.SingletonDemo7": "X",
+    "true": "Y"
+  },
+  "interfaces": {},
+  "objects": {
+    "singletonpatterns7.SettingsSingleton:1": "u"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

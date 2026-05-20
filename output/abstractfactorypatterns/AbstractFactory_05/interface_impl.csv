@@ -1,0 +1,7 @@
+interface,implementation
+MessageBody,abstractfactorypatterns5.EmailBody
+NotificationFactory,abstractfactorypatterns5.EmailNotificationFactory
+MessageSender,abstractfactorypatterns5.EmailSender
+MessageBody,abstractfactorypatterns5.SmsBody
+NotificationFactory,abstractfactorypatterns5.SmsNotificationFactory
+MessageSender,abstractfactorypatterns5.SmsSender

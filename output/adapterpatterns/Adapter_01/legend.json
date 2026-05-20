@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns1.BankApiAdapter": "V",
+    "adapterpatterns1.CardPaymentProcessor": "W",
+    "adapterpatterns1.LegacyBankApi": "X",
+    "adapterpatterns1.PaymentDemo": "Y"
+  },
+  "interfaces": {
+    "PaymentProcessor": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns1.CardPaymentProcessor:1": "u",
+    "adapterpatterns1.LegacyBankApi:1": "v",
+    "adapterpatterns1.BankApiAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

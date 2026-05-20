@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns7.FileUploader:1,bridgepatterns7.DiskStorage:1
+bridgepatterns7.FileUploader:2,bridgepatterns7.CloudStorage:1

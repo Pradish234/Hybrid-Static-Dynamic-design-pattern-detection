@@ -1,0 +1,3 @@
+parent,child
+InstallerWizard,templatemethodpatterns10.WindowsInstaller
+InstallerWizard,templatemethodpatterns10.LinuxInstaller

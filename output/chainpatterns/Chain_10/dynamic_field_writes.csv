@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns10.HelpDeskHandler:1,chainpatterns10.HRHandler:1
+chainpatterns10.HelpDeskHandler:2,chainpatterns10.FacilitiesHandler:1

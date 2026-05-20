@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,visitorpatterns5.VisitorDemo5,main:1
+visitorpatterns5.VisitorDemo5,main:1,visitorpatterns5.CarPolicy:1,visitorpatterns5.CarPolicy:1
+visitorpatterns5.VisitorDemo5,main:1,visitorpatterns5.HealthPolicy:1,visitorpatterns5.HealthPolicy:1
+visitorpatterns5.VisitorDemo5,main:1,visitorpatterns5.CarPolicy:2,visitorpatterns5.CarPolicy:2
+visitorpatterns5.VisitorDemo5,main:1,visitorpatterns5.RiskAssessmentVisitor:1,RiskAssessmentVisitor:1
+visitorpatterns5.VisitorDemo5,main:1,visitorpatterns5.VisitorDemo5,totalRisk:1
+visitorpatterns5.VisitorDemo5,totalRisk:1,visitorpatterns5.CarPolicy:1,accept:1
+visitorpatterns5.CarPolicy:1,accept:1,visitorpatterns5.RiskAssessmentVisitor:1,visit:1
+visitorpatterns5.RiskAssessmentVisitor:1,visit:1,visitorpatterns5.CarPolicy:1,getPremium:1
+visitorpatterns5.VisitorDemo5,totalRisk:1,visitorpatterns5.HealthPolicy:1,accept:1
+visitorpatterns5.HealthPolicy:1,accept:1,visitorpatterns5.RiskAssessmentVisitor:1,visit:1
+visitorpatterns5.RiskAssessmentVisitor:1,visit:1,visitorpatterns5.HealthPolicy:1,getPremium:1
+visitorpatterns5.VisitorDemo5,totalRisk:1,visitorpatterns5.CarPolicy:2,accept:2
+visitorpatterns5.CarPolicy:2,accept:2,visitorpatterns5.RiskAssessmentVisitor:1,visit:2
+visitorpatterns5.RiskAssessmentVisitor:1,visit:2,visitorpatterns5.CarPolicy:2,getPremium:2

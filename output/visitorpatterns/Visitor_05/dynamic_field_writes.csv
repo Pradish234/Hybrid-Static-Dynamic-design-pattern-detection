@@ -1,0 +1,4 @@
+container_obj,contained_obj
+visitorpatterns5.CarPolicy:1,10000
+visitorpatterns5.HealthPolicy:1,15000
+visitorpatterns5.CarPolicy:2,8000

@@ -1,0 +1,142 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns9.ProxyDemo9"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CalculatorProxy:1",
+      "callee_meth": "CalculatorProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns9.ProxyDemo9",
+        "callee_obj_raw": "proxypatterns9.CalculatorProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.CalculatorProxy:1",
+      "caller_meth": "CalculatorProxy:1",
+      "callee_obj": "v.RealCalculator:1",
+      "callee_meth": "RealCalculator:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns9.CalculatorProxy:1",
+        "callee_obj_raw": "proxypatterns9.RealCalculator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.compute:1",
+      "callee_meth": "compute:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns9.ProxyDemo9",
+        "callee_obj_raw": "proxypatterns9.CalculatorProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.compute:1",
+      "caller_meth": "compute:1",
+      "callee_obj": "v.compute:1",
+      "callee_meth": "compute:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns9.CalculatorProxy:1",
+        "callee_obj_raw": "proxypatterns9.RealCalculator:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns9.CalculatorProxy:1",
+        "contained_raw": "proxypatterns9.RealCalculator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.RealCalculator:1",
+      "creator_meth": "RealCalculator:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns9.RealCalculator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.CalculatorProxy:1",
+      "creator_meth": "CalculatorProxy:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns9.CalculatorProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.compute:1",
+      "creator_meth": "compute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns9.RealCalculator:1",
+        "instance_raw": "30"
+      }
+    },
+    {
+      "creator_obj": "u.compute:1",
+      "creator_meth": "compute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns9.CalculatorProxy:1",
+        "instance_raw": "30"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns9.ProxyDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_interface:Calculator"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_09\\relations.json"
+}

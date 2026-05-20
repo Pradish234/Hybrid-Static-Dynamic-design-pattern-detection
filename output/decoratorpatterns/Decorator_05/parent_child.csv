@@ -1,0 +1,3 @@
+parent,child
+LoggerDecorator,decoratorpatterns5.TimestampLogger
+LoggerDecorator,decoratorpatterns5.LevelLogger

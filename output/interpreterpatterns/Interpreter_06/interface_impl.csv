@@ -1,0 +1,4 @@
+interface,implementation
+LogicExpr,interpreterpatterns6.LogicVar
+LogicExpr,interpreterpatterns6.NotExpr
+LogicExpr,interpreterpatterns6.OrExpr

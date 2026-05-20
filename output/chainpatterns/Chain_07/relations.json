@@ -1,0 +1,75 @@
+{
+  "parent_child": [
+    {"parent": "Validator", "child": "chainpatterns7.UsernameValidator"},
+    {"parent": "Validator", "child": "chainpatterns7.PasswordValidator"},
+    {"parent": "Validator", "child": "chainpatterns7.FinalValidator"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns7.ChainDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns7.ChainDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.UsernameValidator:1", "callee_meth": "UsernameValidator:1"},
+    {"caller_obj": "chainpatterns7.UsernameValidator:1", "caller_meth": "UsernameValidator:1", "callee_obj": "chainpatterns7.Validator:1", "callee_meth": "Validator:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.PasswordValidator:1", "callee_meth": "PasswordValidator:1"},
+    {"caller_obj": "chainpatterns7.PasswordValidator:1", "caller_meth": "PasswordValidator:1", "callee_obj": "chainpatterns7.Validator:2", "callee_meth": "Validator:2"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.FinalValidator:1", "callee_meth": "FinalValidator:1"},
+    {"caller_obj": "chainpatterns7.FinalValidator:1", "caller_meth": "FinalValidator:1", "callee_obj": "chainpatterns7.Validator:3", "callee_meth": "Validator:3"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.Validator:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.Validator:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.RegistrationForm:1", "callee_meth": "chainpatterns7.RegistrationForm:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.Validator:1", "callee_meth": "validate:1"},
+    {"caller_obj": "chainpatterns7.Validator:1", "caller_meth": "validate:1", "callee_obj": "chainpatterns7.UsernameValidator:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.RegistrationForm:2", "callee_meth": "chainpatterns7.RegistrationForm:2"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.Validator:1", "callee_meth": "validate:2"},
+    {"caller_obj": "chainpatterns7.Validator:1", "caller_meth": "validate:2", "callee_obj": "chainpatterns7.UsernameValidator:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns7.Validator:1", "caller_meth": "validate:2", "callee_obj": "chainpatterns7.Validator:2", "callee_meth": "validate:3"},
+    {"caller_obj": "chainpatterns7.Validator:2", "caller_meth": "validate:3", "callee_obj": "chainpatterns7.PasswordValidator:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.RegistrationForm:3", "callee_meth": "chainpatterns7.RegistrationForm:3"},
+    {"caller_obj": "chainpatterns7.ChainDemo7", "caller_meth": "main:1", "callee_obj": "chainpatterns7.Validator:1", "callee_meth": "validate:4"},
+    {"caller_obj": "chainpatterns7.Validator:1", "caller_meth": "validate:4", "callee_obj": "chainpatterns7.UsernameValidator:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns7.Validator:1", "caller_meth": "validate:4", "callee_obj": "chainpatterns7.Validator:2", "callee_meth": "validate:5"},
+    {"caller_obj": "chainpatterns7.Validator:2", "caller_meth": "validate:5", "callee_obj": "chainpatterns7.PasswordValidator:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns7.Validator:2", "caller_meth": "validate:5", "callee_obj": "chainpatterns7.Validator:3", "callee_meth": "validate:6"},
+    {"caller_obj": "chainpatterns7.Validator:3", "caller_meth": "validate:6", "callee_obj": "chainpatterns7.FinalValidator:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns7.Validator:1", "contained_obj": "chainpatterns7.PasswordValidator:1"},
+    {"container_obj": "chainpatterns7.Validator:2", "contained_obj": "chainpatterns7.FinalValidator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns7.Validator:1", "creator_meth": "Validator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.UsernameValidator:1", "creator_meth": "UsernameValidator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:2", "creator_meth": "Validator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.PasswordValidator:1", "creator_meth": "PasswordValidator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:3", "creator_meth": "Validator:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.FinalValidator:1", "creator_meth": "FinalValidator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.RegistrationForm:1", "creator_meth": "chainpatterns7.RegistrationForm:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.UsernameValidator:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:1", "creator_meth": "validate:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.RegistrationForm:2", "creator_meth": "chainpatterns7.RegistrationForm:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.UsernameValidator:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.PasswordValidator:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:2", "creator_meth": "validate:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:1", "creator_meth": "validate:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.RegistrationForm:3", "creator_meth": "chainpatterns7.RegistrationForm:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.UsernameValidator:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.PasswordValidator:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.FinalValidator:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:3", "creator_meth": "validate:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:2", "creator_meth": "validate:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.Validator:1", "creator_meth": "validate:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns7.ChainDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns7.PasswordValidator", "right": "chainpatterns7.UsernameValidator", "reason": "share_super:Validator"},
+    {"left": "chainpatterns7.FinalValidator", "right": "chainpatterns7.UsernameValidator", "reason": "share_super:Validator"},
+    {"left": "chainpatterns7.FinalValidator", "right": "chainpatterns7.PasswordValidator", "reason": "share_super:Validator"}
+  ]
+}

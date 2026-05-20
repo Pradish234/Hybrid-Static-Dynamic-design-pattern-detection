@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns3.SyncLogger,getInstance
+singletonpatterns3.SingletonDemo3,main

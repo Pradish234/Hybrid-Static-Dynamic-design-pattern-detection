@@ -1,0 +1,5 @@
+container_obj,contained_obj
+visitorpatterns8.FlightTicket:1,8000
+visitorpatterns8.HotelBooking:1,2000
+visitorpatterns8.HotelBooking:1,3
+visitorpatterns8.FlightTicket:2,6000

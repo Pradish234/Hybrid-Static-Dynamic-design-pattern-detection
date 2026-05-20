@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns5.CounterSingleton:1,singletonpatterns5.CounterSingleton:1,<void>,1
+singletonpatterns5.CounterSingleton,<clinit>:1,<void>,1
+singletonpatterns5.CounterSingleton,getInstance:1,singletonpatterns5.CounterSingleton:1,1
+singletonpatterns5.CounterSingleton:1,increment:1,<void>,1
+singletonpatterns5.CounterSingleton:1,increment:2,<void>,1
+singletonpatterns5.CounterSingleton,getInstance:2,singletonpatterns5.CounterSingleton:1,1
+singletonpatterns5.CounterSingleton:1,increment:3,<void>,1
+singletonpatterns5.SingletonDemo5,main:1,<void>,1

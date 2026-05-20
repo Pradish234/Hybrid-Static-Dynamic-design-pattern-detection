@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+factorymethodpatterns6.LoggerCreator:1,LoggerCreator:1,<void>,1
+factorymethodpatterns6.FileLoggerCreator:1,FileLoggerCreator:1,<void>,1
+factorymethodpatterns6.LoggerCreator:2,LoggerCreator:2,<void>,1
+factorymethodpatterns6.ConsoleLoggerCreator:1,ConsoleLoggerCreator:1,<void>,1
+factorymethodpatterns6.FileLogger:1,FileLogger:1,<void>,1
+factorymethodpatterns6.FileLogger:1,log:1,<void>,1
+factorymethodpatterns6.FileLoggerCreator:1,createLogger:1,factorymethodpatterns6.FileLogger:1,1
+factorymethodpatterns6.FileLogger:1,log:2,<void>,1
+factorymethodpatterns6.LoggerCreator:1,logError:1,<void>,1
+factorymethodpatterns6.ConsoleLogger:1,ConsoleLogger:1,<void>,1
+factorymethodpatterns6.ConsoleLogger:1,log:1,<void>,1
+factorymethodpatterns6.ConsoleLoggerCreator:1,createLogger:1,factorymethodpatterns6.ConsoleLogger:1,1
+factorymethodpatterns6.ConsoleLogger:1,log:2,<void>,1
+factorymethodpatterns6.LoggerCreator:2,logError:2,<void>,1
+factorymethodpatterns6.FactoryMethodDemo6,main:1,<void>,1

@@ -1,0 +1,4 @@
+left,right,reason
+abstractfactorypatterns3.DarkPanel,abstractfactorypatterns3.LightPanel,share_interface:ThemePanel
+abstractfactorypatterns3.DarkThemeFactory,abstractfactorypatterns3.LightThemeFactory,share_interface:ThemeFactory
+abstractfactorypatterns3.DarkButton,abstractfactorypatterns3.LightButton,share_interface:ThemeButton

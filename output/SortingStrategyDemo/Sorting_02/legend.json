@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "SortingStrategyDemo2.LowerCaseStrategy": "V",
+    "SortingStrategyDemo2.SortingStrategyDemo2": "W",
+    "SortingStrategyDemo2.TextFormatterContext": "X",
+    "SortingStrategyDemo2.UpperCaseStrategy": "Y"
+  },
+  "interfaces": {
+    "TextFormatStrategy": "∧Z"
+  },
+  "objects": {
+    "SortingStrategyDemo2.UpperCaseStrategy:1": "u",
+    "SortingStrategyDemo2.TextFormatterContext:1": "v",
+    "SortingStrategyDemo2.LowerCaseStrategy:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

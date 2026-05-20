@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns1.LightOnCommand
+Command,commandpatterns1.LightOffCommand

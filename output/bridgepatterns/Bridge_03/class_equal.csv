@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns3.HtmlFormatter,bridgepatterns3.PlainTextFormatter,share_interface:Formatter

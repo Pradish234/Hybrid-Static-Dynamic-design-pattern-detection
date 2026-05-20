@@ -1,0 +1,20 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns7.CompletedState": "V",
+    "statepatterns7.DownloadContext": "W",
+    "statepatterns7.InProgressState": "X",
+    "statepatterns7.NotStartedState": "Y",
+    "statepatterns7.StateDemo7": "Z"
+  },
+  "interfaces": {
+    "DownloadState": "∧A"
+  },
+  "objects": {
+    "statepatterns7.DownloadContext:1": "u",
+    "statepatterns7.NotStartedState:1": "v",
+    "statepatterns7.InProgressState:1": "w",
+    "statepatterns7.CompletedState:1": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

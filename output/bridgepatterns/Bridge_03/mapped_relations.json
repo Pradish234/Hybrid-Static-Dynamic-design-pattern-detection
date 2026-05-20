@@ -1,0 +1,255 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "A"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns3.ReportDemo"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PlainTextFormatter:1",
+      "callee_meth": "PlainTextFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.PlainTextFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns3.SalesReport:1",
+      "callee_meth": "bridgepatterns3.SalesReport:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.SalesReport:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns3.SalesReport:1",
+      "caller_meth": "bridgepatterns3.SalesReport:1",
+      "callee_obj": "w.bridgepatterns3.Report:1",
+      "callee_meth": "bridgepatterns3.Report:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.SalesReport:1",
+        "callee_obj_raw": "bridgepatterns3.Report:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.print:1",
+      "callee_meth": "print:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.SalesReport:1"
+      }
+    },
+    {
+      "caller_obj": "v.print:1",
+      "caller_meth": "print:1",
+      "callee_obj": "u.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.SalesReport:1",
+        "callee_obj_raw": "bridgepatterns3.PlainTextFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.HtmlFormatter:1",
+      "callee_meth": "HtmlFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.HtmlFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns3.SalesReport:2",
+      "callee_meth": "bridgepatterns3.SalesReport:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.SalesReport:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns3.SalesReport:2",
+      "caller_meth": "bridgepatterns3.SalesReport:2",
+      "callee_obj": "z.bridgepatterns3.Report:2",
+      "callee_meth": "bridgepatterns3.Report:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.SalesReport:2",
+        "callee_obj_raw": "bridgepatterns3.Report:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.print:2",
+      "callee_meth": "print:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.ReportDemo",
+        "callee_obj_raw": "bridgepatterns3.SalesReport:2"
+      }
+    },
+    {
+      "caller_obj": "y.print:2",
+      "caller_meth": "print:2",
+      "callee_obj": "x.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns3.SalesReport:2",
+        "callee_obj_raw": "bridgepatterns3.HtmlFormatter:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns3.Report:1",
+        "contained_raw": "bridgepatterns3.PlainTextFormatter:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns3.Report:2",
+        "contained_raw": "bridgepatterns3.HtmlFormatter:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PlainTextFormatter:1",
+      "creator_meth": "PlainTextFormatter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.PlainTextFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns3.Report:1",
+      "creator_meth": "bridgepatterns3.Report:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.Report:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns3.SalesReport:1",
+      "creator_meth": "bridgepatterns3.SalesReport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.SalesReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.print:1",
+      "creator_meth": "print:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.SalesReport:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.HtmlFormatter:1",
+      "creator_meth": "HtmlFormatter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.HtmlFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns3.Report:2",
+      "creator_meth": "bridgepatterns3.Report:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.Report:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns3.SalesReport:2",
+      "creator_meth": "bridgepatterns3.SalesReport:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.SalesReport:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.print:2",
+      "creator_meth": "print:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.SalesReport:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns3.ReportDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:Formatter"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_03\\relations.json"
+}

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "FileParser": "V",
+    "templatemethodpatterns4.CsvParser": "W",
+    "templatemethodpatterns4.FileParser": "X",
+    "templatemethodpatterns4.JsonParser": "Y",
+    "templatemethodpatterns4.TemplateDemo4": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns4.CsvParser:1": "u",
+    "templatemethodpatterns4.FileParser:1": "v",
+    "templatemethodpatterns4.JsonParser:1": "w",
+    "templatemethodpatterns4.FileParser:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

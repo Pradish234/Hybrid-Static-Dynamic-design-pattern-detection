@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns8.JpegViewer:1,JpegViewer:1,<void>,1
+adapterpatterns8.JpegViewer:1,show:1,<void>,1
+adapterpatterns8.LegacyPngLibrary:1,LegacyPngLibrary:1,<void>,1
+adapterpatterns8.PngViewerAdapter:1,adapterpatterns8.PngViewerAdapter:1,<void>,1
+adapterpatterns8.LegacyPngLibrary:1,displayPng:1,<void>,1
+adapterpatterns8.PngViewerAdapter:1,show:1,<void>,1
+adapterpatterns8.ImageDemo,main:1,<void>,1

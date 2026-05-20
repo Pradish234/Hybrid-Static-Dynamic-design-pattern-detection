@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns5.DispensingState": "V",
+    "statepatterns5.HasCoinState": "W",
+    "statepatterns5.NoCoinState": "X",
+    "statepatterns5.StateDemo5": "Y",
+    "statepatterns5.VendingMachineContext": "Z"
+  },
+  "interfaces": {
+    "VendingState": "∧A"
+  },
+  "objects": {
+    "statepatterns5.VendingMachineContext:1": "u",
+    "statepatterns5.NoCoinState:1": "v",
+    "statepatterns5.HasCoinState:1": "w",
+    "statepatterns5.DispensingState:1": "x",
+    "statepatterns5.NoCoinState:2": "y",
+    "statepatterns5.HasCoinState:2": "z",
+    "statepatterns5.DispensingState:2": "a",
+    "statepatterns5.NoCoinState:3": "b"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

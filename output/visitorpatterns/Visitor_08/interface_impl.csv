@@ -1,0 +1,4 @@
+interface,implementation
+ItemElement,visitorpatterns8.FlightTicket
+ItemElement,visitorpatterns8.HotelBooking
+ShoppingCartVisitor,visitorpatterns8.TravelCostVisitor

@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "ShapeDecorator": "V",
+    "decoratorpatterns4.Circle": "W",
+    "decoratorpatterns4.DecoratorDemo4": "X",
+    "decoratorpatterns4.FilledDecorator": "Y",
+    "decoratorpatterns4.RedBorderDecorator": "Z",
+    "decoratorpatterns4.ShapeDecorator": "A"
+  },
+  "interfaces": {
+    "Shape": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns4.Circle:1": "u",
+    "decoratorpatterns4.FilledDecorator:1": "v",
+    "decoratorpatterns4.ShapeDecorator:1": "w",
+    "decoratorpatterns4.RedBorderDecorator:1": "x",
+    "decoratorpatterns4.ShapeDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

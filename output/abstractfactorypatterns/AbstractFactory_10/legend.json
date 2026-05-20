@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns10.AwsBlobStorage": "V",
+    "abstractfactorypatterns10.AwsCloudFactory": "W",
+    "abstractfactorypatterns10.AwsQueueService": "X",
+    "abstractfactorypatterns10.AzureBlobStorage": "Y",
+    "abstractfactorypatterns10.AzureCloudFactory": "Z",
+    "abstractfactorypatterns10.AzureQueueService": "A",
+    "abstractfactorypatterns10.CloudDemo": "B"
+  },
+  "interfaces": {
+    "BlobStorage": "∧C",
+    "CloudFactory": "∧D",
+    "QueueService": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns10.AwsCloudFactory:1": "u",
+    "abstractfactorypatterns10.AwsBlobStorage:1": "v",
+    "abstractfactorypatterns10.AwsQueueService:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

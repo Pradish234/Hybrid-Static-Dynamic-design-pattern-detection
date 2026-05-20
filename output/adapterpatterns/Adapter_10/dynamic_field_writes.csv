@@ -1,0 +1,2 @@
+container_obj,contained_obj
+adapterpatterns10.PrometheusAdapter:1,adapterpatterns10.LegacyMetricsClient:1

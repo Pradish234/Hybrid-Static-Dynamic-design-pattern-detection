@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PngExportStrategy:1",
+      "callee_meth": "PngExportStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.PngExportStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo9.ImageEditorContext:1",
+      "callee_meth": "SortingStrategyDemo9.ImageEditorContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.exportImage:1",
+      "callee_meth": "exportImage:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.exportImage:1",
+      "caller_meth": "exportImage:1",
+      "callee_obj": "u.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "callee_obj_raw": "SortingStrategyDemo9.PngExportStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.JpegExportStrategy:1",
+      "callee_meth": "JpegExportStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.JpegExportStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.exportImage:2",
+      "callee_meth": "exportImage:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "callee_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.exportImage:2",
+      "caller_meth": "exportImage:2",
+      "callee_obj": "w.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "callee_obj_raw": "SortingStrategyDemo9.JpegExportStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "contained_raw": "SortingStrategyDemo9.PngExportStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "contained_raw": "SortingStrategyDemo9.JpegExportStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PngExportStrategy:1",
+      "creator_meth": "PngExportStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.PngExportStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo9.ImageEditorContext:1",
+      "creator_meth": "SortingStrategyDemo9.ImageEditorContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.PngExportStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.exportImage:1",
+      "creator_meth": "exportImage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.JpegExportStrategy:1",
+      "creator_meth": "JpegExportStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.JpegExportStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.JpegExportStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.exportImage:2",
+      "creator_meth": "exportImage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.ImageEditorContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo9.SortingStrategyDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:ImageExportStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_09\\relations.json"
+}

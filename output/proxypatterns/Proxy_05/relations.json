@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Reader", "implementation": "proxypatterns5.RealFileReader"},
+    {"interface": "Reader", "implementation": "proxypatterns5.FileReaderProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns5.ProxyDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns5.ProxyDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns5.ProxyDemo5", "caller_meth": "main:1", "callee_obj": "proxypatterns5.FileReaderProxy:1", "callee_meth": "proxypatterns5.FileReaderProxy:1"},
+    {"caller_obj": "proxypatterns5.ProxyDemo5", "caller_meth": "main:1", "callee_obj": "proxypatterns5.FileReaderProxy:1", "callee_meth": "read:1"},
+    {"caller_obj": "proxypatterns5.FileReaderProxy:1", "caller_meth": "read:1", "callee_obj": "proxypatterns5.RealFileReader:1", "callee_meth": "proxypatterns5.RealFileReader:1"},
+    {"caller_obj": "proxypatterns5.FileReaderProxy:1", "caller_meth": "read:1", "callee_obj": "proxypatterns5.RealFileReader:1", "callee_meth": "read:1"},
+    {"caller_obj": "proxypatterns5.ProxyDemo5", "caller_meth": "main:1", "callee_obj": "proxypatterns5.FileReaderProxy:1", "callee_meth": "read:2"},
+    {"caller_obj": "proxypatterns5.FileReaderProxy:1", "caller_meth": "read:2", "callee_obj": "proxypatterns5.RealFileReader:1", "callee_meth": "read:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns5.FileReaderProxy:1", "contained_obj": "proxypatterns5.RealFileReader:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns5.FileReaderProxy:1", "creator_meth": "proxypatterns5.FileReaderProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.RealFileReader:1", "creator_meth": "proxypatterns5.RealFileReader:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.RealFileReader:1", "creator_meth": "read:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.FileReaderProxy:1", "creator_meth": "read:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.RealFileReader:1", "creator_meth": "read:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.FileReaderProxy:1", "creator_meth": "read:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns5.ProxyDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns5.FileReaderProxy", "right": "proxypatterns5.RealFileReader", "reason": "share_interface:Reader"}
+  ]
+}

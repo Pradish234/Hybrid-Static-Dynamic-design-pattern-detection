@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "CookingRecipe": "V",
+    "templatemethodpatterns6.CookingRecipe": "W",
+    "templatemethodpatterns6.PastaRecipe": "X",
+    "templatemethodpatterns6.RiceRecipe": "Y",
+    "templatemethodpatterns6.TemplateDemo6": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns6.PastaRecipe:1": "u",
+    "templatemethodpatterns6.CookingRecipe:1": "v",
+    "templatemethodpatterns6.RiceRecipe:1": "w",
+    "templatemethodpatterns6.CookingRecipe:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

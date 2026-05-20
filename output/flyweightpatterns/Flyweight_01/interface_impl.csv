@@ -1,0 +1,2 @@
+interface,implementation
+Shape,flyweightpatterns1.Circle

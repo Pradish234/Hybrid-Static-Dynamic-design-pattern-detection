@@ -1,0 +1,6 @@
+container_obj,contained_obj
+visitorpatterns4.Engine:1,5000
+visitorpatterns4.Tire:1,800
+visitorpatterns4.Tire:2,800
+visitorpatterns4.Tire:3,800
+visitorpatterns4.Tire:4,800

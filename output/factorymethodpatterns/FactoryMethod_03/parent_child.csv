@@ -1,0 +1,3 @@
+parent,child
+ShapeFactory,factorymethodpatterns3.CircleFactory
+ShapeFactory,factorymethodpatterns3.RectangleFactory

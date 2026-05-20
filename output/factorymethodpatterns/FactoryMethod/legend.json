@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Creator": "V",
+    "factorymethodpatterns.ConcreteCreatorA": "W",
+    "factorymethodpatterns.ConcreteCreatorB": "X",
+    "factorymethodpatterns.ConcreteProductA": "Y",
+    "factorymethodpatterns.ConcreteProductB": "Z",
+    "factorymethodpatterns.Creator": "A",
+    "factorymethodpatterns.FactoryMethodDemo": "B"
+  },
+  "interfaces": {
+    "ICreator": "∧C",
+    "IProduct": "∧D"
+  },
+  "objects": {
+    "factorymethodpatterns.ConcreteCreatorA:1": "u",
+    "factorymethodpatterns.Creator:1": "v",
+    "factorymethodpatterns.ConcreteProductA:1": "w",
+    "factorymethodpatterns.ConcreteCreatorB:1": "x",
+    "factorymethodpatterns.Creator:2": "y",
+    "factorymethodpatterns.ConcreteProductB:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

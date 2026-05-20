@@ -1,0 +1,4 @@
+container_obj,contained_obj
+interpreterpatterns9.CelsiusConstant:1,30.0
+interpreterpatterns9.GreaterThanCond:1,interpreterpatterns9.CelsiusVar:1
+interpreterpatterns9.GreaterThanCond:1,interpreterpatterns9.CelsiusConstant:1

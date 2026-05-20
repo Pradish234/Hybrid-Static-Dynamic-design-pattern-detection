@@ -1,0 +1,7 @@
+interface,implementation
+Button,abstractfactorypatterns.MacButton
+Checkbox,abstractfactorypatterns.MacCheckbox
+UIFactory,abstractfactorypatterns.MacFactory
+Button,abstractfactorypatterns.WinButton
+Checkbox,abstractfactorypatterns.WinCheckbox
+UIFactory,abstractfactorypatterns.WinFactory

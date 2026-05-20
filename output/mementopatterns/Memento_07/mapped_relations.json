@@ -1,0 +1,16 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "U",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [],
+  "class_equal": [],
+  "_source_file": "output\\mementopatterns\\Memento_07\\relations.json"
+}

@@ -1,0 +1,46 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns3.FacadeDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns3.FacadeDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.AccountService:1", "callee_meth": "AccountService:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.LedgerService:1", "callee_meth": "LedgerService:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.NotificationService:1", "callee_meth": "NotificationService:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.BankFacade:1", "callee_meth": "facadepatterns3.BankFacade:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.BankFacade:1", "callee_meth": "deposit:1"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "deposit:1", "callee_obj": "facadepatterns3.AccountService:1", "callee_meth": "validateAccount:1"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "deposit:1", "callee_obj": "facadepatterns3.LedgerService:1", "callee_meth": "credit:1"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "deposit:1", "callee_obj": "facadepatterns3.NotificationService:1", "callee_meth": "sendNotification:1"},
+    {"caller_obj": "facadepatterns3.FacadeDemo3", "caller_meth": "main:1", "callee_obj": "facadepatterns3.BankFacade:1", "callee_meth": "withdraw:1"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "withdraw:1", "callee_obj": "facadepatterns3.AccountService:1", "callee_meth": "validateAccount:2"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "withdraw:1", "callee_obj": "facadepatterns3.LedgerService:1", "callee_meth": "debit:1"},
+    {"caller_obj": "facadepatterns3.BankFacade:1", "caller_meth": "withdraw:1", "callee_obj": "facadepatterns3.NotificationService:1", "callee_meth": "sendNotification:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns3.BankFacade:1", "contained_obj": "facadepatterns3.AccountService:1"},
+    {"container_obj": "facadepatterns3.BankFacade:1", "contained_obj": "facadepatterns3.LedgerService:1"},
+    {"container_obj": "facadepatterns3.BankFacade:1", "contained_obj": "facadepatterns3.NotificationService:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns3.AccountService:1", "creator_meth": "AccountService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.LedgerService:1", "creator_meth": "LedgerService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.NotificationService:1", "creator_meth": "NotificationService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.BankFacade:1", "creator_meth": "facadepatterns3.BankFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.AccountService:1", "creator_meth": "validateAccount:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.LedgerService:1", "creator_meth": "credit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.NotificationService:1", "creator_meth": "sendNotification:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.BankFacade:1", "creator_meth": "deposit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.AccountService:1", "creator_meth": "validateAccount:2", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.LedgerService:1", "creator_meth": "debit:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.NotificationService:1", "creator_meth": "sendNotification:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.BankFacade:1", "creator_meth": "withdraw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns3.FacadeDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

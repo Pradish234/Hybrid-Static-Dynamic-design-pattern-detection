@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Document": "V",
+    "bridgepatterns9.Document": "W",
+    "bridgepatterns9.ExportDemo": "X",
+    "bridgepatterns9.InvoiceDocument": "Y",
+    "bridgepatterns9.PdfExporter": "Z",
+    "bridgepatterns9.WordExporter": "A"
+  },
+  "interfaces": {
+    "Exporter": "∧B"
+  },
+  "objects": {
+    "bridgepatterns9.PdfExporter:1": "u",
+    "bridgepatterns9.InvoiceDocument:1": "v",
+    "bridgepatterns9.Document:1": "w",
+    "bridgepatterns9.WordExporter:1": "x",
+    "bridgepatterns9.InvoiceDocument:2": "y",
+    "bridgepatterns9.Document:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

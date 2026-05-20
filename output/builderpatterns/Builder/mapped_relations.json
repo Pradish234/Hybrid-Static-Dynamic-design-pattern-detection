@@ -1,0 +1,982 @@
+{
+  "parent_child": [
+    {
+      "parent": "B",
+      "child": "F"
+    },
+    {
+      "parent": "C",
+      "child": "G"
+    },
+    {
+      "parent": "C",
+      "child": "L"
+    },
+    {
+      "parent": "B",
+      "child": "M"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧Q",
+      "implementation": "E"
+    },
+    {
+      "interface": "∧Q",
+      "implementation": "H"
+    },
+    {
+      "interface": "∧R",
+      "implementation": "K"
+    },
+    {
+      "interface": "∧R",
+      "implementation": "N"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "D",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "D.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns.BuilderDemo"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.VegMealBuilder:1",
+      "callee_meth": "VegMealBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.VegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.VegMealBuilder:1",
+      "caller_meth": "VegMealBuilder:1",
+      "callee_obj": "v.Meal:1",
+      "callee_meth": "Meal:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.NonVegMealBuilder:1",
+      "callee_meth": "NonVegMealBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.NonVegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "w.NonVegMealBuilder:1",
+      "caller_meth": "NonVegMealBuilder:1",
+      "callee_obj": "x.Meal:2",
+      "callee_meth": "Meal:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.NonVegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.builderpatterns.MealDirector:1",
+      "callee_meth": "builderpatterns.MealDirector:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.MealDirector:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.constructMeal:1",
+      "callee_meth": "constructMeal:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.MealDirector:1"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:1",
+      "caller_meth": "constructMeal:1",
+      "callee_obj": "u.buildBurger:1",
+      "callee_meth": "buildBurger:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.VegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildBurger:1",
+      "caller_meth": "buildBurger:1",
+      "callee_obj": "z.VegBurger:1",
+      "callee_meth": "VegBurger:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.VegBurger:1"
+      }
+    },
+    {
+      "caller_obj": "z.VegBurger:1",
+      "caller_meth": "VegBurger:1",
+      "callee_obj": "a.Burger:1",
+      "callee_meth": "Burger:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegBurger:1",
+        "callee_obj_raw": "builderpatterns.Burger:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildBurger:1",
+      "caller_meth": "buildBurger:1",
+      "callee_obj": "v.addItem:1",
+      "callee_meth": "addItem:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:1",
+      "caller_meth": "constructMeal:1",
+      "callee_obj": "u.buildDrink:1",
+      "callee_meth": "buildDrink:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.VegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildDrink:1",
+      "caller_meth": "buildDrink:1",
+      "callee_obj": "b.OrangeJuice:1",
+      "callee_meth": "OrangeJuice:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.OrangeJuice:1"
+      }
+    },
+    {
+      "caller_obj": "b.OrangeJuice:1",
+      "caller_meth": "OrangeJuice:1",
+      "callee_obj": "c.Drink:1",
+      "callee_meth": "Drink:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.OrangeJuice:1",
+        "callee_obj_raw": "builderpatterns.Drink:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildDrink:1",
+      "caller_meth": "buildDrink:1",
+      "callee_obj": "v.addItem:2",
+      "callee_meth": "addItem:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.VegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:1",
+      "caller_meth": "constructMeal:1",
+      "callee_obj": "u.getMeal:1",
+      "callee_meth": "getMeal:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.VegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.showItems:1",
+      "callee_meth": "showItems:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "caller_obj": "v.showItems:1",
+      "caller_meth": "showItems:1",
+      "callee_obj": "a.toString:1",
+      "callee_meth": "toString:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:1",
+        "callee_obj_raw": "builderpatterns.Burger:1"
+      }
+    },
+    {
+      "caller_obj": "a.toString:1",
+      "caller_meth": "toString:1",
+      "callee_obj": "z.name:1",
+      "callee_meth": "name:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Burger:1",
+        "callee_obj_raw": "builderpatterns.VegBurger:1"
+      }
+    },
+    {
+      "caller_obj": "a.toString:1",
+      "caller_meth": "toString:1",
+      "callee_obj": "z.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Burger:1",
+        "callee_obj_raw": "builderpatterns.VegBurger:1"
+      }
+    },
+    {
+      "caller_obj": "v.showItems:1",
+      "caller_meth": "showItems:1",
+      "callee_obj": "c.toString:1",
+      "callee_meth": "toString:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:1",
+        "callee_obj_raw": "builderpatterns.Drink:1"
+      }
+    },
+    {
+      "caller_obj": "c.toString:1",
+      "caller_meth": "toString:1",
+      "callee_obj": "b.name:1",
+      "callee_meth": "name:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Drink:1",
+        "callee_obj_raw": "builderpatterns.OrangeJuice:1"
+      }
+    },
+    {
+      "caller_obj": "c.toString:1",
+      "caller_meth": "toString:1",
+      "callee_obj": "b.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Drink:1",
+        "callee_obj_raw": "builderpatterns.OrangeJuice:1"
+      }
+    },
+    {
+      "caller_obj": "v.showItems:1",
+      "caller_meth": "showItems:1",
+      "callee_obj": "v.getCost:1",
+      "callee_meth": "getCost:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:1",
+        "callee_obj_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "caller_obj": "v.getCost:1",
+      "caller_meth": "getCost:1",
+      "callee_obj": "z.price:2",
+      "callee_meth": "price:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:1",
+        "callee_obj_raw": "builderpatterns.VegBurger:1"
+      }
+    },
+    {
+      "caller_obj": "v.getCost:1",
+      "caller_meth": "getCost:1",
+      "callee_obj": "b.price:2",
+      "callee_meth": "price:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:1",
+        "callee_obj_raw": "builderpatterns.OrangeJuice:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.setBuilder:1",
+      "callee_meth": "setBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.MealDirector:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.constructMeal:2",
+      "callee_meth": "constructMeal:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.MealDirector:1"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:2",
+      "caller_meth": "constructMeal:2",
+      "callee_obj": "w.buildBurger:1",
+      "callee_meth": "buildBurger:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.NonVegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "w.buildBurger:1",
+      "caller_meth": "buildBurger:1",
+      "callee_obj": "d.ChickenBurger:1",
+      "callee_meth": "ChickenBurger:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.NonVegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.ChickenBurger:1"
+      }
+    },
+    {
+      "caller_obj": "d.ChickenBurger:1",
+      "caller_meth": "ChickenBurger:1",
+      "callee_obj": "e.Burger:2",
+      "callee_meth": "Burger:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.ChickenBurger:1",
+        "callee_obj_raw": "builderpatterns.Burger:2"
+      }
+    },
+    {
+      "caller_obj": "w.buildBurger:1",
+      "caller_meth": "buildBurger:1",
+      "callee_obj": "x.addItem:3",
+      "callee_meth": "addItem:3",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.NonVegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:2",
+      "caller_meth": "constructMeal:2",
+      "callee_obj": "w.buildDrink:1",
+      "callee_meth": "buildDrink:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.NonVegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "w.buildDrink:1",
+      "caller_meth": "buildDrink:1",
+      "callee_obj": "f.Coke:1",
+      "callee_meth": "Coke:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.NonVegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Coke:1"
+      }
+    },
+    {
+      "caller_obj": "f.Coke:1",
+      "caller_meth": "Coke:1",
+      "callee_obj": "g.Drink:2",
+      "callee_meth": "Drink:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Coke:1",
+        "callee_obj_raw": "builderpatterns.Drink:2"
+      }
+    },
+    {
+      "caller_obj": "w.buildDrink:1",
+      "caller_meth": "buildDrink:1",
+      "callee_obj": "x.addItem:4",
+      "callee_meth": "addItem:4",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.NonVegMealBuilder:1",
+        "callee_obj_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "caller_obj": "y.constructMeal:2",
+      "caller_meth": "constructMeal:2",
+      "callee_obj": "w.getMeal:1",
+      "callee_meth": "getMeal:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.MealDirector:1",
+        "callee_obj_raw": "builderpatterns.NonVegMealBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.showItems:2",
+      "callee_meth": "showItems:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.BuilderDemo",
+        "callee_obj_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "caller_obj": "x.showItems:2",
+      "caller_meth": "showItems:2",
+      "callee_obj": "e.toString:2",
+      "callee_meth": "toString:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:2",
+        "callee_obj_raw": "builderpatterns.Burger:2"
+      }
+    },
+    {
+      "caller_obj": "e.toString:2",
+      "caller_meth": "toString:2",
+      "callee_obj": "d.name:1",
+      "callee_meth": "name:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Burger:2",
+        "callee_obj_raw": "builderpatterns.ChickenBurger:1"
+      }
+    },
+    {
+      "caller_obj": "e.toString:2",
+      "caller_meth": "toString:2",
+      "callee_obj": "d.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Burger:2",
+        "callee_obj_raw": "builderpatterns.ChickenBurger:1"
+      }
+    },
+    {
+      "caller_obj": "x.showItems:2",
+      "caller_meth": "showItems:2",
+      "callee_obj": "g.toString:2",
+      "callee_meth": "toString:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:2",
+        "callee_obj_raw": "builderpatterns.Drink:2"
+      }
+    },
+    {
+      "caller_obj": "g.toString:2",
+      "caller_meth": "toString:2",
+      "callee_obj": "f.name:1",
+      "callee_meth": "name:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Drink:2",
+        "callee_obj_raw": "builderpatterns.Coke:1"
+      }
+    },
+    {
+      "caller_obj": "g.toString:2",
+      "caller_meth": "toString:2",
+      "callee_obj": "f.price:1",
+      "callee_meth": "price:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Drink:2",
+        "callee_obj_raw": "builderpatterns.Coke:1"
+      }
+    },
+    {
+      "caller_obj": "x.showItems:2",
+      "caller_meth": "showItems:2",
+      "callee_obj": "x.getCost:2",
+      "callee_meth": "getCost:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:2",
+        "callee_obj_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "caller_obj": "x.getCost:2",
+      "caller_meth": "getCost:2",
+      "callee_obj": "d.price:2",
+      "callee_meth": "price:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:2",
+        "callee_obj_raw": "builderpatterns.ChickenBurger:1"
+      }
+    },
+    {
+      "caller_obj": "x.getCost:2",
+      "caller_meth": "getCost:2",
+      "callee_obj": "f.price:2",
+      "callee_meth": "price:2",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns.Meal:2",
+        "callee_obj_raw": "builderpatterns.Coke:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "O",
+      "_raw": {
+        "container_raw": "builderpatterns.Meal:1",
+        "contained_raw": "java.util.ArrayList (id=33)"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns.VegMealBuilder:1",
+        "contained_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "P",
+      "_raw": {
+        "container_raw": "builderpatterns.Meal:2",
+        "contained_raw": "java.util.ArrayList (id=40)"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "builderpatterns.NonVegMealBuilder:1",
+        "contained_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns.MealDirector:1",
+        "contained_raw": "builderpatterns.VegMealBuilder:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "builderpatterns.MealDirector:1",
+        "contained_raw": "builderpatterns.NonVegMealBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Meal:1",
+      "creator_meth": "Meal:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.VegMealBuilder:1",
+      "creator_meth": "VegMealBuilder:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Meal:2",
+      "creator_meth": "Meal:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.NonVegMealBuilder:1",
+      "creator_meth": "NonVegMealBuilder:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.NonVegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.builderpatterns.MealDirector:1",
+      "creator_meth": "builderpatterns.MealDirector:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.MealDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.Burger:1",
+      "creator_meth": "Burger:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Burger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.VegBurger:1",
+      "creator_meth": "VegBurger:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegBurger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.addItem:1",
+      "creator_meth": "addItem:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildBurger:1",
+      "creator_meth": "buildBurger:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "c.Drink:1",
+      "creator_meth": "Drink:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Drink:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.OrangeJuice:1",
+      "creator_meth": "OrangeJuice:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.OrangeJuice:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.addItem:2",
+      "creator_meth": "addItem:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildDrink:1",
+      "creator_meth": "buildDrink:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getMeal:1",
+      "creator_meth": "getMeal:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegMealBuilder:1",
+        "instance_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "creator_obj": "y.constructMeal:1",
+      "creator_meth": "constructMeal:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.MealDirector:1",
+        "instance_raw": "builderpatterns.Meal:1"
+      }
+    },
+    {
+      "creator_obj": "z.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegBurger:1",
+        "instance_raw": "80.0"
+      }
+    },
+    {
+      "creator_obj": "b.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.OrangeJuice:1",
+        "instance_raw": "50.0"
+      }
+    },
+    {
+      "creator_obj": "z.price:2",
+      "creator_meth": "price:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.VegBurger:1",
+        "instance_raw": "80.0"
+      }
+    },
+    {
+      "creator_obj": "b.price:2",
+      "creator_meth": "price:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.OrangeJuice:1",
+        "instance_raw": "50.0"
+      }
+    },
+    {
+      "creator_obj": "v.getCost:1",
+      "creator_meth": "getCost:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:1",
+        "instance_raw": "130.0"
+      }
+    },
+    {
+      "creator_obj": "v.showItems:1",
+      "creator_meth": "showItems:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.setBuilder:1",
+      "creator_meth": "setBuilder:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.MealDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "e.Burger:2",
+      "creator_meth": "Burger:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Burger:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "d.ChickenBurger:1",
+      "creator_meth": "ChickenBurger:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.ChickenBurger:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.addItem:3",
+      "creator_meth": "addItem:3",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.buildBurger:1",
+      "creator_meth": "buildBurger:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.NonVegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "g.Drink:2",
+      "creator_meth": "Drink:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Drink:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "f.Coke:1",
+      "creator_meth": "Coke:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Coke:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.addItem:4",
+      "creator_meth": "addItem:4",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.buildDrink:1",
+      "creator_meth": "buildDrink:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.NonVegMealBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.getMeal:1",
+      "creator_meth": "getMeal:1",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.NonVegMealBuilder:1",
+        "instance_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "creator_obj": "y.constructMeal:2",
+      "creator_meth": "constructMeal:2",
+      "instance_obj": "x",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.MealDirector:1",
+        "instance_raw": "builderpatterns.Meal:2"
+      }
+    },
+    {
+      "creator_obj": "d.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.ChickenBurger:1",
+        "instance_raw": "120.0"
+      }
+    },
+    {
+      "creator_obj": "f.price:1",
+      "creator_meth": "price:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Coke:1",
+        "instance_raw": "40.0"
+      }
+    },
+    {
+      "creator_obj": "d.price:2",
+      "creator_meth": "price:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.ChickenBurger:1",
+        "instance_raw": "120.0"
+      }
+    },
+    {
+      "creator_obj": "f.price:2",
+      "creator_meth": "price:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Coke:1",
+        "instance_raw": "40.0"
+      }
+    },
+    {
+      "creator_obj": "x.getCost:2",
+      "creator_meth": "getCost:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:2",
+        "instance_raw": "160.0"
+      }
+    },
+    {
+      "creator_obj": "x.showItems:2",
+      "creator_meth": "showItems:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.Meal:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "D.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns.BuilderDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "F",
+      "right": "M",
+      "reason": "share_super:Burger"
+    },
+    {
+      "left": "K",
+      "right": "N",
+      "reason": "share_interface:MealBuilder"
+    },
+    {
+      "left": "G",
+      "right": "L",
+      "reason": "share_super:Drink"
+    },
+    {
+      "left": "E",
+      "right": "H",
+      "reason": "share_interface:Item"
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder\\relations.json"
+}

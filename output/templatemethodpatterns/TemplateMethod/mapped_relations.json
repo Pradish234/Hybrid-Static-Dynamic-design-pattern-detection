@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "X"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns.TemplateMethodDemo"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ChessGame:1",
+      "callee_meth": "ChessGame:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.TemplateMethodDemo",
+        "callee_obj_raw": "templatemethodpatterns.ChessGame:1"
+      }
+    },
+    {
+      "caller_obj": "u.ChessGame:1",
+      "caller_meth": "ChessGame:1",
+      "callee_obj": "v.Game:1",
+      "callee_meth": "Game:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.ChessGame:1",
+        "callee_obj_raw": "templatemethodpatterns.Game:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.play:1",
+      "callee_meth": "play:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.TemplateMethodDemo",
+        "callee_obj_raw": "templatemethodpatterns.Game:1"
+      }
+    },
+    {
+      "caller_obj": "v.play:1",
+      "caller_meth": "play:1",
+      "callee_obj": "u.initialize:1",
+      "callee_meth": "initialize:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:1",
+        "callee_obj_raw": "templatemethodpatterns.ChessGame:1"
+      }
+    },
+    {
+      "caller_obj": "v.play:1",
+      "caller_meth": "play:1",
+      "callee_obj": "u.startPlay:1",
+      "callee_meth": "startPlay:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:1",
+        "callee_obj_raw": "templatemethodpatterns.ChessGame:1"
+      }
+    },
+    {
+      "caller_obj": "v.play:1",
+      "caller_meth": "play:1",
+      "callee_obj": "u.endPlay:1",
+      "callee_meth": "endPlay:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:1",
+        "callee_obj_raw": "templatemethodpatterns.ChessGame:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.FootballGame:1",
+      "callee_meth": "FootballGame:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.TemplateMethodDemo",
+        "callee_obj_raw": "templatemethodpatterns.FootballGame:1"
+      }
+    },
+    {
+      "caller_obj": "w.FootballGame:1",
+      "caller_meth": "FootballGame:1",
+      "callee_obj": "x.Game:2",
+      "callee_meth": "Game:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.FootballGame:1",
+        "callee_obj_raw": "templatemethodpatterns.Game:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.play:2",
+      "callee_meth": "play:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.TemplateMethodDemo",
+        "callee_obj_raw": "templatemethodpatterns.Game:2"
+      }
+    },
+    {
+      "caller_obj": "x.play:2",
+      "caller_meth": "play:2",
+      "callee_obj": "w.initialize:1",
+      "callee_meth": "initialize:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:2",
+        "callee_obj_raw": "templatemethodpatterns.FootballGame:1"
+      }
+    },
+    {
+      "caller_obj": "x.play:2",
+      "caller_meth": "play:2",
+      "callee_obj": "w.startPlay:1",
+      "callee_meth": "startPlay:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:2",
+        "callee_obj_raw": "templatemethodpatterns.FootballGame:1"
+      }
+    },
+    {
+      "caller_obj": "x.play:2",
+      "caller_meth": "play:2",
+      "callee_obj": "w.endPlay:1",
+      "callee_meth": "endPlay:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns.Game:2",
+        "callee_obj_raw": "templatemethodpatterns.FootballGame:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Game:1",
+      "creator_meth": "Game:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.Game:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.ChessGame:1",
+      "creator_meth": "ChessGame:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.ChessGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.initialize:1",
+      "creator_meth": "initialize:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.ChessGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.startPlay:1",
+      "creator_meth": "startPlay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.ChessGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.endPlay:1",
+      "creator_meth": "endPlay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.ChessGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.play:1",
+      "creator_meth": "play:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.Game:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Game:2",
+      "creator_meth": "Game:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.Game:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.FootballGame:1",
+      "creator_meth": "FootballGame:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.FootballGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.initialize:1",
+      "creator_meth": "initialize:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.FootballGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.startPlay:1",
+      "creator_meth": "startPlay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.FootballGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.endPlay:1",
+      "creator_meth": "endPlay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.FootballGame:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.play:2",
+      "creator_meth": "play:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.Game:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns.TemplateMethodDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_super:Game"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod\\relations.json"
+}

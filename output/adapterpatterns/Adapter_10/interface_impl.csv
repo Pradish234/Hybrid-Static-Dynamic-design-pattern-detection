@@ -1,0 +1,3 @@
+interface,implementation
+MetricsReporter,adapterpatterns10.PrometheusAdapter
+MetricsReporter,adapterpatterns10.SimpleMetricsReporter

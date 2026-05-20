@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "LoggerCreator": "V",
+    "factorymethodpatterns6.ConsoleLogger": "W",
+    "factorymethodpatterns6.ConsoleLoggerCreator": "X",
+    "factorymethodpatterns6.FactoryMethodDemo6": "Y",
+    "factorymethodpatterns6.FileLogger": "Z",
+    "factorymethodpatterns6.FileLoggerCreator": "A",
+    "factorymethodpatterns6.LoggerCreator": "B"
+  },
+  "interfaces": {
+    "Logger": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns6.FileLoggerCreator:1": "u",
+    "factorymethodpatterns6.LoggerCreator:1": "v",
+    "factorymethodpatterns6.ConsoleLoggerCreator:1": "w",
+    "factorymethodpatterns6.LoggerCreator:2": "x",
+    "factorymethodpatterns6.FileLogger:1": "y",
+    "factorymethodpatterns6.ConsoleLogger:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

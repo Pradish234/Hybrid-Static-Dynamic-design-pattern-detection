@@ -1,0 +1,2 @@
+left,right,reason
+compositepatterns3.CompositeNode,compositepatterns3.Leaf,share_interface:Component

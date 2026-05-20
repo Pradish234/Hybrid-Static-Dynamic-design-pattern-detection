@@ -1,0 +1,243 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "export"
+    },
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns2.DocumentExportDemo"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PdfFactory:1",
+      "callee_meth": "PdfFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "V.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.DocumentExportDemo"
+      }
+    },
+    {
+      "caller_obj": "V.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "u.createTextDocument:1",
+      "callee_meth": "createTextDocument:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createTextDocument:1",
+      "caller_meth": "createTextDocument:1",
+      "callee_obj": "v.PdfTextDocument:1",
+      "callee_meth": "PdfTextDocument:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.PdfFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfTextDocument:1"
+      }
+    },
+    {
+      "caller_obj": "V.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "u.createImageDocument:1",
+      "callee_meth": "createImageDocument:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createImageDocument:1",
+      "caller_meth": "createImageDocument:1",
+      "callee_obj": "w.PdfImageDocument:1",
+      "callee_meth": "PdfImageDocument:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.PdfFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfImageDocument:1"
+      }
+    },
+    {
+      "caller_obj": "V.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "v.write:1",
+      "callee_meth": "write:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfTextDocument:1"
+      }
+    },
+    {
+      "caller_obj": "V.export:1",
+      "caller_meth": "export:1",
+      "callee_obj": "w.insertImage:1",
+      "callee_meth": "insertImage:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "callee_obj_raw": "abstractfactorypatterns2.PdfImageDocument:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.PdfFactory:1",
+      "creator_meth": "PdfFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.PdfTextDocument:1",
+      "creator_meth": "PdfTextDocument:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfTextDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createTextDocument:1",
+      "creator_meth": "createTextDocument:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfFactory:1",
+        "instance_raw": "abstractfactorypatterns2.PdfTextDocument:1"
+      }
+    },
+    {
+      "creator_obj": "w.PdfImageDocument:1",
+      "creator_meth": "PdfImageDocument:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfImageDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createImageDocument:1",
+      "creator_meth": "createImageDocument:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfFactory:1",
+        "instance_raw": "abstractfactorypatterns2.PdfImageDocument:1"
+      }
+    },
+    {
+      "creator_obj": "v.write:1",
+      "creator_meth": "write:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfTextDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.insertImage:1",
+      "creator_meth": "insertImage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.PdfImageDocument:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns2.DocumentExportDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:DocumentFactory"
+    },
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_interface:TextDocument"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:ImageDocument"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_02\\relations.json"
+}

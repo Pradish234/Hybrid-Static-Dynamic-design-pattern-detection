@@ -1,0 +1,3 @@
+parent,child
+FileParser,templatemethodpatterns4.CsvParser
+FileParser,templatemethodpatterns4.JsonParser

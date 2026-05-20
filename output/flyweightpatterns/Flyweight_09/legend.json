@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns9.BoldFont": "V",
+    "flyweightpatterns9.FlyweightDemo9": "W",
+    "flyweightpatterns9.FontFactory": "X",
+    "flyweightpatterns9.ItalicFont": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "Font": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns9.FontFactory:1": "u",
+    "flyweightpatterns9.BoldFont:1": "v",
+    "flyweightpatterns9.ItalicFont:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

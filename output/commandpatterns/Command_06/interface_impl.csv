@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns6.PizzaOrderCommand
+Command,commandpatterns6.PastaOrderCommand

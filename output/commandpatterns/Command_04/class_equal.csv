@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns4.FanOffCommand,commandpatterns4.FanOnCommand,share_interface:Command

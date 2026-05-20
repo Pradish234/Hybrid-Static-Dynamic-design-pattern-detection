@@ -1,0 +1,41 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "singletonpatterns8.ConnectionPool", "method": "getInstance"},
+    {"class": "singletonpatterns8.SingletonDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "singletonpatterns8.SingletonDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool", "callee_meth": "<clinit>:1"},
+    {"caller_obj": "singletonpatterns8.ConnectionPool", "caller_meth": "<clinit>:1", "callee_obj": "singletonpatterns8.ConnectionPool:1", "callee_meth": "singletonpatterns8.ConnectionPool:1"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool", "callee_meth": "getInstance:1"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool:1", "callee_meth": "getConnection:1"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool:1", "callee_meth": "getConnection:2"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool", "callee_meth": "getInstance:2"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool:1", "callee_meth": "getConnection:3"},
+    {"caller_obj": "singletonpatterns8.SingletonDemo8", "caller_meth": "main:1", "callee_obj": "singletonpatterns8.ConnectionPool:1", "callee_meth": "releaseConnection:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "singletonpatterns8.ConnectionPool:1", "contained_obj": "3"},
+    {"container_obj": "singletonpatterns8.ConnectionPool", "contained_obj": "singletonpatterns8.ConnectionPool:1"},
+    {"container_obj": "singletonpatterns8.ConnectionPool:1", "contained_obj": "2"},
+    {"container_obj": "singletonpatterns8.ConnectionPool:1", "contained_obj": "1"},
+    {"container_obj": "singletonpatterns8.ConnectionPool:1", "contained_obj": "0"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "singletonpatterns8.ConnectionPool:1", "creator_meth": "singletonpatterns8.ConnectionPool:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool", "creator_meth": "<clinit>:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool", "creator_meth": "getInstance:1", "instance_obj": "singletonpatterns8.ConnectionPool:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool:1", "creator_meth": "getConnection:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool:1", "creator_meth": "getConnection:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool", "creator_meth": "getInstance:2", "instance_obj": "singletonpatterns8.ConnectionPool:1", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool:1", "creator_meth": "getConnection:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.ConnectionPool:1", "creator_meth": "releaseConnection:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "singletonpatterns8.SingletonDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

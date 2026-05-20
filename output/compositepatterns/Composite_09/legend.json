@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "compositepatterns9.CompositeDemo9": "V",
+    "compositepatterns9.CompositeNode": "W",
+    "compositepatterns9.Leaf": "X",
+    "java.util.ArrayList (id=31)": "Y",
+    "java.util.ArrayList (id=36)": "Z",
+    "java.util.ArrayList (id=39)": "A"
+  },
+  "interfaces": {
+    "Component": "∧B"
+  },
+  "objects": {
+    "compositepatterns9.CompositeNode:1": "u",
+    "compositepatterns9.CompositeNode:2": "v",
+    "compositepatterns9.CompositeNode:3": "w",
+    "compositepatterns9.Leaf:1": "x",
+    "compositepatterns9.Leaf:2": "y",
+    "compositepatterns9.Leaf:3": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

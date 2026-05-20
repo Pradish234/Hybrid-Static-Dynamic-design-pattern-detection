@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns2.ProxyVideo:1,proxypatterns2.ProxyVideo:1,<void>,1
+proxypatterns2.RealVideo:1,proxypatterns2.RealVideo:1,<void>,1
+proxypatterns2.RealVideo:1,play:1,<void>,1
+proxypatterns2.ProxyVideo:1,play:1,<void>,1
+proxypatterns2.RealVideo:1,play:2,<void>,1
+proxypatterns2.ProxyVideo:1,play:2,<void>,1
+proxypatterns2.ProxyDemo2,main:1,<void>,1

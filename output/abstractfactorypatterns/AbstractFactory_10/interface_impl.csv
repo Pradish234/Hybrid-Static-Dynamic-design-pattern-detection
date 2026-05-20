@@ -1,0 +1,7 @@
+interface,implementation
+BlobStorage,abstractfactorypatterns10.AwsBlobStorage
+CloudFactory,abstractfactorypatterns10.AwsCloudFactory
+QueueService,abstractfactorypatterns10.AwsQueueService
+BlobStorage,abstractfactorypatterns10.AzureBlobStorage
+CloudFactory,abstractfactorypatterns10.AzureCloudFactory
+QueueService,abstractfactorypatterns10.AzureQueueService

@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns5.DecoratorDemo5,main:1
+decoratorpatterns5.DecoratorDemo5,main:1,decoratorpatterns5.ConsoleLogger:1,ConsoleLogger:1
+decoratorpatterns5.DecoratorDemo5,main:1,decoratorpatterns5.TimestampLogger:1,decoratorpatterns5.TimestampLogger:1
+decoratorpatterns5.TimestampLogger:1,decoratorpatterns5.TimestampLogger:1,decoratorpatterns5.LoggerDecorator:1,decoratorpatterns5.LoggerDecorator:1
+decoratorpatterns5.DecoratorDemo5,main:1,decoratorpatterns5.LevelLogger:1,decoratorpatterns5.LevelLogger:1
+decoratorpatterns5.LevelLogger:1,decoratorpatterns5.LevelLogger:1,decoratorpatterns5.LoggerDecorator:2,decoratorpatterns5.LoggerDecorator:2
+decoratorpatterns5.DecoratorDemo5,main:1,decoratorpatterns5.LevelLogger:1,log:1
+decoratorpatterns5.LevelLogger:1,log:1,decoratorpatterns5.LoggerDecorator:2,log:1
+decoratorpatterns5.LoggerDecorator:2,log:1,decoratorpatterns5.TimestampLogger:1,log:1
+decoratorpatterns5.TimestampLogger:1,log:1,decoratorpatterns5.LoggerDecorator:1,log:2
+decoratorpatterns5.LoggerDecorator:1,log:2,decoratorpatterns5.ConsoleLogger:1,log:1

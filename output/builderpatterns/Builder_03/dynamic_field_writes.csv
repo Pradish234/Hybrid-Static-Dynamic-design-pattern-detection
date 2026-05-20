@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns3.GamingComputerBuilder:1,builderpatterns3.Computer:1
+builderpatterns3.ComputerDirector:1,builderpatterns3.GamingComputerBuilder:1

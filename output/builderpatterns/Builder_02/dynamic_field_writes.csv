@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns2.WoodenHouseBuilder:1,builderpatterns2.House:1
+builderpatterns2.ConstructionEngineer:1,builderpatterns2.WoodenHouseBuilder:1

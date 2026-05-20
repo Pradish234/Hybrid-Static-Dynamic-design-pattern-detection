@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "100.0": "U",
+    "130.0": "V",
+    "180.0": "W",
+    "<void>": "X",
+    "TicketDecorator": "Y",
+    "decoratorpatterns6.BasicTicket": "Z",
+    "decoratorpatterns6.DecoratorDemo6": "A",
+    "decoratorpatterns6.MealDecorator": "B",
+    "decoratorpatterns6.SeatUpgradeDecorator": "C",
+    "decoratorpatterns6.TicketDecorator": "D"
+  },
+  "interfaces": {
+    "Ticket": "∧E"
+  },
+  "objects": {
+    "decoratorpatterns6.BasicTicket:1": "u",
+    "decoratorpatterns6.MealDecorator:1": "v",
+    "decoratorpatterns6.TicketDecorator:1": "w",
+    "decoratorpatterns6.SeatUpgradeDecorator:1": "x",
+    "decoratorpatterns6.TicketDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,4 @@
+interface,implementation
+StringExpr,interpreterpatterns7.LiteralString
+StringExpr,interpreterpatterns7.StringVar
+StringExpr,interpreterpatterns7.AddLengthExpr

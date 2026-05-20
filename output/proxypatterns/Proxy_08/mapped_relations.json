@@ -1,0 +1,226 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns8.ProxyDemo8"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.proxypatterns8.PaymentProxy:1",
+      "callee_meth": "proxypatterns8.PaymentProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.ProxyDemo8",
+        "callee_obj_raw": "proxypatterns8.PaymentProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.proxypatterns8.PaymentProxy:1",
+      "caller_meth": "proxypatterns8.PaymentProxy:1",
+      "callee_obj": "v.RealPayment:1",
+      "callee_meth": "RealPayment:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.PaymentProxy:1",
+        "callee_obj_raw": "proxypatterns8.RealPayment:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.ProxyDemo8",
+        "callee_obj_raw": "proxypatterns8.PaymentProxy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.proxypatterns8.PaymentProxy:2",
+      "callee_meth": "proxypatterns8.PaymentProxy:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.ProxyDemo8",
+        "callee_obj_raw": "proxypatterns8.PaymentProxy:2"
+      }
+    },
+    {
+      "caller_obj": "w.proxypatterns8.PaymentProxy:2",
+      "caller_meth": "proxypatterns8.PaymentProxy:2",
+      "callee_obj": "x.RealPayment:2",
+      "callee_meth": "RealPayment:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.PaymentProxy:2",
+        "callee_obj_raw": "proxypatterns8.RealPayment:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.pay:2",
+      "callee_meth": "pay:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.ProxyDemo8",
+        "callee_obj_raw": "proxypatterns8.PaymentProxy:2"
+      }
+    },
+    {
+      "caller_obj": "w.pay:2",
+      "caller_meth": "pay:2",
+      "callee_obj": "x.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns8.PaymentProxy:2",
+        "callee_obj_raw": "proxypatterns8.RealPayment:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns8.PaymentProxy:1",
+        "contained_raw": "proxypatterns8.RealPayment:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "proxypatterns8.PaymentProxy:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "proxypatterns8.PaymentProxy:2",
+        "contained_raw": "proxypatterns8.RealPayment:2"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "proxypatterns8.PaymentProxy:2",
+        "contained_raw": "true"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.RealPayment:1",
+      "creator_meth": "RealPayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.RealPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.proxypatterns8.PaymentProxy:1",
+      "creator_meth": "proxypatterns8.PaymentProxy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.PaymentProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.PaymentProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.RealPayment:2",
+      "creator_meth": "RealPayment:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.RealPayment:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.proxypatterns8.PaymentProxy:2",
+      "creator_meth": "proxypatterns8.PaymentProxy:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.PaymentProxy:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.RealPayment:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.pay:2",
+      "creator_meth": "pay:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.PaymentProxy:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns8.ProxyDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Y",
+      "reason": "share_interface:Payment"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_08\\relations.json"
+}

@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns5.CEO,chainpatterns5.Supervisor,share_super:PurchaseApprover
+chainpatterns5.CEO,chainpatterns5.DepartmentHead,share_super:PurchaseApprover
+chainpatterns5.DepartmentHead,chainpatterns5.Supervisor,share_super:PurchaseApprover

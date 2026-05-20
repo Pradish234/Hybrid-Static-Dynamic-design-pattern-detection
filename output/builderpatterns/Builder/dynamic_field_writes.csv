@@ -1,0 +1,7 @@
+container_obj,contained_obj
+builderpatterns.Meal:1,java.util.ArrayList (id=33)
+builderpatterns.VegMealBuilder:1,builderpatterns.Meal:1
+builderpatterns.Meal:2,java.util.ArrayList (id=40)
+builderpatterns.NonVegMealBuilder:1,builderpatterns.Meal:2
+builderpatterns.MealDirector:1,builderpatterns.VegMealBuilder:1
+builderpatterns.MealDirector:1,builderpatterns.NonVegMealBuilder:1

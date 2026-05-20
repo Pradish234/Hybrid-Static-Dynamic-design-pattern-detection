@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns7.ProxyDemo7,main:1
+proxypatterns7.ProxyDemo7,main:1,proxypatterns7.RequestProxy:1,proxypatterns7.RequestProxy:1
+proxypatterns7.ProxyDemo7,main:1,proxypatterns7.RequestProxy:1,send:1
+proxypatterns7.RequestProxy:1,send:1,proxypatterns7.RealRequest:1,proxypatterns7.RealRequest:1
+proxypatterns7.RequestProxy:1,send:1,proxypatterns7.RealRequest:1,send:1
+proxypatterns7.ProxyDemo7,main:1,proxypatterns7.RequestProxy:1,send:2
+proxypatterns7.RequestProxy:1,send:2,proxypatterns7.RealRequest:1,send:2

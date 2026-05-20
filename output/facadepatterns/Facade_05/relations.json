@@ -1,0 +1,38 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns5.FacadeDemo5", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns5.FacadeDemo5", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns5.FacadeDemo5", "caller_meth": "main:1", "callee_obj": "facadepatterns5.Kitchen:1", "callee_meth": "Kitchen:1"},
+    {"caller_obj": "facadepatterns5.FacadeDemo5", "caller_meth": "main:1", "callee_obj": "facadepatterns5.Billing:1", "callee_meth": "Billing:1"},
+    {"caller_obj": "facadepatterns5.FacadeDemo5", "caller_meth": "main:1", "callee_obj": "facadepatterns5.Serving:1", "callee_meth": "Serving:1"},
+    {"caller_obj": "facadepatterns5.FacadeDemo5", "caller_meth": "main:1", "callee_obj": "facadepatterns5.RestaurantFacade:1", "callee_meth": "facadepatterns5.RestaurantFacade:1"},
+    {"caller_obj": "facadepatterns5.FacadeDemo5", "caller_meth": "main:1", "callee_obj": "facadepatterns5.RestaurantFacade:1", "callee_meth": "placeOrder:1"},
+    {"caller_obj": "facadepatterns5.RestaurantFacade:1", "caller_meth": "placeOrder:1", "callee_obj": "facadepatterns5.Kitchen:1", "callee_meth": "prepareFood:1"},
+    {"caller_obj": "facadepatterns5.RestaurantFacade:1", "caller_meth": "placeOrder:1", "callee_obj": "facadepatterns5.Billing:1", "callee_meth": "generateBill:1"},
+    {"caller_obj": "facadepatterns5.RestaurantFacade:1", "caller_meth": "placeOrder:1", "callee_obj": "facadepatterns5.Serving:1", "callee_meth": "serve:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns5.RestaurantFacade:1", "contained_obj": "facadepatterns5.Kitchen:1"},
+    {"container_obj": "facadepatterns5.RestaurantFacade:1", "contained_obj": "facadepatterns5.Billing:1"},
+    {"container_obj": "facadepatterns5.RestaurantFacade:1", "contained_obj": "facadepatterns5.Serving:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns5.Kitchen:1", "creator_meth": "Kitchen:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.Billing:1", "creator_meth": "Billing:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.Serving:1", "creator_meth": "Serving:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.RestaurantFacade:1", "creator_meth": "facadepatterns5.RestaurantFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.Kitchen:1", "creator_meth": "prepareFood:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.Billing:1", "creator_meth": "generateBill:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.Serving:1", "creator_meth": "serve:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.RestaurantFacade:1", "creator_meth": "placeOrder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns5.FacadeDemo5", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

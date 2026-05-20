@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "X"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns6.TemplateDemo6"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.PastaRecipe:1",
+      "callee_meth": "PastaRecipe:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.TemplateDemo6",
+        "callee_obj_raw": "templatemethodpatterns6.PastaRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "u.PastaRecipe:1",
+      "caller_meth": "PastaRecipe:1",
+      "callee_obj": "v.CookingRecipe:1",
+      "callee_meth": "CookingRecipe:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.PastaRecipe:1",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.cook:1",
+      "callee_meth": "cook:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.TemplateDemo6",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "v.cook:1",
+      "caller_meth": "cook:1",
+      "callee_obj": "u.prepareIngredients:1",
+      "callee_meth": "prepareIngredients:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "callee_obj_raw": "templatemethodpatterns6.PastaRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "v.cook:1",
+      "caller_meth": "cook:1",
+      "callee_obj": "u.cookMain:1",
+      "callee_meth": "cookMain:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "callee_obj_raw": "templatemethodpatterns6.PastaRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "v.cook:1",
+      "caller_meth": "cook:1",
+      "callee_obj": "v.serve:1",
+      "callee_meth": "serve:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.RiceRecipe:1",
+      "callee_meth": "RiceRecipe:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.TemplateDemo6",
+        "callee_obj_raw": "templatemethodpatterns6.RiceRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "w.RiceRecipe:1",
+      "caller_meth": "RiceRecipe:1",
+      "callee_obj": "x.CookingRecipe:2",
+      "callee_meth": "CookingRecipe:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.RiceRecipe:1",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:2"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.cook:2",
+      "callee_meth": "cook:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.TemplateDemo6",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:2"
+      }
+    },
+    {
+      "caller_obj": "x.cook:2",
+      "caller_meth": "cook:2",
+      "callee_obj": "w.prepareIngredients:1",
+      "callee_meth": "prepareIngredients:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "callee_obj_raw": "templatemethodpatterns6.RiceRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "x.cook:2",
+      "caller_meth": "cook:2",
+      "callee_obj": "w.cookMain:1",
+      "callee_meth": "cookMain:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "callee_obj_raw": "templatemethodpatterns6.RiceRecipe:1"
+      }
+    },
+    {
+      "caller_obj": "x.cook:2",
+      "caller_meth": "cook:2",
+      "callee_obj": "x.serve:2",
+      "callee_meth": "serve:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "callee_obj_raw": "templatemethodpatterns6.CookingRecipe:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.CookingRecipe:1",
+      "creator_meth": "CookingRecipe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.PastaRecipe:1",
+      "creator_meth": "PastaRecipe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.PastaRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.prepareIngredients:1",
+      "creator_meth": "prepareIngredients:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.PastaRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.cookMain:1",
+      "creator_meth": "cookMain:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.PastaRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.serve:1",
+      "creator_meth": "serve:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.cook:1",
+      "creator_meth": "cook:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.CookingRecipe:2",
+      "creator_meth": "CookingRecipe:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.RiceRecipe:1",
+      "creator_meth": "RiceRecipe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.RiceRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.prepareIngredients:1",
+      "creator_meth": "prepareIngredients:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.RiceRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.cookMain:1",
+      "creator_meth": "cookMain:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.RiceRecipe:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.serve:2",
+      "creator_meth": "serve:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.cook:2",
+      "creator_meth": "cook:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.CookingRecipe:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns6.TemplateDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_super:CookingRecipe"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_06\\relations.json"
+}

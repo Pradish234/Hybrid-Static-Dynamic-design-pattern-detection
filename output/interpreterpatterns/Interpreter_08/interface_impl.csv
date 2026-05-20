@@ -1,0 +1,3 @@
+interface,implementation
+PriceExpr,interpreterpatterns8.BasePrice
+PriceExpr,interpreterpatterns8.PercentageDiscount

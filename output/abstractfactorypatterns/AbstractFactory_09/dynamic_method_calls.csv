@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns9.WorldDemo,main:1
+abstractfactorypatterns9.WorldDemo,main:1,abstractfactorypatterns9.ForestWorldFactory:1,ForestWorldFactory:1
+abstractfactorypatterns9.WorldDemo,main:1,abstractfactorypatterns9.ForestWorldFactory:1,createTerrain:1
+abstractfactorypatterns9.ForestWorldFactory:1,createTerrain:1,abstractfactorypatterns9.ForestTerrain:1,ForestTerrain:1
+abstractfactorypatterns9.WorldDemo,main:1,abstractfactorypatterns9.ForestWorldFactory:1,createEnemy:1
+abstractfactorypatterns9.ForestWorldFactory:1,createEnemy:1,abstractfactorypatterns9.ForestEnemy:1,ForestEnemy:1
+abstractfactorypatterns9.WorldDemo,main:1,abstractfactorypatterns9.ForestTerrain:1,describe:1
+abstractfactorypatterns9.WorldDemo,main:1,abstractfactorypatterns9.ForestEnemy:1,attack:1

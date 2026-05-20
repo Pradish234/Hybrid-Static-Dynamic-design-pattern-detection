@@ -1,0 +1,2 @@
+left,right,reason
+mediatorpatterns6.MobileUser,mediatorpatterns6.WebUser,share_super:User

@@ -1,0 +1,6 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns9.ProxyDemo9,main:1
+proxypatterns9.ProxyDemo9,main:1,proxypatterns9.CalculatorProxy:1,CalculatorProxy:1
+proxypatterns9.CalculatorProxy:1,CalculatorProxy:1,proxypatterns9.RealCalculator:1,RealCalculator:1
+proxypatterns9.ProxyDemo9,main:1,proxypatterns9.CalculatorProxy:1,compute:1
+proxypatterns9.CalculatorProxy:1,compute:1,proxypatterns9.RealCalculator:1,compute:1

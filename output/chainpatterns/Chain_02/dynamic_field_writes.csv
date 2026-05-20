@@ -1,0 +1,6 @@
+container_obj,contained_obj
+chainpatterns2.Logger:1,1
+chainpatterns2.Logger:2,2
+chainpatterns2.Logger:3,3
+chainpatterns2.Logger:1,chainpatterns2.WarnLogger:1
+chainpatterns2.Logger:2,chainpatterns2.ErrorLogger:1

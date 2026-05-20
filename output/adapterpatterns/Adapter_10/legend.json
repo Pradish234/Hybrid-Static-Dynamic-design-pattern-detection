@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns10.LegacyMetricsClient": "V",
+    "adapterpatterns10.MetricsDemo": "W",
+    "adapterpatterns10.PrometheusAdapter": "X",
+    "adapterpatterns10.SimpleMetricsReporter": "Y"
+  },
+  "interfaces": {
+    "MetricsReporter": "∧Z"
+  },
+  "objects": {
+    "adapterpatterns10.SimpleMetricsReporter:1": "u",
+    "adapterpatterns10.LegacyMetricsClient:1": "v",
+    "adapterpatterns10.PrometheusAdapter:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

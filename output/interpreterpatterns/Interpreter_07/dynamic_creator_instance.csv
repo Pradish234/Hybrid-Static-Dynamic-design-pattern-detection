@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+interpreterpatterns7.StringVar:1,interpreterpatterns7.StringVar:1,<void>,1
+interpreterpatterns7.LiteralString:1,interpreterpatterns7.LiteralString:1,<void>,1
+interpreterpatterns7.AddLengthExpr:1,interpreterpatterns7.AddLengthExpr:1,<void>,1
+interpreterpatterns7.StringVar:1,interpret:1,7,1
+interpreterpatterns7.LiteralString:1,interpret:1,2,1
+interpreterpatterns7.AddLengthExpr:1,interpret:1,9,1
+interpreterpatterns7.InterpreterDemo7,main:1,<void>,1

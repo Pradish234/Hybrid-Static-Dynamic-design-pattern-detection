@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns10.SimpleCache:1,singletonpatterns10.SimpleCache:1,<void>,1
+singletonpatterns10.SimpleCache,getInstance:1,singletonpatterns10.SimpleCache:1,1
+singletonpatterns10.SimpleCache:1,put:1,<void>,1
+singletonpatterns10.SimpleCache,getInstance:2,singletonpatterns10.SimpleCache:1,1
+singletonpatterns10.SimpleCache:1,printCache:1,<void>,1
+singletonpatterns10.SingletonDemo10,main:1,<void>,1

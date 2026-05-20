@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,builderpatterns5.BuilderDemo5,main:1
+builderpatterns5.BuilderDemo5,main:1,builderpatterns5.SimpleReportBuilder:1,SimpleReportBuilder:1
+builderpatterns5.SimpleReportBuilder:1,SimpleReportBuilder:1,builderpatterns5.Report:1,Report:1
+builderpatterns5.BuilderDemo5,main:1,builderpatterns5.ReportDirector:1,builderpatterns5.ReportDirector:1
+builderpatterns5.BuilderDemo5,main:1,builderpatterns5.ReportDirector:1,createReport:1
+builderpatterns5.ReportDirector:1,createReport:1,builderpatterns5.SimpleReportBuilder:1,buildTitle:1
+builderpatterns5.SimpleReportBuilder:1,buildTitle:1,builderpatterns5.Report:1,setTitle:1
+builderpatterns5.ReportDirector:1,createReport:1,builderpatterns5.SimpleReportBuilder:1,buildBody:1
+builderpatterns5.SimpleReportBuilder:1,buildBody:1,builderpatterns5.Report:1,setBody:1
+builderpatterns5.BuilderDemo5,main:1,builderpatterns5.SimpleReportBuilder:1,getResult:1
+builderpatterns5.BuilderDemo5,main:1,builderpatterns5.Report:1,print:1

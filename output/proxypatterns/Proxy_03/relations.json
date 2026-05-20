@@ -1,0 +1,40 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Service", "implementation": "proxypatterns3.RealService"},
+    {"interface": "Service", "implementation": "proxypatterns3.SecureProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns3.ProxyDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns3.ProxyDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns3.ProxyDemo3", "caller_meth": "main:1", "callee_obj": "proxypatterns3.SecureProxy:1", "callee_meth": "proxypatterns3.SecureProxy:1"},
+    {"caller_obj": "proxypatterns3.SecureProxy:1", "caller_meth": "proxypatterns3.SecureProxy:1", "callee_obj": "proxypatterns3.RealService:1", "callee_meth": "RealService:1"},
+    {"caller_obj": "proxypatterns3.ProxyDemo3", "caller_meth": "main:1", "callee_obj": "proxypatterns3.SecureProxy:1", "callee_meth": "execute:1"},
+    {"caller_obj": "proxypatterns3.ProxyDemo3", "caller_meth": "main:1", "callee_obj": "proxypatterns3.SecureProxy:2", "callee_meth": "proxypatterns3.SecureProxy:2"},
+    {"caller_obj": "proxypatterns3.SecureProxy:2", "caller_meth": "proxypatterns3.SecureProxy:2", "callee_obj": "proxypatterns3.RealService:2", "callee_meth": "RealService:2"},
+    {"caller_obj": "proxypatterns3.ProxyDemo3", "caller_meth": "main:1", "callee_obj": "proxypatterns3.SecureProxy:2", "callee_meth": "execute:2"},
+    {"caller_obj": "proxypatterns3.SecureProxy:2", "caller_meth": "execute:2", "callee_obj": "proxypatterns3.RealService:2", "callee_meth": "execute:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns3.SecureProxy:1", "contained_obj": "proxypatterns3.RealService:1"},
+    {"container_obj": "proxypatterns3.SecureProxy:2", "contained_obj": "proxypatterns3.RealService:2"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns3.RealService:1", "creator_meth": "RealService:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.SecureProxy:1", "creator_meth": "proxypatterns3.SecureProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.SecureProxy:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.RealService:2", "creator_meth": "RealService:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.SecureProxy:2", "creator_meth": "proxypatterns3.SecureProxy:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.RealService:2", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.SecureProxy:2", "creator_meth": "execute:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns3.ProxyDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns3.RealService", "right": "proxypatterns3.SecureProxy", "reason": "share_interface:Service"}
+  ]
+}

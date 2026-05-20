@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns8.HtmlBody": "V",
+    "abstractfactorypatterns8.HtmlReportFactory": "W",
+    "abstractfactorypatterns8.HtmlTitle": "X",
+    "abstractfactorypatterns8.ReportDemo": "Y",
+    "abstractfactorypatterns8.TextBody": "Z",
+    "abstractfactorypatterns8.TextReportFactory": "A",
+    "abstractfactorypatterns8.TextTitle": "B"
+  },
+  "interfaces": {
+    "Body": "∧C",
+    "ReportFactory": "∧D",
+    "Title": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns8.HtmlReportFactory:1": "u",
+    "abstractfactorypatterns8.HtmlTitle:1": "v",
+    "abstractfactorypatterns8.HtmlBody:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,454 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    },
+    {
+      "interface": "∧F",
+      "implementation": "C"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "D",
+      "method": "totalTravelCost"
+    },
+    {
+      "class": "D",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "D.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns8.VisitorDemo8"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns8.FlightTicket:1",
+      "callee_meth": "visitorpatterns8.FlightTicket:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns8.HotelBooking:1",
+      "callee_meth": "visitorpatterns8.HotelBooking:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.HotelBooking:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns8.FlightTicket:2",
+      "callee_meth": "visitorpatterns8.FlightTicket:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:2"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.TravelCostVisitor:1",
+      "callee_meth": "TravelCostVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.TravelCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "D.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "D.totalTravelCost:1",
+      "callee_meth": "totalTravelCost:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.VisitorDemo8"
+      }
+    },
+    {
+      "caller_obj": "D.totalTravelCost:1",
+      "caller_meth": "totalTravelCost:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.FlightTicket:1",
+        "callee_obj_raw": "visitorpatterns8.TravelCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getAirline:1",
+      "callee_meth": "getAirline:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:1"
+      }
+    },
+    {
+      "caller_obj": "D.totalTravelCost:1",
+      "caller_meth": "totalTravelCost:1",
+      "callee_obj": "v.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.HotelBooking:1"
+      }
+    },
+    {
+      "caller_obj": "v.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.HotelBooking:1",
+        "callee_obj_raw": "visitorpatterns8.TravelCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getNightlyRate:1",
+      "callee_meth": "getNightlyRate:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.HotelBooking:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getNights:1",
+      "callee_meth": "getNights:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.HotelBooking:1"
+      }
+    },
+    {
+      "caller_obj": "D.totalTravelCost:1",
+      "caller_meth": "totalTravelCost:1",
+      "callee_obj": "w.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.VisitorDemo8",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:2"
+      }
+    },
+    {
+      "caller_obj": "w.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "x.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.FlightTicket:2",
+        "callee_obj_raw": "visitorpatterns8.TravelCostVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getAirline:2",
+      "callee_meth": "getAirline:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:2"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPrice:3",
+      "callee_meth": "getPrice:3",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:2"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPrice:4",
+      "callee_meth": "getPrice:4",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "callee_obj_raw": "visitorpatterns8.FlightTicket:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "visitorpatterns8.FlightTicket:1",
+        "contained_raw": "8000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns8.HotelBooking:1",
+        "contained_raw": "2000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "visitorpatterns8.HotelBooking:1",
+        "contained_raw": "3"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "visitorpatterns8.FlightTicket:2",
+        "contained_raw": "6000"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns8.FlightTicket:1",
+      "creator_meth": "visitorpatterns8.FlightTicket:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns8.HotelBooking:1",
+      "creator_meth": "visitorpatterns8.HotelBooking:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.HotelBooking:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns8.FlightTicket:2",
+      "creator_meth": "visitorpatterns8.FlightTicket:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.TravelCostVisitor:1",
+      "creator_meth": "TravelCostVisitor:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:1",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:1",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:1",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "v.getNightlyRate:1",
+      "creator_meth": "getNightlyRate:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.HotelBooking:1",
+        "instance_raw": "2000"
+      }
+    },
+    {
+      "creator_obj": "v.getNights:1",
+      "creator_meth": "getNights:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.HotelBooking:1",
+        "instance_raw": "3"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "v.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.HotelBooking:1",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:3",
+      "creator_meth": "getPrice:3",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:2",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:4",
+      "creator_meth": "getPrice:4",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:2",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.TravelCostVisitor:1",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "w.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.FlightTicket:2",
+        "instance_raw": "6000"
+      }
+    },
+    {
+      "creator_obj": "D.totalTravelCost:1",
+      "creator_meth": "totalTravelCost:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.VisitorDemo8",
+        "instance_raw": "20000"
+      }
+    },
+    {
+      "creator_obj": "D.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns8.VisitorDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_08\\relations.json"
+}

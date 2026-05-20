@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TreeType", "implementation": "flyweightpatterns3.PineTree"},
+    {"interface": "TreeType", "implementation": "flyweightpatterns3.OakTree"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns3.FlyweightDemo3", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns3.FlyweightDemo3", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.TreeFactory:1", "callee_meth": "TreeFactory:1"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.TreeFactory:1", "callee_meth": "getTree:1"},
+    {"caller_obj": "flyweightpatterns3.TreeFactory:1", "caller_meth": "getTree:1", "callee_obj": "flyweightpatterns3.PineTree:1", "callee_meth": "PineTree:1"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.TreeFactory:1", "callee_meth": "getTree:2"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.TreeFactory:1", "callee_meth": "getTree:3"},
+    {"caller_obj": "flyweightpatterns3.TreeFactory:1", "caller_meth": "getTree:3", "callee_obj": "flyweightpatterns3.OakTree:1", "callee_meth": "OakTree:1"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.PineTree:1", "callee_meth": "draw:1"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.PineTree:1", "callee_meth": "draw:2"},
+    {"caller_obj": "flyweightpatterns3.FlyweightDemo3", "caller_meth": "main:1", "callee_obj": "flyweightpatterns3.OakTree:1", "callee_meth": "draw:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns3.TreeFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns3.TreeFactory:1", "creator_meth": "TreeFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.PineTree:1", "creator_meth": "PineTree:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.TreeFactory:1", "creator_meth": "getTree:1", "instance_obj": "flyweightpatterns3.PineTree:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.TreeFactory:1", "creator_meth": "getTree:2", "instance_obj": "flyweightpatterns3.PineTree:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.OakTree:1", "creator_meth": "OakTree:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.TreeFactory:1", "creator_meth": "getTree:3", "instance_obj": "flyweightpatterns3.OakTree:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.PineTree:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.PineTree:1", "creator_meth": "draw:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.OakTree:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns3.FlyweightDemo3", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns3.OakTree", "right": "flyweightpatterns3.PineTree", "reason": "share_interface:TreeType"}
+  ]
+}

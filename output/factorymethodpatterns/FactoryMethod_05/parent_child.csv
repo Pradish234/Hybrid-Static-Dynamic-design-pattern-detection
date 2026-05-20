@@ -1,0 +1,3 @@
+parent,child
+PizzaStore,factorymethodpatterns5.VegPizzaStore
+PizzaStore,factorymethodpatterns5.NonVegPizzaStore

@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "ReportGenerator": "V",
+    "templatemethodpatterns3.ExcelReport": "W",
+    "templatemethodpatterns3.PdfReport": "X",
+    "templatemethodpatterns3.ReportGenerator": "Y",
+    "templatemethodpatterns3.TemplateDemo3": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns3.PdfReport:1": "u",
+    "templatemethodpatterns3.ReportGenerator:1": "v",
+    "templatemethodpatterns3.ExcelReport:1": "w",
+    "templatemethodpatterns3.ReportGenerator:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

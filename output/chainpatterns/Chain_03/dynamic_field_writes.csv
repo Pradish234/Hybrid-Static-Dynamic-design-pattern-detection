@@ -1,0 +1,7 @@
+container_obj,contained_obj
+chainpatterns3.Approver:1,chainpatterns3.Manager:1
+chainpatterns3.Approver:2,chainpatterns3.Director:1
+chainpatterns3.DiscountRequest:1,3.0
+chainpatterns3.DiscountRequest:2,10.0
+chainpatterns3.DiscountRequest:3,25.0
+chainpatterns3.DiscountRequest:4,40.0

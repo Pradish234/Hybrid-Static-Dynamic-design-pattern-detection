@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Level": "V",
+    "templatemethodpatterns5.EasyLevel": "W",
+    "templatemethodpatterns5.HardLevel": "X",
+    "templatemethodpatterns5.Level": "Y",
+    "templatemethodpatterns5.TemplateDemo5": "Z"
+  },
+  "interfaces": {},
+  "objects": {
+    "templatemethodpatterns5.EasyLevel:1": "u",
+    "templatemethodpatterns5.Level:1": "v",
+    "templatemethodpatterns5.HardLevel:1": "w",
+    "templatemethodpatterns5.Level:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

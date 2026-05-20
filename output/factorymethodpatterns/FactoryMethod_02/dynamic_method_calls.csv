@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,factorymethodpatterns2.FactoryMethodDemo2,main:1
+factorymethodpatterns2.FactoryMethodDemo2,main:1,factorymethodpatterns2.RoadLogistics:1,RoadLogistics:1
+factorymethodpatterns2.RoadLogistics:1,RoadLogistics:1,factorymethodpatterns2.Logistics:1,Logistics:1
+factorymethodpatterns2.FactoryMethodDemo2,main:1,factorymethodpatterns2.SeaLogistics:1,SeaLogistics:1
+factorymethodpatterns2.SeaLogistics:1,SeaLogistics:1,factorymethodpatterns2.Logistics:2,Logistics:2
+factorymethodpatterns2.FactoryMethodDemo2,main:1,factorymethodpatterns2.Logistics:1,planDelivery:1
+factorymethodpatterns2.Logistics:1,planDelivery:1,factorymethodpatterns2.RoadLogistics:1,createTransport:1
+factorymethodpatterns2.RoadLogistics:1,createTransport:1,factorymethodpatterns2.Truck:1,Truck:1
+factorymethodpatterns2.RoadLogistics:1,createTransport:1,factorymethodpatterns2.Truck:1,deliver:1
+factorymethodpatterns2.Logistics:1,planDelivery:1,factorymethodpatterns2.Truck:1,deliver:2
+factorymethodpatterns2.FactoryMethodDemo2,main:1,factorymethodpatterns2.Logistics:2,planDelivery:2
+factorymethodpatterns2.Logistics:2,planDelivery:2,factorymethodpatterns2.SeaLogistics:1,createTransport:1
+factorymethodpatterns2.SeaLogistics:1,createTransport:1,factorymethodpatterns2.Ship:1,Ship:1
+factorymethodpatterns2.SeaLogistics:1,createTransport:1,factorymethodpatterns2.Ship:1,deliver:1
+factorymethodpatterns2.Logistics:2,planDelivery:2,factorymethodpatterns2.Ship:1,deliver:2

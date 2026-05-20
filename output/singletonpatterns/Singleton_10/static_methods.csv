@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns10.SimpleCache,getInstance
+singletonpatterns10.SingletonDemo10,main

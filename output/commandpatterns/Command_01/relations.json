@@ -1,0 +1,52 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns1.LightOnCommand"},
+    {"interface": "Command", "implementation": "commandpatterns1.LightOffCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns1.CommandDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns1.CommandDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.Light:1", "callee_meth": "Light:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.RemoteControl:1", "callee_meth": "RemoteControl:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.LightOnCommand:1", "callee_meth": "commandpatterns1.LightOnCommand:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.RemoteControl:1", "callee_meth": "setCommand:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.RemoteControl:1", "callee_meth": "pressButton:1"},
+    {"caller_obj": "commandpatterns1.RemoteControl:1", "caller_meth": "pressButton:1", "callee_obj": "commandpatterns1.LightOnCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns1.LightOnCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns1.Light:1", "callee_meth": "on:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.LightOffCommand:1", "callee_meth": "commandpatterns1.LightOffCommand:1"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.RemoteControl:1", "callee_meth": "setCommand:2"},
+    {"caller_obj": "commandpatterns1.CommandDemo1", "caller_meth": "main:1", "callee_obj": "commandpatterns1.RemoteControl:1", "callee_meth": "pressButton:2"},
+    {"caller_obj": "commandpatterns1.RemoteControl:1", "caller_meth": "pressButton:2", "callee_obj": "commandpatterns1.LightOffCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns1.LightOffCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns1.Light:1", "callee_meth": "off:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns1.LightOnCommand:1", "contained_obj": "commandpatterns1.Light:1"},
+    {"container_obj": "commandpatterns1.RemoteControl:1", "contained_obj": "commandpatterns1.LightOnCommand:1"},
+    {"container_obj": "commandpatterns1.LightOffCommand:1", "contained_obj": "commandpatterns1.Light:1"},
+    {"container_obj": "commandpatterns1.RemoteControl:1", "contained_obj": "commandpatterns1.LightOffCommand:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns1.Light:1", "creator_meth": "Light:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.RemoteControl:1", "creator_meth": "RemoteControl:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.LightOnCommand:1", "creator_meth": "commandpatterns1.LightOnCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.RemoteControl:1", "creator_meth": "setCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.Light:1", "creator_meth": "on:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.LightOnCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.RemoteControl:1", "creator_meth": "pressButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.LightOffCommand:1", "creator_meth": "commandpatterns1.LightOffCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.RemoteControl:1", "creator_meth": "setCommand:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.Light:1", "creator_meth": "off:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.LightOffCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.RemoteControl:1", "creator_meth": "pressButton:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns1.CommandDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns1.LightOffCommand", "right": "commandpatterns1.LightOnCommand", "reason": "share_interface:Command"}
+  ]
+}

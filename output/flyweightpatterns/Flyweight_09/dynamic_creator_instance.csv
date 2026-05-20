@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns9.FontFactory:1,FontFactory:1,<void>,1
+flyweightpatterns9.BoldFont:1,BoldFont:1,<void>,1
+flyweightpatterns9.FontFactory:1,getFont:1,flyweightpatterns9.BoldFont:1,1
+flyweightpatterns9.FontFactory:1,getFont:2,flyweightpatterns9.BoldFont:1,1
+flyweightpatterns9.ItalicFont:1,ItalicFont:1,<void>,1
+flyweightpatterns9.FontFactory:1,getFont:3,flyweightpatterns9.ItalicFont:1,1
+flyweightpatterns9.BoldFont:1,apply:1,<void>,1
+flyweightpatterns9.BoldFont:1,apply:2,<void>,1
+flyweightpatterns9.ItalicFont:1,apply:1,<void>,1
+flyweightpatterns9.FlyweightDemo9,main:1,<void>,1

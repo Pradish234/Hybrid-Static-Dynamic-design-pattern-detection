@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns.DocumentContext:1,statepatterns.DraftState:1
+statepatterns.DocumentContext:1,statepatterns.ModerationState:1
+statepatterns.DocumentContext:1,statepatterns.PublishedState:1

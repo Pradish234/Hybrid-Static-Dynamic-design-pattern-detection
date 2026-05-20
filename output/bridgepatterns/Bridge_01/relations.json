@@ -1,0 +1,55 @@
+{
+  "parent_child": [
+    {"parent": "RemoteControl", "child": "bridgepatterns1.SimpleRemote"}
+  ],
+  "interface_implementation": [
+    {"interface": "Device", "implementation": "bridgepatterns1.Radio"},
+    {"interface": "Device", "implementation": "bridgepatterns1.TV"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns1.RemoteDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns1.RemoteDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.TV:1", "callee_meth": "TV:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.SimpleRemote:1", "callee_meth": "bridgepatterns1.SimpleRemote:1"},
+    {"caller_obj": "bridgepatterns1.SimpleRemote:1", "caller_meth": "bridgepatterns1.SimpleRemote:1", "callee_obj": "bridgepatterns1.RemoteControl:1", "callee_meth": "bridgepatterns1.RemoteControl:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.SimpleRemote:1", "callee_meth": "togglePower:1"},
+    {"caller_obj": "bridgepatterns1.SimpleRemote:1", "caller_meth": "togglePower:1", "callee_obj": "bridgepatterns1.TV:1", "callee_meth": "turnOn:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.SimpleRemote:1", "callee_meth": "togglePower:2"},
+    {"caller_obj": "bridgepatterns1.SimpleRemote:1", "caller_meth": "togglePower:2", "callee_obj": "bridgepatterns1.TV:1", "callee_meth": "turnOff:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.Radio:1", "callee_meth": "Radio:1"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.SimpleRemote:2", "callee_meth": "bridgepatterns1.SimpleRemote:2"},
+    {"caller_obj": "bridgepatterns1.SimpleRemote:2", "caller_meth": "bridgepatterns1.SimpleRemote:2", "callee_obj": "bridgepatterns1.RemoteControl:2", "callee_meth": "bridgepatterns1.RemoteControl:2"},
+    {"caller_obj": "bridgepatterns1.RemoteDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns1.SimpleRemote:2", "callee_meth": "togglePower:3"},
+    {"caller_obj": "bridgepatterns1.SimpleRemote:2", "caller_meth": "togglePower:3", "callee_obj": "bridgepatterns1.Radio:1", "callee_meth": "turnOn:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns1.RemoteControl:1", "contained_obj": "bridgepatterns1.TV:1"},
+    {"container_obj": "bridgepatterns1.SimpleRemote:1", "contained_obj": "false"},
+    {"container_obj": "bridgepatterns1.SimpleRemote:1", "contained_obj": "true"},
+    {"container_obj": "bridgepatterns1.RemoteControl:2", "contained_obj": "bridgepatterns1.Radio:1"},
+    {"container_obj": "bridgepatterns1.SimpleRemote:2", "contained_obj": "false"},
+    {"container_obj": "bridgepatterns1.SimpleRemote:2", "contained_obj": "true"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns1.TV:1", "creator_meth": "TV:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.RemoteControl:1", "creator_meth": "bridgepatterns1.RemoteControl:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.SimpleRemote:1", "creator_meth": "bridgepatterns1.SimpleRemote:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.TV:1", "creator_meth": "turnOn:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.SimpleRemote:1", "creator_meth": "togglePower:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.TV:1", "creator_meth": "turnOff:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.SimpleRemote:1", "creator_meth": "togglePower:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.Radio:1", "creator_meth": "Radio:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.RemoteControl:2", "creator_meth": "bridgepatterns1.RemoteControl:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.SimpleRemote:2", "creator_meth": "bridgepatterns1.SimpleRemote:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.Radio:1", "creator_meth": "turnOn:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.SimpleRemote:2", "creator_meth": "togglePower:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns1.RemoteDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns1.Radio", "right": "bridgepatterns1.TV", "reason": "share_interface:Device"}
+  ]
+}

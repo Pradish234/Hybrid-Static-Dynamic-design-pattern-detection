@@ -1,0 +1,8 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns1.ProxyDemo1,main:1
+proxypatterns1.ProxyDemo1,main:1,proxypatterns1.ProxyImage:1,proxypatterns1.ProxyImage:1
+proxypatterns1.ProxyDemo1,main:1,proxypatterns1.ProxyImage:1,display:1
+proxypatterns1.ProxyImage:1,display:1,proxypatterns1.RealImage:1,proxypatterns1.RealImage:1
+proxypatterns1.ProxyImage:1,display:1,proxypatterns1.RealImage:1,display:1
+proxypatterns1.ProxyDemo1,main:1,proxypatterns1.ProxyImage:1,display:2
+proxypatterns1.ProxyImage:1,display:2,proxypatterns1.RealImage:1,display:2

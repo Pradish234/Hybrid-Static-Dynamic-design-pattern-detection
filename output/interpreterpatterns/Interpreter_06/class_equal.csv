@@ -1,0 +1,4 @@
+left,right,reason
+interpreterpatterns6.LogicVar,interpreterpatterns6.OrExpr,share_interface:LogicExpr
+interpreterpatterns6.LogicVar,interpreterpatterns6.NotExpr,share_interface:LogicExpr
+interpreterpatterns6.NotExpr,interpreterpatterns6.OrExpr,share_interface:LogicExpr

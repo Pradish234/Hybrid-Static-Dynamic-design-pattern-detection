@@ -1,0 +1,3 @@
+interface,implementation
+TravelStrategy,SortingStrategyDemo5.BusTravelStrategy
+TravelStrategy,SortingStrategyDemo5.TrainTravelStrategy

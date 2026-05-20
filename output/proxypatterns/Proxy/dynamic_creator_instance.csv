@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns.ProxyImage:1,proxypatterns.ProxyImage:1,<void>,1
+proxypatterns.ProxyImage:1,display:1,<void>,1
+proxypatterns.ProxyImage:2,proxypatterns.ProxyImage:2,<void>,1
+proxypatterns.RealImage:1,loadFromDisk:1,<void>,1
+proxypatterns.RealImage:1,proxypatterns.RealImage:1,<void>,1
+proxypatterns.RealImage:1,display:1,<void>,1
+proxypatterns.ProxyImage:2,display:2,<void>,1
+proxypatterns.RealImage:1,display:2,<void>,1
+proxypatterns.ProxyImage:2,display:3,<void>,1
+proxypatterns.ProxyDemo,main:1,<void>,1

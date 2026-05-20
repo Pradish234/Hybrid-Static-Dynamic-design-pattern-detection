@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,factorymethodpatterns7.FactoryMethodDemo7,main:1
+factorymethodpatterns7.FactoryMethodDemo7,main:1,factorymethodpatterns7.WindowsDialog:1,WindowsDialog:1
+factorymethodpatterns7.WindowsDialog:1,WindowsDialog:1,factorymethodpatterns7.Dialog:1,Dialog:1
+factorymethodpatterns7.FactoryMethodDemo7,main:1,factorymethodpatterns7.Dialog:1,renderWindow:1
+factorymethodpatterns7.Dialog:1,renderWindow:1,factorymethodpatterns7.WindowsDialog:1,createButton:1
+factorymethodpatterns7.WindowsDialog:1,createButton:1,factorymethodpatterns7.WindowsButton:1,WindowsButton:1
+factorymethodpatterns7.WindowsDialog:1,createButton:1,factorymethodpatterns7.WindowsButton:1,render:1
+factorymethodpatterns7.Dialog:1,renderWindow:1,factorymethodpatterns7.WindowsButton:1,render:2
+factorymethodpatterns7.FactoryMethodDemo7,main:1,factorymethodpatterns7.MacDialog:1,MacDialog:1
+factorymethodpatterns7.MacDialog:1,MacDialog:1,factorymethodpatterns7.Dialog:2,Dialog:2
+factorymethodpatterns7.FactoryMethodDemo7,main:1,factorymethodpatterns7.Dialog:2,renderWindow:2
+factorymethodpatterns7.Dialog:2,renderWindow:2,factorymethodpatterns7.MacDialog:1,createButton:1
+factorymethodpatterns7.MacDialog:1,createButton:1,factorymethodpatterns7.MacButton:1,MacButton:1
+factorymethodpatterns7.MacDialog:1,createButton:1,factorymethodpatterns7.MacButton:1,render:1
+factorymethodpatterns7.Dialog:2,renderWindow:2,factorymethodpatterns7.MacButton:1,render:2

@@ -1,0 +1,3 @@
+parent,child
+TicketDecorator,decoratorpatterns6.MealDecorator
+TicketDecorator,decoratorpatterns6.SeatUpgradeDecorator

@@ -1,0 +1,63 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ItemElement", "implementation": "visitorpatterns6.Cpu"},
+    {"interface": "ItemElement", "implementation": "visitorpatterns6.Keyboard"},
+    {"interface": "ShoppingCartVisitor", "implementation": "visitorpatterns6.DiagnosticsVisitor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "visitorpatterns6.VisitorDemo6", "method": "diagnostics"},
+    {"class": "visitorpatterns6.VisitorDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "visitorpatterns6.VisitorDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "main:1", "callee_obj": "visitorpatterns6.Cpu:1", "callee_meth": "visitorpatterns6.Cpu:1"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "main:1", "callee_obj": "visitorpatterns6.Keyboard:1", "callee_meth": "visitorpatterns6.Keyboard:1"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "main:1", "callee_obj": "visitorpatterns6.Keyboard:2", "callee_meth": "visitorpatterns6.Keyboard:2"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "main:1", "callee_obj": "visitorpatterns6.DiagnosticsVisitor:1", "callee_meth": "DiagnosticsVisitor:1"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "main:1", "callee_obj": "visitorpatterns6.VisitorDemo6", "callee_meth": "diagnostics:1"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "diagnostics:1", "callee_obj": "visitorpatterns6.Cpu:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns6.Cpu:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns6.DiagnosticsVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns6.Cpu:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns6.Cpu:1", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "diagnostics:1", "callee_obj": "visitorpatterns6.Keyboard:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns6.Keyboard:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns6.DiagnosticsVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns6.Keyboard:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns6.Keyboard:1", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns6.VisitorDemo6", "caller_meth": "diagnostics:1", "callee_obj": "visitorpatterns6.Keyboard:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns6.Keyboard:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns6.DiagnosticsVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns6.Keyboard:2", "callee_meth": "getPrice:3"},
+    {"caller_obj": "visitorpatterns6.DiagnosticsVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns6.Keyboard:2", "callee_meth": "getPrice:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "visitorpatterns6.Cpu:1", "contained_obj": "10000"},
+    {"container_obj": "visitorpatterns6.Keyboard:1", "contained_obj": "1500"},
+    {"container_obj": "visitorpatterns6.Keyboard:2", "contained_obj": "1200"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "visitorpatterns6.Cpu:1", "creator_meth": "visitorpatterns6.Cpu:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:1", "creator_meth": "visitorpatterns6.Keyboard:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:2", "creator_meth": "visitorpatterns6.Keyboard:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.DiagnosticsVisitor:1", "creator_meth": "DiagnosticsVisitor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Cpu:1", "creator_meth": "getPrice:1", "instance_obj": "10000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Cpu:1", "creator_meth": "getPrice:2", "instance_obj": "10000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.DiagnosticsVisitor:1", "creator_meth": "visit:1", "instance_obj": "10000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Cpu:1", "creator_meth": "accept:1", "instance_obj": "10000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:1", "creator_meth": "getPrice:1", "instance_obj": "1500", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:1", "creator_meth": "getPrice:2", "instance_obj": "1500", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.DiagnosticsVisitor:1", "creator_meth": "visit:1", "instance_obj": "1500", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:1", "creator_meth": "accept:1", "instance_obj": "1500", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:2", "creator_meth": "getPrice:3", "instance_obj": "1200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:2", "creator_meth": "getPrice:4", "instance_obj": "1200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.DiagnosticsVisitor:1", "creator_meth": "visit:2", "instance_obj": "1200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.Keyboard:2", "creator_meth": "accept:2", "instance_obj": "1200", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.VisitorDemo6", "creator_meth": "diagnostics:1", "instance_obj": "12700", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns6.VisitorDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "visitorpatterns6.Cpu", "right": "visitorpatterns6.Keyboard", "reason": "share_interface:ItemElement"}
+  ]
+}

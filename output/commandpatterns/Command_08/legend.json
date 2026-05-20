@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns8.CommandDemo8": "V",
+    "commandpatterns8.SmartTv": "W",
+    "commandpatterns8.TvMuteCommand": "X",
+    "commandpatterns8.TvOffCommand": "Y",
+    "commandpatterns8.TvOnCommand": "Z",
+    "commandpatterns8.TvRemote": "A"
+  },
+  "interfaces": {
+    "Command": "∧B"
+  },
+  "objects": {
+    "commandpatterns8.SmartTv:1": "u",
+    "commandpatterns8.TvRemote:1": "v",
+    "commandpatterns8.TvOnCommand:1": "w",
+    "commandpatterns8.TvMuteCommand:1": "x",
+    "commandpatterns8.TvOffCommand:1": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns10.FacadeDemo10"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.AudioDecoder:1",
+      "callee_meth": "AudioDecoder:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.FacadeDemo10",
+        "callee_obj_raw": "facadepatterns10.AudioDecoder:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.VideoDecoder:1",
+      "callee_meth": "VideoDecoder:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.FacadeDemo10",
+        "callee_obj_raw": "facadepatterns10.VideoDecoder:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.Encoder:1",
+      "callee_meth": "Encoder:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.FacadeDemo10",
+        "callee_obj_raw": "facadepatterns10.Encoder:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns10.MediaConverterFacade:1",
+      "callee_meth": "facadepatterns10.MediaConverterFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.FacadeDemo10",
+        "callee_obj_raw": "facadepatterns10.MediaConverterFacade:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.convertToMp4:1",
+      "callee_meth": "convertToMp4:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.FacadeDemo10",
+        "callee_obj_raw": "facadepatterns10.MediaConverterFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.convertToMp4:1",
+      "caller_meth": "convertToMp4:1",
+      "callee_obj": "u.decodeAudio:1",
+      "callee_meth": "decodeAudio:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.MediaConverterFacade:1",
+        "callee_obj_raw": "facadepatterns10.AudioDecoder:1"
+      }
+    },
+    {
+      "caller_obj": "x.convertToMp4:1",
+      "caller_meth": "convertToMp4:1",
+      "callee_obj": "v.decodeVideo:1",
+      "callee_meth": "decodeVideo:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.MediaConverterFacade:1",
+        "callee_obj_raw": "facadepatterns10.VideoDecoder:1"
+      }
+    },
+    {
+      "caller_obj": "x.convertToMp4:1",
+      "caller_meth": "convertToMp4:1",
+      "callee_obj": "w.encodeToFormat:1",
+      "callee_meth": "encodeToFormat:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns10.MediaConverterFacade:1",
+        "callee_obj_raw": "facadepatterns10.Encoder:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns10.MediaConverterFacade:1",
+        "contained_raw": "facadepatterns10.AudioDecoder:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns10.MediaConverterFacade:1",
+        "contained_raw": "facadepatterns10.VideoDecoder:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns10.MediaConverterFacade:1",
+        "contained_raw": "facadepatterns10.Encoder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.AudioDecoder:1",
+      "creator_meth": "AudioDecoder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.AudioDecoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.VideoDecoder:1",
+      "creator_meth": "VideoDecoder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.VideoDecoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.Encoder:1",
+      "creator_meth": "Encoder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.Encoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns10.MediaConverterFacade:1",
+      "creator_meth": "facadepatterns10.MediaConverterFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.MediaConverterFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.decodeAudio:1",
+      "creator_meth": "decodeAudio:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.AudioDecoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decodeVideo:1",
+      "creator_meth": "decodeVideo:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.VideoDecoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.encodeToFormat:1",
+      "creator_meth": "encodeToFormat:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.Encoder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.convertToMp4:1",
+      "creator_meth": "convertToMp4:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.MediaConverterFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns10.FacadeDemo10",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_10\\relations.json"
+}

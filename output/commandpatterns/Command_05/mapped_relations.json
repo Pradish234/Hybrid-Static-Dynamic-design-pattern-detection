@@ -1,0 +1,414 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧F",
+      "implementation": "C"
+    },
+    {
+      "interface": "∧F",
+      "implementation": "E"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns5.CommandDemo5"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BankAccount:1",
+      "callee_meth": "BankAccount:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.TransactionInvoker:1",
+      "callee_meth": "TransactionInvoker:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.TransactionInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns5.DepositCommand:1",
+      "callee_meth": "commandpatterns5.DepositCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.DepositCommand:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.submit:1",
+      "callee_meth": "submit:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.TransactionInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.submit:1",
+      "caller_meth": "submit:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.TransactionInvoker:1",
+        "callee_obj_raw": "commandpatterns5.DepositCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.deposit:1",
+      "callee_meth": "deposit:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.DepositCommand:1",
+        "callee_obj_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns5.WithdrawCommand:1",
+      "callee_meth": "commandpatterns5.WithdrawCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.WithdrawCommand:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.submit:2",
+      "callee_meth": "submit:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.TransactionInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.submit:2",
+      "caller_meth": "submit:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.TransactionInvoker:1",
+        "callee_obj_raw": "commandpatterns5.WithdrawCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.withdraw:1",
+      "callee_meth": "withdraw:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.WithdrawCommand:1",
+        "callee_obj_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.commandpatterns5.DepositCommand:2",
+      "callee_meth": "commandpatterns5.DepositCommand:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.DepositCommand:2"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.submit:3",
+      "callee_meth": "submit:3",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.CommandDemo5",
+        "callee_obj_raw": "commandpatterns5.TransactionInvoker:1"
+      }
+    },
+    {
+      "caller_obj": "v.submit:3",
+      "caller_meth": "submit:3",
+      "callee_obj": "y.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.TransactionInvoker:1",
+        "callee_obj_raw": "commandpatterns5.DepositCommand:2"
+      }
+    },
+    {
+      "caller_obj": "y.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "u.deposit:2",
+      "callee_meth": "deposit:2",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns5.DepositCommand:2",
+        "callee_obj_raw": "commandpatterns5.BankAccount:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "commandpatterns5.BankAccount:1",
+        "contained_raw": "0"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns5.DepositCommand:1",
+        "contained_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "commandpatterns5.DepositCommand:1",
+        "contained_raw": "100"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "commandpatterns5.BankAccount:1",
+        "contained_raw": "100"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns5.WithdrawCommand:1",
+        "contained_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "commandpatterns5.WithdrawCommand:1",
+        "contained_raw": "40"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "commandpatterns5.BankAccount:1",
+        "contained_raw": "60"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns5.DepositCommand:2",
+        "contained_raw": "commandpatterns5.BankAccount:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "commandpatterns5.DepositCommand:2",
+        "contained_raw": "60"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "commandpatterns5.BankAccount:1",
+        "contained_raw": "120"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.BankAccount:1",
+      "creator_meth": "BankAccount:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.BankAccount:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.TransactionInvoker:1",
+      "creator_meth": "TransactionInvoker:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.TransactionInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns5.DepositCommand:1",
+      "creator_meth": "commandpatterns5.DepositCommand:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.DepositCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.deposit:1",
+      "creator_meth": "deposit:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.BankAccount:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.DepositCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.submit:1",
+      "creator_meth": "submit:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.TransactionInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns5.WithdrawCommand:1",
+      "creator_meth": "commandpatterns5.WithdrawCommand:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.WithdrawCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.withdraw:1",
+      "creator_meth": "withdraw:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.BankAccount:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.WithdrawCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.submit:2",
+      "creator_meth": "submit:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.TransactionInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.commandpatterns5.DepositCommand:2",
+      "creator_meth": "commandpatterns5.DepositCommand:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.DepositCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.deposit:2",
+      "creator_meth": "deposit:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.BankAccount:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.DepositCommand:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.submit:3",
+      "creator_meth": "submit:3",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.TransactionInvoker:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns5.CommandDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "C",
+      "right": "E",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_05\\relations.json"
+}

@@ -1,0 +1,7 @@
+container_obj,contained_obj
+commandpatterns3.WriteCommand:1,commandpatterns3.TextEditor:1
+commandpatterns3.EditorInvoker:1,commandpatterns3.WriteCommand:1
+commandpatterns3.WriteCommand:2,commandpatterns3.TextEditor:1
+commandpatterns3.EditorInvoker:1,commandpatterns3.WriteCommand:2
+commandpatterns3.ClearCommand:1,commandpatterns3.TextEditor:1
+commandpatterns3.EditorInvoker:1,commandpatterns3.ClearCommand:1

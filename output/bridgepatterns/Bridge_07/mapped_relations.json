@@ -1,0 +1,275 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "A",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns7.UploadDemo"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.DiskStorage:1",
+      "callee_meth": "DiskStorage:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.DiskStorage:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.bridgepatterns7.ImageUploader:1",
+      "callee_meth": "bridgepatterns7.ImageUploader:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.ImageUploader:1"
+      }
+    },
+    {
+      "caller_obj": "v.bridgepatterns7.ImageUploader:1",
+      "caller_meth": "bridgepatterns7.ImageUploader:1",
+      "callee_obj": "w.bridgepatterns7.FileUploader:1",
+      "callee_meth": "bridgepatterns7.FileUploader:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.ImageUploader:1",
+        "callee_obj_raw": "bridgepatterns7.FileUploader:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.upload:1",
+      "callee_meth": "upload:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.ImageUploader:1"
+      }
+    },
+    {
+      "caller_obj": "v.upload:1",
+      "caller_meth": "upload:1",
+      "callee_obj": "u.store:1",
+      "callee_meth": "store:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.ImageUploader:1",
+        "callee_obj_raw": "bridgepatterns7.DiskStorage:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.CloudStorage:1",
+      "callee_meth": "CloudStorage:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.CloudStorage:1"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns7.ImageUploader:2",
+      "callee_meth": "bridgepatterns7.ImageUploader:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.ImageUploader:2"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns7.ImageUploader:2",
+      "caller_meth": "bridgepatterns7.ImageUploader:2",
+      "callee_obj": "z.bridgepatterns7.FileUploader:2",
+      "callee_meth": "bridgepatterns7.FileUploader:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.ImageUploader:2",
+        "callee_obj_raw": "bridgepatterns7.FileUploader:2"
+      }
+    },
+    {
+      "caller_obj": "A.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.upload:2",
+      "callee_meth": "upload:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.UploadDemo",
+        "callee_obj_raw": "bridgepatterns7.ImageUploader:2"
+      }
+    },
+    {
+      "caller_obj": "y.upload:2",
+      "caller_meth": "upload:2",
+      "callee_obj": "x.store:1",
+      "callee_meth": "store:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns7.ImageUploader:2",
+        "callee_obj_raw": "bridgepatterns7.CloudStorage:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns7.FileUploader:1",
+        "contained_raw": "bridgepatterns7.DiskStorage:1"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "bridgepatterns7.FileUploader:2",
+        "contained_raw": "bridgepatterns7.CloudStorage:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.DiskStorage:1",
+      "creator_meth": "DiskStorage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.DiskStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns7.FileUploader:1",
+      "creator_meth": "bridgepatterns7.FileUploader:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.FileUploader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.bridgepatterns7.ImageUploader:1",
+      "creator_meth": "bridgepatterns7.ImageUploader:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.ImageUploader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.store:1",
+      "creator_meth": "store:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.DiskStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.upload:1",
+      "creator_meth": "upload:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.ImageUploader:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.CloudStorage:1",
+      "creator_meth": "CloudStorage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.CloudStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns7.FileUploader:2",
+      "creator_meth": "bridgepatterns7.FileUploader:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.FileUploader:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns7.ImageUploader:2",
+      "creator_meth": "bridgepatterns7.ImageUploader:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.ImageUploader:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.store:1",
+      "creator_meth": "store:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.CloudStorage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.upload:2",
+      "creator_meth": "upload:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.ImageUploader:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns7.UploadDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:Storage"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge_07\\relations.json"
+}

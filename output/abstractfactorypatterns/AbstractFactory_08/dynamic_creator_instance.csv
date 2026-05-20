@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns8.HtmlReportFactory:1,HtmlReportFactory:1,<void>,1
+abstractfactorypatterns8.HtmlTitle:1,HtmlTitle:1,<void>,1
+abstractfactorypatterns8.HtmlReportFactory:1,createTitle:1,abstractfactorypatterns8.HtmlTitle:1,1
+abstractfactorypatterns8.HtmlBody:1,HtmlBody:1,<void>,1
+abstractfactorypatterns8.HtmlReportFactory:1,createBody:1,abstractfactorypatterns8.HtmlBody:1,1
+abstractfactorypatterns8.ReportDemo,main:1,<void>,1

@@ -1,0 +1,27 @@
+{
+  "classes": {
+    "<void>": "U",
+    "TicketHandler": "V",
+    "chainpatterns4.ChainDemo4": "W",
+    "chainpatterns4.DatabaseHandler": "X",
+    "chainpatterns4.GeneralHandler": "Y",
+    "chainpatterns4.NetworkHandler": "Z",
+    "chainpatterns4.Ticket": "A",
+    "chainpatterns4.TicketHandler": "B",
+    "false": "C",
+    "true": "D"
+  },
+  "interfaces": {},
+  "objects": {
+    "chainpatterns4.NetworkHandler:1": "u",
+    "chainpatterns4.TicketHandler:1": "v",
+    "chainpatterns4.DatabaseHandler:1": "w",
+    "chainpatterns4.TicketHandler:2": "x",
+    "chainpatterns4.GeneralHandler:1": "y",
+    "chainpatterns4.TicketHandler:3": "z",
+    "chainpatterns4.Ticket:1": "a",
+    "chainpatterns4.Ticket:2": "b",
+    "chainpatterns4.Ticket:3": "c"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

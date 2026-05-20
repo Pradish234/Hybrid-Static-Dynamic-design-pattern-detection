@@ -1,0 +1,45 @@
+{
+  "parent_child": [
+    {"parent": "Report", "child": "bridgepatterns3.SalesReport"}
+  ],
+  "interface_implementation": [
+    {"interface": "Formatter", "implementation": "bridgepatterns3.HtmlFormatter"},
+    {"interface": "Formatter", "implementation": "bridgepatterns3.PlainTextFormatter"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "bridgepatterns3.ReportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "bridgepatterns3.ReportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.PlainTextFormatter:1", "callee_meth": "PlainTextFormatter:1"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.SalesReport:1", "callee_meth": "bridgepatterns3.SalesReport:1"},
+    {"caller_obj": "bridgepatterns3.SalesReport:1", "caller_meth": "bridgepatterns3.SalesReport:1", "callee_obj": "bridgepatterns3.Report:1", "callee_meth": "bridgepatterns3.Report:1"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.SalesReport:1", "callee_meth": "print:1"},
+    {"caller_obj": "bridgepatterns3.SalesReport:1", "caller_meth": "print:1", "callee_obj": "bridgepatterns3.PlainTextFormatter:1", "callee_meth": "format:1"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.HtmlFormatter:1", "callee_meth": "HtmlFormatter:1"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.SalesReport:2", "callee_meth": "bridgepatterns3.SalesReport:2"},
+    {"caller_obj": "bridgepatterns3.SalesReport:2", "caller_meth": "bridgepatterns3.SalesReport:2", "callee_obj": "bridgepatterns3.Report:2", "callee_meth": "bridgepatterns3.Report:2"},
+    {"caller_obj": "bridgepatterns3.ReportDemo", "caller_meth": "main:1", "callee_obj": "bridgepatterns3.SalesReport:2", "callee_meth": "print:2"},
+    {"caller_obj": "bridgepatterns3.SalesReport:2", "caller_meth": "print:2", "callee_obj": "bridgepatterns3.HtmlFormatter:1", "callee_meth": "format:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "bridgepatterns3.Report:1", "contained_obj": "bridgepatterns3.PlainTextFormatter:1"},
+    {"container_obj": "bridgepatterns3.Report:2", "contained_obj": "bridgepatterns3.HtmlFormatter:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "bridgepatterns3.PlainTextFormatter:1", "creator_meth": "PlainTextFormatter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.Report:1", "creator_meth": "bridgepatterns3.Report:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.SalesReport:1", "creator_meth": "bridgepatterns3.SalesReport:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.SalesReport:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.HtmlFormatter:1", "creator_meth": "HtmlFormatter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.Report:2", "creator_meth": "bridgepatterns3.Report:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.SalesReport:2", "creator_meth": "bridgepatterns3.SalesReport:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.SalesReport:2", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "bridgepatterns3.ReportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "bridgepatterns3.HtmlFormatter", "right": "bridgepatterns3.PlainTextFormatter", "reason": "share_interface:Formatter"}
+  ]
+}

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns8.StripeGateway:1,StripeGateway:1,<void>,1
+bridgepatterns8.Payment:1,bridgepatterns8.Payment:1,<void>,1
+bridgepatterns8.OnlinePayment:1,bridgepatterns8.OnlinePayment:1,<void>,1
+bridgepatterns8.StripeGateway:1,process:1,<void>,1
+bridgepatterns8.OnlinePayment:1,make:1,<void>,1
+bridgepatterns8.PaypalGateway:1,PaypalGateway:1,<void>,1
+bridgepatterns8.Payment:2,bridgepatterns8.Payment:2,<void>,1
+bridgepatterns8.OnlinePayment:2,bridgepatterns8.OnlinePayment:2,<void>,1
+bridgepatterns8.PaypalGateway:1,process:1,<void>,1
+bridgepatterns8.OnlinePayment:2,make:2,<void>,1
+bridgepatterns8.PaymentDemo,main:1,<void>,1

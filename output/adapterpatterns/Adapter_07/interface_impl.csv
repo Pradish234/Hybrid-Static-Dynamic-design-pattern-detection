@@ -1,0 +1,3 @@
+interface,implementation
+TemperatureReader,adapterpatterns7.DigitalThermometer
+TemperatureReader,adapterpatterns7.FahrenheitAdapter

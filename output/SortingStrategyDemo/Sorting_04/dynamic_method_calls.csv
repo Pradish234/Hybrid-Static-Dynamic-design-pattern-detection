@@ -1,0 +1,10 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,SortingStrategyDemo4.SortingStrategyDemo4,main:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.ZipCompressionStrategy:1,ZipCompressionStrategy:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.CompressionContext:1,SortingStrategyDemo4.CompressionContext:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.CompressionContext:1,createArchive:1
+SortingStrategyDemo4.CompressionContext:1,createArchive:1,SortingStrategyDemo4.ZipCompressionStrategy:1,compress:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.RarCompressionStrategy:1,RarCompressionStrategy:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.CompressionContext:1,setStrategy:1
+SortingStrategyDemo4.SortingStrategyDemo4,main:1,SortingStrategyDemo4.CompressionContext:1,createArchive:2
+SortingStrategyDemo4.CompressionContext:1,createArchive:2,SortingStrategyDemo4.RarCompressionStrategy:1,compress:1

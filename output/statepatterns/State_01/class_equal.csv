@@ -1,0 +1,4 @@
+left,right,reason
+statepatterns1.DraftState,statepatterns1.ModerationState,share_interface:DocumentState
+statepatterns1.DraftState,statepatterns1.PublishedState,share_interface:DocumentState
+statepatterns1.ModerationState,statepatterns1.PublishedState,share_interface:DocumentState

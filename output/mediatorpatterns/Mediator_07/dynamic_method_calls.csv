@@ -1,0 +1,15 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,mediatorpatterns7.MediatorDemo7,main:1
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMediator:1,TeamMediator:1
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMemberUser:1,mediatorpatterns7.TeamMemberUser:1
+mediatorpatterns7.TeamMemberUser:1,mediatorpatterns7.TeamMemberUser:1,mediatorpatterns7.User:1,mediatorpatterns7.User:1
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMemberUser:2,mediatorpatterns7.TeamMemberUser:2
+mediatorpatterns7.TeamMemberUser:2,mediatorpatterns7.TeamMemberUser:2,mediatorpatterns7.User:2,mediatorpatterns7.User:2
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMediator:1,registerUser:1
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMediator:1,registerUser:2
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMemberUser:1,send:1
+mediatorpatterns7.TeamMemberUser:1,send:1,mediatorpatterns7.TeamMediator:1,sendMessage:1
+mediatorpatterns7.TeamMediator:1,sendMessage:1,mediatorpatterns7.TeamMemberUser:2,receive:1
+mediatorpatterns7.MediatorDemo7,main:1,mediatorpatterns7.TeamMemberUser:2,send:2
+mediatorpatterns7.TeamMemberUser:2,send:2,mediatorpatterns7.TeamMediator:1,sendMessage:2
+mediatorpatterns7.TeamMediator:1,sendMessage:2,mediatorpatterns7.TeamMemberUser:1,receive:2

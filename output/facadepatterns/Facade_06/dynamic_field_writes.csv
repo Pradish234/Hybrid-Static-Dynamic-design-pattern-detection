@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns6.CheckoutFacade:1,facadepatterns6.CartService:1
+facadepatterns6.CheckoutFacade:1,facadepatterns6.PaymentService:1
+facadepatterns6.CheckoutFacade:1,facadepatterns6.ShippingService:1

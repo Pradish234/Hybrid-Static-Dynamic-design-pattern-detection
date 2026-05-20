@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns3.ConsoleLogger,adapterpatterns3.FileLoggerAdapter,share_interface:Logger

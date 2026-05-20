@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+observerpatterns4.ConcreteSubject:1,ConcreteSubject:1,<void>,1
+observerpatterns4.WebClientObserver:1,WebClientObserver:1,<void>,1
+observerpatterns4.MobileClientObserver:1,MobileClientObserver:1,<void>,1
+observerpatterns4.ConcreteSubject:1,registerObserver:1,<void>,1
+observerpatterns4.ConcreteSubject:1,registerObserver:2,<void>,1
+observerpatterns4.WebClientObserver:1,update:1,<void>,1
+observerpatterns4.MobileClientObserver:1,update:1,<void>,1
+observerpatterns4.ConcreteSubject:1,notifyObservers:1,<void>,1
+observerpatterns4.WebClientObserver:1,update:2,<void>,1
+observerpatterns4.MobileClientObserver:1,update:2,<void>,1
+observerpatterns4.ConcreteSubject:1,notifyObservers:2,<void>,1
+observerpatterns4.ConcreteSubject:1,removeObserver:1,<void>,1
+observerpatterns4.MobileClientObserver:1,update:3,<void>,1
+observerpatterns4.ConcreteSubject:1,notifyObservers:3,<void>,1
+observerpatterns4.ObserverDemo4,main:1,<void>,1

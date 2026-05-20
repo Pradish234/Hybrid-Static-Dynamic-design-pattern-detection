@@ -1,0 +1,259 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns2.BuilderDemo2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WoodenHouseBuilder:1",
+      "callee_meth": "WoodenHouseBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.BuilderDemo2",
+        "callee_obj_raw": "builderpatterns2.WoodenHouseBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.WoodenHouseBuilder:1",
+      "caller_meth": "WoodenHouseBuilder:1",
+      "callee_obj": "v.House:1",
+      "callee_meth": "House:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "callee_obj_raw": "builderpatterns2.House:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns2.ConstructionEngineer:1",
+      "callee_meth": "builderpatterns2.ConstructionEngineer:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.BuilderDemo2",
+        "callee_obj_raw": "builderpatterns2.ConstructionEngineer:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.constructHouse:1",
+      "callee_meth": "constructHouse:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.BuilderDemo2",
+        "callee_obj_raw": "builderpatterns2.ConstructionEngineer:1"
+      }
+    },
+    {
+      "caller_obj": "w.constructHouse:1",
+      "caller_meth": "constructHouse:1",
+      "callee_obj": "u.buildWalls:1",
+      "callee_meth": "buildWalls:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.ConstructionEngineer:1",
+        "callee_obj_raw": "builderpatterns2.WoodenHouseBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildWalls:1",
+      "caller_meth": "buildWalls:1",
+      "callee_obj": "v.setWalls:1",
+      "callee_meth": "setWalls:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "callee_obj_raw": "builderpatterns2.House:1"
+      }
+    },
+    {
+      "caller_obj": "w.constructHouse:1",
+      "caller_meth": "constructHouse:1",
+      "callee_obj": "u.buildRoof:1",
+      "callee_meth": "buildRoof:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.ConstructionEngineer:1",
+        "callee_obj_raw": "builderpatterns2.WoodenHouseBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildRoof:1",
+      "caller_meth": "buildRoof:1",
+      "callee_obj": "v.setRoof:1",
+      "callee_meth": "setRoof:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "callee_obj_raw": "builderpatterns2.House:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.BuilderDemo2",
+        "callee_obj_raw": "builderpatterns2.WoodenHouseBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.describe:1",
+      "callee_meth": "describe:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns2.BuilderDemo2",
+        "callee_obj_raw": "builderpatterns2.House:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "contained_raw": "builderpatterns2.House:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns2.ConstructionEngineer:1",
+        "contained_raw": "builderpatterns2.WoodenHouseBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.House:1",
+      "creator_meth": "House:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.House:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.WoodenHouseBuilder:1",
+      "creator_meth": "WoodenHouseBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns2.ConstructionEngineer:1",
+      "creator_meth": "builderpatterns2.ConstructionEngineer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.ConstructionEngineer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setWalls:1",
+      "creator_meth": "setWalls:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.House:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildWalls:1",
+      "creator_meth": "buildWalls:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setRoof:1",
+      "creator_meth": "setRoof:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.House:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildRoof:1",
+      "creator_meth": "buildRoof:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.constructHouse:1",
+      "creator_meth": "constructHouse:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.ConstructionEngineer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.WoodenHouseBuilder:1",
+        "instance_raw": "builderpatterns2.House:1"
+      }
+    },
+    {
+      "creator_obj": "v.describe:1",
+      "creator_meth": "describe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.House:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns2.BuilderDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_02\\relations.json"
+}

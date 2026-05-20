@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Emoji", "implementation": "flyweightpatterns8.HappyEmoji"},
+    {"interface": "Emoji", "implementation": "flyweightpatterns8.SadEmoji"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns8.FlyweightDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns8.FlyweightDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.EmojiFactory:1", "callee_meth": "EmojiFactory:1"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.EmojiFactory:1", "callee_meth": "getEmoji:1"},
+    {"caller_obj": "flyweightpatterns8.EmojiFactory:1", "caller_meth": "getEmoji:1", "callee_obj": "flyweightpatterns8.HappyEmoji:1", "callee_meth": "HappyEmoji:1"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.EmojiFactory:1", "callee_meth": "getEmoji:2"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.EmojiFactory:1", "callee_meth": "getEmoji:3"},
+    {"caller_obj": "flyweightpatterns8.EmojiFactory:1", "caller_meth": "getEmoji:3", "callee_obj": "flyweightpatterns8.SadEmoji:1", "callee_meth": "SadEmoji:1"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.HappyEmoji:1", "callee_meth": "print:1"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.HappyEmoji:1", "callee_meth": "print:2"},
+    {"caller_obj": "flyweightpatterns8.FlyweightDemo8", "caller_meth": "main:1", "callee_obj": "flyweightpatterns8.SadEmoji:1", "callee_meth": "print:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns8.EmojiFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns8.EmojiFactory:1", "creator_meth": "EmojiFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.HappyEmoji:1", "creator_meth": "HappyEmoji:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.EmojiFactory:1", "creator_meth": "getEmoji:1", "instance_obj": "flyweightpatterns8.HappyEmoji:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.EmojiFactory:1", "creator_meth": "getEmoji:2", "instance_obj": "flyweightpatterns8.HappyEmoji:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.SadEmoji:1", "creator_meth": "SadEmoji:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.EmojiFactory:1", "creator_meth": "getEmoji:3", "instance_obj": "flyweightpatterns8.SadEmoji:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.HappyEmoji:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.HappyEmoji:1", "creator_meth": "print:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.SadEmoji:1", "creator_meth": "print:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns8.FlyweightDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns8.HappyEmoji", "right": "flyweightpatterns8.SadEmoji", "reason": "share_interface:Emoji"}
+  ]
+}

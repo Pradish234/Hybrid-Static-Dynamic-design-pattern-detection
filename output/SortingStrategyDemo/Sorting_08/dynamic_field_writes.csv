@@ -1,0 +1,3 @@
+container_obj,contained_obj
+SortingStrategyDemo8.NotifierContext:1,SortingStrategyDemo8.EmailNotificationStrategy:1
+SortingStrategyDemo8.NotifierContext:1,SortingStrategyDemo8.SmsNotificationStrategy:1

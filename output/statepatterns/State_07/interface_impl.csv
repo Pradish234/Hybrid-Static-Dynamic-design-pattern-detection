@@ -1,0 +1,4 @@
+interface,implementation
+DownloadState,statepatterns7.NotStartedState
+DownloadState,statepatterns7.InProgressState
+DownloadState,statepatterns7.CompletedState

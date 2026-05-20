@@ -1,0 +1,243 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "B"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "renderUI"
+    },
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.WinFactory:1",
+      "callee_meth": "WinFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "V.renderUI:1",
+      "callee_meth": "renderUI:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1"
+      }
+    },
+    {
+      "caller_obj": "V.renderUI:1",
+      "caller_meth": "renderUI:1",
+      "callee_obj": "u.createButton:1",
+      "callee_meth": "createButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createButton:1",
+      "caller_meth": "createButton:1",
+      "callee_obj": "v.WinButton:1",
+      "callee_meth": "WinButton:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.WinFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinButton:1"
+      }
+    },
+    {
+      "caller_obj": "V.renderUI:1",
+      "caller_meth": "renderUI:1",
+      "callee_obj": "u.createCheckbox:1",
+      "callee_meth": "createCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createCheckbox:1",
+      "caller_meth": "createCheckbox:1",
+      "callee_obj": "w.WinCheckbox:1",
+      "callee_meth": "WinCheckbox:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.WinFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinCheckbox:1"
+      }
+    },
+    {
+      "caller_obj": "V.renderUI:1",
+      "caller_meth": "renderUI:1",
+      "callee_obj": "v.click:1",
+      "callee_meth": "click:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinButton:1"
+      }
+    },
+    {
+      "caller_obj": "V.renderUI:1",
+      "caller_meth": "renderUI:1",
+      "callee_obj": "w.check:1",
+      "callee_meth": "check:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "callee_obj_raw": "abstractfactorypatterns1.WinCheckbox:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.WinFactory:1",
+      "creator_meth": "WinFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.WinButton:1",
+      "creator_meth": "WinButton:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createButton:1",
+      "creator_meth": "createButton:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinFactory:1",
+        "instance_raw": "abstractfactorypatterns1.WinButton:1"
+      }
+    },
+    {
+      "creator_obj": "w.WinCheckbox:1",
+      "creator_meth": "WinCheckbox:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createCheckbox:1",
+      "creator_meth": "createCheckbox:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinFactory:1",
+        "instance_raw": "abstractfactorypatterns1.WinCheckbox:1"
+      }
+    },
+    {
+      "creator_obj": "v.click:1",
+      "creator_meth": "click:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinButton:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.check:1",
+      "creator_meth": "check:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.WinCheckbox:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.renderUI:1",
+      "creator_meth": "renderUI:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns1.AbstractFactoryDemo1",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Button"
+    },
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_interface:GUIFactory"
+    },
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:Checkbox"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_01\\relations.json"
+}

@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ExpensiveObject", "implementation": "proxypatterns4.RealExpensiveObject"},
+    {"interface": "ExpensiveObject", "implementation": "proxypatterns4.ExpensiveObjectProxy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns4.ProxyDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns4.ProxyDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns4.ProxyDemo4", "caller_meth": "main:1", "callee_obj": "proxypatterns4.ExpensiveObjectProxy:1", "callee_meth": "ExpensiveObjectProxy:1"},
+    {"caller_obj": "proxypatterns4.ProxyDemo4", "caller_meth": "main:1", "callee_obj": "proxypatterns4.ExpensiveObjectProxy:1", "callee_meth": "process:1"},
+    {"caller_obj": "proxypatterns4.ExpensiveObjectProxy:1", "caller_meth": "process:1", "callee_obj": "proxypatterns4.RealExpensiveObject:1", "callee_meth": "proxypatterns4.RealExpensiveObject:1"},
+    {"caller_obj": "proxypatterns4.ExpensiveObjectProxy:1", "caller_meth": "process:1", "callee_obj": "proxypatterns4.RealExpensiveObject:1", "callee_meth": "process:1"},
+    {"caller_obj": "proxypatterns4.ProxyDemo4", "caller_meth": "main:1", "callee_obj": "proxypatterns4.ExpensiveObjectProxy:1", "callee_meth": "process:2"},
+    {"caller_obj": "proxypatterns4.ExpensiveObjectProxy:1", "caller_meth": "process:2", "callee_obj": "proxypatterns4.RealExpensiveObject:1", "callee_meth": "process:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns4.ExpensiveObjectProxy:1", "contained_obj": "proxypatterns4.RealExpensiveObject:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns4.ExpensiveObjectProxy:1", "creator_meth": "ExpensiveObjectProxy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.RealExpensiveObject:1", "creator_meth": "proxypatterns4.RealExpensiveObject:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.RealExpensiveObject:1", "creator_meth": "process:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.ExpensiveObjectProxy:1", "creator_meth": "process:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.RealExpensiveObject:1", "creator_meth": "process:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.ExpensiveObjectProxy:1", "creator_meth": "process:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns4.ProxyDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns4.ExpensiveObjectProxy", "right": "proxypatterns4.RealExpensiveObject", "reason": "share_interface:ExpensiveObject"}
+  ]
+}

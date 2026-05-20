@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns8.LoggingFacade:1,facadepatterns8.FileLogger:1
+facadepatterns8.LoggingFacade:1,facadepatterns8.ConsoleLogger:1
+facadepatterns8.LoggingFacade:1,facadepatterns8.RemoteLogger:1

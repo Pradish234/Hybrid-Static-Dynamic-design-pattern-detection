@@ -1,0 +1,3 @@
+interface,implementation
+Stream,decoratorpatterns8.MemoryStream
+Stream,decoratorpatterns8.StreamDecorator

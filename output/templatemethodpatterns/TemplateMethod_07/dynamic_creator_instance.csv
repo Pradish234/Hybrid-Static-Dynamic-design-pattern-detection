@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+templatemethodpatterns7.PaymentProcess:1,PaymentProcess:1,<void>,1
+templatemethodpatterns7.CreditCardPayment:1,CreditCardPayment:1,<void>,1
+templatemethodpatterns7.CreditCardPayment:1,validateDetails:1,<void>,1
+templatemethodpatterns7.CreditCardPayment:1,debitAmount:1,<void>,1
+templatemethodpatterns7.PaymentProcess:1,sendReceipt:1,<void>,1
+templatemethodpatterns7.PaymentProcess:1,processPayment:1,<void>,1
+templatemethodpatterns7.PaymentProcess:2,PaymentProcess:2,<void>,1
+templatemethodpatterns7.UpiPayment:1,UpiPayment:1,<void>,1
+templatemethodpatterns7.UpiPayment:1,validateDetails:1,<void>,1
+templatemethodpatterns7.UpiPayment:1,debitAmount:1,<void>,1
+templatemethodpatterns7.PaymentProcess:2,sendReceipt:2,<void>,1
+templatemethodpatterns7.PaymentProcess:2,processPayment:2,<void>,1
+templatemethodpatterns7.TemplateDemo7,main:1,<void>,1

@@ -1,0 +1,15 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+mediatorpatterns7.TeamMediator:1,TeamMediator:1,<void>,1
+mediatorpatterns7.User:1,mediatorpatterns7.User:1,<void>,1
+mediatorpatterns7.TeamMemberUser:1,mediatorpatterns7.TeamMemberUser:1,<void>,1
+mediatorpatterns7.User:2,mediatorpatterns7.User:2,<void>,1
+mediatorpatterns7.TeamMemberUser:2,mediatorpatterns7.TeamMemberUser:2,<void>,1
+mediatorpatterns7.TeamMediator:1,registerUser:1,<void>,1
+mediatorpatterns7.TeamMediator:1,registerUser:2,<void>,1
+mediatorpatterns7.TeamMemberUser:2,receive:1,<void>,1
+mediatorpatterns7.TeamMediator:1,sendMessage:1,<void>,1
+mediatorpatterns7.TeamMemberUser:1,send:1,<void>,1
+mediatorpatterns7.TeamMemberUser:1,receive:2,<void>,1
+mediatorpatterns7.TeamMediator:1,sendMessage:2,<void>,1
+mediatorpatterns7.TeamMemberUser:2,send:2,<void>,1
+mediatorpatterns7.MediatorDemo7,main:1,<void>,1

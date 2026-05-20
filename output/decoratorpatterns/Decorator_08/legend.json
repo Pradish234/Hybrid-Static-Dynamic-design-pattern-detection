@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "StreamDecorator": "V",
+    "decoratorpatterns8.BufferedStream": "W",
+    "decoratorpatterns8.ChecksumStream": "X",
+    "decoratorpatterns8.DecoratorDemo8": "Y",
+    "decoratorpatterns8.MemoryStream": "Z",
+    "decoratorpatterns8.StreamDecorator": "A"
+  },
+  "interfaces": {
+    "Stream": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns8.MemoryStream:1": "u",
+    "decoratorpatterns8.ChecksumStream:1": "v",
+    "decoratorpatterns8.StreamDecorator:1": "w",
+    "decoratorpatterns8.BufferedStream:1": "x",
+    "decoratorpatterns8.StreamDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

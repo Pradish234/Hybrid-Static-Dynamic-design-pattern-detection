@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns4.BuilderDemo4": "V",
+    "builderpatterns4.Car": "W",
+    "builderpatterns4.CarDirector": "X",
+    "builderpatterns4.SportsCarBuilder": "Y"
+  },
+  "interfaces": {
+    "CarBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns4.SportsCarBuilder:1": "u",
+    "builderpatterns4.Car:1": "v",
+    "builderpatterns4.CarDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

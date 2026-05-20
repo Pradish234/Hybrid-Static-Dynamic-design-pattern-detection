@@ -1,0 +1,47 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,Lsun/misc/PostVMInitHook;.trackJavaUsage(),
+Lsun/misc/PostVMInitHook;.trackJavaUsage(),,Lsun/misc/PostVMInitHook;.trackJavaUsage(),
+Lsun/misc/PostVMInitHook;.trackJavaUsage(),,Lsun/misc/PostVMInitHook;.getConfigFilePrivileged(),
+Lsun/misc/PostVMInitHook;.getConfigFilePrivileged(),,Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath(),
+Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath(),,Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;),
+Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;),,Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,
+Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,,Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,
+Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>,,jdk.internal.util.EnvUtils,getEnvVar:1
+Lsun/misc/PostVMInitHook;.trackJavaUsage(),,Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,,Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>,,Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>,
+Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>,,Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J),
+Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J),,Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged(),
+Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged(),,Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath(),
+Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath(),,Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,jdk.internal.util.EnvUtils,getEnvVar:2
+Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J),,Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),
+Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;),,Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),
+Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;),,Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,
+Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>,,jdk.internal.util.EnvUtils,getEnvVar:3
+SYSTEM,,compositepatterns.CompositeDemo,main:1
+compositepatterns.CompositeDemo,main:1,compositepatterns.Leaf:1,compositepatterns.Leaf:1
+compositepatterns.CompositeDemo,main:1,compositepatterns.Leaf:2,compositepatterns.Leaf:2
+compositepatterns.CompositeDemo,main:1,compositepatterns.Leaf:3,compositepatterns.Leaf:3
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:1,compositepatterns.CompositeNode:1
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:2,compositepatterns.CompositeNode:2
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:3,compositepatterns.CompositeNode:3
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:1,add:1
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:1,add:2
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:2,add:3
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:3,add:4
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:3,add:5
+compositepatterns.CompositeDemo,main:1,compositepatterns.CompositeNode:3,operation:1
+compositepatterns.CompositeNode:3,operation:1,compositepatterns.CompositeNode:1,operation:2
+compositepatterns.CompositeNode:1,operation:2,compositepatterns.Leaf:1,operation:1
+compositepatterns.CompositeNode:1,operation:2,compositepatterns.Leaf:2,operation:2
+compositepatterns.CompositeNode:3,operation:1,compositepatterns.CompositeNode:2,operation:3
+compositepatterns.CompositeNode:2,operation:3,compositepatterns.Leaf:3,operation:3

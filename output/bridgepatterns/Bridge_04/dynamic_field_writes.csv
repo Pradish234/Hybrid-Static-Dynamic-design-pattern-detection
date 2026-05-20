@@ -1,0 +1,3 @@
+container_obj,contained_obj
+bridgepatterns4.Notification:1,bridgepatterns4.EmailSender:1
+bridgepatterns4.Notification:2,bridgepatterns4.SmsSender:1

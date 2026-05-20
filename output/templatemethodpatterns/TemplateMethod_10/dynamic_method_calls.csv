@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,templatemethodpatterns10.TemplateDemo10,main:1
+templatemethodpatterns10.TemplateDemo10,main:1,templatemethodpatterns10.WindowsInstaller:1,WindowsInstaller:1
+templatemethodpatterns10.WindowsInstaller:1,WindowsInstaller:1,templatemethodpatterns10.InstallerWizard:1,InstallerWizard:1
+templatemethodpatterns10.TemplateDemo10,main:1,templatemethodpatterns10.InstallerWizard:1,install:1
+templatemethodpatterns10.InstallerWizard:1,install:1,templatemethodpatterns10.WindowsInstaller:1,checkSystemRequirements:1
+templatemethodpatterns10.InstallerWizard:1,install:1,templatemethodpatterns10.WindowsInstaller:1,copyFiles:1
+templatemethodpatterns10.InstallerWizard:1,install:1,templatemethodpatterns10.WindowsInstaller:1,configureSystem:1
+templatemethodpatterns10.InstallerWizard:1,install:1,templatemethodpatterns10.InstallerWizard:1,finish:1
+templatemethodpatterns10.TemplateDemo10,main:1,templatemethodpatterns10.LinuxInstaller:1,LinuxInstaller:1
+templatemethodpatterns10.LinuxInstaller:1,LinuxInstaller:1,templatemethodpatterns10.InstallerWizard:2,InstallerWizard:2
+templatemethodpatterns10.TemplateDemo10,main:1,templatemethodpatterns10.InstallerWizard:2,install:2
+templatemethodpatterns10.InstallerWizard:2,install:2,templatemethodpatterns10.LinuxInstaller:1,checkSystemRequirements:1
+templatemethodpatterns10.InstallerWizard:2,install:2,templatemethodpatterns10.LinuxInstaller:1,copyFiles:1
+templatemethodpatterns10.InstallerWizard:2,install:2,templatemethodpatterns10.LinuxInstaller:1,configureSystem:1
+templatemethodpatterns10.InstallerWizard:2,install:2,templatemethodpatterns10.InstallerWizard:2,finish:2

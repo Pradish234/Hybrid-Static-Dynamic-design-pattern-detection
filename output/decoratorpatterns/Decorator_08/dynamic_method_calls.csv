@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,decoratorpatterns8.DecoratorDemo8,main:1
+decoratorpatterns8.DecoratorDemo8,main:1,decoratorpatterns8.MemoryStream:1,MemoryStream:1
+decoratorpatterns8.DecoratorDemo8,main:1,decoratorpatterns8.ChecksumStream:1,decoratorpatterns8.ChecksumStream:1
+decoratorpatterns8.ChecksumStream:1,decoratorpatterns8.ChecksumStream:1,decoratorpatterns8.StreamDecorator:1,decoratorpatterns8.StreamDecorator:1
+decoratorpatterns8.DecoratorDemo8,main:1,decoratorpatterns8.BufferedStream:1,decoratorpatterns8.BufferedStream:1
+decoratorpatterns8.BufferedStream:1,decoratorpatterns8.BufferedStream:1,decoratorpatterns8.StreamDecorator:2,decoratorpatterns8.StreamDecorator:2
+decoratorpatterns8.DecoratorDemo8,main:1,decoratorpatterns8.BufferedStream:1,write:1
+decoratorpatterns8.BufferedStream:1,write:1,decoratorpatterns8.StreamDecorator:2,write:1
+decoratorpatterns8.StreamDecorator:2,write:1,decoratorpatterns8.ChecksumStream:1,write:1
+decoratorpatterns8.ChecksumStream:1,write:1,decoratorpatterns8.StreamDecorator:1,write:2
+decoratorpatterns8.StreamDecorator:1,write:2,decoratorpatterns8.MemoryStream:1,write:1

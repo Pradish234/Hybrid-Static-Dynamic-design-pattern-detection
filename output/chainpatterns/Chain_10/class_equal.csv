@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns10.FacilitiesHandler,chainpatterns10.ITHandler,share_super:HelpDeskHandler
+chainpatterns10.FacilitiesHandler,chainpatterns10.HRHandler,share_super:HelpDeskHandler
+chainpatterns10.HRHandler,chainpatterns10.ITHandler,share_super:HelpDeskHandler

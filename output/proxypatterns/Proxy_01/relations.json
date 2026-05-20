@@ -1,0 +1,37 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Image", "implementation": "proxypatterns1.RealImage"},
+    {"interface": "Image", "implementation": "proxypatterns1.ProxyImage"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "proxypatterns1.ProxyDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "proxypatterns1.ProxyDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "proxypatterns1.ProxyDemo1", "caller_meth": "main:1", "callee_obj": "proxypatterns1.ProxyImage:1", "callee_meth": "proxypatterns1.ProxyImage:1"},
+    {"caller_obj": "proxypatterns1.ProxyDemo1", "caller_meth": "main:1", "callee_obj": "proxypatterns1.ProxyImage:1", "callee_meth": "display:1"},
+    {"caller_obj": "proxypatterns1.ProxyImage:1", "caller_meth": "display:1", "callee_obj": "proxypatterns1.RealImage:1", "callee_meth": "proxypatterns1.RealImage:1"},
+    {"caller_obj": "proxypatterns1.ProxyImage:1", "caller_meth": "display:1", "callee_obj": "proxypatterns1.RealImage:1", "callee_meth": "display:1"},
+    {"caller_obj": "proxypatterns1.ProxyDemo1", "caller_meth": "main:1", "callee_obj": "proxypatterns1.ProxyImage:1", "callee_meth": "display:2"},
+    {"caller_obj": "proxypatterns1.ProxyImage:1", "caller_meth": "display:2", "callee_obj": "proxypatterns1.RealImage:1", "callee_meth": "display:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "proxypatterns1.ProxyImage:1", "contained_obj": "proxypatterns1.RealImage:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "proxypatterns1.ProxyImage:1", "creator_meth": "proxypatterns1.ProxyImage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.RealImage:1", "creator_meth": "proxypatterns1.RealImage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.RealImage:1", "creator_meth": "display:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.ProxyImage:1", "creator_meth": "display:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.RealImage:1", "creator_meth": "display:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.ProxyImage:1", "creator_meth": "display:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "proxypatterns1.ProxyDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "proxypatterns1.ProxyImage", "right": "proxypatterns1.RealImage", "reason": "share_interface:Image"}
+  ]
+}

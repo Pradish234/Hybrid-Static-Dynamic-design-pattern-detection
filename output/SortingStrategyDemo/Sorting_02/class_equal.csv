@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo2.LowerCaseStrategy,SortingStrategyDemo2.UpperCaseStrategy,share_interface:TextFormatStrategy

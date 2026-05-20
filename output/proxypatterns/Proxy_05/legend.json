@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns5.FileReaderProxy": "V",
+    "proxypatterns5.ProxyDemo5": "W",
+    "proxypatterns5.RealFileReader": "X"
+  },
+  "interfaces": {
+    "Reader": "∧Y"
+  },
+  "objects": {
+    "proxypatterns5.FileReaderProxy:1": "u",
+    "proxypatterns5.RealFileReader:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

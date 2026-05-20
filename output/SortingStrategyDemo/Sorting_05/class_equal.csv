@@ -1,0 +1,2 @@
+left,right,reason
+SortingStrategyDemo5.BusTravelStrategy,SortingStrategyDemo5.TrainTravelStrategy,share_interface:TravelStrategy

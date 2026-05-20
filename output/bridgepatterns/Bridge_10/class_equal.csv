@@ -1,0 +1,2 @@
+left,right,reason
+bridgepatterns10.LinuxPlatform,bridgepatterns10.WindowsPlatform,share_interface:Platform

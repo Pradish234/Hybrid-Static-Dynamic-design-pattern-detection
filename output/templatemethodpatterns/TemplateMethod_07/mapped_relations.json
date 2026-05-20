@@ -1,0 +1,293 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "W"
+    },
+    {
+      "parent": "V",
+      "child": "Z"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns7.TemplateDemo7"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CreditCardPayment:1",
+      "callee_meth": "CreditCardPayment:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.TemplateDemo7",
+        "callee_obj_raw": "templatemethodpatterns7.CreditCardPayment:1"
+      }
+    },
+    {
+      "caller_obj": "u.CreditCardPayment:1",
+      "caller_meth": "CreditCardPayment:1",
+      "callee_obj": "v.PaymentProcess:1",
+      "callee_meth": "PaymentProcess:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.CreditCardPayment:1",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.processPayment:1",
+      "callee_meth": "processPayment:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.TemplateDemo7",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:1"
+      }
+    },
+    {
+      "caller_obj": "v.processPayment:1",
+      "caller_meth": "processPayment:1",
+      "callee_obj": "u.validateDetails:1",
+      "callee_meth": "validateDetails:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "callee_obj_raw": "templatemethodpatterns7.CreditCardPayment:1"
+      }
+    },
+    {
+      "caller_obj": "v.processPayment:1",
+      "caller_meth": "processPayment:1",
+      "callee_obj": "u.debitAmount:1",
+      "callee_meth": "debitAmount:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "callee_obj_raw": "templatemethodpatterns7.CreditCardPayment:1"
+      }
+    },
+    {
+      "caller_obj": "v.processPayment:1",
+      "caller_meth": "processPayment:1",
+      "callee_obj": "v.sendReceipt:1",
+      "callee_meth": "sendReceipt:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.UpiPayment:1",
+      "callee_meth": "UpiPayment:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.TemplateDemo7",
+        "callee_obj_raw": "templatemethodpatterns7.UpiPayment:1"
+      }
+    },
+    {
+      "caller_obj": "w.UpiPayment:1",
+      "caller_meth": "UpiPayment:1",
+      "callee_obj": "x.PaymentProcess:2",
+      "callee_meth": "PaymentProcess:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.UpiPayment:1",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.processPayment:2",
+      "callee_meth": "processPayment:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.TemplateDemo7",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:2"
+      }
+    },
+    {
+      "caller_obj": "x.processPayment:2",
+      "caller_meth": "processPayment:2",
+      "callee_obj": "w.validateDetails:1",
+      "callee_meth": "validateDetails:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "callee_obj_raw": "templatemethodpatterns7.UpiPayment:1"
+      }
+    },
+    {
+      "caller_obj": "x.processPayment:2",
+      "caller_meth": "processPayment:2",
+      "callee_obj": "w.debitAmount:1",
+      "callee_meth": "debitAmount:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "callee_obj_raw": "templatemethodpatterns7.UpiPayment:1"
+      }
+    },
+    {
+      "caller_obj": "x.processPayment:2",
+      "caller_meth": "processPayment:2",
+      "callee_obj": "x.sendReceipt:2",
+      "callee_meth": "sendReceipt:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "callee_obj_raw": "templatemethodpatterns7.PaymentProcess:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.PaymentProcess:1",
+      "creator_meth": "PaymentProcess:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.CreditCardPayment:1",
+      "creator_meth": "CreditCardPayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.CreditCardPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.validateDetails:1",
+      "creator_meth": "validateDetails:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.CreditCardPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.debitAmount:1",
+      "creator_meth": "debitAmount:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.CreditCardPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.sendReceipt:1",
+      "creator_meth": "sendReceipt:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.processPayment:1",
+      "creator_meth": "processPayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.PaymentProcess:2",
+      "creator_meth": "PaymentProcess:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.UpiPayment:1",
+      "creator_meth": "UpiPayment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.UpiPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.validateDetails:1",
+      "creator_meth": "validateDetails:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.UpiPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.debitAmount:1",
+      "creator_meth": "debitAmount:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.UpiPayment:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.sendReceipt:2",
+      "creator_meth": "sendReceipt:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.processPayment:2",
+      "creator_meth": "processPayment:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.PaymentProcess:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns7.TemplateDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_super:PaymentProcess"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_07\\relations.json"
+}

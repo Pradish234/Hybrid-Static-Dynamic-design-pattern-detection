@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns4.Shape3DFactory:1,Shape3DFactory:1,<void>,1
+abstractfactorypatterns4.Circle3D:1,Circle3D:1,<void>,1
+abstractfactorypatterns4.Shape3DFactory:1,createShape:1,abstractfactorypatterns4.Circle3D:1,1
+abstractfactorypatterns4.Renderer3D:1,Renderer3D:1,<void>,1
+abstractfactorypatterns4.Shape3DFactory:1,createRenderer:1,abstractfactorypatterns4.Renderer3D:1,1
+abstractfactorypatterns4.Circle3D:1,draw:1,<void>,1
+abstractfactorypatterns4.Renderer3D:1,render:1,<void>,1
+abstractfactorypatterns4.ShapeDemo,main:1,<void>,1

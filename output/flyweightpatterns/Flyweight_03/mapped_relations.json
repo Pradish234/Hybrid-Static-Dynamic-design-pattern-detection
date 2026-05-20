@@ -1,0 +1,242 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "W"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns3.FlyweightDemo3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.TreeFactory:1",
+      "callee_meth": "TreeFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.TreeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getTree:1",
+      "callee_meth": "getTree:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.TreeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getTree:1",
+      "caller_meth": "getTree:1",
+      "callee_obj": "v.PineTree:1",
+      "callee_meth": "PineTree:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.TreeFactory:1",
+        "callee_obj_raw": "flyweightpatterns3.PineTree:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getTree:2",
+      "callee_meth": "getTree:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.TreeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getTree:3",
+      "callee_meth": "getTree:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.TreeFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getTree:3",
+      "caller_meth": "getTree:3",
+      "callee_obj": "w.OakTree:1",
+      "callee_meth": "OakTree:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.TreeFactory:1",
+        "callee_obj_raw": "flyweightpatterns3.OakTree:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.PineTree:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.PineTree:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns3.FlyweightDemo3",
+        "callee_obj_raw": "flyweightpatterns3.OakTree:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "flyweightpatterns3.TreeFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.TreeFactory:1",
+      "creator_meth": "TreeFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.TreeFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.PineTree:1",
+      "creator_meth": "PineTree:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.PineTree:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getTree:1",
+      "creator_meth": "getTree:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.TreeFactory:1",
+        "instance_raw": "flyweightpatterns3.PineTree:1"
+      }
+    },
+    {
+      "creator_obj": "u.getTree:2",
+      "creator_meth": "getTree:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.TreeFactory:1",
+        "instance_raw": "flyweightpatterns3.PineTree:1"
+      }
+    },
+    {
+      "creator_obj": "w.OakTree:1",
+      "creator_meth": "OakTree:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.OakTree:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getTree:3",
+      "creator_meth": "getTree:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.TreeFactory:1",
+        "instance_raw": "flyweightpatterns3.OakTree:1"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.PineTree:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.PineTree:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.OakTree:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns3.FlyweightDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:TreeType"
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_03\\relations.json"
+}

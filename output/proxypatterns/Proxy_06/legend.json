@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "proxypatterns6.PrinterProxy": "V",
+    "proxypatterns6.ProxyDemo6": "W",
+    "proxypatterns6.RealPrinter": "X"
+  },
+  "interfaces": {
+    "Printer": "∧Y"
+  },
+  "objects": {
+    "proxypatterns6.PrinterProxy:1": "u",
+    "proxypatterns6.RealPrinter:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

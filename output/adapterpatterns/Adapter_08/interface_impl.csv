@@ -1,0 +1,3 @@
+interface,implementation
+ImageViewer,adapterpatterns8.JpegViewer
+ImageViewer,adapterpatterns8.PngViewerAdapter

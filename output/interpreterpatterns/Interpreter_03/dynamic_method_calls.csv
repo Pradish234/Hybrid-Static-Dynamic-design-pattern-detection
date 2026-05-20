@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,interpreterpatterns3.InterpreterDemo3,main:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.IntVariable:1,interpreterpatterns3.IntVariable:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.IntNumber:1,interpreterpatterns3.IntNumber:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.GreaterThan:1,interpreterpatterns3.GreaterThan:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.IntVariable:2,interpreterpatterns3.IntVariable:2
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.IntNumber:2,interpreterpatterns3.IntNumber:2
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.LessThan:1,interpreterpatterns3.LessThan:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.GreaterThan:1,interpret:1
+interpreterpatterns3.GreaterThan:1,interpret:1,interpreterpatterns3.IntVariable:1,interpret:1
+interpreterpatterns3.GreaterThan:1,interpret:1,interpreterpatterns3.IntNumber:1,interpret:1
+interpreterpatterns3.InterpreterDemo3,main:1,interpreterpatterns3.LessThan:1,interpret:1
+interpreterpatterns3.LessThan:1,interpret:1,interpreterpatterns3.IntVariable:2,interpret:2
+interpreterpatterns3.LessThan:1,interpret:1,interpreterpatterns3.IntNumber:2,interpret:2

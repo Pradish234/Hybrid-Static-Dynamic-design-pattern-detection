@@ -1,0 +1,6 @@
+container_obj,contained_obj
+statepatterns3.TrafficLightContext:1,statepatterns3.RedState:1
+statepatterns3.TrafficLightContext:1,statepatterns3.GreenState:1
+statepatterns3.TrafficLightContext:1,statepatterns3.YellowState:1
+statepatterns3.TrafficLightContext:1,statepatterns3.RedState:2
+statepatterns3.TrafficLightContext:1,statepatterns3.GreenState:2

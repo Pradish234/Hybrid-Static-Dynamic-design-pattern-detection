@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns10.RealChatServer:1,RealChatServer:1,<void>,1
+proxypatterns10.ChatServerProxy:1,ChatServerProxy:1,<void>,1
+proxypatterns10.RealChatServer:1,sendMessage:1,<void>,1
+proxypatterns10.ChatServerProxy:1,sendMessage:1,<void>,1
+proxypatterns10.ChatServerProxy:1,sendMessage:2,<void>,1
+proxypatterns10.ProxyDemo10,main:1,<void>,1

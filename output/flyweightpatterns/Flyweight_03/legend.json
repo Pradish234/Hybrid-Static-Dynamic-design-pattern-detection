@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns3.FlyweightDemo3": "V",
+    "flyweightpatterns3.OakTree": "W",
+    "flyweightpatterns3.PineTree": "X",
+    "flyweightpatterns3.TreeFactory": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "TreeType": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns3.TreeFactory:1": "u",
+    "flyweightpatterns3.PineTree:1": "v",
+    "flyweightpatterns3.OakTree:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

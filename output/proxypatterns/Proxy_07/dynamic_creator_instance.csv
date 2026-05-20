@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+proxypatterns7.RequestProxy:1,proxypatterns7.RequestProxy:1,<void>,1
+proxypatterns7.RealRequest:1,proxypatterns7.RealRequest:1,<void>,1
+proxypatterns7.RealRequest:1,send:1,<void>,1
+proxypatterns7.RequestProxy:1,send:1,<void>,1
+proxypatterns7.RealRequest:1,send:2,<void>,1
+proxypatterns7.RequestProxy:1,send:2,<void>,1
+proxypatterns7.ProxyDemo7,main:1,<void>,1

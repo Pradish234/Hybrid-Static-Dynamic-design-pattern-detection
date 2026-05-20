@@ -1,0 +1,7 @@
+interface,implementation
+Engine,abstractfactorypatterns6.BikeEngine
+VehicleFactory,abstractfactorypatterns6.BikeFactory
+Tire,abstractfactorypatterns6.BikeTire
+Engine,abstractfactorypatterns6.CarEngine
+VehicleFactory,abstractfactorypatterns6.CarFactory
+Tire,abstractfactorypatterns6.CarTire

@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns1.SupportHandler:1,chainpatterns1.AdvancedSupport:1
+chainpatterns1.SupportHandler:2,chainpatterns1.ManagerSupport:1

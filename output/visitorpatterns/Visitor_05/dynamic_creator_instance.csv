@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+visitorpatterns5.CarPolicy:1,visitorpatterns5.CarPolicy:1,<void>,1
+visitorpatterns5.HealthPolicy:1,visitorpatterns5.HealthPolicy:1,<void>,1
+visitorpatterns5.CarPolicy:2,visitorpatterns5.CarPolicy:2,<void>,1
+visitorpatterns5.RiskAssessmentVisitor:1,RiskAssessmentVisitor:1,<void>,1
+visitorpatterns5.CarPolicy:1,getPremium:1,10000,1
+visitorpatterns5.RiskAssessmentVisitor:1,visit:1,100,1
+visitorpatterns5.CarPolicy:1,accept:1,100,1
+visitorpatterns5.HealthPolicy:1,getPremium:1,15000,1
+visitorpatterns5.RiskAssessmentVisitor:1,visit:1,187,1
+visitorpatterns5.HealthPolicy:1,accept:1,187,1
+visitorpatterns5.CarPolicy:2,getPremium:2,8000,1
+visitorpatterns5.RiskAssessmentVisitor:1,visit:2,80,1
+visitorpatterns5.CarPolicy:2,accept:2,80,1
+visitorpatterns5.VisitorDemo5,totalRisk:1,367,1
+visitorpatterns5.VisitorDemo5,main:1,<void>,1

@@ -1,0 +1,347 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "B"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "A"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "factorymethodpatterns5.FactoryMethodDemo5"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.VegPizzaStore:1",
+      "callee_meth": "VegPizzaStore:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.FactoryMethodDemo5",
+        "callee_obj_raw": "factorymethodpatterns5.VegPizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "u.VegPizzaStore:1",
+      "caller_meth": "VegPizzaStore:1",
+      "callee_obj": "v.PizzaStore:1",
+      "callee_meth": "PizzaStore:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.VegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.PizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.NonVegPizzaStore:1",
+      "callee_meth": "NonVegPizzaStore:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.FactoryMethodDemo5",
+        "callee_obj_raw": "factorymethodpatterns5.NonVegPizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "w.NonVegPizzaStore:1",
+      "caller_meth": "NonVegPizzaStore:1",
+      "callee_obj": "x.PizzaStore:2",
+      "callee_meth": "PizzaStore:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.NonVegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.PizzaStore:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.orderPizza:1",
+      "callee_meth": "orderPizza:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.FactoryMethodDemo5",
+        "callee_obj_raw": "factorymethodpatterns5.PizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "v.orderPizza:1",
+      "caller_meth": "orderPizza:1",
+      "callee_obj": "u.createPizza:1",
+      "callee_meth": "createPizza:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.PizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.VegPizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "u.createPizza:1",
+      "caller_meth": "createPizza:1",
+      "callee_obj": "y.VegPizza:1",
+      "callee_meth": "VegPizza:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.VegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.VegPizza:1"
+      }
+    },
+    {
+      "caller_obj": "u.createPizza:1",
+      "caller_meth": "createPizza:1",
+      "callee_obj": "y.bake:1",
+      "callee_meth": "bake:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.VegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.VegPizza:1"
+      }
+    },
+    {
+      "caller_obj": "v.orderPizza:1",
+      "caller_meth": "orderPizza:1",
+      "callee_obj": "y.bake:2",
+      "callee_meth": "bake:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.PizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.VegPizza:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.orderPizza:2",
+      "callee_meth": "orderPizza:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.FactoryMethodDemo5",
+        "callee_obj_raw": "factorymethodpatterns5.PizzaStore:2"
+      }
+    },
+    {
+      "caller_obj": "x.orderPizza:2",
+      "caller_meth": "orderPizza:2",
+      "callee_obj": "w.createPizza:1",
+      "callee_meth": "createPizza:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.PizzaStore:2",
+        "callee_obj_raw": "factorymethodpatterns5.NonVegPizzaStore:1"
+      }
+    },
+    {
+      "caller_obj": "w.createPizza:1",
+      "caller_meth": "createPizza:1",
+      "callee_obj": "z.NonVegPizza:1",
+      "callee_meth": "NonVegPizza:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.NonVegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.NonVegPizza:1"
+      }
+    },
+    {
+      "caller_obj": "w.createPizza:1",
+      "caller_meth": "createPizza:1",
+      "callee_obj": "z.bake:1",
+      "callee_meth": "bake:1",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.NonVegPizzaStore:1",
+        "callee_obj_raw": "factorymethodpatterns5.NonVegPizza:1"
+      }
+    },
+    {
+      "caller_obj": "x.orderPizza:2",
+      "caller_meth": "orderPizza:2",
+      "callee_obj": "z.bake:2",
+      "callee_meth": "bake:2",
+      "_raw": {
+        "caller_obj_raw": "factorymethodpatterns5.PizzaStore:2",
+        "callee_obj_raw": "factorymethodpatterns5.NonVegPizza:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.PizzaStore:1",
+      "creator_meth": "PizzaStore:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.PizzaStore:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.VegPizzaStore:1",
+      "creator_meth": "VegPizzaStore:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.VegPizzaStore:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.PizzaStore:2",
+      "creator_meth": "PizzaStore:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.PizzaStore:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.NonVegPizzaStore:1",
+      "creator_meth": "NonVegPizzaStore:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.NonVegPizzaStore:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.VegPizza:1",
+      "creator_meth": "VegPizza:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.VegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bake:1",
+      "creator_meth": "bake:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.VegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createPizza:1",
+      "creator_meth": "createPizza:1",
+      "instance_obj": "y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.VegPizzaStore:1",
+        "instance_raw": "factorymethodpatterns5.VegPizza:1"
+      }
+    },
+    {
+      "creator_obj": "y.bake:2",
+      "creator_meth": "bake:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.VegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.orderPizza:1",
+      "creator_meth": "orderPizza:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.PizzaStore:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.NonVegPizza:1",
+      "creator_meth": "NonVegPizza:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.NonVegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bake:1",
+      "creator_meth": "bake:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.NonVegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createPizza:1",
+      "creator_meth": "createPizza:1",
+      "instance_obj": "z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.NonVegPizzaStore:1",
+        "instance_raw": "factorymethodpatterns5.NonVegPizza:1"
+      }
+    },
+    {
+      "creator_obj": "z.bake:2",
+      "creator_meth": "bake:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.NonVegPizza:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.orderPizza:2",
+      "creator_meth": "orderPizza:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.PizzaStore:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "factorymethodpatterns5.FactoryMethodDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:Pizza"
+    },
+    {
+      "left": "Y",
+      "right": "B",
+      "reason": "share_super:PizzaStore"
+    }
+  ],
+  "_source_file": "output\\factorymethodpatterns\\FactoryMethod_05\\relations.json"
+}

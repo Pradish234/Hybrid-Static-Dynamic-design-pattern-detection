@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,templatemethodpatterns1.TemplateDemo1,main:1
+templatemethodpatterns1.TemplateDemo1,main:1,templatemethodpatterns1.ChessGame:1,ChessGame:1
+templatemethodpatterns1.ChessGame:1,ChessGame:1,templatemethodpatterns1.Game:1,Game:1
+templatemethodpatterns1.TemplateDemo1,main:1,templatemethodpatterns1.Game:1,play:1
+templatemethodpatterns1.Game:1,play:1,templatemethodpatterns1.ChessGame:1,initialize:1
+templatemethodpatterns1.Game:1,play:1,templatemethodpatterns1.ChessGame:1,startPlay:1
+templatemethodpatterns1.Game:1,play:1,templatemethodpatterns1.ChessGame:1,endPlay:1
+templatemethodpatterns1.TemplateDemo1,main:1,templatemethodpatterns1.FootballGame:1,FootballGame:1
+templatemethodpatterns1.FootballGame:1,FootballGame:1,templatemethodpatterns1.Game:2,Game:2
+templatemethodpatterns1.TemplateDemo1,main:1,templatemethodpatterns1.Game:2,play:2
+templatemethodpatterns1.Game:2,play:2,templatemethodpatterns1.FootballGame:1,initialize:1
+templatemethodpatterns1.Game:2,play:2,templatemethodpatterns1.FootballGame:1,startPlay:1
+templatemethodpatterns1.Game:2,play:2,templatemethodpatterns1.FootballGame:1,endPlay:1

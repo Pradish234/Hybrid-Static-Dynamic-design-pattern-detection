@@ -1,0 +1,5 @@
+interface,implementation
+ItemElement,visitorpatterns.Book
+ShoppingCartVisitor,visitorpatterns.DiscountVisitor
+ItemElement,visitorpatterns.Fruit
+ShoppingCartVisitor,visitorpatterns.PriceCalculatorVisitor

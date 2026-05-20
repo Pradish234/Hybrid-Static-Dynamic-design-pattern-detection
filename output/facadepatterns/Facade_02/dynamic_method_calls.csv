@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,facadepatterns2.FacadeDemo2,main:1
+facadepatterns2.FacadeDemo2,main:1,facadepatterns2.CPU:1,CPU:1
+facadepatterns2.FacadeDemo2,main:1,facadepatterns2.Memory:1,Memory:1
+facadepatterns2.FacadeDemo2,main:1,facadepatterns2.HardDrive:1,HardDrive:1
+facadepatterns2.FacadeDemo2,main:1,facadepatterns2.ComputerFacade:1,facadepatterns2.ComputerFacade:1
+facadepatterns2.FacadeDemo2,main:1,facadepatterns2.ComputerFacade:1,start:1
+facadepatterns2.ComputerFacade:1,start:1,facadepatterns2.CPU:1,freeze:1
+facadepatterns2.ComputerFacade:1,start:1,facadepatterns2.HardDrive:1,read:1
+facadepatterns2.ComputerFacade:1,start:1,facadepatterns2.Memory:1,load:1
+facadepatterns2.ComputerFacade:1,start:1,facadepatterns2.CPU:1,jump:1
+facadepatterns2.ComputerFacade:1,start:1,facadepatterns2.CPU:1,execute:1

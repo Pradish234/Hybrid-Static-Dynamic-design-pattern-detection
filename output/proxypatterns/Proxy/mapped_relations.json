@@ -1,0 +1,258 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns.ProxyDemo"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.proxypatterns.ProxyImage:1",
+      "callee_meth": "proxypatterns.ProxyImage:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyDemo",
+        "callee_obj_raw": "proxypatterns.ProxyImage:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.display:1",
+      "callee_meth": "display:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyDemo",
+        "callee_obj_raw": "proxypatterns.ProxyImage:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.proxypatterns.ProxyImage:2",
+      "callee_meth": "proxypatterns.ProxyImage:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyDemo",
+        "callee_obj_raw": "proxypatterns.ProxyImage:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.display:2",
+      "callee_meth": "display:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyDemo",
+        "callee_obj_raw": "proxypatterns.ProxyImage:2"
+      }
+    },
+    {
+      "caller_obj": "v.display:2",
+      "caller_meth": "display:2",
+      "callee_obj": "w.proxypatterns.RealImage:1",
+      "callee_meth": "proxypatterns.RealImage:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyImage:2",
+        "callee_obj_raw": "proxypatterns.RealImage:1"
+      }
+    },
+    {
+      "caller_obj": "w.proxypatterns.RealImage:1",
+      "caller_meth": "proxypatterns.RealImage:1",
+      "callee_obj": "w.loadFromDisk:1",
+      "callee_meth": "loadFromDisk:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.RealImage:1",
+        "callee_obj_raw": "proxypatterns.RealImage:1"
+      }
+    },
+    {
+      "caller_obj": "v.display:2",
+      "caller_meth": "display:2",
+      "callee_obj": "w.display:1",
+      "callee_meth": "display:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyImage:2",
+        "callee_obj_raw": "proxypatterns.RealImage:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.display:3",
+      "callee_meth": "display:3",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyDemo",
+        "callee_obj_raw": "proxypatterns.ProxyImage:2"
+      }
+    },
+    {
+      "caller_obj": "v.display:3",
+      "caller_meth": "display:3",
+      "callee_obj": "w.display:2",
+      "callee_meth": "display:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns.ProxyImage:2",
+        "callee_obj_raw": "proxypatterns.RealImage:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "proxypatterns.ProxyImage:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "proxypatterns.ProxyImage:2",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "proxypatterns.ProxyImage:2",
+        "contained_raw": "proxypatterns.RealImage:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.proxypatterns.ProxyImage:1",
+      "creator_meth": "proxypatterns.ProxyImage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.display:1",
+      "creator_meth": "display:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.proxypatterns.ProxyImage:2",
+      "creator_meth": "proxypatterns.ProxyImage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyImage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.loadFromDisk:1",
+      "creator_meth": "loadFromDisk:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.RealImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.proxypatterns.RealImage:1",
+      "creator_meth": "proxypatterns.RealImage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.RealImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.display:1",
+      "creator_meth": "display:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.RealImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.display:2",
+      "creator_meth": "display:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyImage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.display:2",
+      "creator_meth": "display:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.RealImage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.display:3",
+      "creator_meth": "display:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyImage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns.ProxyDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Image"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy\\relations.json"
+}

@@ -1,0 +1,48 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ISubject", "implementation": "observerpatterns.ConcreteSubject"},
+    {"interface": "IObserver", "implementation": "observerpatterns.EmailObserver"},
+    {"interface": "IObserver", "implementation": "observerpatterns.SmsObserver"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "observerpatterns.ObserverDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "observerpattern.ObserverDemo", "callee_meth": "main:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "ConcreteSubject:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.EmailObserver:1", "callee_meth": "observerpattern.EmailObserver:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.SmsObserver:1", "callee_meth": "observerpattern.SmsObserver:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "registerObserver:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "registerObserver:2"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "notifyObservers:1"},
+    {"caller_obj": "observerpattern.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpattern.EmailObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpattern.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpattern.SmsObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "removeObserver:1"},
+    {"caller_obj": "observerpattern.ObserverDemo", "caller_meth": "main:1", "callee_obj": "observerpattern.ConcreteSubject:1", "callee_meth": "notifyObservers:2"},
+    {"caller_obj": "observerpattern.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpattern.SmsObserver:1", "callee_meth": "update:2"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "observerpattern.ConcreteSubject:1", "contained_obj": "java.util.ArrayList (id=33)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "ConcreteSubject:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.EmailObserver:1", "creator_meth": "observerpattern.EmailObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.SmsObserver:1", "creator_meth": "observerpattern.SmsObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "registerObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "registerObserver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.EmailObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.SmsObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "notifyObservers:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "removeObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.SmsObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ConcreteSubject:1", "creator_meth": "notifyObservers:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpattern.ObserverDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "observerpatterns.EmailObserver", "right": "observerpatterns.SmsObserver", "reason": "share_interface:IObserver"}
+  ]
+}

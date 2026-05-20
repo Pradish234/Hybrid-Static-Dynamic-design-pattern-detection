@@ -1,0 +1,3 @@
+left,right,reason
+factorymethodpatterns.ConcreteCreatorA,factorymethodpatterns.ConcreteCreatorB,share_super:Creator
+factorymethodpatterns.ConcreteProductA,factorymethodpatterns.ConcreteProductB,share_interface:IProduct

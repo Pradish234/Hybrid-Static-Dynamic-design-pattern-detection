@@ -1,0 +1,52 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns4.FanOnCommand"},
+    {"interface": "Command", "implementation": "commandpatterns4.FanOffCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns4.CommandDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns4.CommandDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Fan:1", "callee_meth": "Fan:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Switch:1", "callee_meth": "Switch:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.FanOnCommand:1", "callee_meth": "commandpatterns4.FanOnCommand:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Switch:1", "callee_meth": "setOnCommand:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.FanOffCommand:1", "callee_meth": "commandpatterns4.FanOffCommand:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Switch:1", "callee_meth": "setOffCommand:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Switch:1", "callee_meth": "pressOn:1"},
+    {"caller_obj": "commandpatterns4.Switch:1", "caller_meth": "pressOn:1", "callee_obj": "commandpatterns4.FanOnCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns4.FanOnCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns4.Fan:1", "callee_meth": "start:1"},
+    {"caller_obj": "commandpatterns4.CommandDemo4", "caller_meth": "main:1", "callee_obj": "commandpatterns4.Switch:1", "callee_meth": "pressOff:1"},
+    {"caller_obj": "commandpatterns4.Switch:1", "caller_meth": "pressOff:1", "callee_obj": "commandpatterns4.FanOffCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns4.FanOffCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns4.Fan:1", "callee_meth": "stop:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns4.FanOnCommand:1", "contained_obj": "commandpatterns4.Fan:1"},
+    {"container_obj": "commandpatterns4.Switch:1", "contained_obj": "commandpatterns4.FanOnCommand:1"},
+    {"container_obj": "commandpatterns4.FanOffCommand:1", "contained_obj": "commandpatterns4.Fan:1"},
+    {"container_obj": "commandpatterns4.Switch:1", "contained_obj": "commandpatterns4.FanOffCommand:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns4.Fan:1", "creator_meth": "Fan:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Switch:1", "creator_meth": "Switch:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.FanOnCommand:1", "creator_meth": "commandpatterns4.FanOnCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Switch:1", "creator_meth": "setOnCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.FanOffCommand:1", "creator_meth": "commandpatterns4.FanOffCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Switch:1", "creator_meth": "setOffCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Fan:1", "creator_meth": "start:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.FanOnCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Switch:1", "creator_meth": "pressOn:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Fan:1", "creator_meth": "stop:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.FanOffCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.Switch:1", "creator_meth": "pressOff:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns4.CommandDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns4.FanOffCommand", "right": "commandpatterns4.FanOnCommand", "reason": "share_interface:Command"}
+  ]
+}

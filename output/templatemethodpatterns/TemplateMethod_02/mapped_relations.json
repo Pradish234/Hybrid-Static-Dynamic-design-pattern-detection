@@ -1,0 +1,31 @@
+{
+  "parent_child": [
+    {
+      "parent": "U",
+      "child": "W"
+    },
+    {
+      "parent": "U",
+      "child": "V"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_super:Beverage"
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_02\\relations.json"
+}

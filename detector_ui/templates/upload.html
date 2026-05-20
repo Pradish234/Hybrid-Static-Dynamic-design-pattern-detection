@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Design Pattern Detector — Upload (Option B)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width:900px; margin:30px auto; }
+    .box { padding:20px; border:1px solid #ddd; border-radius:6px; margin-bottom:20px; }
+    input[type=file] { display:block; margin-top:6px; }
+    .btn { padding:10px 16px; background:#0066cc; color:white; border:none; border-radius:4px; cursor:pointer; }
+    .note { color:#555; font-size:0.95em; }
+    .danger { color:#a00; }
+  </style>
+</head>
+<body>
+  <h1>Design Pattern Detector — Static + Dynamic (Option B)</h1>
+
+  <div class="box">
+    <form action="{{ url_for('detect') }}" method="post" enctype="multipart/form-data">
+      <label><strong>1) Upload Java project (ZIP)</strong></label>
+      <input type="file" name="zip_project" accept=".zip">
+
+      <label><strong>2) Upload one or more dynamic trace CSVs (JIVE export)</strong></label>
+      <input type="file" name="trace_files" multiple accept=".csv,.txt">
+
+      <p class="note">OR if you already have a merged <code>relations.json</code> (static+dynamic), upload it instead:</p>
+      <input type="file" name="relations_json" accept=".json">
+
+      <p class="note">If you want the UI to run the Java extractors automatically, create a helper script <code>detector_ui/run_extractors.sh</code> that performs static+dynamic extraction and writes a merged <code>relations.json</code> to the output folder (see README in detector_ui/ for example).</p>
+
+      <br>
+      <button class="btn" type="submit">Run detection</button>
+    </form>
+  </div>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div>
+        {% for cat, msg in messages %}
+          <p class="{{ cat }}">{{ msg }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <h3>Notes</h3>
+  <ul>
+    <li>This UI expects your trained model at <code>models/pattern_classifier.joblib</code>.</li>
+    <li>Preferable workflow: upload ZIP + traces. If you can't run Java on the server, produce <code>relations.json</code> locally and upload it.</li>
+  </ul>
+</body>
+</html>

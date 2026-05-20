@@ -1,0 +1,2 @@
+left,right,reason
+visitorpatterns5.CarPolicy,visitorpatterns5.HealthPolicy,share_interface:ItemElement

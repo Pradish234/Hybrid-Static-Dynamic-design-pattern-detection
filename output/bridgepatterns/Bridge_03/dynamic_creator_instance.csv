@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns3.PlainTextFormatter:1,PlainTextFormatter:1,<void>,1
+bridgepatterns3.Report:1,bridgepatterns3.Report:1,<void>,1
+bridgepatterns3.SalesReport:1,bridgepatterns3.SalesReport:1,<void>,1
+bridgepatterns3.SalesReport:1,print:1,<void>,1
+bridgepatterns3.HtmlFormatter:1,HtmlFormatter:1,<void>,1
+bridgepatterns3.Report:2,bridgepatterns3.Report:2,<void>,1
+bridgepatterns3.SalesReport:2,bridgepatterns3.SalesReport:2,<void>,1
+bridgepatterns3.SalesReport:2,print:2,<void>,1
+bridgepatterns3.ReportDemo,main:1,<void>,1

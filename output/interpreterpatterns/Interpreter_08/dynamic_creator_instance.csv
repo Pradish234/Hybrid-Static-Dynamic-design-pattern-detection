@@ -1,0 +1,6 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+interpreterpatterns8.BasePrice:1,interpreterpatterns8.BasePrice:1,<void>,1
+interpreterpatterns8.PercentageDiscount:1,interpreterpatterns8.PercentageDiscount:1,<void>,1
+interpreterpatterns8.BasePrice:1,interpret:1,1000.0,1
+interpreterpatterns8.PercentageDiscount:1,interpret:1,900.0,1
+interpreterpatterns8.InterpreterDemo8,main:1,<void>,1

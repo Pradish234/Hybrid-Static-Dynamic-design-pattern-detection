@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "NotifierDecorator": "V",
+    "decoratorpatterns.BasicNotifier": "W",
+    "decoratorpatterns.DecoratorDemo": "X",
+    "decoratorpatterns.EmailNotifierDecorator": "Y",
+    "decoratorpatterns.NotifierDecorator": "Z",
+    "decoratorpatterns.SmsNotifierDecorator": "A"
+  },
+  "interfaces": {
+    "INotifier": "∧B"
+  },
+  "objects": {
+    "decoratorpatterns.BasicNotifier:1": "u",
+    "decoratorpatterns.EmailNotifierDecorator:1": "v",
+    "decoratorpatterns.NotifierDecorator:1": "w",
+    "decoratorpatterns.SmsNotifierDecorator:1": "x",
+    "decoratorpatterns.NotifierDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

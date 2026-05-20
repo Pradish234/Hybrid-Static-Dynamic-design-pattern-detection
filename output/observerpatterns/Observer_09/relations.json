@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ISubject", "implementation": "observerpatterns9.ConcreteSubject"},
+    {"interface": "IObserver", "implementation": "observerpatterns9.ControlRoomObserver"},
+    {"interface": "IObserver", "implementation": "observerpatterns9.DashboardObserver"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "observerpatterns9.ObserverDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "observerpatterns9.ObserverDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "ConcreteSubject:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ControlRoomObserver:1", "callee_meth": "ControlRoomObserver:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.DashboardObserver:1", "callee_meth": "DashboardObserver:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "registerObserver:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "registerObserver:2"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "notifyObservers:1"},
+    {"caller_obj": "observerpatterns9.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns9.ControlRoomObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns9.ConcreteSubject:1", "caller_meth": "notifyObservers:1", "callee_obj": "observerpatterns9.DashboardObserver:1", "callee_meth": "update:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "notifyObservers:2"},
+    {"caller_obj": "observerpatterns9.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns9.ControlRoomObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns9.ConcreteSubject:1", "caller_meth": "notifyObservers:2", "callee_obj": "observerpatterns9.DashboardObserver:1", "callee_meth": "update:2"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "removeObserver:1"},
+    {"caller_obj": "observerpatterns9.ObserverDemo9", "caller_meth": "main:1", "callee_obj": "observerpatterns9.ConcreteSubject:1", "callee_meth": "notifyObservers:3"},
+    {"caller_obj": "observerpatterns9.ConcreteSubject:1", "caller_meth": "notifyObservers:3", "callee_obj": "observerpatterns9.ControlRoomObserver:1", "callee_meth": "update:3"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "observerpatterns9.ConcreteSubject:1", "contained_obj": "java.util.ArrayList (id=33)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "ConcreteSubject:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ControlRoomObserver:1", "creator_meth": "ControlRoomObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.DashboardObserver:1", "creator_meth": "DashboardObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "registerObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "registerObserver:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ControlRoomObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.DashboardObserver:1", "creator_meth": "update:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "notifyObservers:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ControlRoomObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.DashboardObserver:1", "creator_meth": "update:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "notifyObservers:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "removeObserver:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ControlRoomObserver:1", "creator_meth": "update:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ConcreteSubject:1", "creator_meth": "notifyObservers:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "observerpatterns9.ObserverDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "observerpatterns9.ControlRoomObserver", "right": "observerpatterns9.DashboardObserver", "reason": "share_interface:IObserver"}
+  ]
+}

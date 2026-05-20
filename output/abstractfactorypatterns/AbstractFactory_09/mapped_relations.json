@@ -1,0 +1,219 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧C",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧C",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧D",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧E",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "B",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "B.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "abstractfactorypatterns9.WorldDemo"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ForestWorldFactory:1",
+      "callee_meth": "ForestWorldFactory:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.WorldDemo",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestWorldFactory:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createTerrain:1",
+      "callee_meth": "createTerrain:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.WorldDemo",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestWorldFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createTerrain:1",
+      "caller_meth": "createTerrain:1",
+      "callee_obj": "v.ForestTerrain:1",
+      "callee_meth": "ForestTerrain:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.ForestWorldFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestTerrain:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.createEnemy:1",
+      "callee_meth": "createEnemy:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.WorldDemo",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestWorldFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.createEnemy:1",
+      "caller_meth": "createEnemy:1",
+      "callee_obj": "w.ForestEnemy:1",
+      "callee_meth": "ForestEnemy:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.ForestWorldFactory:1",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestEnemy:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.describe:1",
+      "callee_meth": "describe:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.WorldDemo",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestTerrain:1"
+      }
+    },
+    {
+      "caller_obj": "B.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.attack:1",
+      "callee_meth": "attack:1",
+      "_raw": {
+        "caller_obj_raw": "abstractfactorypatterns9.WorldDemo",
+        "callee_obj_raw": "abstractfactorypatterns9.ForestEnemy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ForestWorldFactory:1",
+      "creator_meth": "ForestWorldFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestWorldFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.ForestTerrain:1",
+      "creator_meth": "ForestTerrain:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestTerrain:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createTerrain:1",
+      "creator_meth": "createTerrain:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestWorldFactory:1",
+        "instance_raw": "abstractfactorypatterns9.ForestTerrain:1"
+      }
+    },
+    {
+      "creator_obj": "w.ForestEnemy:1",
+      "creator_meth": "ForestEnemy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestEnemy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.createEnemy:1",
+      "creator_meth": "createEnemy:1",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestWorldFactory:1",
+        "instance_raw": "abstractfactorypatterns9.ForestEnemy:1"
+      }
+    },
+    {
+      "creator_obj": "v.describe:1",
+      "creator_meth": "describe:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestTerrain:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.attack:1",
+      "creator_meth": "attack:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.ForestEnemy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "abstractfactorypatterns9.WorldDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "A",
+      "reason": "share_interface:WorldFactory"
+    },
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:Enemy"
+    },
+    {
+      "left": "W",
+      "right": "Z",
+      "reason": "share_interface:Terrain"
+    }
+  ],
+  "_source_file": "output\\abstractfactorypatterns\\AbstractFactory_09\\relations.json"
+}

@@ -1,0 +1,64 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MyCollection", "implementation": "iteratorpatterns4.EvenNumberCollection"},
+    {"interface": "MyIterator", "implementation": "iteratorpatterns4.EvenNumberIterator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "iteratorpatterns4.IteratorDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "iteratorpatterns4.IteratorDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberCollection:1", "callee_meth": "EvenNumberCollection:1"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberCollection:1", "callee_meth": "createIterator:1"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberCollection:1", "caller_meth": "createIterator:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "iteratorpatterns4.EvenNumberIterator:1"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "iteratorpatterns4.EvenNumberIterator:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "moveToNextEven:1"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:1"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "next:1"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:2"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "moveToNextEven:2"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:3"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "next:2"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:2", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:4"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:2", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "moveToNextEven:3"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:5"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "next:3"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:3", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:6"},
+    {"caller_obj": "iteratorpatterns4.EvenNumberIterator:1", "caller_meth": "next:3", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "moveToNextEven:4"},
+    {"caller_obj": "iteratorpatterns4.IteratorDemo4", "caller_meth": "main:1", "callee_obj": "iteratorpatterns4.EvenNumberIterator:1", "callee_meth": "hasNext:7"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "iteratorpatterns4.EvenNumberCollection:1", "contained_obj": "int[6] (id=30)"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "0"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "int[6] (id=30)"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "1"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "2"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "3"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "4"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "5"},
+    {"container_obj": "iteratorpatterns4.EvenNumberIterator:1", "contained_obj": "6"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "iteratorpatterns4.EvenNumberCollection:1", "creator_meth": "EvenNumberCollection:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "moveToNextEven:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "iteratorpatterns4.EvenNumberIterator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberCollection:1", "creator_meth": "createIterator:1", "instance_obj": "iteratorpatterns4.EvenNumberIterator:1", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:2", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "moveToNextEven:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "next:1", "instance_obj": "2", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:3", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:4", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "moveToNextEven:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "next:2", "instance_obj": "4", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:5", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:6", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "moveToNextEven:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "next:3", "instance_obj": "6", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.EvenNumberIterator:1", "creator_meth": "hasNext:7", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "iteratorpatterns4.IteratorDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Command", "implementation": "commandpatterns9.EmailCommand"},
+    {"interface": "Command", "implementation": "commandpatterns9.SmsCommand"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "commandpatterns9.CommandDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "commandpatterns9.CommandDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.Notifier:1", "callee_meth": "Notifier:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.NotificationInvoker:1", "callee_meth": "NotificationInvoker:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.EmailCommand:1", "callee_meth": "commandpatterns9.EmailCommand:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.NotificationInvoker:1", "callee_meth": "trigger:1"},
+    {"caller_obj": "commandpatterns9.NotificationInvoker:1", "caller_meth": "trigger:1", "callee_obj": "commandpatterns9.EmailCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns9.EmailCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns9.Notifier:1", "callee_meth": "sendEmail:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.SmsCommand:1", "callee_meth": "commandpatterns9.SmsCommand:1"},
+    {"caller_obj": "commandpatterns9.CommandDemo9", "caller_meth": "main:1", "callee_obj": "commandpatterns9.NotificationInvoker:1", "callee_meth": "trigger:2"},
+    {"caller_obj": "commandpatterns9.NotificationInvoker:1", "caller_meth": "trigger:2", "callee_obj": "commandpatterns9.SmsCommand:1", "callee_meth": "execute:1"},
+    {"caller_obj": "commandpatterns9.SmsCommand:1", "caller_meth": "execute:1", "callee_obj": "commandpatterns9.Notifier:1", "callee_meth": "sendSms:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "commandpatterns9.EmailCommand:1", "contained_obj": "commandpatterns9.Notifier:1"},
+    {"container_obj": "commandpatterns9.SmsCommand:1", "contained_obj": "commandpatterns9.Notifier:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "commandpatterns9.Notifier:1", "creator_meth": "Notifier:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.NotificationInvoker:1", "creator_meth": "NotificationInvoker:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.EmailCommand:1", "creator_meth": "commandpatterns9.EmailCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.Notifier:1", "creator_meth": "sendEmail:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.EmailCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.NotificationInvoker:1", "creator_meth": "trigger:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.SmsCommand:1", "creator_meth": "commandpatterns9.SmsCommand:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.Notifier:1", "creator_meth": "sendSms:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.SmsCommand:1", "creator_meth": "execute:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.NotificationInvoker:1", "creator_meth": "trigger:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "commandpatterns9.CommandDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "commandpatterns9.EmailCommand", "right": "commandpatterns9.SmsCommand", "reason": "share_interface:Command"}
+  ]
+}

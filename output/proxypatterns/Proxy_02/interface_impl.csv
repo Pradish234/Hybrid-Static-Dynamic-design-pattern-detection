@@ -1,0 +1,3 @@
+interface,implementation
+Video,proxypatterns2.RealVideo
+Video,proxypatterns2.ProxyVideo

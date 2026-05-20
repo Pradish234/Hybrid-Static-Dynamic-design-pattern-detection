@@ -1,0 +1,230 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CardPaymentStrategy:1",
+      "callee_meth": "CardPaymentStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.CardPaymentStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SortingStrategyDemo3.CheckoutContext:1",
+      "callee_meth": "SortingStrategyDemo3.CheckoutContext:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.CheckoutContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.checkout:1",
+      "callee_meth": "checkout:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.CheckoutContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.checkout:1",
+      "caller_meth": "checkout:1",
+      "callee_obj": "u.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "callee_obj_raw": "SortingStrategyDemo3.CardPaymentStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.UpiPaymentStrategy:1",
+      "callee_meth": "UpiPaymentStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.UpiPaymentStrategy:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setStrategy:1",
+      "callee_meth": "setStrategy:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.CheckoutContext:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.checkout:2",
+      "callee_meth": "checkout:2",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "callee_obj_raw": "SortingStrategyDemo3.CheckoutContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.checkout:2",
+      "caller_meth": "checkout:2",
+      "callee_obj": "w.pay:1",
+      "callee_meth": "pay:1",
+      "_raw": {
+        "caller_obj_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "callee_obj_raw": "SortingStrategyDemo3.UpiPaymentStrategy:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "contained_raw": "SortingStrategyDemo3.CardPaymentStrategy:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "contained_raw": "SortingStrategyDemo3.UpiPaymentStrategy:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.CardPaymentStrategy:1",
+      "creator_meth": "CardPaymentStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CardPaymentStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SortingStrategyDemo3.CheckoutContext:1",
+      "creator_meth": "SortingStrategyDemo3.CheckoutContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CardPaymentStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.checkout:1",
+      "creator_meth": "checkout:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.UpiPaymentStrategy:1",
+      "creator_meth": "UpiPaymentStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.UpiPaymentStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setStrategy:1",
+      "creator_meth": "setStrategy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.pay:1",
+      "creator_meth": "pay:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.UpiPaymentStrategy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.checkout:2",
+      "creator_meth": "checkout:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.CheckoutContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "SortingStrategyDemo3.SortingStrategyDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:PaymentStrategy"
+    }
+  ],
+  "_source_file": "output\\SortingStrategyDemo\\Sorting_03\\relations.json"
+}

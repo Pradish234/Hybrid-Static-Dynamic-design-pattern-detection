@@ -1,0 +1,7 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns4.ConfigManager:1,singletonpatterns4.ConfigManager:1,<void>,1
+singletonpatterns4.ConfigManager,<clinit>:1,<void>,1
+singletonpatterns4.ConfigManager,getInstance:1,singletonpatterns4.ConfigManager:1,1
+singletonpatterns4.ConfigManager:1,setAppName:1,<void>,1
+singletonpatterns4.ConfigManager,getInstance:2,singletonpatterns4.ConfigManager:1,1
+singletonpatterns4.SingletonDemo4,main:1,<void>,1

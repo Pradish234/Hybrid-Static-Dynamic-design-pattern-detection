@@ -1,0 +1,3 @@
+container_obj,contained_obj
+commandpatterns6.PizzaOrderCommand:1,commandpatterns6.Chef:1
+commandpatterns6.PastaOrderCommand:1,commandpatterns6.Chef:1

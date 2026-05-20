@@ -1,0 +1,259 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns6.BuilderDemo6"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BudgetPhoneBuilder:1",
+      "callee_meth": "BudgetPhoneBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BuilderDemo6",
+        "callee_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.BudgetPhoneBuilder:1",
+      "caller_meth": "BudgetPhoneBuilder:1",
+      "callee_obj": "v.Smartphone:1",
+      "callee_meth": "Smartphone:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "callee_obj_raw": "builderpatterns6.Smartphone:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns6.SmartphoneDirector:1",
+      "callee_meth": "builderpatterns6.SmartphoneDirector:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BuilderDemo6",
+        "callee_obj_raw": "builderpatterns6.SmartphoneDirector:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.assemblePhone:1",
+      "callee_meth": "assemblePhone:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BuilderDemo6",
+        "callee_obj_raw": "builderpatterns6.SmartphoneDirector:1"
+      }
+    },
+    {
+      "caller_obj": "w.assemblePhone:1",
+      "caller_meth": "assemblePhone:1",
+      "callee_obj": "u.buildScreen:1",
+      "callee_meth": "buildScreen:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.SmartphoneDirector:1",
+        "callee_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildScreen:1",
+      "caller_meth": "buildScreen:1",
+      "callee_obj": "v.setScreen:1",
+      "callee_meth": "setScreen:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "callee_obj_raw": "builderpatterns6.Smartphone:1"
+      }
+    },
+    {
+      "caller_obj": "w.assemblePhone:1",
+      "caller_meth": "assemblePhone:1",
+      "callee_obj": "u.buildBattery:1",
+      "callee_meth": "buildBattery:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.SmartphoneDirector:1",
+        "callee_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.buildBattery:1",
+      "caller_meth": "buildBattery:1",
+      "callee_obj": "v.setBattery:1",
+      "callee_meth": "setBattery:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "callee_obj_raw": "builderpatterns6.Smartphone:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BuilderDemo6",
+        "callee_obj_raw": "builderpatterns6.BudgetPhoneBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.specs:1",
+      "callee_meth": "specs:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns6.BuilderDemo6",
+        "callee_obj_raw": "builderpatterns6.Smartphone:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "contained_raw": "builderpatterns6.Smartphone:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns6.SmartphoneDirector:1",
+        "contained_raw": "builderpatterns6.BudgetPhoneBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Smartphone:1",
+      "creator_meth": "Smartphone:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.Smartphone:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.BudgetPhoneBuilder:1",
+      "creator_meth": "BudgetPhoneBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns6.SmartphoneDirector:1",
+      "creator_meth": "builderpatterns6.SmartphoneDirector:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.SmartphoneDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setScreen:1",
+      "creator_meth": "setScreen:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.Smartphone:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildScreen:1",
+      "creator_meth": "buildScreen:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setBattery:1",
+      "creator_meth": "setBattery:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.Smartphone:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.buildBattery:1",
+      "creator_meth": "buildBattery:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.assemblePhone:1",
+      "creator_meth": "assemblePhone:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.SmartphoneDirector:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.BudgetPhoneBuilder:1",
+        "instance_raw": "builderpatterns6.Smartphone:1"
+      }
+    },
+    {
+      "creator_obj": "v.specs:1",
+      "creator_meth": "specs:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.Smartphone:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns6.BuilderDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_06\\relations.json"
+}

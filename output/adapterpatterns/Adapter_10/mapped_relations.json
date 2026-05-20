@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns10.MetricsDemo"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.SimpleMetricsReporter:1",
+      "callee_meth": "SimpleMetricsReporter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.MetricsDemo",
+        "callee_obj_raw": "adapterpatterns10.SimpleMetricsReporter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.recordCounter:1",
+      "callee_meth": "recordCounter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.MetricsDemo",
+        "callee_obj_raw": "adapterpatterns10.SimpleMetricsReporter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LegacyMetricsClient:1",
+      "callee_meth": "LegacyMetricsClient:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.MetricsDemo",
+        "callee_obj_raw": "adapterpatterns10.LegacyMetricsClient:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.adapterpatterns10.PrometheusAdapter:1",
+      "callee_meth": "adapterpatterns10.PrometheusAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.MetricsDemo",
+        "callee_obj_raw": "adapterpatterns10.PrometheusAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.recordCounter:1",
+      "callee_meth": "recordCounter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.MetricsDemo",
+        "callee_obj_raw": "adapterpatterns10.PrometheusAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "w.recordCounter:1",
+      "caller_meth": "recordCounter:1",
+      "callee_obj": "v.increment:1",
+      "callee_meth": "increment:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns10.PrometheusAdapter:1",
+        "callee_obj_raw": "adapterpatterns10.LegacyMetricsClient:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "adapterpatterns10.PrometheusAdapter:1",
+        "contained_raw": "adapterpatterns10.LegacyMetricsClient:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.SimpleMetricsReporter:1",
+      "creator_meth": "SimpleMetricsReporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.SimpleMetricsReporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.recordCounter:1",
+      "creator_meth": "recordCounter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.SimpleMetricsReporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LegacyMetricsClient:1",
+      "creator_meth": "LegacyMetricsClient:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.LegacyMetricsClient:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.adapterpatterns10.PrometheusAdapter:1",
+      "creator_meth": "adapterpatterns10.PrometheusAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.PrometheusAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.increment:1",
+      "creator_meth": "increment:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.LegacyMetricsClient:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.recordCounter:1",
+      "creator_meth": "recordCounter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.PrometheusAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns10.MetricsDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:MetricsReporter"
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter_10\\relations.json"
+}

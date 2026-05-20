@@ -1,0 +1,2 @@
+left,right,reason
+mediatorpatterns3.DeveloperUser,mediatorpatterns3.TesterUser,share_super:User

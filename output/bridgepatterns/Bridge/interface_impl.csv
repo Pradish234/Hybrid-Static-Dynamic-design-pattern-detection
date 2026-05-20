@@ -1,0 +1,3 @@
+interface,implementation
+Device,bridgepatterns.Radio
+Device,bridgepatterns.Tv

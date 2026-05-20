@@ -1,0 +1,372 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Z",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Z.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "statepatterns7.StateDemo7"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.statepatterns7.DownloadContext:1",
+      "callee_meth": "statepatterns7.DownloadContext:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.StateDemo7",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.statepatterns7.DownloadContext:1",
+      "caller_meth": "statepatterns7.DownloadContext:1",
+      "callee_obj": "v.NotStartedState:1",
+      "callee_meth": "NotStartedState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.DownloadContext:1",
+        "callee_obj_raw": "statepatterns7.NotStartedState:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.start:1",
+      "callee_meth": "start:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.StateDemo7",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "v.start:1",
+      "callee_meth": "start:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.DownloadContext:1",
+        "callee_obj_raw": "statepatterns7.NotStartedState:1"
+      }
+    },
+    {
+      "caller_obj": "v.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "w.InProgressState:1",
+      "callee_meth": "InProgressState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.NotStartedState:1",
+        "callee_obj_raw": "statepatterns7.InProgressState:1"
+      }
+    },
+    {
+      "caller_obj": "v.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "u.setState:1",
+      "callee_meth": "setState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.NotStartedState:1",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "v.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "u.start:2",
+      "callee_meth": "start:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.NotStartedState:1",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.start:2",
+      "caller_meth": "start:2",
+      "callee_obj": "w.start:1",
+      "callee_meth": "start:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.DownloadContext:1",
+        "callee_obj_raw": "statepatterns7.InProgressState:1"
+      }
+    },
+    {
+      "caller_obj": "w.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "x.CompletedState:1",
+      "callee_meth": "CompletedState:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.InProgressState:1",
+        "callee_obj_raw": "statepatterns7.CompletedState:1"
+      }
+    },
+    {
+      "caller_obj": "w.start:1",
+      "caller_meth": "start:1",
+      "callee_obj": "u.setState:2",
+      "callee_meth": "setState:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.InProgressState:1",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.start:3",
+      "callee_meth": "start:3",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.StateDemo7",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.start:3",
+      "caller_meth": "start:3",
+      "callee_obj": "x.start:1",
+      "callee_meth": "start:1",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.DownloadContext:1",
+        "callee_obj_raw": "statepatterns7.CompletedState:1"
+      }
+    },
+    {
+      "caller_obj": "Z.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.start:4",
+      "callee_meth": "start:4",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.StateDemo7",
+        "callee_obj_raw": "statepatterns7.DownloadContext:1"
+      }
+    },
+    {
+      "caller_obj": "u.start:4",
+      "caller_meth": "start:4",
+      "callee_obj": "x.start:2",
+      "callee_meth": "start:2",
+      "_raw": {
+        "caller_obj_raw": "statepatterns7.DownloadContext:1",
+        "callee_obj_raw": "statepatterns7.CompletedState:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "statepatterns7.DownloadContext:1",
+        "contained_raw": "statepatterns7.NotStartedState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "statepatterns7.DownloadContext:1",
+        "contained_raw": "statepatterns7.InProgressState:1"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "statepatterns7.DownloadContext:1",
+        "contained_raw": "statepatterns7.CompletedState:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.NotStartedState:1",
+      "creator_meth": "NotStartedState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.NotStartedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.statepatterns7.DownloadContext:1",
+      "creator_meth": "statepatterns7.DownloadContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.InProgressState:1",
+      "creator_meth": "InProgressState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.InProgressState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:1",
+      "creator_meth": "setState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.CompletedState:1",
+      "creator_meth": "CompletedState:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.CompletedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setState:2",
+      "creator_meth": "setState:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.start:1",
+      "creator_meth": "start:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.InProgressState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.start:2",
+      "creator_meth": "start:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.start:1",
+      "creator_meth": "start:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.NotStartedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.start:1",
+      "creator_meth": "start:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.start:1",
+      "creator_meth": "start:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.CompletedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.start:3",
+      "creator_meth": "start:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.start:2",
+      "creator_meth": "start:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.CompletedState:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.start:4",
+      "creator_meth": "start:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.DownloadContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "statepatterns7.StateDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "Y",
+      "reason": "share_interface:DownloadState"
+    },
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:DownloadState"
+    },
+    {
+      "left": "V",
+      "right": "X",
+      "reason": "share_interface:DownloadState"
+    }
+  ],
+  "_source_file": "output\\statepatterns\\State_07\\relations.json"
+}

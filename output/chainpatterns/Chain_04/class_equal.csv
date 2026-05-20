@@ -1,0 +1,4 @@
+left,right,reason
+chainpatterns4.DatabaseHandler,chainpatterns4.GeneralHandler,share_super:TicketHandler
+chainpatterns4.DatabaseHandler,chainpatterns4.NetworkHandler,share_super:TicketHandler
+chainpatterns4.GeneralHandler,chainpatterns4.NetworkHandler,share_super:TicketHandler

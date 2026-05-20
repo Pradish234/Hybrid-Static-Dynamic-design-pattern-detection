@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns1.TV:1,TV:1,<void>,1
+bridgepatterns1.RemoteControl:1,bridgepatterns1.RemoteControl:1,<void>,1
+bridgepatterns1.SimpleRemote:1,bridgepatterns1.SimpleRemote:1,<void>,1
+bridgepatterns1.TV:1,turnOn:1,<void>,1
+bridgepatterns1.SimpleRemote:1,togglePower:1,<void>,1
+bridgepatterns1.TV:1,turnOff:1,<void>,1
+bridgepatterns1.SimpleRemote:1,togglePower:2,<void>,1
+bridgepatterns1.Radio:1,Radio:1,<void>,1
+bridgepatterns1.RemoteControl:2,bridgepatterns1.RemoteControl:2,<void>,1
+bridgepatterns1.SimpleRemote:2,bridgepatterns1.SimpleRemote:2,<void>,1
+bridgepatterns1.Radio:1,turnOn:1,<void>,1
+bridgepatterns1.SimpleRemote:2,togglePower:3,<void>,1
+bridgepatterns1.RemoteDemo,main:1,<void>,1

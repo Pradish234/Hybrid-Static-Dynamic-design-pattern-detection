@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,factorymethodpatterns4.FactoryMethodDemo4,main:1
+factorymethodpatterns4.FactoryMethodDemo4,main:1,factorymethodpatterns4.PdfCreator:1,PdfCreator:1
+factorymethodpatterns4.PdfCreator:1,PdfCreator:1,factorymethodpatterns4.DocumentCreator:1,DocumentCreator:1
+factorymethodpatterns4.FactoryMethodDemo4,main:1,factorymethodpatterns4.WordCreator:1,WordCreator:1
+factorymethodpatterns4.WordCreator:1,WordCreator:1,factorymethodpatterns4.DocumentCreator:2,DocumentCreator:2
+factorymethodpatterns4.FactoryMethodDemo4,main:1,factorymethodpatterns4.DocumentCreator:1,openDocument:1
+factorymethodpatterns4.DocumentCreator:1,openDocument:1,factorymethodpatterns4.PdfCreator:1,createDocument:1
+factorymethodpatterns4.PdfCreator:1,createDocument:1,factorymethodpatterns4.PdfDocument:1,PdfDocument:1
+factorymethodpatterns4.PdfCreator:1,createDocument:1,factorymethodpatterns4.PdfDocument:1,open:1
+factorymethodpatterns4.DocumentCreator:1,openDocument:1,factorymethodpatterns4.PdfDocument:1,open:2
+factorymethodpatterns4.FactoryMethodDemo4,main:1,factorymethodpatterns4.DocumentCreator:2,openDocument:2
+factorymethodpatterns4.DocumentCreator:2,openDocument:2,factorymethodpatterns4.WordCreator:1,createDocument:1
+factorymethodpatterns4.WordCreator:1,createDocument:1,factorymethodpatterns4.WordDocument:1,WordDocument:1
+factorymethodpatterns4.WordCreator:1,createDocument:1,factorymethodpatterns4.WordDocument:1,open:1
+factorymethodpatterns4.DocumentCreator:2,openDocument:2,factorymethodpatterns4.WordDocument:1,open:2

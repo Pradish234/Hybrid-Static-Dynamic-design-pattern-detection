@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "10": "U",
+    "15": "V",
+    "22": "W",
+    "<void>": "X",
+    "CharacterDecorator": "Y",
+    "decoratorpatterns10.BasicWarrior": "Z",
+    "decoratorpatterns10.CharacterDecorator": "A",
+    "decoratorpatterns10.DecoratorDemo10": "B",
+    "decoratorpatterns10.RageDecorator": "C",
+    "decoratorpatterns10.SwordDecorator": "D"
+  },
+  "interfaces": {
+    "Character": "∧E"
+  },
+  "objects": {
+    "decoratorpatterns10.BasicWarrior:1": "u",
+    "decoratorpatterns10.SwordDecorator:1": "v",
+    "decoratorpatterns10.CharacterDecorator:1": "w",
+    "decoratorpatterns10.RageDecorator:1": "x",
+    "decoratorpatterns10.CharacterDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

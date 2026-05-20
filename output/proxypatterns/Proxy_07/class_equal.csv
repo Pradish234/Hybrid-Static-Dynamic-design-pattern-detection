@@ -1,0 +1,2 @@
+left,right,reason
+proxypatterns7.RealRequest,proxypatterns7.RequestProxy,share_interface:Request

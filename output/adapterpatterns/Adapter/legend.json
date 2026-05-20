@@ -1,0 +1,16 @@
+{
+  "classes": {
+    "<void>": "U",
+    "adapterpatterns.AdapterDemo": "V",
+    "adapterpatterns.LegacyRectangle": "W",
+    "adapterpatterns.RectangleAdapter": "X"
+  },
+  "interfaces": {
+    "ITarget": "∧Y"
+  },
+  "objects": {
+    "adapterpatterns.LegacyRectangle:1": "u",
+    "adapterpatterns.RectangleAdapter:1": "v"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

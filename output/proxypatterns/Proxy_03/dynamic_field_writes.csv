@@ -1,0 +1,3 @@
+container_obj,contained_obj
+proxypatterns3.SecureProxy:1,proxypatterns3.RealService:1
+proxypatterns3.SecureProxy:2,proxypatterns3.RealService:2

@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+statepatterns2.NewOrderState:1,NewOrderState:1,<void>,1
+statepatterns2.OrderContext:1,statepatterns2.OrderContext:1,<void>,1
+statepatterns2.ProcessingState:1,ProcessingState:1,<void>,1
+statepatterns2.OrderContext:1,setState:1,<void>,1
+statepatterns2.NewOrderState:1,next:1,<void>,1
+statepatterns2.OrderContext:1,advance:1,<void>,1
+statepatterns2.ShippedState:1,ShippedState:1,<void>,1
+statepatterns2.OrderContext:1,setState:2,<void>,1
+statepatterns2.ProcessingState:1,next:1,<void>,1
+statepatterns2.OrderContext:1,advance:2,<void>,1
+statepatterns2.ShippedState:1,next:1,<void>,1
+statepatterns2.OrderContext:1,advance:3,<void>,1
+statepatterns2.StateDemo2,main:1,<void>,1

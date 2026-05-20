@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns1.ConcreteSubject
+IObserver,observerpatterns1.EmailObserver
+IObserver,observerpatterns1.SmsObserver

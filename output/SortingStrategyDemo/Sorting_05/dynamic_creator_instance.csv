@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+SortingStrategyDemo5.BusTravelStrategy:1,BusTravelStrategy:1,<void>,1
+SortingStrategyDemo5.TravelContext:1,SortingStrategyDemo5.TravelContext:1,<void>,1
+SortingStrategyDemo5.BusTravelStrategy:1,travel:1,<void>,1
+SortingStrategyDemo5.TravelContext:1,go:1,<void>,1
+SortingStrategyDemo5.TrainTravelStrategy:1,TrainTravelStrategy:1,<void>,1
+SortingStrategyDemo5.TravelContext:1,setStrategy:1,<void>,1
+SortingStrategyDemo5.TrainTravelStrategy:1,travel:1,<void>,1
+SortingStrategyDemo5.TravelContext:1,go:2,<void>,1
+SortingStrategyDemo5.SortingStrategyDemo5,main:1,<void>,1

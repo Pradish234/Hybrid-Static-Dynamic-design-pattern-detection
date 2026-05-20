@@ -1,0 +1,798 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧P",
+      "implementation": "J"
+    },
+    {
+      "interface": "∧P",
+      "implementation": "K"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "I",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "A",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()"
+      }
+    },
+    {
+      "caller_obj": "A",
+      "caller_meth": "",
+      "callee_obj": "A",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()"
+      }
+    },
+    {
+      "caller_obj": "A",
+      "caller_meth": "",
+      "callee_obj": "X",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook;.getConfigFilePrivileged()"
+      }
+    },
+    {
+      "caller_obj": "X",
+      "caller_meth": "",
+      "callee_obj": "Z",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.getConfigFilePrivileged()",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath()"
+      }
+    },
+    {
+      "caller_obj": "Z",
+      "caller_meth": "",
+      "callee_obj": "Y",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath()",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;)"
+      }
+    },
+    {
+      "caller_obj": "Y",
+      "caller_meth": "",
+      "callee_obj": "V",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;)",
+        "callee_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)"
+      }
+    },
+    {
+      "caller_obj": "V",
+      "caller_meth": "",
+      "callee_obj": "W",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "W",
+      "caller_meth": "",
+      "callee_obj": "W",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>",
+        "callee_obj_raw": "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "W",
+      "caller_meth": "",
+      "callee_obj": "O.getEnvVar:1",
+      "callee_meth": "getEnvVar:1",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>",
+        "callee_obj_raw": "jdk.internal.util.EnvUtils"
+      }
+    },
+    {
+      "caller_obj": "A",
+      "caller_meth": "",
+      "callee_obj": "V",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()",
+        "callee_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)"
+      }
+    },
+    {
+      "caller_obj": "V",
+      "caller_meth": "",
+      "callee_obj": "V",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)",
+        "callee_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)"
+      }
+    },
+    {
+      "caller_obj": "V",
+      "caller_meth": "",
+      "callee_obj": "C",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "C",
+      "caller_meth": "",
+      "callee_obj": "C",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "C",
+      "caller_meth": "",
+      "callee_obj": "D",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>"
+      }
+    },
+    {
+      "caller_obj": "D",
+      "caller_meth": "",
+      "callee_obj": "H",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J)"
+      }
+    },
+    {
+      "caller_obj": "H",
+      "caller_meth": "",
+      "callee_obj": "E",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J)",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged()"
+      }
+    },
+    {
+      "caller_obj": "E",
+      "caller_meth": "",
+      "callee_obj": "G",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged()",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath()"
+      }
+    },
+    {
+      "caller_obj": "G",
+      "caller_meth": "",
+      "callee_obj": "F",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath()",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)"
+      }
+    },
+    {
+      "caller_obj": "F",
+      "caller_meth": "",
+      "callee_obj": "V",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)",
+        "callee_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)"
+      }
+    },
+    {
+      "caller_obj": "V",
+      "caller_meth": "",
+      "callee_obj": "B",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "B",
+      "caller_meth": "",
+      "callee_obj": "B",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>"
+      }
+    },
+    {
+      "caller_obj": "B",
+      "caller_meth": "",
+      "callee_obj": "O.getEnvVar:2",
+      "callee_meth": "getEnvVar:2",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>",
+        "callee_obj_raw": "jdk.internal.util.EnvUtils"
+      }
+    },
+    {
+      "caller_obj": "H",
+      "caller_meth": "",
+      "callee_obj": "F",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J)",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)"
+      }
+    },
+    {
+      "caller_obj": "F",
+      "caller_meth": "",
+      "callee_obj": "F",
+      "callee_meth": "",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)",
+        "callee_obj_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)"
+      }
+    },
+    {
+      "caller_obj": "B",
+      "caller_meth": "",
+      "callee_obj": "O.getEnvVar:3",
+      "callee_meth": "getEnvVar:3",
+      "_raw": {
+        "caller_obj_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>",
+        "callee_obj_raw": "jdk.internal.util.EnvUtils"
+      }
+    },
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "I.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "compositepatterns.CompositeDemo"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.compositepatterns.Leaf:1",
+      "callee_meth": "compositepatterns.Leaf:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.Leaf:1"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.compositepatterns.Leaf:2",
+      "callee_meth": "compositepatterns.Leaf:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.Leaf:2"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.compositepatterns.Leaf:3",
+      "callee_meth": "compositepatterns.Leaf:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.Leaf:3"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.compositepatterns.CompositeNode:1",
+      "callee_meth": "compositepatterns.CompositeNode:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.compositepatterns.CompositeNode:2",
+      "callee_meth": "compositepatterns.CompositeNode:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.compositepatterns.CompositeNode:3",
+      "callee_meth": "compositepatterns.CompositeNode:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.add:1",
+      "callee_meth": "add:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.add:2",
+      "callee_meth": "add:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.add:3",
+      "callee_meth": "add:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.add:4",
+      "callee_meth": "add:4",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.add:5",
+      "callee_meth": "add:5",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "I.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.operation:1",
+      "callee_meth": "operation:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeDemo",
+        "callee_obj_raw": "compositepatterns.CompositeNode:3"
+      }
+    },
+    {
+      "caller_obj": "z.operation:1",
+      "caller_meth": "operation:1",
+      "callee_obj": "x.operation:2",
+      "callee_meth": "operation:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeNode:3",
+        "callee_obj_raw": "compositepatterns.CompositeNode:1"
+      }
+    },
+    {
+      "caller_obj": "x.operation:2",
+      "caller_meth": "operation:2",
+      "callee_obj": "u.operation:1",
+      "callee_meth": "operation:1",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeNode:1",
+        "callee_obj_raw": "compositepatterns.Leaf:1"
+      }
+    },
+    {
+      "caller_obj": "x.operation:2",
+      "caller_meth": "operation:2",
+      "callee_obj": "v.operation:2",
+      "callee_meth": "operation:2",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeNode:1",
+        "callee_obj_raw": "compositepatterns.Leaf:2"
+      }
+    },
+    {
+      "caller_obj": "z.operation:1",
+      "caller_meth": "operation:1",
+      "callee_obj": "y.operation:3",
+      "callee_meth": "operation:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeNode:3",
+        "callee_obj_raw": "compositepatterns.CompositeNode:2"
+      }
+    },
+    {
+      "caller_obj": "y.operation:3",
+      "caller_meth": "operation:3",
+      "callee_obj": "w.operation:3",
+      "callee_meth": "operation:3",
+      "_raw": {
+        "caller_obj_raw": "compositepatterns.CompositeNode:2",
+        "callee_obj_raw": "compositepatterns.Leaf:3"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "L",
+      "_raw": {
+        "container_raw": "compositepatterns.CompositeNode:1",
+        "contained_raw": "java.util.ArrayList (id=58)"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "M",
+      "_raw": {
+        "container_raw": "compositepatterns.CompositeNode:2",
+        "contained_raw": "java.util.ArrayList (id=63)"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "N",
+      "_raw": {
+        "container_raw": "compositepatterns.CompositeNode:3",
+        "contained_raw": "java.util.ArrayList (id=66)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "W",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/misc/PostVMInitHook$2;.run() <BRIDGE>",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Ljava/security/AccessController;.doPrivileged(Ljava/security/PrivilegedAction;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/misc/PostVMInitHook;.getEnvPrivileged(Ljava/lang/String;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Z",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/misc/PostVMInitHook;.getOSSpecificConfigFilePath()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/misc/PostVMInitHook;.getConfigFilePrivileged()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "B",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient$2;.run() <BRIDGE>",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "F",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient;.getEnvPrivileged(Ljava/lang/String;)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "G",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient;.getOSSpecificConfigFilePath()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "E",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient;.getConfigFilePrivileged()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "H",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient;.setupAndTimestamp(J)",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "D",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient;.access$000(Lsun/usagetracker/UsageTrackerClient;J) <SYNTHETIC>",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "C",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/usagetracker/UsageTrackerClient$4;.run() <BRIDGE>",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "A",
+      "creator_meth": "",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "Lsun/misc/PostVMInitHook;.trackJavaUsage()",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.compositepatterns.Leaf:1",
+      "creator_meth": "compositepatterns.Leaf:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.compositepatterns.Leaf:2",
+      "creator_meth": "compositepatterns.Leaf:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.compositepatterns.Leaf:3",
+      "creator_meth": "compositepatterns.Leaf:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.compositepatterns.CompositeNode:1",
+      "creator_meth": "compositepatterns.CompositeNode:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.compositepatterns.CompositeNode:2",
+      "creator_meth": "compositepatterns.CompositeNode:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.compositepatterns.CompositeNode:3",
+      "creator_meth": "compositepatterns.CompositeNode:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.add:1",
+      "creator_meth": "add:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.add:2",
+      "creator_meth": "add:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.add:3",
+      "creator_meth": "add:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.add:4",
+      "creator_meth": "add:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.add:5",
+      "creator_meth": "add:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.operation:1",
+      "creator_meth": "operation:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.operation:2",
+      "creator_meth": "operation:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.operation:2",
+      "creator_meth": "operation:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.operation:3",
+      "creator_meth": "operation:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.Leaf:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.operation:3",
+      "creator_meth": "operation:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.operation:1",
+      "creator_meth": "operation:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeNode:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "I.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "compositepatterns.CompositeDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "J",
+      "right": "K",
+      "reason": "share_interface:Component"
+    }
+  ],
+  "_source_file": "output\\compositepatterns\\Composite\\relations.json"
+}

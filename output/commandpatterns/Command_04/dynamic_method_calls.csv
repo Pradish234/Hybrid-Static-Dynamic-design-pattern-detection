@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,commandpatterns4.CommandDemo4,main:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Fan:1,Fan:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Switch:1,Switch:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.FanOnCommand:1,commandpatterns4.FanOnCommand:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Switch:1,setOnCommand:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.FanOffCommand:1,commandpatterns4.FanOffCommand:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Switch:1,setOffCommand:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Switch:1,pressOn:1
+commandpatterns4.Switch:1,pressOn:1,commandpatterns4.FanOnCommand:1,execute:1
+commandpatterns4.FanOnCommand:1,execute:1,commandpatterns4.Fan:1,start:1
+commandpatterns4.CommandDemo4,main:1,commandpatterns4.Switch:1,pressOff:1
+commandpatterns4.Switch:1,pressOff:1,commandpatterns4.FanOffCommand:1,execute:1
+commandpatterns4.FanOffCommand:1,execute:1,commandpatterns4.Fan:1,stop:1

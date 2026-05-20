@@ -1,0 +1,11 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+flyweightpatterns8.EmojiFactory:1,EmojiFactory:1,<void>,1
+flyweightpatterns8.HappyEmoji:1,HappyEmoji:1,<void>,1
+flyweightpatterns8.EmojiFactory:1,getEmoji:1,flyweightpatterns8.HappyEmoji:1,1
+flyweightpatterns8.EmojiFactory:1,getEmoji:2,flyweightpatterns8.HappyEmoji:1,1
+flyweightpatterns8.SadEmoji:1,SadEmoji:1,<void>,1
+flyweightpatterns8.EmojiFactory:1,getEmoji:3,flyweightpatterns8.SadEmoji:1,1
+flyweightpatterns8.HappyEmoji:1,print:1,<void>,1
+flyweightpatterns8.HappyEmoji:1,print:2,<void>,1
+flyweightpatterns8.SadEmoji:1,print:1,<void>,1
+flyweightpatterns8.FlyweightDemo8,main:1,<void>,1

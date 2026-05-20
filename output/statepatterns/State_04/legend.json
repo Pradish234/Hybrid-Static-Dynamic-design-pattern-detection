@@ -1,0 +1,22 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns4.AudioPlayerContext": "V",
+    "statepatterns4.PausedState": "W",
+    "statepatterns4.PlayingState": "X",
+    "statepatterns4.StateDemo4": "Y",
+    "statepatterns4.StoppedState": "Z"
+  },
+  "interfaces": {
+    "PlayerState": "∧A"
+  },
+  "objects": {
+    "statepatterns4.AudioPlayerContext:1": "u",
+    "statepatterns4.StoppedState:1": "v",
+    "statepatterns4.PlayingState:1": "w",
+    "statepatterns4.PausedState:1": "x",
+    "statepatterns4.PlayingState:2": "y",
+    "statepatterns4.PausedState:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

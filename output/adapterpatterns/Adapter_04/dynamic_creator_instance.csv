@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns4.RectangleDrawer:1,RectangleDrawer:1,<void>,1
+adapterpatterns4.RectangleDrawer:1,draw:1,<void>,1
+adapterpatterns4.LegacySquare:1,LegacySquare:1,<void>,1
+adapterpatterns4.SquareAdapter:1,adapterpatterns4.SquareAdapter:1,<void>,1
+adapterpatterns4.LegacySquare:1,drawSquare:1,<void>,1
+adapterpatterns4.SquareAdapter:1,draw:1,<void>,1
+adapterpatterns4.DrawingDemo,main:1,<void>,1

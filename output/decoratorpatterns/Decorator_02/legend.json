@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "20.0": "U",
+    "25.0": "V",
+    "27.0": "W",
+    "<void>": "X",
+    "CoffeeDecorator": "Y",
+    "decoratorpatterns2.BasicCoffee": "Z",
+    "decoratorpatterns2.CoffeeDecorator": "A",
+    "decoratorpatterns2.DecoratorDemo2": "B",
+    "decoratorpatterns2.MilkDecorator": "C",
+    "decoratorpatterns2.SugarDecorator": "D"
+  },
+  "interfaces": {
+    "Coffee": "∧E"
+  },
+  "objects": {
+    "decoratorpatterns2.BasicCoffee:1": "u",
+    "decoratorpatterns2.MilkDecorator:1": "v",
+    "decoratorpatterns2.CoffeeDecorator:1": "w",
+    "decoratorpatterns2.SugarDecorator:1": "x",
+    "decoratorpatterns2.CoffeeDecorator:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,259 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "builderpatterns9.BuilderDemo9"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.BudgetTravelBuilder:1",
+      "callee_meth": "BudgetTravelBuilder:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BuilderDemo9",
+        "callee_obj_raw": "builderpatterns9.BudgetTravelBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.BudgetTravelBuilder:1",
+      "caller_meth": "BudgetTravelBuilder:1",
+      "callee_obj": "v.TravelPackage:1",
+      "callee_meth": "TravelPackage:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "callee_obj_raw": "builderpatterns9.TravelPackage:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.builderpatterns9.TravelAgent:1",
+      "callee_meth": "builderpatterns9.TravelAgent:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BuilderDemo9",
+        "callee_obj_raw": "builderpatterns9.TravelAgent:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.createPackage:1",
+      "callee_meth": "createPackage:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BuilderDemo9",
+        "callee_obj_raw": "builderpatterns9.TravelAgent:1"
+      }
+    },
+    {
+      "caller_obj": "w.createPackage:1",
+      "caller_meth": "createPackage:1",
+      "callee_obj": "u.selectTransport:1",
+      "callee_meth": "selectTransport:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.TravelAgent:1",
+        "callee_obj_raw": "builderpatterns9.BudgetTravelBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.selectTransport:1",
+      "caller_meth": "selectTransport:1",
+      "callee_obj": "v.setTransport:1",
+      "callee_meth": "setTransport:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "callee_obj_raw": "builderpatterns9.TravelPackage:1"
+      }
+    },
+    {
+      "caller_obj": "w.createPackage:1",
+      "caller_meth": "createPackage:1",
+      "callee_obj": "u.selectHotel:1",
+      "callee_meth": "selectHotel:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.TravelAgent:1",
+        "callee_obj_raw": "builderpatterns9.BudgetTravelBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "u.selectHotel:1",
+      "caller_meth": "selectHotel:1",
+      "callee_obj": "v.setHotel:1",
+      "callee_meth": "setHotel:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "callee_obj_raw": "builderpatterns9.TravelPackage:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getResult:1",
+      "callee_meth": "getResult:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BuilderDemo9",
+        "callee_obj_raw": "builderpatterns9.BudgetTravelBuilder:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.details:1",
+      "callee_meth": "details:1",
+      "_raw": {
+        "caller_obj_raw": "builderpatterns9.BuilderDemo9",
+        "callee_obj_raw": "builderpatterns9.TravelPackage:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "contained_raw": "builderpatterns9.TravelPackage:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "builderpatterns9.TravelAgent:1",
+        "contained_raw": "builderpatterns9.BudgetTravelBuilder:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.TravelPackage:1",
+      "creator_meth": "TravelPackage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelPackage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.BudgetTravelBuilder:1",
+      "creator_meth": "BudgetTravelBuilder:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.builderpatterns9.TravelAgent:1",
+      "creator_meth": "builderpatterns9.TravelAgent:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelAgent:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setTransport:1",
+      "creator_meth": "setTransport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelPackage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.selectTransport:1",
+      "creator_meth": "selectTransport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setHotel:1",
+      "creator_meth": "setHotel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelPackage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.selectHotel:1",
+      "creator_meth": "selectHotel:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.createPackage:1",
+      "creator_meth": "createPackage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelAgent:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getResult:1",
+      "creator_meth": "getResult:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.BudgetTravelBuilder:1",
+        "instance_raw": "builderpatterns9.TravelPackage:1"
+      }
+    },
+    {
+      "creator_obj": "v.details:1",
+      "creator_meth": "details:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.TravelPackage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "builderpatterns9.BuilderDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\builderpatterns\\Builder_09\\relations.json"
+}

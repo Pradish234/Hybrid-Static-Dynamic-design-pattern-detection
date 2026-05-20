@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Body", "implementation": "abstractfactorypatterns8.HtmlBody"},
+    {"interface": "ReportFactory", "implementation": "abstractfactorypatterns8.HtmlReportFactory"},
+    {"interface": "Title", "implementation": "abstractfactorypatterns8.HtmlTitle"},
+    {"interface": "Body", "implementation": "abstractfactorypatterns8.TextBody"},
+    {"interface": "ReportFactory", "implementation": "abstractfactorypatterns8.TextReportFactory"},
+    {"interface": "Title", "implementation": "abstractfactorypatterns8.TextTitle"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns8.ReportDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns8.ReportDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns8.ReportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "callee_meth": "HtmlReportFactory:1"},
+    {"caller_obj": "abstractfactorypatterns8.ReportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "callee_meth": "createTitle:1"},
+    {"caller_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "caller_meth": "createTitle:1", "callee_obj": "abstractfactorypatterns8.HtmlTitle:1", "callee_meth": "HtmlTitle:1"},
+    {"caller_obj": "abstractfactorypatterns8.ReportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "callee_meth": "createBody:1"},
+    {"caller_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "caller_meth": "createBody:1", "callee_obj": "abstractfactorypatterns8.HtmlBody:1", "callee_meth": "HtmlBody:1"},
+    {"caller_obj": "abstractfactorypatterns8.ReportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns8.HtmlTitle:1", "callee_meth": "format:1"},
+    {"caller_obj": "abstractfactorypatterns8.ReportDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns8.HtmlBody:1", "callee_meth": "format:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "creator_meth": "HtmlReportFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns8.HtmlTitle:1", "creator_meth": "HtmlTitle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "creator_meth": "createTitle:1", "instance_obj": "abstractfactorypatterns8.HtmlTitle:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns8.HtmlBody:1", "creator_meth": "HtmlBody:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns8.HtmlReportFactory:1", "creator_meth": "createBody:1", "instance_obj": "abstractfactorypatterns8.HtmlBody:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns8.ReportDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns8.HtmlReportFactory", "right": "abstractfactorypatterns8.TextReportFactory", "reason": "share_interface:ReportFactory"},
+    {"left": "abstractfactorypatterns8.HtmlTitle", "right": "abstractfactorypatterns8.TextTitle", "reason": "share_interface:Title"},
+    {"left": "abstractfactorypatterns8.HtmlBody", "right": "abstractfactorypatterns8.TextBody", "reason": "share_interface:Body"}
+  ]
+}

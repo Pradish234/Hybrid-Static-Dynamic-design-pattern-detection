@@ -1,0 +1,2 @@
+left,right,reason
+mediatorpatterns2.CustomerUser,mediatorpatterns2.SupportAgentUser,share_super:User

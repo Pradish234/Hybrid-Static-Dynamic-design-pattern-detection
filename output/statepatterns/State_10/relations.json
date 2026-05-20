@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "LevelState", "implementation": "statepatterns10.EasyLevel"},
+    {"interface": "LevelState", "implementation": "statepatterns10.MediumLevel"},
+    {"interface": "LevelState", "implementation": "statepatterns10.HardLevel"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns10.StateDemo10", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns10.StateDemo10", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns10.StateDemo10", "caller_meth": "main:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "statepatterns10.GameContext:1"},
+    {"caller_obj": "statepatterns10.GameContext:1", "caller_meth": "statepatterns10.GameContext:1", "callee_obj": "statepatterns10.EasyLevel:1", "callee_meth": "EasyLevel:1"},
+    {"caller_obj": "statepatterns10.StateDemo10", "caller_meth": "main:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "levelUp:1"},
+    {"caller_obj": "statepatterns10.GameContext:1", "caller_meth": "levelUp:1", "callee_obj": "statepatterns10.EasyLevel:1", "callee_meth": "nextLevel:1"},
+    {"caller_obj": "statepatterns10.EasyLevel:1", "caller_meth": "nextLevel:1", "callee_obj": "statepatterns10.MediumLevel:1", "callee_meth": "MediumLevel:1"},
+    {"caller_obj": "statepatterns10.EasyLevel:1", "caller_meth": "nextLevel:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns10.StateDemo10", "caller_meth": "main:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "levelUp:2"},
+    {"caller_obj": "statepatterns10.GameContext:1", "caller_meth": "levelUp:2", "callee_obj": "statepatterns10.MediumLevel:1", "callee_meth": "nextLevel:1"},
+    {"caller_obj": "statepatterns10.MediumLevel:1", "caller_meth": "nextLevel:1", "callee_obj": "statepatterns10.HardLevel:1", "callee_meth": "HardLevel:1"},
+    {"caller_obj": "statepatterns10.MediumLevel:1", "caller_meth": "nextLevel:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns10.StateDemo10", "caller_meth": "main:1", "callee_obj": "statepatterns10.GameContext:1", "callee_meth": "levelUp:3"},
+    {"caller_obj": "statepatterns10.GameContext:1", "caller_meth": "levelUp:3", "callee_obj": "statepatterns10.HardLevel:1", "callee_meth": "nextLevel:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns10.GameContext:1", "contained_obj": "statepatterns10.EasyLevel:1"},
+    {"container_obj": "statepatterns10.GameContext:1", "contained_obj": "statepatterns10.MediumLevel:1"},
+    {"container_obj": "statepatterns10.GameContext:1", "contained_obj": "statepatterns10.HardLevel:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns10.EasyLevel:1", "creator_meth": "EasyLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "statepatterns10.GameContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.MediumLevel:1", "creator_meth": "MediumLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.EasyLevel:1", "creator_meth": "nextLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "levelUp:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.HardLevel:1", "creator_meth": "HardLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.MediumLevel:1", "creator_meth": "nextLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "levelUp:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.HardLevel:1", "creator_meth": "nextLevel:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.GameContext:1", "creator_meth": "levelUp:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns10.StateDemo10", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns10.HardLevel", "right": "statepatterns10.MediumLevel", "reason": "share_interface:LevelState"},
+    {"left": "statepatterns10.EasyLevel", "right": "statepatterns10.HardLevel", "reason": "share_interface:LevelState"},
+    {"left": "statepatterns10.EasyLevel", "right": "statepatterns10.MediumLevel", "reason": "share_interface:LevelState"}
+  ]
+}

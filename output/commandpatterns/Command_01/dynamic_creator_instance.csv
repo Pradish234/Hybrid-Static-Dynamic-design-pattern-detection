@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+commandpatterns1.Light:1,Light:1,<void>,1
+commandpatterns1.RemoteControl:1,RemoteControl:1,<void>,1
+commandpatterns1.LightOnCommand:1,commandpatterns1.LightOnCommand:1,<void>,1
+commandpatterns1.RemoteControl:1,setCommand:1,<void>,1
+commandpatterns1.Light:1,on:1,<void>,1
+commandpatterns1.LightOnCommand:1,execute:1,<void>,1
+commandpatterns1.RemoteControl:1,pressButton:1,<void>,1
+commandpatterns1.LightOffCommand:1,commandpatterns1.LightOffCommand:1,<void>,1
+commandpatterns1.RemoteControl:1,setCommand:2,<void>,1
+commandpatterns1.Light:1,off:1,<void>,1
+commandpatterns1.LightOffCommand:1,execute:1,<void>,1
+commandpatterns1.RemoteControl:1,pressButton:2,<void>,1
+commandpatterns1.CommandDemo1,main:1,<void>,1

@@ -1,0 +1,47 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Button", "implementation": "abstractfactorypatterns1.MacButton"},
+    {"interface": "Checkbox", "implementation": "abstractfactorypatterns1.MacCheckbox"},
+    {"interface": "GUIFactory", "implementation": "abstractfactorypatterns1.MacFactory"},
+    {"interface": "Button", "implementation": "abstractfactorypatterns1.WinButton"},
+    {"interface": "Checkbox", "implementation": "abstractfactorypatterns1.WinCheckbox"},
+    {"interface": "GUIFactory", "implementation": "abstractfactorypatterns1.WinFactory"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns1.AbstractFactoryDemo1", "method": "renderUI"},
+    {"class": "abstractfactorypatterns1.AbstractFactoryDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns1.WinFactory:1", "callee_meth": "WinFactory:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "callee_meth": "renderUI:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "renderUI:1", "callee_obj": "abstractfactorypatterns1.WinFactory:1", "callee_meth": "createButton:1"},
+    {"caller_obj": "abstractfactorypatterns1.WinFactory:1", "caller_meth": "createButton:1", "callee_obj": "abstractfactorypatterns1.WinButton:1", "callee_meth": "WinButton:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "renderUI:1", "callee_obj": "abstractfactorypatterns1.WinFactory:1", "callee_meth": "createCheckbox:1"},
+    {"caller_obj": "abstractfactorypatterns1.WinFactory:1", "caller_meth": "createCheckbox:1", "callee_obj": "abstractfactorypatterns1.WinCheckbox:1", "callee_meth": "WinCheckbox:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "renderUI:1", "callee_obj": "abstractfactorypatterns1.WinButton:1", "callee_meth": "click:1"},
+    {"caller_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "caller_meth": "renderUI:1", "callee_obj": "abstractfactorypatterns1.WinCheckbox:1", "callee_meth": "check:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns1.WinFactory:1", "creator_meth": "WinFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinButton:1", "creator_meth": "WinButton:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinFactory:1", "creator_meth": "createButton:1", "instance_obj": "abstractfactorypatterns1.WinButton:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinCheckbox:1", "creator_meth": "WinCheckbox:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinFactory:1", "creator_meth": "createCheckbox:1", "instance_obj": "abstractfactorypatterns1.WinCheckbox:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinButton:1", "creator_meth": "click:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.WinCheckbox:1", "creator_meth": "check:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "creator_meth": "renderUI:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns1.AbstractFactoryDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns1.MacButton", "right": "abstractfactorypatterns1.WinButton", "reason": "share_interface:Button"},
+    {"left": "abstractfactorypatterns1.MacFactory", "right": "abstractfactorypatterns1.WinFactory", "reason": "share_interface:GUIFactory"},
+    {"left": "abstractfactorypatterns1.MacCheckbox", "right": "abstractfactorypatterns1.WinCheckbox", "reason": "share_interface:Checkbox"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "statepatterns6.LoggedInState": "V",
+    "statepatterns6.LoggedOutState": "W",
+    "statepatterns6.SessionContext": "X",
+    "statepatterns6.StateDemo6": "Y"
+  },
+  "interfaces": {
+    "SessionState": "∧Z"
+  },
+  "objects": {
+    "statepatterns6.SessionContext:1": "u",
+    "statepatterns6.LoggedOutState:1": "v",
+    "statepatterns6.LoggedInState:1": "w",
+    "statepatterns6.LoggedOutState:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

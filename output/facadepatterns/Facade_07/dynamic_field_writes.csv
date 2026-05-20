@@ -1,0 +1,4 @@
+container_obj,contained_obj
+facadepatterns7.SmartHomeFacade:1,facadepatterns7.LightSystem:1
+facadepatterns7.SmartHomeFacade:1,facadepatterns7.ClimateSystem:1
+facadepatterns7.SmartHomeFacade:1,facadepatterns7.SecuritySystem:1

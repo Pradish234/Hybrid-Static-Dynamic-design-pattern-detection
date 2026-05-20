@@ -1,0 +1,54 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "DocumentState", "implementation": "statepatterns.DraftState"},
+    {"interface": "DocumentState", "implementation": "statepatterns.ModerationState"},
+    {"interface": "DocumentState", "implementation": "statepatterns.PublishedState"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "statepatterns.StateDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "statepatterns.StateDemo", "callee_meth": "main:1"},
+    {"caller_obj": "statepatterns.StateDemo", "caller_meth": "main:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "statepatterns.DocumentContext:1"},
+    {"caller_obj": "statepatterns.DocumentContext:1", "caller_meth": "statepatterns.DocumentContext:1", "callee_obj": "statepatterns.DraftState:1", "callee_meth": "DraftState:1"},
+    {"caller_obj": "statepatterns.StateDemo", "caller_meth": "main:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "requestPublish:1"},
+    {"caller_obj": "statepatterns.DocumentContext:1", "caller_meth": "requestPublish:1", "callee_obj": "statepatterns.DraftState:1", "callee_meth": "publish:1"},
+    {"caller_obj": "statepatterns.DraftState:1", "caller_meth": "publish:1", "callee_obj": "statepatterns.ModerationState:1", "callee_meth": "ModerationState:1"},
+    {"caller_obj": "statepatterns.DraftState:1", "caller_meth": "publish:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "setState:1"},
+    {"caller_obj": "statepatterns.StateDemo", "caller_meth": "main:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "requestPublish:2"},
+    {"caller_obj": "statepatterns.DocumentContext:1", "caller_meth": "requestPublish:2", "callee_obj": "statepatterns.ModerationState:1", "callee_meth": "publish:1"},
+    {"caller_obj": "statepatterns.ModerationState:1", "caller_meth": "publish:1", "callee_obj": "statepatterns.PublishedState:1", "callee_meth": "PublishedState:1"},
+    {"caller_obj": "statepatterns.ModerationState:1", "caller_meth": "publish:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "setState:2"},
+    {"caller_obj": "statepatterns.StateDemo", "caller_meth": "main:1", "callee_obj": "statepatterns.DocumentContext:1", "callee_meth": "requestPublish:3"},
+    {"caller_obj": "statepatterns.DocumentContext:1", "caller_meth": "requestPublish:3", "callee_obj": "statepatterns.PublishedState:1", "callee_meth": "publish:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "statepatterns.DocumentContext:1", "contained_obj": "statepatterns.DraftState:1"},
+    {"container_obj": "statepatterns.DocumentContext:1", "contained_obj": "statepatterns.ModerationState:1"},
+    {"container_obj": "statepatterns.DocumentContext:1", "contained_obj": "statepatterns.PublishedState:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "statepatterns.DraftState:1", "creator_meth": "DraftState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "statepatterns.DocumentContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.ModerationState:1", "creator_meth": "ModerationState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "setState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DraftState:1", "creator_meth": "publish:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "requestPublish:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.PublishedState:1", "creator_meth": "PublishedState:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "setState:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.ModerationState:1", "creator_meth": "publish:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "requestPublish:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.PublishedState:1", "creator_meth": "publish:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.DocumentContext:1", "creator_meth": "requestPublish:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "statepatterns.StateDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "statepatterns.DraftState", "right": "statepatterns.ModerationState", "reason": "share_interface:DocumentState"},
+    {"left": "statepatterns.ModerationState", "right": "statepatterns.PublishedState", "reason": "share_interface:DocumentState"},
+    {"left": "statepatterns.DraftState", "right": "statepatterns.PublishedState", "reason": "share_interface:DocumentState"}
+  ]
+}

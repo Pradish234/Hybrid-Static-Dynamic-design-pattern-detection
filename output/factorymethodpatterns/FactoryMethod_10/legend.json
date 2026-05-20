@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "FormatterCreator": "V",
+    "factorymethodpatterns10.FactoryMethodDemo10": "W",
+    "factorymethodpatterns10.FormatterCreator": "X",
+    "factorymethodpatterns10.JsonFormatter": "Y",
+    "factorymethodpatterns10.JsonFormatterCreator": "Z",
+    "factorymethodpatterns10.XmlFormatter": "A",
+    "factorymethodpatterns10.XmlFormatterCreator": "B"
+  },
+  "interfaces": {
+    "MessageFormatter": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns10.JsonFormatterCreator:1": "u",
+    "factorymethodpatterns10.FormatterCreator:1": "v",
+    "factorymethodpatterns10.XmlFormatterCreator:1": "w",
+    "factorymethodpatterns10.FormatterCreator:2": "x",
+    "factorymethodpatterns10.JsonFormatter:1": "y",
+    "factorymethodpatterns10.XmlFormatter:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

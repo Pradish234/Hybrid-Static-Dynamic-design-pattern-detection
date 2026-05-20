@@ -1,0 +1,450 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧H",
+      "implementation": "F"
+    },
+    {
+      "interface": "∧H",
+      "implementation": "D"
+    },
+    {
+      "interface": "∧I",
+      "implementation": "E"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "G",
+      "method": "overallValue"
+    },
+    {
+      "class": "G",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "G.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns7.VisitorDemo7"
+      }
+    },
+    {
+      "caller_obj": "G.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns7.VideoCourse:1",
+      "callee_meth": "visitorpatterns7.VideoCourse:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:1"
+      }
+    },
+    {
+      "caller_obj": "G.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns7.Ebook:1",
+      "callee_meth": "visitorpatterns7.Ebook:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.Ebook:1"
+      }
+    },
+    {
+      "caller_obj": "G.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns7.VideoCourse:2",
+      "callee_meth": "visitorpatterns7.VideoCourse:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:2"
+      }
+    },
+    {
+      "caller_obj": "G.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.LearningValueVisitor:1",
+      "callee_meth": "LearningValueVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.LearningValueVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "G.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "G.overallValue:1",
+      "callee_meth": "overallValue:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.VisitorDemo7"
+      }
+    },
+    {
+      "caller_obj": "G.overallValue:1",
+      "caller_meth": "overallValue:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VideoCourse:1",
+        "callee_obj_raw": "visitorpatterns7.LearningValueVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getDurationHours:1",
+      "callee_meth": "getDurationHours:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:1"
+      }
+    },
+    {
+      "caller_obj": "G.overallValue:1",
+      "caller_meth": "overallValue:1",
+      "callee_obj": "v.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.Ebook:1"
+      }
+    },
+    {
+      "caller_obj": "v.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.Ebook:1",
+        "callee_obj_raw": "visitorpatterns7.LearningValueVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getPrice:1",
+      "callee_meth": "getPrice:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.Ebook:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getPages:1",
+      "callee_meth": "getPages:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.Ebook:1"
+      }
+    },
+    {
+      "caller_obj": "G.overallValue:1",
+      "caller_meth": "overallValue:1",
+      "callee_obj": "w.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VisitorDemo7",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:2"
+      }
+    },
+    {
+      "caller_obj": "w.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "x.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.VideoCourse:2",
+        "callee_obj_raw": "visitorpatterns7.LearningValueVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPrice:2",
+      "callee_meth": "getPrice:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:2"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getDurationHours:2",
+      "callee_meth": "getDurationHours:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "callee_obj_raw": "visitorpatterns7.VideoCourse:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "visitorpatterns7.VideoCourse:1",
+        "contained_raw": "2000"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "visitorpatterns7.VideoCourse:1",
+        "contained_raw": "20"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "B",
+      "_raw": {
+        "container_raw": "visitorpatterns7.Ebook:1",
+        "contained_raw": "500"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "visitorpatterns7.Ebook:1",
+        "contained_raw": "100"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "visitorpatterns7.VideoCourse:2",
+        "contained_raw": "1500"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns7.VideoCourse:2",
+        "contained_raw": "15"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns7.VideoCourse:1",
+      "creator_meth": "visitorpatterns7.VideoCourse:1",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns7.Ebook:1",
+      "creator_meth": "visitorpatterns7.Ebook:1",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.Ebook:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns7.VideoCourse:2",
+      "creator_meth": "visitorpatterns7.VideoCourse:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.LearningValueVisitor:1",
+      "creator_meth": "LearningValueVisitor:1",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:1",
+        "instance_raw": "2000"
+      }
+    },
+    {
+      "creator_obj": "u.getDurationHours:1",
+      "creator_meth": "getDurationHours:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:1",
+        "instance_raw": "20"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "v.getPrice:1",
+      "creator_meth": "getPrice:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.Ebook:1",
+        "instance_raw": "500"
+      }
+    },
+    {
+      "creator_obj": "v.getPages:1",
+      "creator_meth": "getPages:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.Ebook:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "instance_raw": "5"
+      }
+    },
+    {
+      "creator_obj": "v.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.Ebook:1",
+        "instance_raw": "5"
+      }
+    },
+    {
+      "creator_obj": "w.getPrice:2",
+      "creator_meth": "getPrice:2",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:2",
+        "instance_raw": "1500"
+      }
+    },
+    {
+      "creator_obj": "w.getDurationHours:2",
+      "creator_meth": "getDurationHours:2",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:2",
+        "instance_raw": "15"
+      }
+    },
+    {
+      "creator_obj": "x.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.LearningValueVisitor:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "w.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VideoCourse:2",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "G.overallValue:1",
+      "creator_meth": "overallValue:1",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VisitorDemo7",
+        "instance_raw": "205"
+      }
+    },
+    {
+      "creator_obj": "G.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns7.VisitorDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "D",
+      "right": "F",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_07\\relations.json"
+}

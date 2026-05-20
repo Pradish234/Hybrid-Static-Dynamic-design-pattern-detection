@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns8.ConnectionPool:1,singletonpatterns8.ConnectionPool:1,<void>,1
+singletonpatterns8.ConnectionPool,<clinit>:1,<void>,1
+singletonpatterns8.ConnectionPool,getInstance:1,singletonpatterns8.ConnectionPool:1,1
+singletonpatterns8.ConnectionPool:1,getConnection:1,<void>,1
+singletonpatterns8.ConnectionPool:1,getConnection:2,<void>,1
+singletonpatterns8.ConnectionPool,getInstance:2,singletonpatterns8.ConnectionPool:1,1
+singletonpatterns8.ConnectionPool:1,getConnection:3,<void>,1
+singletonpatterns8.ConnectionPool:1,releaseConnection:1,<void>,1
+singletonpatterns8.SingletonDemo8,main:1,<void>,1

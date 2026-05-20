@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "flyweightpatterns10.FlyweightDemo10": "V",
+    "flyweightpatterns10.GreenSwatch": "W",
+    "flyweightpatterns10.RedSwatch": "X",
+    "flyweightpatterns10.SwatchFactory": "Y",
+    "java.util.HashMap (id=27)": "Z"
+  },
+  "interfaces": {
+    "ColorSwatch": "∧A"
+  },
+  "objects": {
+    "flyweightpatterns10.SwatchFactory:1": "u",
+    "flyweightpatterns10.RedSwatch:1": "v",
+    "flyweightpatterns10.GreenSwatch:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

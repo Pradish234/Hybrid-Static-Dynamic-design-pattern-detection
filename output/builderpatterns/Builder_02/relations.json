@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "HouseBuilder", "implementation": "builderpatterns2.WoodenHouseBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns2.BuilderDemo2", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns2.BuilderDemo2", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns2.BuilderDemo2", "caller_meth": "main:1", "callee_obj": "builderpatterns2.WoodenHouseBuilder:1", "callee_meth": "WoodenHouseBuilder:1"},
+    {"caller_obj": "builderpatterns2.WoodenHouseBuilder:1", "caller_meth": "WoodenHouseBuilder:1", "callee_obj": "builderpatterns2.House:1", "callee_meth": "House:1"},
+    {"caller_obj": "builderpatterns2.BuilderDemo2", "caller_meth": "main:1", "callee_obj": "builderpatterns2.ConstructionEngineer:1", "callee_meth": "builderpatterns2.ConstructionEngineer:1"},
+    {"caller_obj": "builderpatterns2.BuilderDemo2", "caller_meth": "main:1", "callee_obj": "builderpatterns2.ConstructionEngineer:1", "callee_meth": "constructHouse:1"},
+    {"caller_obj": "builderpatterns2.ConstructionEngineer:1", "caller_meth": "constructHouse:1", "callee_obj": "builderpatterns2.WoodenHouseBuilder:1", "callee_meth": "buildWalls:1"},
+    {"caller_obj": "builderpatterns2.WoodenHouseBuilder:1", "caller_meth": "buildWalls:1", "callee_obj": "builderpatterns2.House:1", "callee_meth": "setWalls:1"},
+    {"caller_obj": "builderpatterns2.ConstructionEngineer:1", "caller_meth": "constructHouse:1", "callee_obj": "builderpatterns2.WoodenHouseBuilder:1", "callee_meth": "buildRoof:1"},
+    {"caller_obj": "builderpatterns2.WoodenHouseBuilder:1", "caller_meth": "buildRoof:1", "callee_obj": "builderpatterns2.House:1", "callee_meth": "setRoof:1"},
+    {"caller_obj": "builderpatterns2.BuilderDemo2", "caller_meth": "main:1", "callee_obj": "builderpatterns2.WoodenHouseBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns2.BuilderDemo2", "caller_meth": "main:1", "callee_obj": "builderpatterns2.House:1", "callee_meth": "describe:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns2.WoodenHouseBuilder:1", "contained_obj": "builderpatterns2.House:1"},
+    {"container_obj": "builderpatterns2.ConstructionEngineer:1", "contained_obj": "builderpatterns2.WoodenHouseBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns2.House:1", "creator_meth": "House:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.WoodenHouseBuilder:1", "creator_meth": "WoodenHouseBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.ConstructionEngineer:1", "creator_meth": "builderpatterns2.ConstructionEngineer:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.House:1", "creator_meth": "setWalls:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.WoodenHouseBuilder:1", "creator_meth": "buildWalls:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.House:1", "creator_meth": "setRoof:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.WoodenHouseBuilder:1", "creator_meth": "buildRoof:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.ConstructionEngineer:1", "creator_meth": "constructHouse:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.WoodenHouseBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns2.House:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.House:1", "creator_meth": "describe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns2.BuilderDemo2", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

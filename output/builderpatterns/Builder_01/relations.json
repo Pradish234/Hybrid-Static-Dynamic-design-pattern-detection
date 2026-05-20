@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MealBuilder", "implementation": "builderpatterns1.VegMealBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns1.BuilderDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns1.BuilderDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns1.BuilderDemo1", "caller_meth": "main:1", "callee_obj": "builderpatterns1.VegMealBuilder:1", "callee_meth": "VegMealBuilder:1"},
+    {"caller_obj": "builderpatterns1.VegMealBuilder:1", "caller_meth": "VegMealBuilder:1", "callee_obj": "builderpatterns1.Meal:1", "callee_meth": "Meal:1"},
+    {"caller_obj": "builderpatterns1.BuilderDemo1", "caller_meth": "main:1", "callee_obj": "builderpatterns1.MealDirector:1", "callee_meth": "builderpatterns1.MealDirector:1"},
+    {"caller_obj": "builderpatterns1.BuilderDemo1", "caller_meth": "main:1", "callee_obj": "builderpatterns1.MealDirector:1", "callee_meth": "constructMeal:1"},
+    {"caller_obj": "builderpatterns1.MealDirector:1", "caller_meth": "constructMeal:1", "callee_obj": "builderpatterns1.VegMealBuilder:1", "callee_meth": "buildMainItem:1"},
+    {"caller_obj": "builderpatterns1.VegMealBuilder:1", "caller_meth": "buildMainItem:1", "callee_obj": "builderpatterns1.Meal:1", "callee_meth": "setMainItem:1"},
+    {"caller_obj": "builderpatterns1.MealDirector:1", "caller_meth": "constructMeal:1", "callee_obj": "builderpatterns1.VegMealBuilder:1", "callee_meth": "buildDrink:1"},
+    {"caller_obj": "builderpatterns1.VegMealBuilder:1", "caller_meth": "buildDrink:1", "callee_obj": "builderpatterns1.Meal:1", "callee_meth": "setDrink:1"},
+    {"caller_obj": "builderpatterns1.BuilderDemo1", "caller_meth": "main:1", "callee_obj": "builderpatterns1.VegMealBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns1.BuilderDemo1", "caller_meth": "main:1", "callee_obj": "builderpatterns1.Meal:1", "callee_meth": "show:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns1.VegMealBuilder:1", "contained_obj": "builderpatterns1.Meal:1"},
+    {"container_obj": "builderpatterns1.MealDirector:1", "contained_obj": "builderpatterns1.VegMealBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns1.Meal:1", "creator_meth": "Meal:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.VegMealBuilder:1", "creator_meth": "VegMealBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.MealDirector:1", "creator_meth": "builderpatterns1.MealDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.Meal:1", "creator_meth": "setMainItem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.VegMealBuilder:1", "creator_meth": "buildMainItem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.Meal:1", "creator_meth": "setDrink:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.VegMealBuilder:1", "creator_meth": "buildDrink:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.MealDirector:1", "creator_meth": "constructMeal:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.VegMealBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns1.Meal:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.Meal:1", "creator_meth": "show:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns1.BuilderDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

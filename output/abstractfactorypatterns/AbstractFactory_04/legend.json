@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "abstractfactorypatterns4.Circle2D": "V",
+    "abstractfactorypatterns4.Circle3D": "W",
+    "abstractfactorypatterns4.Renderer2D": "X",
+    "abstractfactorypatterns4.Renderer3D": "Y",
+    "abstractfactorypatterns4.Shape2DFactory": "Z",
+    "abstractfactorypatterns4.Shape3DFactory": "A",
+    "abstractfactorypatterns4.ShapeDemo": "B"
+  },
+  "interfaces": {
+    "Shape": "∧C",
+    "ShapeFactory": "∧D",
+    "ShapeRenderer": "∧E"
+  },
+  "objects": {
+    "abstractfactorypatterns4.Shape3DFactory:1": "u",
+    "abstractfactorypatterns4.Circle3D:1": "v",
+    "abstractfactorypatterns4.Renderer3D:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

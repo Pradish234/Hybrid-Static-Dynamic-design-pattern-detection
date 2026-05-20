@@ -1,0 +1,23 @@
+{
+  "classes": {
+    "<void>": "U",
+    "View": "V",
+    "bridgepatterns5.AuthorResource": "W",
+    "bridgepatterns5.BookResource": "X",
+    "bridgepatterns5.SimpleView": "Y",
+    "bridgepatterns5.View": "Z",
+    "bridgepatterns5.ViewDemo": "A"
+  },
+  "interfaces": {
+    "Resource": "∧B"
+  },
+  "objects": {
+    "bridgepatterns5.BookResource:1": "u",
+    "bridgepatterns5.SimpleView:1": "v",
+    "bridgepatterns5.View:1": "w",
+    "bridgepatterns5.AuthorResource:1": "x",
+    "bridgepatterns5.SimpleView:2": "y",
+    "bridgepatterns5.View:2": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

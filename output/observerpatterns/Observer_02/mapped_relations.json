@@ -1,0 +1,35 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "U"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "V"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [],
+  "class_equal": [
+    {
+      "left": "V",
+      "right": "W",
+      "reason": "share_interface:IObserver"
+    }
+  ],
+  "_source_file": "output\\observerpatterns\\Observer_02\\relations.json"
+}

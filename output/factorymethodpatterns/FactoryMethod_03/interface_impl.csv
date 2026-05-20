@@ -1,0 +1,3 @@
+interface,implementation
+Shape,factorymethodpatterns3.Circle
+Shape,factorymethodpatterns3.Rectangle

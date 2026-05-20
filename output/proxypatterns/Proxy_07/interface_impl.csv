@@ -1,0 +1,3 @@
+interface,implementation
+Request,proxypatterns7.RealRequest
+Request,proxypatterns7.RequestProxy

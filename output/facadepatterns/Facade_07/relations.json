@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "facadepatterns7.FacadeDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "facadepatterns7.FacadeDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.LightSystem:1", "callee_meth": "LightSystem:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.ClimateSystem:1", "callee_meth": "ClimateSystem:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.SecuritySystem:1", "callee_meth": "SecuritySystem:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.SmartHomeFacade:1", "callee_meth": "facadepatterns7.SmartHomeFacade:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.SmartHomeFacade:1", "callee_meth": "arriveHome:1"},
+    {"caller_obj": "facadepatterns7.SmartHomeFacade:1", "caller_meth": "arriveHome:1", "callee_obj": "facadepatterns7.SecuritySystem:1", "callee_meth": "disarm:1"},
+    {"caller_obj": "facadepatterns7.SmartHomeFacade:1", "caller_meth": "arriveHome:1", "callee_obj": "facadepatterns7.LightSystem:1", "callee_meth": "on:1"},
+    {"caller_obj": "facadepatterns7.SmartHomeFacade:1", "caller_meth": "arriveHome:1", "callee_obj": "facadepatterns7.ClimateSystem:1", "callee_meth": "setTemperature:1"},
+    {"caller_obj": "facadepatterns7.FacadeDemo7", "caller_meth": "main:1", "callee_obj": "facadepatterns7.SmartHomeFacade:1", "callee_meth": "leaveHome:1"},
+    {"caller_obj": "facadepatterns7.SmartHomeFacade:1", "caller_meth": "leaveHome:1", "callee_obj": "facadepatterns7.LightSystem:1", "callee_meth": "off:1"},
+    {"caller_obj": "facadepatterns7.SmartHomeFacade:1", "caller_meth": "leaveHome:1", "callee_obj": "facadepatterns7.SecuritySystem:1", "callee_meth": "arm:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "facadepatterns7.SmartHomeFacade:1", "contained_obj": "facadepatterns7.LightSystem:1"},
+    {"container_obj": "facadepatterns7.SmartHomeFacade:1", "contained_obj": "facadepatterns7.ClimateSystem:1"},
+    {"container_obj": "facadepatterns7.SmartHomeFacade:1", "contained_obj": "facadepatterns7.SecuritySystem:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "facadepatterns7.LightSystem:1", "creator_meth": "LightSystem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.ClimateSystem:1", "creator_meth": "ClimateSystem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SecuritySystem:1", "creator_meth": "SecuritySystem:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SmartHomeFacade:1", "creator_meth": "facadepatterns7.SmartHomeFacade:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SecuritySystem:1", "creator_meth": "disarm:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.LightSystem:1", "creator_meth": "on:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.ClimateSystem:1", "creator_meth": "setTemperature:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SmartHomeFacade:1", "creator_meth": "arriveHome:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.LightSystem:1", "creator_meth": "off:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SecuritySystem:1", "creator_meth": "arm:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.SmartHomeFacade:1", "creator_meth": "leaveHome:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "facadepatterns7.FacadeDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

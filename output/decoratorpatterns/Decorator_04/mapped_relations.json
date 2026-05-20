@@ -1,0 +1,284 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "Z"
+    },
+    {
+      "parent": "V",
+      "child": "Y"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧B",
+      "implementation": "A"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "decoratorpatterns4.DecoratorDemo4"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Circle:1",
+      "callee_meth": "Circle:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.DecoratorDemo4",
+        "callee_obj_raw": "decoratorpatterns4.Circle:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.decoratorpatterns4.FilledDecorator:1",
+      "callee_meth": "decoratorpatterns4.FilledDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.DecoratorDemo4",
+        "callee_obj_raw": "decoratorpatterns4.FilledDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.decoratorpatterns4.FilledDecorator:1",
+      "caller_meth": "decoratorpatterns4.FilledDecorator:1",
+      "callee_obj": "w.decoratorpatterns4.ShapeDecorator:1",
+      "callee_meth": "decoratorpatterns4.ShapeDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.FilledDecorator:1",
+        "callee_obj_raw": "decoratorpatterns4.ShapeDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.decoratorpatterns4.RedBorderDecorator:1",
+      "callee_meth": "decoratorpatterns4.RedBorderDecorator:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.DecoratorDemo4",
+        "callee_obj_raw": "decoratorpatterns4.RedBorderDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.decoratorpatterns4.RedBorderDecorator:1",
+      "caller_meth": "decoratorpatterns4.RedBorderDecorator:1",
+      "callee_obj": "y.decoratorpatterns4.ShapeDecorator:2",
+      "callee_meth": "decoratorpatterns4.ShapeDecorator:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.RedBorderDecorator:1",
+        "callee_obj_raw": "decoratorpatterns4.ShapeDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.DecoratorDemo4",
+        "callee_obj_raw": "decoratorpatterns4.RedBorderDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "x.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "y.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.RedBorderDecorator:1",
+        "callee_obj_raw": "decoratorpatterns4.ShapeDecorator:2"
+      }
+    },
+    {
+      "caller_obj": "y.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "v.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.ShapeDecorator:2",
+        "callee_obj_raw": "decoratorpatterns4.FilledDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "v.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "w.draw:2",
+      "callee_meth": "draw:2",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.FilledDecorator:1",
+        "callee_obj_raw": "decoratorpatterns4.ShapeDecorator:1"
+      }
+    },
+    {
+      "caller_obj": "w.draw:2",
+      "caller_meth": "draw:2",
+      "callee_obj": "u.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "decoratorpatterns4.ShapeDecorator:1",
+        "callee_obj_raw": "decoratorpatterns4.Circle:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "decoratorpatterns4.ShapeDecorator:1",
+        "contained_raw": "decoratorpatterns4.Circle:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "decoratorpatterns4.ShapeDecorator:2",
+        "contained_raw": "decoratorpatterns4.FilledDecorator:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Circle:1",
+      "creator_meth": "Circle:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.decoratorpatterns4.ShapeDecorator:1",
+      "creator_meth": "decoratorpatterns4.ShapeDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.ShapeDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.decoratorpatterns4.FilledDecorator:1",
+      "creator_meth": "decoratorpatterns4.FilledDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.FilledDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.decoratorpatterns4.ShapeDecorator:2",
+      "creator_meth": "decoratorpatterns4.ShapeDecorator:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.ShapeDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.decoratorpatterns4.RedBorderDecorator:1",
+      "creator_meth": "decoratorpatterns4.RedBorderDecorator:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.RedBorderDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.Circle:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.draw:2",
+      "creator_meth": "draw:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.ShapeDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.FilledDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.ShapeDecorator:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.RedBorderDecorator:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "decoratorpatterns4.DecoratorDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "Y",
+      "right": "Z",
+      "reason": "share_super:ShapeDecorator"
+    },
+    {
+      "left": "W",
+      "right": "A",
+      "reason": "share_interface:Shape"
+    }
+  ],
+  "_source_file": "output\\decoratorpatterns\\Decorator_04\\relations.json"
+}

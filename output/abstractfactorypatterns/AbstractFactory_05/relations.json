@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "MessageBody", "implementation": "abstractfactorypatterns5.EmailBody"},
+    {"interface": "NotificationFactory", "implementation": "abstractfactorypatterns5.EmailNotificationFactory"},
+    {"interface": "MessageSender", "implementation": "abstractfactorypatterns5.EmailSender"},
+    {"interface": "MessageBody", "implementation": "abstractfactorypatterns5.SmsBody"},
+    {"interface": "NotificationFactory", "implementation": "abstractfactorypatterns5.SmsNotificationFactory"},
+    {"interface": "MessageSender", "implementation": "abstractfactorypatterns5.SmsSender"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns5.NotificationDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns5.NotificationDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns5.NotificationDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "callee_meth": "EmailNotificationFactory:1"},
+    {"caller_obj": "abstractfactorypatterns5.NotificationDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "callee_meth": "createBody:1"},
+    {"caller_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "caller_meth": "createBody:1", "callee_obj": "abstractfactorypatterns5.EmailBody:1", "callee_meth": "EmailBody:1"},
+    {"caller_obj": "abstractfactorypatterns5.NotificationDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "callee_meth": "createSender:1"},
+    {"caller_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "caller_meth": "createSender:1", "callee_obj": "abstractfactorypatterns5.EmailSender:1", "callee_meth": "EmailSender:1"},
+    {"caller_obj": "abstractfactorypatterns5.NotificationDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns5.EmailBody:1", "callee_meth": "format:1"},
+    {"caller_obj": "abstractfactorypatterns5.NotificationDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns5.EmailSender:1", "callee_meth": "send:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "creator_meth": "EmailNotificationFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.EmailBody:1", "creator_meth": "EmailBody:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "creator_meth": "createBody:1", "instance_obj": "abstractfactorypatterns5.EmailBody:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.EmailSender:1", "creator_meth": "EmailSender:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.EmailNotificationFactory:1", "creator_meth": "createSender:1", "instance_obj": "abstractfactorypatterns5.EmailSender:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.EmailSender:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns5.NotificationDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns5.EmailNotificationFactory", "right": "abstractfactorypatterns5.SmsNotificationFactory", "reason": "share_interface:NotificationFactory"},
+    {"left": "abstractfactorypatterns5.EmailSender", "right": "abstractfactorypatterns5.SmsSender", "reason": "share_interface:MessageSender"},
+    {"left": "abstractfactorypatterns5.EmailBody", "right": "abstractfactorypatterns5.SmsBody", "reason": "share_interface:MessageBody"}
+  ]
+}

@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+statepatterns10.EasyLevel:1,EasyLevel:1,<void>,1
+statepatterns10.GameContext:1,statepatterns10.GameContext:1,<void>,1
+statepatterns10.MediumLevel:1,MediumLevel:1,<void>,1
+statepatterns10.GameContext:1,setState:1,<void>,1
+statepatterns10.EasyLevel:1,nextLevel:1,<void>,1
+statepatterns10.GameContext:1,levelUp:1,<void>,1
+statepatterns10.HardLevel:1,HardLevel:1,<void>,1
+statepatterns10.GameContext:1,setState:2,<void>,1
+statepatterns10.MediumLevel:1,nextLevel:1,<void>,1
+statepatterns10.GameContext:1,levelUp:2,<void>,1
+statepatterns10.HardLevel:1,nextLevel:1,<void>,1
+statepatterns10.GameContext:1,levelUp:3,<void>,1
+statepatterns10.StateDemo10,main:1,<void>,1

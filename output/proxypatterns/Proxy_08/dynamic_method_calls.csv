@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,proxypatterns8.ProxyDemo8,main:1
+proxypatterns8.ProxyDemo8,main:1,proxypatterns8.PaymentProxy:1,proxypatterns8.PaymentProxy:1
+proxypatterns8.PaymentProxy:1,proxypatterns8.PaymentProxy:1,proxypatterns8.RealPayment:1,RealPayment:1
+proxypatterns8.ProxyDemo8,main:1,proxypatterns8.PaymentProxy:1,pay:1
+proxypatterns8.ProxyDemo8,main:1,proxypatterns8.PaymentProxy:2,proxypatterns8.PaymentProxy:2
+proxypatterns8.PaymentProxy:2,proxypatterns8.PaymentProxy:2,proxypatterns8.RealPayment:2,RealPayment:2
+proxypatterns8.ProxyDemo8,main:1,proxypatterns8.PaymentProxy:2,pay:2
+proxypatterns8.PaymentProxy:2,pay:2,proxypatterns8.RealPayment:2,pay:1

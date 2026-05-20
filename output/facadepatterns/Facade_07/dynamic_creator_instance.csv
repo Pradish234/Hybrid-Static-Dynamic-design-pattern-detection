@@ -1,0 +1,13 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+facadepatterns7.LightSystem:1,LightSystem:1,<void>,1
+facadepatterns7.ClimateSystem:1,ClimateSystem:1,<void>,1
+facadepatterns7.SecuritySystem:1,SecuritySystem:1,<void>,1
+facadepatterns7.SmartHomeFacade:1,facadepatterns7.SmartHomeFacade:1,<void>,1
+facadepatterns7.SecuritySystem:1,disarm:1,<void>,1
+facadepatterns7.LightSystem:1,on:1,<void>,1
+facadepatterns7.ClimateSystem:1,setTemperature:1,<void>,1
+facadepatterns7.SmartHomeFacade:1,arriveHome:1,<void>,1
+facadepatterns7.LightSystem:1,off:1,<void>,1
+facadepatterns7.SecuritySystem:1,arm:1,<void>,1
+facadepatterns7.SmartHomeFacade:1,leaveHome:1,<void>,1
+facadepatterns7.FacadeDemo7,main:1,<void>,1

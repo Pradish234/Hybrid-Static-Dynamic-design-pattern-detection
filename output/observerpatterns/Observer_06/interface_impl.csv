@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns6.ConcreteSubject
+IObserver,observerpatterns6.ProgressBarObserver
+IObserver,observerpatterns6.ConsoleLogObserver

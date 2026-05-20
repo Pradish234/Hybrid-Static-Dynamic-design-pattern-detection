@@ -1,0 +1,9 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns6.CarFactory:1,CarFactory:1,<void>,1
+abstractfactorypatterns6.CarEngine:1,CarEngine:1,<void>,1
+abstractfactorypatterns6.CarFactory:1,createEngine:1,abstractfactorypatterns6.CarEngine:1,1
+abstractfactorypatterns6.CarTire:1,CarTire:1,<void>,1
+abstractfactorypatterns6.CarFactory:1,createTire:1,abstractfactorypatterns6.CarTire:1,1
+abstractfactorypatterns6.CarEngine:1,start:1,<void>,1
+abstractfactorypatterns6.CarTire:1,rotate:1,<void>,1
+abstractfactorypatterns6.VehicleDemo,main:1,<void>,1

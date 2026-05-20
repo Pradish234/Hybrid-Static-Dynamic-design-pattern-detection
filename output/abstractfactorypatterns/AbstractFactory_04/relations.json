@@ -1,0 +1,44 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "Shape", "implementation": "abstractfactorypatterns4.Circle2D"},
+    {"interface": "Shape", "implementation": "abstractfactorypatterns4.Circle3D"},
+    {"interface": "ShapeRenderer", "implementation": "abstractfactorypatterns4.Renderer2D"},
+    {"interface": "ShapeRenderer", "implementation": "abstractfactorypatterns4.Renderer3D"},
+    {"interface": "ShapeFactory", "implementation": "abstractfactorypatterns4.Shape2DFactory"},
+    {"interface": "ShapeFactory", "implementation": "abstractfactorypatterns4.Shape3DFactory"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "abstractfactorypatterns4.ShapeDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "abstractfactorypatterns4.ShapeDemo", "callee_meth": "main:1"},
+    {"caller_obj": "abstractfactorypatterns4.ShapeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns4.Shape3DFactory:1", "callee_meth": "Shape3DFactory:1"},
+    {"caller_obj": "abstractfactorypatterns4.ShapeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns4.Shape3DFactory:1", "callee_meth": "createShape:1"},
+    {"caller_obj": "abstractfactorypatterns4.Shape3DFactory:1", "caller_meth": "createShape:1", "callee_obj": "abstractfactorypatterns4.Circle3D:1", "callee_meth": "Circle3D:1"},
+    {"caller_obj": "abstractfactorypatterns4.ShapeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns4.Shape3DFactory:1", "callee_meth": "createRenderer:1"},
+    {"caller_obj": "abstractfactorypatterns4.Shape3DFactory:1", "caller_meth": "createRenderer:1", "callee_obj": "abstractfactorypatterns4.Renderer3D:1", "callee_meth": "Renderer3D:1"},
+    {"caller_obj": "abstractfactorypatterns4.ShapeDemo", "caller_meth": "main:1", "callee_obj": "abstractfactorypatterns4.Renderer3D:1", "callee_meth": "render:1"},
+    {"caller_obj": "abstractfactorypatterns4.Renderer3D:1", "caller_meth": "render:1", "callee_obj": "abstractfactorypatterns4.Circle3D:1", "callee_meth": "draw:1"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "abstractfactorypatterns4.Shape3DFactory:1", "creator_meth": "Shape3DFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Circle3D:1", "creator_meth": "Circle3D:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Shape3DFactory:1", "creator_meth": "createShape:1", "instance_obj": "abstractfactorypatterns4.Circle3D:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Renderer3D:1", "creator_meth": "Renderer3D:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Shape3DFactory:1", "creator_meth": "createRenderer:1", "instance_obj": "abstractfactorypatterns4.Renderer3D:1", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Circle3D:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.Renderer3D:1", "creator_meth": "render:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "abstractfactorypatterns4.ShapeDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "abstractfactorypatterns4.Shape2DFactory", "right": "abstractfactorypatterns4.Shape3DFactory", "reason": "share_interface:ShapeFactory"},
+    {"left": "abstractfactorypatterns4.Circle2D", "right": "abstractfactorypatterns4.Circle3D", "reason": "share_interface:Shape"},
+    {"left": "abstractfactorypatterns4.Renderer2D", "right": "abstractfactorypatterns4.Renderer3D", "reason": "share_interface:ShapeRenderer"}
+  ]
+}

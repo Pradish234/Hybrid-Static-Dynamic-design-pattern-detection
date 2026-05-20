@@ -1,0 +1,3 @@
+interface,implementation
+Resource,bridgepatterns5.AuthorResource
+Resource,bridgepatterns5.BookResource

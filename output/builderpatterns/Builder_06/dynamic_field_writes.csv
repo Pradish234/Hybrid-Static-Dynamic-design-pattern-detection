@@ -1,0 +1,3 @@
+container_obj,contained_obj
+builderpatterns6.BudgetPhoneBuilder:1,builderpatterns6.Smartphone:1
+builderpatterns6.SmartphoneDirector:1,builderpatterns6.BudgetPhoneBuilder:1

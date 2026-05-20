@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns7.DiskStorage:1,DiskStorage:1,<void>,1
+bridgepatterns7.FileUploader:1,bridgepatterns7.FileUploader:1,<void>,1
+bridgepatterns7.ImageUploader:1,bridgepatterns7.ImageUploader:1,<void>,1
+bridgepatterns7.DiskStorage:1,store:1,<void>,1
+bridgepatterns7.ImageUploader:1,upload:1,<void>,1
+bridgepatterns7.CloudStorage:1,CloudStorage:1,<void>,1
+bridgepatterns7.FileUploader:2,bridgepatterns7.FileUploader:2,<void>,1
+bridgepatterns7.ImageUploader:2,bridgepatterns7.ImageUploader:2,<void>,1
+bridgepatterns7.CloudStorage:1,store:1,<void>,1
+bridgepatterns7.ImageUploader:2,upload:2,<void>,1
+bridgepatterns7.UploadDemo,main:1,<void>,1

@@ -1,0 +1,14 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns5.ViewDemo,main:1
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.BookResource:1,BookResource:1
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.SimpleView:1,bridgepatterns5.SimpleView:1
+bridgepatterns5.SimpleView:1,bridgepatterns5.SimpleView:1,bridgepatterns5.View:1,bridgepatterns5.View:1
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.SimpleView:1,show:1
+bridgepatterns5.SimpleView:1,show:1,bridgepatterns5.BookResource:1,title:1
+bridgepatterns5.SimpleView:1,show:1,bridgepatterns5.BookResource:1,snippet:1
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.AuthorResource:1,AuthorResource:1
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.SimpleView:2,bridgepatterns5.SimpleView:2
+bridgepatterns5.SimpleView:2,bridgepatterns5.SimpleView:2,bridgepatterns5.View:2,bridgepatterns5.View:2
+bridgepatterns5.ViewDemo,main:1,bridgepatterns5.SimpleView:2,show:2
+bridgepatterns5.SimpleView:2,show:2,bridgepatterns5.AuthorResource:1,title:1
+bridgepatterns5.SimpleView:2,show:2,bridgepatterns5.AuthorResource:1,snippet:1

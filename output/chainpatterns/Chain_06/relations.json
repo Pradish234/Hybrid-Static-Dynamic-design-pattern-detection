@@ -1,0 +1,75 @@
+{
+  "parent_child": [
+    {"parent": "EmailFilter", "child": "chainpatterns6.KeywordFilter"},
+    {"parent": "EmailFilter", "child": "chainpatterns6.LinkFilter"},
+    {"parent": "EmailFilter", "child": "chainpatterns6.DefaultInbox"}
+  ],
+  "interface_implementation": [
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "chainpatterns6.ChainDemo6", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "chainpatterns6.ChainDemo6", "callee_meth": "main:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.KeywordFilter:1", "callee_meth": "KeywordFilter:1"},
+    {"caller_obj": "chainpatterns6.KeywordFilter:1", "caller_meth": "KeywordFilter:1", "callee_obj": "chainpatterns6.EmailFilter:1", "callee_meth": "EmailFilter:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.LinkFilter:1", "callee_meth": "LinkFilter:1"},
+    {"caller_obj": "chainpatterns6.LinkFilter:1", "caller_meth": "LinkFilter:1", "callee_obj": "chainpatterns6.EmailFilter:2", "callee_meth": "EmailFilter:2"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.DefaultInbox:1", "callee_meth": "DefaultInbox:1"},
+    {"caller_obj": "chainpatterns6.DefaultInbox:1", "caller_meth": "DefaultInbox:1", "callee_obj": "chainpatterns6.EmailFilter:3", "callee_meth": "EmailFilter:3"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.EmailFilter:1", "callee_meth": "setNext:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.EmailFilter:2", "callee_meth": "setNext:2"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.Email:1", "callee_meth": "chainpatterns6.Email:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.EmailFilter:1", "callee_meth": "filter:1"},
+    {"caller_obj": "chainpatterns6.EmailFilter:1", "caller_meth": "filter:1", "callee_obj": "chainpatterns6.KeywordFilter:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.Email:2", "callee_meth": "chainpatterns6.Email:2"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.EmailFilter:1", "callee_meth": "filter:2"},
+    {"caller_obj": "chainpatterns6.EmailFilter:1", "caller_meth": "filter:2", "callee_obj": "chainpatterns6.KeywordFilter:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns6.EmailFilter:1", "caller_meth": "filter:2", "callee_obj": "chainpatterns6.EmailFilter:2", "callee_meth": "filter:3"},
+    {"caller_obj": "chainpatterns6.EmailFilter:2", "caller_meth": "filter:3", "callee_obj": "chainpatterns6.LinkFilter:1", "callee_meth": "process:1"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.Email:3", "callee_meth": "chainpatterns6.Email:3"},
+    {"caller_obj": "chainpatterns6.ChainDemo6", "caller_meth": "main:1", "callee_obj": "chainpatterns6.EmailFilter:1", "callee_meth": "filter:4"},
+    {"caller_obj": "chainpatterns6.EmailFilter:1", "caller_meth": "filter:4", "callee_obj": "chainpatterns6.KeywordFilter:1", "callee_meth": "process:3"},
+    {"caller_obj": "chainpatterns6.EmailFilter:1", "caller_meth": "filter:4", "callee_obj": "chainpatterns6.EmailFilter:2", "callee_meth": "filter:5"},
+    {"caller_obj": "chainpatterns6.EmailFilter:2", "caller_meth": "filter:5", "callee_obj": "chainpatterns6.LinkFilter:1", "callee_meth": "process:2"},
+    {"caller_obj": "chainpatterns6.EmailFilter:2", "caller_meth": "filter:5", "callee_obj": "chainpatterns6.EmailFilter:3", "callee_meth": "filter:6"},
+    {"caller_obj": "chainpatterns6.EmailFilter:3", "caller_meth": "filter:6", "callee_obj": "chainpatterns6.DefaultInbox:1", "callee_meth": "process:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "chainpatterns6.EmailFilter:1", "contained_obj": "chainpatterns6.LinkFilter:1"},
+    {"container_obj": "chainpatterns6.EmailFilter:2", "contained_obj": "chainpatterns6.DefaultInbox:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "chainpatterns6.EmailFilter:1", "creator_meth": "EmailFilter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.KeywordFilter:1", "creator_meth": "KeywordFilter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:2", "creator_meth": "EmailFilter:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.LinkFilter:1", "creator_meth": "LinkFilter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:3", "creator_meth": "EmailFilter:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.DefaultInbox:1", "creator_meth": "DefaultInbox:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:1", "creator_meth": "setNext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:2", "creator_meth": "setNext:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.Email:1", "creator_meth": "chainpatterns6.Email:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.KeywordFilter:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:1", "creator_meth": "filter:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.Email:2", "creator_meth": "chainpatterns6.Email:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.KeywordFilter:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.LinkFilter:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:2", "creator_meth": "filter:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:1", "creator_meth": "filter:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.Email:3", "creator_meth": "chainpatterns6.Email:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.KeywordFilter:1", "creator_meth": "process:3", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.LinkFilter:1", "creator_meth": "process:2", "instance_obj": "false", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.DefaultInbox:1", "creator_meth": "process:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:3", "creator_meth": "filter:6", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:2", "creator_meth": "filter:5", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.EmailFilter:1", "creator_meth": "filter:4", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "chainpatterns6.ChainDemo6", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "chainpatterns6.DefaultInbox", "right": "chainpatterns6.KeywordFilter", "reason": "share_super:EmailFilter"},
+    {"left": "chainpatterns6.KeywordFilter", "right": "chainpatterns6.LinkFilter", "reason": "share_super:EmailFilter"},
+    {"left": "chainpatterns6.DefaultInbox", "right": "chainpatterns6.LinkFilter", "reason": "share_super:EmailFilter"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "SandwichBuilder", "implementation": "builderpatterns7.ChickenSandwichBuilder"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "builderpatterns7.BuilderDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "builderpatterns7.BuilderDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "builderpatterns7.BuilderDemo7", "caller_meth": "main:1", "callee_obj": "builderpatterns7.ChickenSandwichBuilder:1", "callee_meth": "ChickenSandwichBuilder:1"},
+    {"caller_obj": "builderpatterns7.ChickenSandwichBuilder:1", "caller_meth": "ChickenSandwichBuilder:1", "callee_obj": "builderpatterns7.Sandwich:1", "callee_meth": "Sandwich:1"},
+    {"caller_obj": "builderpatterns7.BuilderDemo7", "caller_meth": "main:1", "callee_obj": "builderpatterns7.SandwichDirector:1", "callee_meth": "builderpatterns7.SandwichDirector:1"},
+    {"caller_obj": "builderpatterns7.BuilderDemo7", "caller_meth": "main:1", "callee_obj": "builderpatterns7.SandwichDirector:1", "callee_meth": "makeSandwich:1"},
+    {"caller_obj": "builderpatterns7.SandwichDirector:1", "caller_meth": "makeSandwich:1", "callee_obj": "builderpatterns7.ChickenSandwichBuilder:1", "callee_meth": "buildBread:1"},
+    {"caller_obj": "builderpatterns7.ChickenSandwichBuilder:1", "caller_meth": "buildBread:1", "callee_obj": "builderpatterns7.Sandwich:1", "callee_meth": "setBread:1"},
+    {"caller_obj": "builderpatterns7.SandwichDirector:1", "caller_meth": "makeSandwich:1", "callee_obj": "builderpatterns7.ChickenSandwichBuilder:1", "callee_meth": "buildFilling:1"},
+    {"caller_obj": "builderpatterns7.ChickenSandwichBuilder:1", "caller_meth": "buildFilling:1", "callee_obj": "builderpatterns7.Sandwich:1", "callee_meth": "setFilling:1"},
+    {"caller_obj": "builderpatterns7.BuilderDemo7", "caller_meth": "main:1", "callee_obj": "builderpatterns7.ChickenSandwichBuilder:1", "callee_meth": "getResult:1"},
+    {"caller_obj": "builderpatterns7.BuilderDemo7", "caller_meth": "main:1", "callee_obj": "builderpatterns7.Sandwich:1", "callee_meth": "describe:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "builderpatterns7.ChickenSandwichBuilder:1", "contained_obj": "builderpatterns7.Sandwich:1"},
+    {"container_obj": "builderpatterns7.SandwichDirector:1", "contained_obj": "builderpatterns7.ChickenSandwichBuilder:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "builderpatterns7.Sandwich:1", "creator_meth": "Sandwich:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.ChickenSandwichBuilder:1", "creator_meth": "ChickenSandwichBuilder:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.SandwichDirector:1", "creator_meth": "builderpatterns7.SandwichDirector:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.Sandwich:1", "creator_meth": "setBread:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.ChickenSandwichBuilder:1", "creator_meth": "buildBread:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.Sandwich:1", "creator_meth": "setFilling:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.ChickenSandwichBuilder:1", "creator_meth": "buildFilling:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.SandwichDirector:1", "creator_meth": "makeSandwich:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.ChickenSandwichBuilder:1", "creator_meth": "getResult:1", "instance_obj": "builderpatterns7.Sandwich:1", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.Sandwich:1", "creator_meth": "describe:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "builderpatterns7.BuilderDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ]
+}

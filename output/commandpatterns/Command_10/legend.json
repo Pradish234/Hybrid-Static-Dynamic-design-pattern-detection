@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns10.CommandDemo10": "V",
+    "commandpatterns10.PrintCommand": "W",
+    "commandpatterns10.PrintInvoker": "X",
+    "commandpatterns10.Printer": "Y"
+  },
+  "interfaces": {
+    "Command": "∧Z"
+  },
+  "objects": {
+    "commandpatterns10.Printer:1": "u",
+    "commandpatterns10.PrintInvoker:1": "v",
+    "commandpatterns10.PrintCommand:1": "w",
+    "commandpatterns10.PrintCommand:2": "x"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

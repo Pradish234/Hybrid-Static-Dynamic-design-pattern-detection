@@ -1,0 +1,10 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+abstractfactorypatterns2.PdfFactory:1,PdfFactory:1,<void>,1
+abstractfactorypatterns2.PdfTextDocument:1,PdfTextDocument:1,<void>,1
+abstractfactorypatterns2.PdfFactory:1,createTextDocument:1,abstractfactorypatterns2.PdfTextDocument:1,1
+abstractfactorypatterns2.PdfImageDocument:1,PdfImageDocument:1,<void>,1
+abstractfactorypatterns2.PdfFactory:1,createImageDocument:1,abstractfactorypatterns2.PdfImageDocument:1,1
+abstractfactorypatterns2.PdfTextDocument:1,write:1,<void>,1
+abstractfactorypatterns2.PdfImageDocument:1,insertImage:1,<void>,1
+abstractfactorypatterns2.DocumentExportDemo,export:1,<void>,1
+abstractfactorypatterns2.DocumentExportDemo,main:1,<void>,1

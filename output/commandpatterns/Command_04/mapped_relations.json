@@ -1,0 +1,326 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧A",
+      "implementation": "Y"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "commandpatterns4.CommandDemo4"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Fan:1",
+      "callee_meth": "Fan:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Fan:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.Switch:1",
+      "callee_meth": "Switch:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Switch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.commandpatterns4.FanOnCommand:1",
+      "callee_meth": "commandpatterns4.FanOnCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.FanOnCommand:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setOnCommand:1",
+      "callee_meth": "setOnCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Switch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.commandpatterns4.FanOffCommand:1",
+      "callee_meth": "commandpatterns4.FanOffCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.FanOffCommand:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setOffCommand:1",
+      "callee_meth": "setOffCommand:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Switch:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.pressOn:1",
+      "callee_meth": "pressOn:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Switch:1"
+      }
+    },
+    {
+      "caller_obj": "v.pressOn:1",
+      "caller_meth": "pressOn:1",
+      "callee_obj": "w.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.Switch:1",
+        "callee_obj_raw": "commandpatterns4.FanOnCommand:1"
+      }
+    },
+    {
+      "caller_obj": "w.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.start:1",
+      "callee_meth": "start:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.FanOnCommand:1",
+        "callee_obj_raw": "commandpatterns4.Fan:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.pressOff:1",
+      "callee_meth": "pressOff:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.CommandDemo4",
+        "callee_obj_raw": "commandpatterns4.Switch:1"
+      }
+    },
+    {
+      "caller_obj": "v.pressOff:1",
+      "caller_meth": "pressOff:1",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.Switch:1",
+        "callee_obj_raw": "commandpatterns4.FanOffCommand:1"
+      }
+    },
+    {
+      "caller_obj": "x.execute:1",
+      "caller_meth": "execute:1",
+      "callee_obj": "u.stop:1",
+      "callee_meth": "stop:1",
+      "_raw": {
+        "caller_obj_raw": "commandpatterns4.FanOffCommand:1",
+        "callee_obj_raw": "commandpatterns4.Fan:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns4.FanOnCommand:1",
+        "contained_raw": "commandpatterns4.Fan:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "commandpatterns4.Switch:1",
+        "contained_raw": "commandpatterns4.FanOnCommand:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "commandpatterns4.FanOffCommand:1",
+        "contained_raw": "commandpatterns4.Fan:1"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "commandpatterns4.Switch:1",
+        "contained_raw": "commandpatterns4.FanOffCommand:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Fan:1",
+      "creator_meth": "Fan:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Fan:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.Switch:1",
+      "creator_meth": "Switch:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Switch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.commandpatterns4.FanOnCommand:1",
+      "creator_meth": "commandpatterns4.FanOnCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.FanOnCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setOnCommand:1",
+      "creator_meth": "setOnCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Switch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.commandpatterns4.FanOffCommand:1",
+      "creator_meth": "commandpatterns4.FanOffCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.FanOffCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setOffCommand:1",
+      "creator_meth": "setOffCommand:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Switch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.start:1",
+      "creator_meth": "start:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Fan:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.FanOnCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.pressOn:1",
+      "creator_meth": "pressOn:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Switch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.stop:1",
+      "creator_meth": "stop:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Fan:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.FanOffCommand:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.pressOff:1",
+      "creator_meth": "pressOff:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.Switch:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "commandpatterns4.CommandDemo4",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:Command"
+    }
+  ],
+  "_source_file": "output\\commandpatterns\\Command_04\\relations.json"
+}

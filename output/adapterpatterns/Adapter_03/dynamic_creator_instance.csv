@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+adapterpatterns3.ConsoleLogger:1,ConsoleLogger:1,<void>,1
+adapterpatterns3.ConsoleLogger:1,log:1,<void>,1
+adapterpatterns3.LegacyFileWriter:1,LegacyFileWriter:1,<void>,1
+adapterpatterns3.FileLoggerAdapter:1,adapterpatterns3.FileLoggerAdapter:1,<void>,1
+adapterpatterns3.LegacyFileWriter:1,writeLine:1,<void>,1
+adapterpatterns3.FileLoggerAdapter:1,log:1,<void>,1
+adapterpatterns3.LoggingDemo,main:1,<void>,1

@@ -1,0 +1,312 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "templatemethodpatterns2.TemplateDemo2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Tea:1",
+      "callee_meth": "Tea:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.TemplateDemo2",
+        "callee_obj_raw": "templatemethodpatterns2.Tea:1"
+      }
+    },
+    {
+      "caller_obj": "u.Tea:1",
+      "caller_meth": "Tea:1",
+      "callee_obj": "v.Beverage:1",
+      "callee_meth": "Beverage:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Tea:1",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.prepare:1",
+      "callee_meth": "prepare:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.TemplateDemo2",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:1"
+      }
+    },
+    {
+      "caller_obj": "v.prepare:1",
+      "caller_meth": "prepare:1",
+      "callee_obj": "v.boilWater:1",
+      "callee_meth": "boilWater:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:1",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:1"
+      }
+    },
+    {
+      "caller_obj": "v.prepare:1",
+      "caller_meth": "prepare:1",
+      "callee_obj": "u.brew:1",
+      "callee_meth": "brew:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:1",
+        "callee_obj_raw": "templatemethodpatterns2.Tea:1"
+      }
+    },
+    {
+      "caller_obj": "v.prepare:1",
+      "caller_meth": "prepare:1",
+      "callee_obj": "v.pourInCup:1",
+      "callee_meth": "pourInCup:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:1",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:1"
+      }
+    },
+    {
+      "caller_obj": "v.prepare:1",
+      "caller_meth": "prepare:1",
+      "callee_obj": "u.addIngredients:1",
+      "callee_meth": "addIngredients:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:1",
+        "callee_obj_raw": "templatemethodpatterns2.Tea:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.Coffee:1",
+      "callee_meth": "Coffee:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.TemplateDemo2",
+        "callee_obj_raw": "templatemethodpatterns2.Coffee:1"
+      }
+    },
+    {
+      "caller_obj": "w.Coffee:1",
+      "caller_meth": "Coffee:1",
+      "callee_obj": "x.Beverage:2",
+      "callee_meth": "Beverage:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Coffee:1",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.prepare:2",
+      "callee_meth": "prepare:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.TemplateDemo2",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:2"
+      }
+    },
+    {
+      "caller_obj": "x.prepare:2",
+      "caller_meth": "prepare:2",
+      "callee_obj": "x.boilWater:2",
+      "callee_meth": "boilWater:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:2",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:2"
+      }
+    },
+    {
+      "caller_obj": "x.prepare:2",
+      "caller_meth": "prepare:2",
+      "callee_obj": "w.brew:1",
+      "callee_meth": "brew:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:2",
+        "callee_obj_raw": "templatemethodpatterns2.Coffee:1"
+      }
+    },
+    {
+      "caller_obj": "x.prepare:2",
+      "caller_meth": "prepare:2",
+      "callee_obj": "x.pourInCup:2",
+      "callee_meth": "pourInCup:2",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:2",
+        "callee_obj_raw": "templatemethodpatterns2.Beverage:2"
+      }
+    },
+    {
+      "caller_obj": "x.prepare:2",
+      "caller_meth": "prepare:2",
+      "callee_obj": "w.addIngredients:1",
+      "callee_meth": "addIngredients:1",
+      "_raw": {
+        "caller_obj_raw": "templatemethodpatterns2.Beverage:2",
+        "callee_obj_raw": "templatemethodpatterns2.Coffee:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.Beverage:1",
+      "creator_meth": "Beverage:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.Tea:1",
+      "creator_meth": "Tea:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Tea:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.boilWater:1",
+      "creator_meth": "boilWater:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.brew:1",
+      "creator_meth": "brew:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Tea:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.pourInCup:1",
+      "creator_meth": "pourInCup:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.addIngredients:1",
+      "creator_meth": "addIngredients:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Tea:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.prepare:1",
+      "creator_meth": "prepare:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.Beverage:2",
+      "creator_meth": "Beverage:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.Coffee:1",
+      "creator_meth": "Coffee:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Coffee:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.boilWater:2",
+      "creator_meth": "boilWater:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.brew:1",
+      "creator_meth": "brew:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Coffee:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.pourInCup:2",
+      "creator_meth": "pourInCup:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.addIngredients:1",
+      "creator_meth": "addIngredients:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Coffee:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.prepare:2",
+      "creator_meth": "prepare:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.Beverage:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "templatemethodpatterns2.TemplateDemo2",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\templatemethodpatterns\\TemplateMethod_0\\relations.json"
+}

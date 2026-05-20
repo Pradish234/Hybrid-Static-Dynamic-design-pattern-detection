@@ -1,0 +1,222 @@
+{
+  "parent_child": [],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "X",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "X.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "facadepatterns9.FacadeDemo9"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.DataFetcher:1",
+      "callee_meth": "DataFetcher:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.FacadeDemo9",
+        "callee_obj_raw": "facadepatterns9.DataFetcher:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.DataFormatter:1",
+      "callee_meth": "DataFormatter:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.FacadeDemo9",
+        "callee_obj_raw": "facadepatterns9.DataFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.PdfExporter:1",
+      "callee_meth": "PdfExporter:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.FacadeDemo9",
+        "callee_obj_raw": "facadepatterns9.PdfExporter:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.facadepatterns9.ReportFacade:1",
+      "callee_meth": "facadepatterns9.ReportFacade:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.FacadeDemo9",
+        "callee_obj_raw": "facadepatterns9.ReportFacade:1"
+      }
+    },
+    {
+      "caller_obj": "X.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.generateReport:1",
+      "callee_meth": "generateReport:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.FacadeDemo9",
+        "callee_obj_raw": "facadepatterns9.ReportFacade:1"
+      }
+    },
+    {
+      "caller_obj": "x.generateReport:1",
+      "caller_meth": "generateReport:1",
+      "callee_obj": "u.fetch:1",
+      "callee_meth": "fetch:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.ReportFacade:1",
+        "callee_obj_raw": "facadepatterns9.DataFetcher:1"
+      }
+    },
+    {
+      "caller_obj": "x.generateReport:1",
+      "caller_meth": "generateReport:1",
+      "callee_obj": "v.format:1",
+      "callee_meth": "format:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.ReportFacade:1",
+        "callee_obj_raw": "facadepatterns9.DataFormatter:1"
+      }
+    },
+    {
+      "caller_obj": "x.generateReport:1",
+      "caller_meth": "generateReport:1",
+      "callee_obj": "w.export:1",
+      "callee_meth": "export:1",
+      "_raw": {
+        "caller_obj_raw": "facadepatterns9.ReportFacade:1",
+        "callee_obj_raw": "facadepatterns9.PdfExporter:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "facadepatterns9.ReportFacade:1",
+        "contained_raw": "facadepatterns9.DataFetcher:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "facadepatterns9.ReportFacade:1",
+        "contained_raw": "facadepatterns9.DataFormatter:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "facadepatterns9.ReportFacade:1",
+        "contained_raw": "facadepatterns9.PdfExporter:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.DataFetcher:1",
+      "creator_meth": "DataFetcher:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.DataFetcher:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.DataFormatter:1",
+      "creator_meth": "DataFormatter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.DataFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.PdfExporter:1",
+      "creator_meth": "PdfExporter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.PdfExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.facadepatterns9.ReportFacade:1",
+      "creator_meth": "facadepatterns9.ReportFacade:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.ReportFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.fetch:1",
+      "creator_meth": "fetch:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.DataFetcher:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.format:1",
+      "creator_meth": "format:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.DataFormatter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.export:1",
+      "creator_meth": "export:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.PdfExporter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.generateReport:1",
+      "creator_meth": "generateReport:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.ReportFacade:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "X.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "facadepatterns9.FacadeDemo9",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\facadepatterns\\Facade_09\\relations.json"
+}

@@ -1,0 +1,2 @@
+left,right,reason
+flyweightpatterns7.FireParticle,flyweightpatterns7.SmokeParticle,share_interface:ParticleType

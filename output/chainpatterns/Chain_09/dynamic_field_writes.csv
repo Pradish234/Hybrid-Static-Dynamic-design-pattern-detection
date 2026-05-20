@@ -1,0 +1,3 @@
+container_obj,contained_obj
+chainpatterns9.ErrorHandler:1,chainpatterns9.ServerErrorHandler:1
+chainpatterns9.ErrorHandler:2,chainpatterns9.DefaultErrorHandler:1

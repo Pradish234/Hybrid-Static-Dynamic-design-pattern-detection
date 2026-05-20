@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns10.GameContext:1,statepatterns10.EasyLevel:1
+statepatterns10.GameContext:1,statepatterns10.MediumLevel:1
+statepatterns10.GameContext:1,statepatterns10.HardLevel:1

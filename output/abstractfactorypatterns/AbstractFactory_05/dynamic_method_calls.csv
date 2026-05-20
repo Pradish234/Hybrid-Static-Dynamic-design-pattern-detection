@@ -1,0 +1,9 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,abstractfactorypatterns5.NotificationDemo,main:1
+abstractfactorypatterns5.NotificationDemo,main:1,abstractfactorypatterns5.EmailNotificationFactory:1,EmailNotificationFactory:1
+abstractfactorypatterns5.NotificationDemo,main:1,abstractfactorypatterns5.EmailNotificationFactory:1,createBody:1
+abstractfactorypatterns5.EmailNotificationFactory:1,createBody:1,abstractfactorypatterns5.EmailBody:1,EmailBody:1
+abstractfactorypatterns5.NotificationDemo,main:1,abstractfactorypatterns5.EmailNotificationFactory:1,createSender:1
+abstractfactorypatterns5.EmailNotificationFactory:1,createSender:1,abstractfactorypatterns5.EmailSender:1,EmailSender:1
+abstractfactorypatterns5.NotificationDemo,main:1,abstractfactorypatterns5.EmailBody:1,format:1
+abstractfactorypatterns5.NotificationDemo,main:1,abstractfactorypatterns5.EmailSender:1,send:1

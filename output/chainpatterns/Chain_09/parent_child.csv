@@ -1,0 +1,4 @@
+parent,child
+ErrorHandler,chainpatterns9.NotFoundHandler
+ErrorHandler,chainpatterns9.ServerErrorHandler
+ErrorHandler,chainpatterns9.DefaultErrorHandler

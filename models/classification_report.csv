@@ -1,0 +1,27 @@
+,precision,recall,f1-score,support
+SortingStrategyDemo,1.0,1.0,1.0,11.0
+abstractfactorypatterns,1.0,1.0,1.0,11.0
+adapterpatterns,1.0,1.0,1.0,11.0
+bridgepatterns,1.0,1.0,1.0,11.0
+builderpatterns,1.0,1.0,1.0,11.0
+chainpatterns,1.0,1.0,1.0,11.0
+commandpatterns,1.0,1.0,1.0,11.0
+compositepatterns,1.0,1.0,1.0,11.0
+decoratorpatterns,1.0,1.0,1.0,11.0
+facadepatterns,1.0,1.0,1.0,11.0
+factorymethodpatterns,1.0,1.0,1.0,11.0
+flyweightpatterns,1.0,1.0,1.0,11.0
+interpreterpatterns,1.0,1.0,1.0,11.0
+iteratorpatterns,1.0,1.0,1.0,11.0
+mediatorpatterns,1.0,1.0,1.0,11.0
+mementopatterns,1.0,1.0,1.0,11.0
+observerpatterns,1.0,1.0,1.0,11.0
+prototypepatterns,1.0,1.0,1.0,11.0
+proxypatterns,1.0,1.0,1.0,11.0
+singletonpatterns,1.0,1.0,1.0,11.0
+statepatterns,1.0,1.0,1.0,11.0
+templatemethodpatterns,1.0,1.0,1.0,12.0
+visitorpatterns,1.0,1.0,1.0,11.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,254.0
+weighted avg,1.0,1.0,1.0,254.0

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns8.MemoryStream:1,MemoryStream:1,<void>,1
+decoratorpatterns8.StreamDecorator:1,decoratorpatterns8.StreamDecorator:1,<void>,1
+decoratorpatterns8.ChecksumStream:1,decoratorpatterns8.ChecksumStream:1,<void>,1
+decoratorpatterns8.StreamDecorator:2,decoratorpatterns8.StreamDecorator:2,<void>,1
+decoratorpatterns8.BufferedStream:1,decoratorpatterns8.BufferedStream:1,<void>,1
+decoratorpatterns8.MemoryStream:1,write:1,<void>,1
+decoratorpatterns8.StreamDecorator:1,write:2,<void>,1
+decoratorpatterns8.ChecksumStream:1,write:1,<void>,1
+decoratorpatterns8.StreamDecorator:2,write:1,<void>,1
+decoratorpatterns8.BufferedStream:1,write:1,<void>,1
+decoratorpatterns8.DecoratorDemo8,main:1,<void>,1

@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "Dialog": "V",
+    "factorymethodpatterns7.Dialog": "W",
+    "factorymethodpatterns7.FactoryMethodDemo7": "X",
+    "factorymethodpatterns7.MacButton": "Y",
+    "factorymethodpatterns7.MacDialog": "Z",
+    "factorymethodpatterns7.WindowsButton": "A",
+    "factorymethodpatterns7.WindowsDialog": "B"
+  },
+  "interfaces": {
+    "Button": "∧C"
+  },
+  "objects": {
+    "factorymethodpatterns7.WindowsDialog:1": "u",
+    "factorymethodpatterns7.Dialog:1": "v",
+    "factorymethodpatterns7.WindowsButton:1": "w",
+    "factorymethodpatterns7.MacDialog:1": "x",
+    "factorymethodpatterns7.Dialog:2": "y",
+    "factorymethodpatterns7.MacButton:1": "z"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

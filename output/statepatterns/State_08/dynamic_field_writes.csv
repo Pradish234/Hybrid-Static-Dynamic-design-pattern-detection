@@ -1,0 +1,7 @@
+container_obj,contained_obj
+statepatterns8.PrinterContext:1,statepatterns8.ReadyState:1
+statepatterns8.PrinterContext:1,statepatterns8.PrintingState:1
+statepatterns8.PrinterContext:1,statepatterns8.OutOfPaperState:1
+statepatterns8.PrinterContext:1,statepatterns8.ReadyState:2
+statepatterns8.PrinterContext:1,statepatterns8.PrintingState:2
+statepatterns8.PrinterContext:1,statepatterns8.OutOfPaperState:2

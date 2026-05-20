@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+bridgepatterns9.PdfExporter:1,PdfExporter:1,<void>,1
+bridgepatterns9.Document:1,bridgepatterns9.Document:1,<void>,1
+bridgepatterns9.InvoiceDocument:1,bridgepatterns9.InvoiceDocument:1,<void>,1
+bridgepatterns9.PdfExporter:1,export:1,<void>,1
+bridgepatterns9.InvoiceDocument:1,export:1,<void>,1
+bridgepatterns9.WordExporter:1,WordExporter:1,<void>,1
+bridgepatterns9.Document:2,bridgepatterns9.Document:2,<void>,1
+bridgepatterns9.InvoiceDocument:2,bridgepatterns9.InvoiceDocument:2,<void>,1
+bridgepatterns9.WordExporter:1,export:1,<void>,1
+bridgepatterns9.InvoiceDocument:2,export:2,<void>,1
+bridgepatterns9.ExportDemo,main:1,<void>,1

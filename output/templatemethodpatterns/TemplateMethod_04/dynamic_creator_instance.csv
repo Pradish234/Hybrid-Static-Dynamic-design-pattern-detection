@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+templatemethodpatterns4.FileParser:1,FileParser:1,<void>,1
+templatemethodpatterns4.CsvParser:1,CsvParser:1,<void>,1
+templatemethodpatterns4.FileParser:1,openFile:1,<void>,1
+templatemethodpatterns4.CsvParser:1,readData:1,<void>,1
+templatemethodpatterns4.CsvParser:1,processData:1,<void>,1
+templatemethodpatterns4.FileParser:1,closeFile:1,<void>,1
+templatemethodpatterns4.FileParser:1,parse:1,<void>,1
+templatemethodpatterns4.FileParser:2,FileParser:2,<void>,1
+templatemethodpatterns4.JsonParser:1,JsonParser:1,<void>,1
+templatemethodpatterns4.FileParser:2,openFile:2,<void>,1
+templatemethodpatterns4.JsonParser:1,readData:1,<void>,1
+templatemethodpatterns4.JsonParser:1,processData:1,<void>,1
+templatemethodpatterns4.FileParser:2,closeFile:2,<void>,1
+templatemethodpatterns4.FileParser:2,parse:2,<void>,1
+templatemethodpatterns4.TemplateDemo4,main:1,<void>,1

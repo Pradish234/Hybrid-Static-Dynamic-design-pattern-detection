@@ -1,0 +1,231 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "W",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "W.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "flyweightpatterns6.FlyweightDemo6"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.CardFactory:1",
+      "callee_meth": "CardFactory:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.CardFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCard:1",
+      "callee_meth": "getCard:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.CardFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getCard:1",
+      "caller_meth": "getCard:1",
+      "callee_obj": "v.flyweightpatterns6.SuitCard:1",
+      "callee_meth": "flyweightpatterns6.SuitCard:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.CardFactory:1",
+        "callee_obj_raw": "flyweightpatterns6.SuitCard:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCard:2",
+      "callee_meth": "getCard:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.CardFactory:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.getCard:3",
+      "callee_meth": "getCard:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.CardFactory:1"
+      }
+    },
+    {
+      "caller_obj": "u.getCard:3",
+      "caller_meth": "getCard:3",
+      "callee_obj": "w.flyweightpatterns6.SuitCard:2",
+      "callee_meth": "flyweightpatterns6.SuitCard:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.CardFactory:1",
+        "callee_obj_raw": "flyweightpatterns6.SuitCard:2"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.show:1",
+      "callee_meth": "show:1",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.SuitCard:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.show:2",
+      "callee_meth": "show:2",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.SuitCard:1"
+      }
+    },
+    {
+      "caller_obj": "W.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.show:3",
+      "callee_meth": "show:3",
+      "_raw": {
+        "caller_obj_raw": "flyweightpatterns6.FlyweightDemo6",
+        "callee_obj_raw": "flyweightpatterns6.SuitCard:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "flyweightpatterns6.CardFactory:1",
+        "contained_raw": "java.util.HashMap (id=27)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.CardFactory:1",
+      "creator_meth": "CardFactory:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.CardFactory:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.flyweightpatterns6.SuitCard:1",
+      "creator_meth": "flyweightpatterns6.SuitCard:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.SuitCard:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCard:1",
+      "creator_meth": "getCard:1",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.CardFactory:1",
+        "instance_raw": "flyweightpatterns6.SuitCard:1"
+      }
+    },
+    {
+      "creator_obj": "u.getCard:2",
+      "creator_meth": "getCard:2",
+      "instance_obj": "v",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.CardFactory:1",
+        "instance_raw": "flyweightpatterns6.SuitCard:1"
+      }
+    },
+    {
+      "creator_obj": "w.flyweightpatterns6.SuitCard:2",
+      "creator_meth": "flyweightpatterns6.SuitCard:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.SuitCard:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getCard:3",
+      "creator_meth": "getCard:3",
+      "instance_obj": "w",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.CardFactory:1",
+        "instance_raw": "flyweightpatterns6.SuitCard:2"
+      }
+    },
+    {
+      "creator_obj": "v.show:1",
+      "creator_meth": "show:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.SuitCard:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.show:2",
+      "creator_meth": "show:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.SuitCard:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.show:3",
+      "creator_meth": "show:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.SuitCard:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "W.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "flyweightpatterns6.FlyweightDemo6",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "_source_file": "output\\flyweightpatterns\\Flyweight_06\\relations.json"
+}

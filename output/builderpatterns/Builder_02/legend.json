@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns2.BuilderDemo2": "V",
+    "builderpatterns2.ConstructionEngineer": "W",
+    "builderpatterns2.House": "X",
+    "builderpatterns2.WoodenHouseBuilder": "Y"
+  },
+  "interfaces": {
+    "HouseBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns2.WoodenHouseBuilder:1": "u",
+    "builderpatterns2.House:1": "v",
+    "builderpatterns2.ConstructionEngineer:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

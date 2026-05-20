@@ -1,0 +1,3 @@
+class,static_method
+singletonpatterns1.LoggerSingleton,getInstance
+singletonpatterns1.SingletonDemo1,main

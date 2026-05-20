@@ -1,0 +1,3 @@
+interface,implementation
+Service,proxypatterns3.RealService
+Service,proxypatterns3.SecureProxy

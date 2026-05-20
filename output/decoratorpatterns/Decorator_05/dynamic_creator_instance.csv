@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns5.ConsoleLogger:1,ConsoleLogger:1,<void>,1
+decoratorpatterns5.LoggerDecorator:1,decoratorpatterns5.LoggerDecorator:1,<void>,1
+decoratorpatterns5.TimestampLogger:1,decoratorpatterns5.TimestampLogger:1,<void>,1
+decoratorpatterns5.LoggerDecorator:2,decoratorpatterns5.LoggerDecorator:2,<void>,1
+decoratorpatterns5.LevelLogger:1,decoratorpatterns5.LevelLogger:1,<void>,1
+decoratorpatterns5.ConsoleLogger:1,log:1,<void>,1
+decoratorpatterns5.LoggerDecorator:1,log:2,<void>,1
+decoratorpatterns5.TimestampLogger:1,log:1,<void>,1
+decoratorpatterns5.LoggerDecorator:2,log:1,<void>,1
+decoratorpatterns5.LevelLogger:1,log:1,<void>,1
+decoratorpatterns5.DecoratorDemo5,main:1,<void>,1

@@ -1,0 +1,43 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ParticleType", "implementation": "flyweightpatterns7.SmokeParticle"},
+    {"interface": "ParticleType", "implementation": "flyweightpatterns7.FireParticle"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "flyweightpatterns7.FlyweightDemo7", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "flyweightpatterns7.FlyweightDemo7", "callee_meth": "main:1"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.ParticleFactory:1", "callee_meth": "ParticleFactory:1"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.ParticleFactory:1", "callee_meth": "getParticle:1"},
+    {"caller_obj": "flyweightpatterns7.ParticleFactory:1", "caller_meth": "getParticle:1", "callee_obj": "flyweightpatterns7.SmokeParticle:1", "callee_meth": "SmokeParticle:1"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.ParticleFactory:1", "callee_meth": "getParticle:2"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.ParticleFactory:1", "callee_meth": "getParticle:3"},
+    {"caller_obj": "flyweightpatterns7.ParticleFactory:1", "caller_meth": "getParticle:3", "callee_obj": "flyweightpatterns7.FireParticle:1", "callee_meth": "FireParticle:1"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.SmokeParticle:1", "callee_meth": "draw:1"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.SmokeParticle:1", "callee_meth": "draw:2"},
+    {"caller_obj": "flyweightpatterns7.FlyweightDemo7", "caller_meth": "main:1", "callee_obj": "flyweightpatterns7.FireParticle:1", "callee_meth": "draw:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "flyweightpatterns7.ParticleFactory:1", "contained_obj": "java.util.HashMap (id=27)"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "flyweightpatterns7.ParticleFactory:1", "creator_meth": "ParticleFactory:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.SmokeParticle:1", "creator_meth": "SmokeParticle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.ParticleFactory:1", "creator_meth": "getParticle:1", "instance_obj": "flyweightpatterns7.SmokeParticle:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.ParticleFactory:1", "creator_meth": "getParticle:2", "instance_obj": "flyweightpatterns7.SmokeParticle:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.FireParticle:1", "creator_meth": "FireParticle:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.ParticleFactory:1", "creator_meth": "getParticle:3", "instance_obj": "flyweightpatterns7.FireParticle:1", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.SmokeParticle:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.SmokeParticle:1", "creator_meth": "draw:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.FireParticle:1", "creator_meth": "draw:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "flyweightpatterns7.FlyweightDemo7", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "flyweightpatterns7.FireParticle", "right": "flyweightpatterns7.SmokeParticle", "reason": "share_interface:ParticleType"}
+  ]
+}

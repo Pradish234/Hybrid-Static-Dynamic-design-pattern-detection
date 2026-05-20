@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "PriceDecorator", "child": "decoratorpatterns9.SeasonalDiscountDecorator"},
+    {"parent": "PriceDecorator", "child": "decoratorpatterns9.CouponDiscountDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "PriceCalculator", "implementation": "decoratorpatterns9.BasePriceCalculator"},
+    {"interface": "PriceCalculator", "implementation": "decoratorpatterns9.PriceDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns9.DecoratorDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns9.DecoratorDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns9.DecoratorDemo9", "caller_meth": "main:1", "callee_obj": "decoratorpatterns9.BasePriceCalculator:1", "callee_meth": "BasePriceCalculator:1"},
+    {"caller_obj": "decoratorpatterns9.DecoratorDemo9", "caller_meth": "main:1", "callee_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "callee_meth": "decoratorpatterns9.SeasonalDiscountDecorator:1"},
+    {"caller_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "caller_meth": "decoratorpatterns9.SeasonalDiscountDecorator:1", "callee_obj": "decoratorpatterns9.PriceDecorator:1", "callee_meth": "decoratorpatterns9.PriceDecorator:1"},
+    {"caller_obj": "decoratorpatterns9.DecoratorDemo9", "caller_meth": "main:1", "callee_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "callee_meth": "decoratorpatterns9.CouponDiscountDecorator:1"},
+    {"caller_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "caller_meth": "decoratorpatterns9.CouponDiscountDecorator:1", "callee_obj": "decoratorpatterns9.PriceDecorator:2", "callee_meth": "decoratorpatterns9.PriceDecorator:2"},
+    {"caller_obj": "decoratorpatterns9.DecoratorDemo9", "caller_meth": "main:1", "callee_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "callee_meth": "calculate:1"},
+    {"caller_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "caller_meth": "calculate:1", "callee_obj": "decoratorpatterns9.PriceDecorator:2", "callee_meth": "calculate:1"},
+    {"caller_obj": "decoratorpatterns9.PriceDecorator:2", "caller_meth": "calculate:1", "callee_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "callee_meth": "calculate:1"},
+    {"caller_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "caller_meth": "calculate:1", "callee_obj": "decoratorpatterns9.PriceDecorator:1", "callee_meth": "calculate:2"},
+    {"caller_obj": "decoratorpatterns9.PriceDecorator:1", "caller_meth": "calculate:2", "callee_obj": "decoratorpatterns9.BasePriceCalculator:1", "callee_meth": "calculate:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns9.PriceDecorator:1", "contained_obj": "decoratorpatterns9.BasePriceCalculator:1"},
+    {"container_obj": "decoratorpatterns9.PriceDecorator:2", "contained_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns9.BasePriceCalculator:1", "creator_meth": "BasePriceCalculator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.PriceDecorator:1", "creator_meth": "decoratorpatterns9.PriceDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "creator_meth": "decoratorpatterns9.SeasonalDiscountDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.PriceDecorator:2", "creator_meth": "decoratorpatterns9.PriceDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "creator_meth": "decoratorpatterns9.CouponDiscountDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.BasePriceCalculator:1", "creator_meth": "calculate:1", "instance_obj": "200.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.PriceDecorator:1", "creator_meth": "calculate:2", "instance_obj": "200.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.SeasonalDiscountDecorator:1", "creator_meth": "calculate:1", "instance_obj": "180.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.PriceDecorator:2", "creator_meth": "calculate:1", "instance_obj": "180.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.CouponDiscountDecorator:1", "creator_meth": "calculate:1", "instance_obj": "160.0", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns9.DecoratorDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns9.BasePriceCalculator", "right": "decoratorpatterns9.PriceDecorator", "reason": "share_interface:PriceCalculator"},
+    {"left": "decoratorpatterns9.CouponDiscountDecorator", "right": "decoratorpatterns9.SeasonalDiscountDecorator", "reason": "share_super:PriceDecorator"}
+  ]
+}

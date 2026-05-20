@@ -1,0 +1,6 @@
+container_obj,contained_obj
+singletonpatterns5.CounterSingleton:1,0
+singletonpatterns5.CounterSingleton,singletonpatterns5.CounterSingleton:1
+singletonpatterns5.CounterSingleton:1,1
+singletonpatterns5.CounterSingleton:1,2
+singletonpatterns5.CounterSingleton:1,3

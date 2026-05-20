@@ -1,0 +1,15 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,mediatorpatterns6.MediatorDemo6,main:1
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.NotificationMediator:1,NotificationMediator:1
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.MobileUser:1,mediatorpatterns6.MobileUser:1
+mediatorpatterns6.MobileUser:1,mediatorpatterns6.MobileUser:1,mediatorpatterns6.User:1,mediatorpatterns6.User:1
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.WebUser:1,mediatorpatterns6.WebUser:1
+mediatorpatterns6.WebUser:1,mediatorpatterns6.WebUser:1,mediatorpatterns6.User:2,mediatorpatterns6.User:2
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.NotificationMediator:1,registerUser:1
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.NotificationMediator:1,registerUser:2
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.MobileUser:1,send:1
+mediatorpatterns6.MobileUser:1,send:1,mediatorpatterns6.NotificationMediator:1,sendMessage:1
+mediatorpatterns6.NotificationMediator:1,sendMessage:1,mediatorpatterns6.WebUser:1,receive:1
+mediatorpatterns6.MediatorDemo6,main:1,mediatorpatterns6.WebUser:1,send:1
+mediatorpatterns6.WebUser:1,send:1,mediatorpatterns6.NotificationMediator:1,sendMessage:2
+mediatorpatterns6.NotificationMediator:1,sendMessage:2,mediatorpatterns6.MobileUser:1,receive:1

@@ -1,0 +1,576 @@
+{
+  "parent_child": [
+    {
+      "parent": "V",
+      "child": "B"
+    },
+    {
+      "parent": "V",
+      "child": "A"
+    },
+    {
+      "parent": "V",
+      "child": "W"
+    }
+  ],
+  "interface_implementation": [],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "chainpatterns8.ChainDemo8"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.TokenCheck:1",
+      "callee_meth": "TokenCheck:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.TokenCheck:1"
+      }
+    },
+    {
+      "caller_obj": "u.TokenCheck:1",
+      "caller_meth": "TokenCheck:1",
+      "callee_obj": "v.AuthStep:1",
+      "callee_meth": "AuthStep:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.TokenCheck:1",
+        "callee_obj_raw": "chainpatterns8.AuthStep:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.RoleCheck:1",
+      "callee_meth": "RoleCheck:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.RoleCheck:1"
+      }
+    },
+    {
+      "caller_obj": "w.RoleCheck:1",
+      "caller_meth": "RoleCheck:1",
+      "callee_obj": "x.AuthStep:2",
+      "callee_meth": "AuthStep:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.RoleCheck:1",
+        "callee_obj_raw": "chainpatterns8.AuthStep:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.AccessGranted:1",
+      "callee_meth": "AccessGranted:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AccessGranted:1"
+      }
+    },
+    {
+      "caller_obj": "y.AccessGranted:1",
+      "caller_meth": "AccessGranted:1",
+      "callee_obj": "z.AuthStep:3",
+      "callee_meth": "AuthStep:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AccessGranted:1",
+        "callee_obj_raw": "chainpatterns8.AuthStep:3"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.setNext:1",
+      "callee_meth": "setNext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AuthStep:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.setNext:2",
+      "callee_meth": "setNext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AuthStep:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "a.chainpatterns8.RequestContext:1",
+      "callee_meth": "chainpatterns8.RequestContext:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.RequestContext:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.authenticate:1",
+      "callee_meth": "authenticate:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AuthStep:1"
+      }
+    },
+    {
+      "caller_obj": "v.authenticate:1",
+      "caller_meth": "authenticate:1",
+      "callee_obj": "u.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:1",
+        "callee_obj_raw": "chainpatterns8.TokenCheck:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "b.chainpatterns8.RequestContext:2",
+      "callee_meth": "chainpatterns8.RequestContext:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.RequestContext:2"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.authenticate:2",
+      "callee_meth": "authenticate:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AuthStep:1"
+      }
+    },
+    {
+      "caller_obj": "v.authenticate:2",
+      "caller_meth": "authenticate:2",
+      "callee_obj": "u.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:1",
+        "callee_obj_raw": "chainpatterns8.TokenCheck:1"
+      }
+    },
+    {
+      "caller_obj": "v.authenticate:2",
+      "caller_meth": "authenticate:2",
+      "callee_obj": "x.authenticate:3",
+      "callee_meth": "authenticate:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:1",
+        "callee_obj_raw": "chainpatterns8.AuthStep:2"
+      }
+    },
+    {
+      "caller_obj": "x.authenticate:3",
+      "caller_meth": "authenticate:3",
+      "callee_obj": "w.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:2",
+        "callee_obj_raw": "chainpatterns8.RoleCheck:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "c.chainpatterns8.RequestContext:3",
+      "callee_meth": "chainpatterns8.RequestContext:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.RequestContext:3"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.authenticate:4",
+      "callee_meth": "authenticate:4",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.ChainDemo8",
+        "callee_obj_raw": "chainpatterns8.AuthStep:1"
+      }
+    },
+    {
+      "caller_obj": "v.authenticate:4",
+      "caller_meth": "authenticate:4",
+      "callee_obj": "u.process:3",
+      "callee_meth": "process:3",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:1",
+        "callee_obj_raw": "chainpatterns8.TokenCheck:1"
+      }
+    },
+    {
+      "caller_obj": "v.authenticate:4",
+      "caller_meth": "authenticate:4",
+      "callee_obj": "x.authenticate:5",
+      "callee_meth": "authenticate:5",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:1",
+        "callee_obj_raw": "chainpatterns8.AuthStep:2"
+      }
+    },
+    {
+      "caller_obj": "x.authenticate:5",
+      "caller_meth": "authenticate:5",
+      "callee_obj": "w.process:2",
+      "callee_meth": "process:2",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:2",
+        "callee_obj_raw": "chainpatterns8.RoleCheck:1"
+      }
+    },
+    {
+      "caller_obj": "x.authenticate:5",
+      "caller_meth": "authenticate:5",
+      "callee_obj": "z.authenticate:6",
+      "callee_meth": "authenticate:6",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:2",
+        "callee_obj_raw": "chainpatterns8.AuthStep:3"
+      }
+    },
+    {
+      "caller_obj": "z.authenticate:6",
+      "caller_meth": "authenticate:6",
+      "callee_obj": "y.process:1",
+      "callee_meth": "process:1",
+      "_raw": {
+        "caller_obj_raw": "chainpatterns8.AuthStep:3",
+        "callee_obj_raw": "chainpatterns8.AccessGranted:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "v",
+      "contained_obj": "w",
+      "_raw": {
+        "container_raw": "chainpatterns8.AuthStep:1",
+        "contained_raw": "chainpatterns8.RoleCheck:1"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "y",
+      "_raw": {
+        "container_raw": "chainpatterns8.AuthStep:2",
+        "contained_raw": "chainpatterns8.AccessGranted:1"
+      }
+    },
+    {
+      "container_obj": "a",
+      "contained_obj": "C",
+      "_raw": {
+        "container_raw": "chainpatterns8.RequestContext:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "b",
+      "contained_obj": "D",
+      "_raw": {
+        "container_raw": "chainpatterns8.RequestContext:2",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "b",
+      "contained_obj": "C",
+      "_raw": {
+        "container_raw": "chainpatterns8.RequestContext:2",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "c",
+      "contained_obj": "D",
+      "_raw": {
+        "container_raw": "chainpatterns8.RequestContext:3",
+        "contained_raw": "true"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.AuthStep:1",
+      "creator_meth": "AuthStep:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.TokenCheck:1",
+      "creator_meth": "TokenCheck:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.TokenCheck:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.AuthStep:2",
+      "creator_meth": "AuthStep:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.RoleCheck:1",
+      "creator_meth": "RoleCheck:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RoleCheck:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.AuthStep:3",
+      "creator_meth": "AuthStep:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.AccessGranted:1",
+      "creator_meth": "AccessGranted:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AccessGranted:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setNext:1",
+      "creator_meth": "setNext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.setNext:2",
+      "creator_meth": "setNext:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "a.chainpatterns8.RequestContext:1",
+      "creator_meth": "chainpatterns8.RequestContext:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RequestContext:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.TokenCheck:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.authenticate:1",
+      "creator_meth": "authenticate:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "b.chainpatterns8.RequestContext:2",
+      "creator_meth": "chainpatterns8.RequestContext:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RequestContext:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.TokenCheck:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RoleCheck:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "x.authenticate:3",
+      "creator_meth": "authenticate:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.authenticate:2",
+      "creator_meth": "authenticate:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "c.chainpatterns8.RequestContext:3",
+      "creator_meth": "chainpatterns8.RequestContext:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RequestContext:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.process:3",
+      "creator_meth": "process:3",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.TokenCheck:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "w.process:2",
+      "creator_meth": "process:2",
+      "instance_obj": "C",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.RoleCheck:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "y.process:1",
+      "creator_meth": "process:1",
+      "instance_obj": "D",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AccessGranted:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "z.authenticate:6",
+      "creator_meth": "authenticate:6",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:3",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.authenticate:5",
+      "creator_meth": "authenticate:5",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.authenticate:4",
+      "creator_meth": "authenticate:4",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.AuthStep:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "chainpatterns8.ChainDemo8",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "A",
+      "right": "B",
+      "reason": "share_super:AuthStep"
+    },
+    {
+      "left": "W",
+      "right": "B",
+      "reason": "share_super:AuthStep"
+    },
+    {
+      "left": "W",
+      "right": "A",
+      "reason": "share_super:AuthStep"
+    }
+  ],
+  "_source_file": "output\\chainpatterns\\Chain_08\\relations.json"
+}

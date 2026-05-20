@@ -1,0 +1,24 @@
+{
+  "classes": {
+    "<void>": "U",
+    "commandpatterns7.CloseFileCommand": "V",
+    "commandpatterns7.CommandDemo7": "W",
+    "commandpatterns7.FileInvoker": "X",
+    "commandpatterns7.FileSystemReceiver": "Y",
+    "commandpatterns7.OpenFileCommand": "Z",
+    "commandpatterns7.WriteFileCommand": "A"
+  },
+  "interfaces": {
+    "Command": "∧B"
+  },
+  "objects": {
+    "commandpatterns7.FileSystemReceiver:1": "u",
+    "commandpatterns7.OpenFileCommand:1": "v",
+    "commandpatterns7.FileInvoker:1": "w",
+    "commandpatterns7.WriteFileCommand:1": "x",
+    "commandpatterns7.FileInvoker:2": "y",
+    "commandpatterns7.CloseFileCommand:1": "z",
+    "commandpatterns7.FileInvoker:3": "a"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,66 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "ItemElement", "implementation": "visitorpatterns8.FlightTicket"},
+    {"interface": "ItemElement", "implementation": "visitorpatterns8.HotelBooking"},
+    {"interface": "ShoppingCartVisitor", "implementation": "visitorpatterns8.TravelCostVisitor"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "visitorpatterns8.VisitorDemo8", "method": "totalTravelCost"},
+    {"class": "visitorpatterns8.VisitorDemo8", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "visitorpatterns8.VisitorDemo8", "callee_meth": "main:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "main:1", "callee_obj": "visitorpatterns8.FlightTicket:1", "callee_meth": "visitorpatterns8.FlightTicket:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "main:1", "callee_obj": "visitorpatterns8.HotelBooking:1", "callee_meth": "visitorpatterns8.HotelBooking:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "main:1", "callee_obj": "visitorpatterns8.FlightTicket:2", "callee_meth": "visitorpatterns8.FlightTicket:2"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "main:1", "callee_obj": "visitorpatterns8.TravelCostVisitor:1", "callee_meth": "TravelCostVisitor:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "main:1", "callee_obj": "visitorpatterns8.VisitorDemo8", "callee_meth": "totalTravelCost:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "totalTravelCost:1", "callee_obj": "visitorpatterns8.FlightTicket:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns8.FlightTicket:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns8.TravelCostVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns8.FlightTicket:1", "callee_meth": "getAirline:1"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns8.FlightTicket:1", "callee_meth": "getPrice:1"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns8.FlightTicket:1", "callee_meth": "getPrice:2"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "totalTravelCost:1", "callee_obj": "visitorpatterns8.HotelBooking:1", "callee_meth": "accept:1"},
+    {"caller_obj": "visitorpatterns8.HotelBooking:1", "caller_meth": "accept:1", "callee_obj": "visitorpatterns8.TravelCostVisitor:1", "callee_meth": "visit:1"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns8.HotelBooking:1", "callee_meth": "getNightlyRate:1"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:1", "callee_obj": "visitorpatterns8.HotelBooking:1", "callee_meth": "getNights:1"},
+    {"caller_obj": "visitorpatterns8.VisitorDemo8", "caller_meth": "totalTravelCost:1", "callee_obj": "visitorpatterns8.FlightTicket:2", "callee_meth": "accept:2"},
+    {"caller_obj": "visitorpatterns8.FlightTicket:2", "caller_meth": "accept:2", "callee_obj": "visitorpatterns8.TravelCostVisitor:1", "callee_meth": "visit:2"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns8.FlightTicket:2", "callee_meth": "getAirline:2"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns8.FlightTicket:2", "callee_meth": "getPrice:3"},
+    {"caller_obj": "visitorpatterns8.TravelCostVisitor:1", "caller_meth": "visit:2", "callee_obj": "visitorpatterns8.FlightTicket:2", "callee_meth": "getPrice:4"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "visitorpatterns8.FlightTicket:1", "contained_obj": "8000"},
+    {"container_obj": "visitorpatterns8.HotelBooking:1", "contained_obj": "2000"},
+    {"container_obj": "visitorpatterns8.HotelBooking:1", "contained_obj": "3"},
+    {"container_obj": "visitorpatterns8.FlightTicket:2", "contained_obj": "6000"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "visitorpatterns8.FlightTicket:1", "creator_meth": "visitorpatterns8.FlightTicket:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.HotelBooking:1", "creator_meth": "visitorpatterns8.HotelBooking:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:2", "creator_meth": "visitorpatterns8.FlightTicket:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.TravelCostVisitor:1", "creator_meth": "TravelCostVisitor:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:1", "creator_meth": "getPrice:1", "instance_obj": "8000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:1", "creator_meth": "getPrice:2", "instance_obj": "8000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.TravelCostVisitor:1", "creator_meth": "visit:1", "instance_obj": "8000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:1", "creator_meth": "accept:1", "instance_obj": "8000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.HotelBooking:1", "creator_meth": "getNightlyRate:1", "instance_obj": "2000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.HotelBooking:1", "creator_meth": "getNights:1", "instance_obj": "3", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.TravelCostVisitor:1", "creator_meth": "visit:1", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.HotelBooking:1", "creator_meth": "accept:1", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:2", "creator_meth": "getPrice:3", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:2", "creator_meth": "getPrice:4", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.TravelCostVisitor:1", "creator_meth": "visit:2", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.FlightTicket:2", "creator_meth": "accept:2", "instance_obj": "6000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.VisitorDemo8", "creator_meth": "totalTravelCost:1", "instance_obj": "20000", "returned_flag": "1"},
+    {"creator_obj": "visitorpatterns8.VisitorDemo8", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "visitorpatterns8.FlightTicket", "right": "visitorpatterns8.HotelBooking", "reason": "share_interface:ItemElement"}
+  ]
+}

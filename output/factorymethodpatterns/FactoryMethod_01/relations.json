@@ -1,0 +1,51 @@
+{
+  "parent_child": [
+    {"parent": "NotificationCreator", "child": "factorymethodpatterns1.EmailNotificationCreator"},
+    {"parent": "NotificationCreator", "child": "factorymethodpatterns1.SmsNotificationCreator"}
+  ],
+  "interface_implementation": [
+    {"interface": "Notification", "implementation": "factorymethodpatterns1.EmailNotification"},
+    {"interface": "Notification", "implementation": "factorymethodpatterns1.SmsNotification"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "factorymethodpatterns1.FactoryMethodDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "factorymethodpatterns1.FactoryMethodDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "callee_meth": "EmailNotificationCreator:1"},
+    {"caller_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "caller_meth": "EmailNotificationCreator:1", "callee_obj": "factorymethodpatterns1.NotificationCreator:1", "callee_meth": "NotificationCreator:1"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "callee_meth": "createNotification:1"},
+    {"caller_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "caller_meth": "createNotification:1", "callee_obj": "factorymethodpatterns1.EmailNotification:1", "callee_meth": "factorymethodpatterns1.EmailNotification:1"},
+    {"caller_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "caller_meth": "createNotification:1", "callee_obj": "factorymethodpatterns1.EmailNotification:1", "callee_meth": "send:1"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "callee_meth": "SmsNotificationCreator:1"},
+    {"caller_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "caller_meth": "SmsNotificationCreator:1", "callee_obj": "factorymethodpatterns1.NotificationCreator:2", "callee_meth": "NotificationCreator:2"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "callee_meth": "createNotification:1"},
+    {"caller_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "caller_meth": "createNotification:1", "callee_obj": "factorymethodpatterns1.SmsNotification:1", "callee_meth": "factorymethodpatterns1.SmsNotification:1"},
+    {"caller_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "caller_meth": "createNotification:1", "callee_obj": "factorymethodpatterns1.SmsNotification:1", "callee_meth": "send:1"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.EmailNotification:1", "callee_meth": "send:2"},
+    {"caller_obj": "factorymethodpatterns1.FactoryMethodDemo1", "caller_meth": "main:1", "callee_obj": "factorymethodpatterns1.SmsNotification:1", "callee_meth": "send:2"}
+  ],
+  "dynamic_field_writes": [
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "factorymethodpatterns1.NotificationCreator:1", "creator_meth": "NotificationCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "creator_meth": "EmailNotificationCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.EmailNotification:1", "creator_meth": "factorymethodpatterns1.EmailNotification:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.EmailNotification:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.EmailNotificationCreator:1", "creator_meth": "createNotification:1", "instance_obj": "factorymethodpatterns1.EmailNotification:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.NotificationCreator:2", "creator_meth": "NotificationCreator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "creator_meth": "SmsNotificationCreator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.SmsNotification:1", "creator_meth": "factorymethodpatterns1.SmsNotification:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.SmsNotification:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.SmsNotificationCreator:1", "creator_meth": "createNotification:1", "instance_obj": "factorymethodpatterns1.SmsNotification:1", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.EmailNotification:1", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.SmsNotification:1", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "factorymethodpatterns1.FactoryMethodDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "factorymethodpatterns1.EmailNotification", "right": "factorymethodpatterns1.SmsNotification", "reason": "share_interface:Notification"},
+    {"left": "factorymethodpatterns1.EmailNotificationCreator", "right": "factorymethodpatterns1.SmsNotificationCreator", "reason": "share_super:NotificationCreator"}
+  ]
+}

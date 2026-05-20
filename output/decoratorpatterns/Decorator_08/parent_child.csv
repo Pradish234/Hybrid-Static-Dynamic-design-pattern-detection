@@ -1,0 +1,3 @@
+parent,child
+StreamDecorator,decoratorpatterns8.BufferedStream
+StreamDecorator,decoratorpatterns8.ChecksumStream

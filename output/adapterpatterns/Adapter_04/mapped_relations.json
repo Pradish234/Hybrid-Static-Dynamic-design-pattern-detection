@@ -1,0 +1,182 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Z",
+      "implementation": "X"
+    },
+    {
+      "interface": "∧Z",
+      "implementation": "Y"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "adapterpatterns4.DrawingDemo"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.RectangleDrawer:1",
+      "callee_meth": "RectangleDrawer:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.DrawingDemo",
+        "callee_obj_raw": "adapterpatterns4.RectangleDrawer:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.DrawingDemo",
+        "callee_obj_raw": "adapterpatterns4.RectangleDrawer:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.LegacySquare:1",
+      "callee_meth": "LegacySquare:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.DrawingDemo",
+        "callee_obj_raw": "adapterpatterns4.LegacySquare:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.adapterpatterns4.SquareAdapter:1",
+      "callee_meth": "adapterpatterns4.SquareAdapter:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.DrawingDemo",
+        "callee_obj_raw": "adapterpatterns4.SquareAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.draw:1",
+      "callee_meth": "draw:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.DrawingDemo",
+        "callee_obj_raw": "adapterpatterns4.SquareAdapter:1"
+      }
+    },
+    {
+      "caller_obj": "w.draw:1",
+      "caller_meth": "draw:1",
+      "callee_obj": "v.drawSquare:1",
+      "callee_meth": "drawSquare:1",
+      "_raw": {
+        "caller_obj_raw": "adapterpatterns4.SquareAdapter:1",
+        "callee_obj_raw": "adapterpatterns4.LegacySquare:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "w",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "adapterpatterns4.SquareAdapter:1",
+        "contained_raw": "adapterpatterns4.LegacySquare:1"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.RectangleDrawer:1",
+      "creator_meth": "RectangleDrawer:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.RectangleDrawer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.RectangleDrawer:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.LegacySquare:1",
+      "creator_meth": "LegacySquare:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.LegacySquare:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.adapterpatterns4.SquareAdapter:1",
+      "creator_meth": "adapterpatterns4.SquareAdapter:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.SquareAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.drawSquare:1",
+      "creator_meth": "drawSquare:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.LegacySquare:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.draw:1",
+      "creator_meth": "draw:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.SquareAdapter:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "adapterpatterns4.DrawingDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Y",
+      "reason": "share_interface:ShapeDrawer"
+    }
+  ],
+  "_source_file": "output\\adapterpatterns\\Adapter_04\\relations.json"
+}

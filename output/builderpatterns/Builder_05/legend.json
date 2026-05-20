@@ -1,0 +1,18 @@
+{
+  "classes": {
+    "<void>": "U",
+    "builderpatterns5.BuilderDemo5": "V",
+    "builderpatterns5.Report": "W",
+    "builderpatterns5.ReportDirector": "X",
+    "builderpatterns5.SimpleReportBuilder": "Y"
+  },
+  "interfaces": {
+    "ReportBuilder": "∧Z"
+  },
+  "objects": {
+    "builderpatterns5.SimpleReportBuilder:1": "u",
+    "builderpatterns5.Report:1": "v",
+    "builderpatterns5.ReportDirector:1": "w"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

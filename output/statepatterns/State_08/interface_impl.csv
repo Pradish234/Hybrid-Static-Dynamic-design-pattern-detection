@@ -1,0 +1,4 @@
+interface,implementation
+PrinterState,statepatterns8.ReadyState
+PrinterState,statepatterns8.PrintingState
+PrinterState,statepatterns8.OutOfPaperState

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+decoratorpatterns2.BasicCoffee:1,BasicCoffee:1,<void>,1
+decoratorpatterns2.CoffeeDecorator:1,decoratorpatterns2.CoffeeDecorator:1,<void>,1
+decoratorpatterns2.MilkDecorator:1,decoratorpatterns2.MilkDecorator:1,<void>,1
+decoratorpatterns2.CoffeeDecorator:2,decoratorpatterns2.CoffeeDecorator:2,<void>,1
+decoratorpatterns2.SugarDecorator:1,decoratorpatterns2.SugarDecorator:1,<void>,1
+decoratorpatterns2.BasicCoffee:1,cost:1,20.0,1
+decoratorpatterns2.CoffeeDecorator:1,cost:2,20.0,1
+decoratorpatterns2.MilkDecorator:1,cost:1,25.0,1
+decoratorpatterns2.CoffeeDecorator:2,cost:1,25.0,1
+decoratorpatterns2.SugarDecorator:1,cost:1,27.0,1
+decoratorpatterns2.DecoratorDemo2,main:1,<void>,1

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns10.Notification:1,Notification:1,<void>,1
+builderpatterns10.ErrorNotificationBuilder:1,ErrorNotificationBuilder:1,<void>,1
+builderpatterns10.NotificationDirector:1,builderpatterns10.NotificationDirector:1,<void>,1
+builderpatterns10.Notification:1,setHeader:1,<void>,1
+builderpatterns10.ErrorNotificationBuilder:1,buildHeader:1,<void>,1
+builderpatterns10.Notification:1,setMessage:1,<void>,1
+builderpatterns10.ErrorNotificationBuilder:1,buildMessage:1,<void>,1
+builderpatterns10.NotificationDirector:1,createNotification:1,<void>,1
+builderpatterns10.ErrorNotificationBuilder:1,getResult:1,builderpatterns10.Notification:1,1
+builderpatterns10.Notification:1,send:1,<void>,1
+builderpatterns10.BuilderDemo10,main:1,<void>,1

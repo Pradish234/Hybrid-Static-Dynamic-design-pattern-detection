@@ -1,0 +1,366 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧G",
+      "implementation": "C"
+    },
+    {
+      "interface": "∧G",
+      "implementation": "D"
+    },
+    {
+      "interface": "∧H",
+      "implementation": "E"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "F",
+      "method": "totalRisk"
+    },
+    {
+      "class": "F",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "F.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "visitorpatterns5.VisitorDemo5"
+      }
+    },
+    {
+      "caller_obj": "F.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.visitorpatterns5.CarPolicy:1",
+      "callee_meth": "visitorpatterns5.CarPolicy:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "F.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.visitorpatterns5.HealthPolicy:1",
+      "callee_meth": "visitorpatterns5.HealthPolicy:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.HealthPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "F.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.visitorpatterns5.CarPolicy:2",
+      "callee_meth": "visitorpatterns5.CarPolicy:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:2"
+      }
+    },
+    {
+      "caller_obj": "F.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.RiskAssessmentVisitor:1",
+      "callee_meth": "RiskAssessmentVisitor:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "F.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "F.totalRisk:1",
+      "callee_meth": "totalRisk:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.VisitorDemo5"
+      }
+    },
+    {
+      "caller_obj": "F.totalRisk:1",
+      "caller_meth": "totalRisk:1",
+      "callee_obj": "u.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "u.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.CarPolicy:1",
+        "callee_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "u.getPremium:1",
+      "callee_meth": "getPremium:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "F.totalRisk:1",
+      "caller_meth": "totalRisk:1",
+      "callee_obj": "v.accept:1",
+      "callee_meth": "accept:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.HealthPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "v.accept:1",
+      "caller_meth": "accept:1",
+      "callee_obj": "x.visit:1",
+      "callee_meth": "visit:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.HealthPolicy:1",
+        "callee_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:1",
+      "caller_meth": "visit:1",
+      "callee_obj": "v.getPremium:1",
+      "callee_meth": "getPremium:1",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "callee_obj_raw": "visitorpatterns5.HealthPolicy:1"
+      }
+    },
+    {
+      "caller_obj": "F.totalRisk:1",
+      "caller_meth": "totalRisk:1",
+      "callee_obj": "w.accept:2",
+      "callee_meth": "accept:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.VisitorDemo5",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:2"
+      }
+    },
+    {
+      "caller_obj": "w.accept:2",
+      "caller_meth": "accept:2",
+      "callee_obj": "x.visit:2",
+      "callee_meth": "visit:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.CarPolicy:2",
+        "callee_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1"
+      }
+    },
+    {
+      "caller_obj": "x.visit:2",
+      "caller_meth": "visit:2",
+      "callee_obj": "w.getPremium:2",
+      "callee_meth": "getPremium:2",
+      "_raw": {
+        "caller_obj_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "callee_obj_raw": "visitorpatterns5.CarPolicy:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "visitorpatterns5.CarPolicy:1",
+        "contained_raw": "10000"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "visitorpatterns5.HealthPolicy:1",
+        "contained_raw": "15000"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "A",
+      "_raw": {
+        "container_raw": "visitorpatterns5.CarPolicy:2",
+        "contained_raw": "8000"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.visitorpatterns5.CarPolicy:1",
+      "creator_meth": "visitorpatterns5.CarPolicy:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.visitorpatterns5.HealthPolicy:1",
+      "creator_meth": "visitorpatterns5.HealthPolicy:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.HealthPolicy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.visitorpatterns5.CarPolicy:2",
+      "creator_meth": "visitorpatterns5.CarPolicy:2",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.RiskAssessmentVisitor:1",
+      "creator_meth": "RiskAssessmentVisitor:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.getPremium:1",
+      "creator_meth": "getPremium:1",
+      "instance_obj": "V",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:1",
+        "instance_raw": "10000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "u.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:1",
+        "instance_raw": "100"
+      }
+    },
+    {
+      "creator_obj": "v.getPremium:1",
+      "creator_meth": "getPremium:1",
+      "instance_obj": "W",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.HealthPolicy:1",
+        "instance_raw": "15000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:1",
+      "creator_meth": "visit:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "instance_raw": "187"
+      }
+    },
+    {
+      "creator_obj": "v.accept:1",
+      "creator_meth": "accept:1",
+      "instance_obj": "X",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.HealthPolicy:1",
+        "instance_raw": "187"
+      }
+    },
+    {
+      "creator_obj": "w.getPremium:2",
+      "creator_meth": "getPremium:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:2",
+        "instance_raw": "8000"
+      }
+    },
+    {
+      "creator_obj": "x.visit:2",
+      "creator_meth": "visit:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.RiskAssessmentVisitor:1",
+        "instance_raw": "80"
+      }
+    },
+    {
+      "creator_obj": "w.accept:2",
+      "creator_meth": "accept:2",
+      "instance_obj": "Z",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.CarPolicy:2",
+        "instance_raw": "80"
+      }
+    },
+    {
+      "creator_obj": "F.totalRisk:1",
+      "creator_meth": "totalRisk:1",
+      "instance_obj": "Y",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.VisitorDemo5",
+        "instance_raw": "367"
+      }
+    },
+    {
+      "creator_obj": "F.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "B",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "visitorpatterns5.VisitorDemo5",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "C",
+      "right": "D",
+      "reason": "share_interface:ItemElement"
+    }
+  ],
+  "_source_file": "output\\visitorpatterns\\Visitor_05\\relations.json"
+}

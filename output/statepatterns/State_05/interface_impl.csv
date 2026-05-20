@@ -1,0 +1,4 @@
+interface,implementation
+VendingState,statepatterns5.NoCoinState
+VendingState,statepatterns5.HasCoinState
+VendingState,statepatterns5.DispensingState

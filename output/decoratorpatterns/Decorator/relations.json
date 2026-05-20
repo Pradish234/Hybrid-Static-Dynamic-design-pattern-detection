@@ -1,0 +1,49 @@
+{
+  "parent_child": [
+    {"parent": "NotifierDecorator", "child": "decoratorpatterns.EmailNotifierDecorator"},
+    {"parent": "NotifierDecorator", "child": "decoratorpatterns.SmsNotifierDecorator"}
+  ],
+  "interface_implementation": [
+    {"interface": "INotifier", "implementation": "decoratorpatterns.BasicNotifier"},
+    {"interface": "INotifier", "implementation": "decoratorpatterns.NotifierDecorator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "decoratorpatterns.DecoratorDemo", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "decoratorpatterns.DecoratorDemo", "callee_meth": "main:1"},
+    {"caller_obj": "decoratorpatterns.DecoratorDemo", "caller_meth": "main:1", "callee_obj": "decoratorpatterns.BasicNotifier:1", "callee_meth": "BasicNotifier:1"},
+    {"caller_obj": "decoratorpatterns.DecoratorDemo", "caller_meth": "main:1", "callee_obj": "decoratorpatterns.EmailNotifierDecorator:1", "callee_meth": "decoratorpatterns.EmailNotifierDecorator:1"},
+    {"caller_obj": "decoratorpatterns.EmailNotifierDecorator:1", "caller_meth": "decoratorpatterns.EmailNotifierDecorator:1", "callee_obj": "decoratorpatterns.NotifierDecorator:1", "callee_meth": "decoratorpatterns.NotifierDecorator:1"},
+    {"caller_obj": "decoratorpatterns.DecoratorDemo", "caller_meth": "main:1", "callee_obj": "decoratorpatterns.SmsNotifierDecorator:1", "callee_meth": "decoratorpatterns.SmsNotifierDecorator:1"},
+    {"caller_obj": "decoratorpatterns.SmsNotifierDecorator:1", "caller_meth": "decoratorpatterns.SmsNotifierDecorator:1", "callee_obj": "decoratorpatterns.NotifierDecorator:2", "callee_meth": "decoratorpatterns.NotifierDecorator:2"},
+    {"caller_obj": "decoratorpatterns.DecoratorDemo", "caller_meth": "main:1", "callee_obj": "decoratorpatterns.SmsNotifierDecorator:1", "callee_meth": "send:1"},
+    {"caller_obj": "decoratorpatterns.SmsNotifierDecorator:1", "caller_meth": "send:1", "callee_obj": "decoratorpatterns.NotifierDecorator:2", "callee_meth": "send:1"},
+    {"caller_obj": "decoratorpatterns.NotifierDecorator:2", "caller_meth": "send:1", "callee_obj": "decoratorpatterns.EmailNotifierDecorator:1", "callee_meth": "send:1"},
+    {"caller_obj": "decoratorpatterns.EmailNotifierDecorator:1", "caller_meth": "send:1", "callee_obj": "decoratorpatterns.NotifierDecorator:1", "callee_meth": "send:2"},
+    {"caller_obj": "decoratorpatterns.NotifierDecorator:1", "caller_meth": "send:2", "callee_obj": "decoratorpatterns.BasicNotifier:1", "callee_meth": "send:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "decoratorpatterns.NotifierDecorator:1", "contained_obj": "decoratorpatterns.BasicNotifier:1"},
+    {"container_obj": "decoratorpatterns.NotifierDecorator:2", "contained_obj": "decoratorpatterns.EmailNotifierDecorator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "decoratorpatterns.BasicNotifier:1", "creator_meth": "BasicNotifier:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.NotifierDecorator:1", "creator_meth": "decoratorpatterns.NotifierDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.EmailNotifierDecorator:1", "creator_meth": "decoratorpatterns.EmailNotifierDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.NotifierDecorator:2", "creator_meth": "decoratorpatterns.NotifierDecorator:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.SmsNotifierDecorator:1", "creator_meth": "decoratorpatterns.SmsNotifierDecorator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.BasicNotifier:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.NotifierDecorator:1", "creator_meth": "send:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.EmailNotifierDecorator:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.NotifierDecorator:2", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.SmsNotifierDecorator:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "decoratorpatterns.DecoratorDemo", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "decoratorpatterns.BasicNotifier", "right": "decoratorpatterns.NotifierDecorator", "reason": "share_interface:INotifier"},
+    {"left": "decoratorpatterns.EmailNotifierDecorator", "right": "decoratorpatterns.SmsNotifierDecorator", "reason": "share_super:NotifierDecorator"}
+  ]
+}

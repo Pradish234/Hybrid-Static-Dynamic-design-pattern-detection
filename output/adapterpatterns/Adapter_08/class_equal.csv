@@ -1,0 +1,2 @@
+left,right,reason
+adapterpatterns8.JpegViewer,adapterpatterns8.PngViewerAdapter,share_interface:ImageViewer

@@ -1,0 +1,4 @@
+container_obj,contained_obj
+flyweightpatterns4.GlyphFactory:1,java.util.HashMap (id=27)
+flyweightpatterns4.CharacterGlyph:1,A
+flyweightpatterns4.CharacterGlyph:2,B

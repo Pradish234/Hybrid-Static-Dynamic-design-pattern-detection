@@ -1,0 +1,30 @@
+{
+  "classes": {
+    "12000.0": "U",
+    "300.0": "V",
+    "3200.0": "W",
+    "<void>": "X",
+    "PurchaseApprover": "Y",
+    "chainpatterns5.CEO": "Z",
+    "chainpatterns5.ChainDemo5": "A",
+    "chainpatterns5.DepartmentHead": "B",
+    "chainpatterns5.PurchaseApprover": "C",
+    "chainpatterns5.PurchaseRequest": "D",
+    "chainpatterns5.Supervisor": "E",
+    "false": "F",
+    "true": "G"
+  },
+  "interfaces": {},
+  "objects": {
+    "chainpatterns5.Supervisor:1": "u",
+    "chainpatterns5.PurchaseApprover:1": "v",
+    "chainpatterns5.DepartmentHead:1": "w",
+    "chainpatterns5.PurchaseApprover:2": "x",
+    "chainpatterns5.CEO:1": "y",
+    "chainpatterns5.PurchaseApprover:3": "z",
+    "chainpatterns5.PurchaseRequest:1": "a",
+    "chainpatterns5.PurchaseRequest:2": "b",
+    "chainpatterns5.PurchaseRequest:3": "c"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

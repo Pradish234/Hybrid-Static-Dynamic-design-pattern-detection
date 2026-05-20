@@ -1,0 +1,346 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧B",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "Z"
+    },
+    {
+      "interface": "∧A",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "Y",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "Y.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "observerpatterns7.ObserverDemo7"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.ConcreteSubject:1",
+      "callee_meth": "ConcreteSubject:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.SirenObserver:1",
+      "callee_meth": "SirenObserver:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.SirenObserver:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.LightObserver:1",
+      "callee_meth": "LightObserver:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.LightObserver:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerObserver:1",
+      "callee_meth": "registerObserver:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.registerObserver:2",
+      "callee_meth": "registerObserver:2",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.notifyObservers:1",
+      "callee_meth": "notifyObservers:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "u.notifyObservers:1",
+      "caller_meth": "notifyObservers:1",
+      "callee_obj": "v.update:1",
+      "callee_meth": "update:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ConcreteSubject:1",
+        "callee_obj_raw": "observerpatterns7.SirenObserver:1"
+      }
+    },
+    {
+      "caller_obj": "u.notifyObservers:1",
+      "caller_meth": "notifyObservers:1",
+      "callee_obj": "w.update:1",
+      "callee_meth": "update:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ConcreteSubject:1",
+        "callee_obj_raw": "observerpatterns7.LightObserver:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.notifyObservers:2",
+      "callee_meth": "notifyObservers:2",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "u.notifyObservers:2",
+      "caller_meth": "notifyObservers:2",
+      "callee_obj": "v.update:2",
+      "callee_meth": "update:2",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ConcreteSubject:1",
+        "callee_obj_raw": "observerpatterns7.SirenObserver:1"
+      }
+    },
+    {
+      "caller_obj": "u.notifyObservers:2",
+      "caller_meth": "notifyObservers:2",
+      "callee_obj": "w.update:2",
+      "callee_meth": "update:2",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ConcreteSubject:1",
+        "callee_obj_raw": "observerpatterns7.LightObserver:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.removeObserver:1",
+      "callee_meth": "removeObserver:1",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "Y.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.notifyObservers:3",
+      "callee_meth": "notifyObservers:3",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ObserverDemo7",
+        "callee_obj_raw": "observerpatterns7.ConcreteSubject:1"
+      }
+    },
+    {
+      "caller_obj": "u.notifyObservers:3",
+      "caller_meth": "notifyObservers:3",
+      "callee_obj": "w.update:3",
+      "callee_meth": "update:3",
+      "_raw": {
+        "caller_obj_raw": "observerpatterns7.ConcreteSubject:1",
+        "callee_obj_raw": "observerpatterns7.LightObserver:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "observerpatterns7.ConcreteSubject:1",
+        "contained_raw": "java.util.ArrayList (id=33)"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.ConcreteSubject:1",
+      "creator_meth": "ConcreteSubject:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.SirenObserver:1",
+      "creator_meth": "SirenObserver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.SirenObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.LightObserver:1",
+      "creator_meth": "LightObserver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.LightObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerObserver:1",
+      "creator_meth": "registerObserver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.registerObserver:2",
+      "creator_meth": "registerObserver:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.update:1",
+      "creator_meth": "update:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.SirenObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.update:1",
+      "creator_meth": "update:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.LightObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.notifyObservers:1",
+      "creator_meth": "notifyObservers:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.update:2",
+      "creator_meth": "update:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.SirenObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.update:2",
+      "creator_meth": "update:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.LightObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.notifyObservers:2",
+      "creator_meth": "notifyObservers:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.removeObserver:1",
+      "creator_meth": "removeObserver:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.update:3",
+      "creator_meth": "update:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.LightObserver:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.notifyObservers:3",
+      "creator_meth": "notifyObservers:3",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ConcreteSubject:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "Y.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "observerpatterns7.ObserverDemo7",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "X",
+      "right": "Z",
+      "reason": "share_interface:IObserver"
+    }
+  ],
+  "_source_file": "output\\observerpatterns\\Observer_07\\relations.json"
+}

@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns5.Report:1,Report:1,<void>,1
+builderpatterns5.SimpleReportBuilder:1,SimpleReportBuilder:1,<void>,1
+builderpatterns5.ReportDirector:1,builderpatterns5.ReportDirector:1,<void>,1
+builderpatterns5.Report:1,setTitle:1,<void>,1
+builderpatterns5.SimpleReportBuilder:1,buildTitle:1,<void>,1
+builderpatterns5.Report:1,setBody:1,<void>,1
+builderpatterns5.SimpleReportBuilder:1,buildBody:1,<void>,1
+builderpatterns5.ReportDirector:1,createReport:1,<void>,1
+builderpatterns5.SimpleReportBuilder:1,getResult:1,builderpatterns5.Report:1,1
+builderpatterns5.Report:1,print:1,<void>,1
+builderpatterns5.BuilderDemo5,main:1,<void>,1

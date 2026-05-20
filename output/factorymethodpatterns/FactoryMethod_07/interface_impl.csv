@@ -1,0 +1,3 @@
+interface,implementation
+Button,factorymethodpatterns7.WindowsButton
+Button,factorymethodpatterns7.MacButton

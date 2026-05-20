@@ -1,0 +1,12 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,bridgepatterns3.ReportDemo,main:1
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.PlainTextFormatter:1,PlainTextFormatter:1
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.SalesReport:1,bridgepatterns3.SalesReport:1
+bridgepatterns3.SalesReport:1,bridgepatterns3.SalesReport:1,bridgepatterns3.Report:1,bridgepatterns3.Report:1
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.SalesReport:1,print:1
+bridgepatterns3.SalesReport:1,print:1,bridgepatterns3.PlainTextFormatter:1,format:1
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.HtmlFormatter:1,HtmlFormatter:1
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.SalesReport:2,bridgepatterns3.SalesReport:2
+bridgepatterns3.SalesReport:2,bridgepatterns3.SalesReport:2,bridgepatterns3.Report:2,bridgepatterns3.Report:2
+bridgepatterns3.ReportDemo,main:1,bridgepatterns3.SalesReport:2,print:2
+bridgepatterns3.SalesReport:2,print:2,bridgepatterns3.HtmlFormatter:1,format:1

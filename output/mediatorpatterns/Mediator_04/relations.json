@@ -1,0 +1,65 @@
+{
+  "parent_child": [
+    {"parent": "User", "child": "mediatorpatterns4.TeacherUser"},
+    {"parent": "User", "child": "mediatorpatterns4.StudentUser"}
+  ],
+  "interface_implementation": [
+    {"interface": "ChatMediator", "implementation": "mediatorpatterns4.ClassroomMediator"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "mediatorpatterns4.MediatorDemo4", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "mediatorpatterns4.MediatorDemo4", "callee_meth": "main:1"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "ClassroomMediator:1"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.TeacherUser:1", "callee_meth": "mediatorpatterns4.TeacherUser:1"},
+    {"caller_obj": "mediatorpatterns4.TeacherUser:1", "caller_meth": "mediatorpatterns4.TeacherUser:1", "callee_obj": "mediatorpatterns4.User:1", "callee_meth": "mediatorpatterns4.User:1"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.StudentUser:1", "callee_meth": "mediatorpatterns4.StudentUser:1"},
+    {"caller_obj": "mediatorpatterns4.StudentUser:1", "caller_meth": "mediatorpatterns4.StudentUser:1", "callee_obj": "mediatorpatterns4.User:2", "callee_meth": "mediatorpatterns4.User:2"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.StudentUser:2", "callee_meth": "mediatorpatterns4.StudentUser:2"},
+    {"caller_obj": "mediatorpatterns4.StudentUser:2", "caller_meth": "mediatorpatterns4.StudentUser:2", "callee_obj": "mediatorpatterns4.User:3", "callee_meth": "mediatorpatterns4.User:3"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "registerUser:1"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "registerUser:2"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "registerUser:3"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.TeacherUser:1", "callee_meth": "send:1"},
+    {"caller_obj": "mediatorpatterns4.TeacherUser:1", "caller_meth": "send:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "sendMessage:1"},
+    {"caller_obj": "mediatorpatterns4.ClassroomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns4.StudentUser:1", "callee_meth": "receive:1"},
+    {"caller_obj": "mediatorpatterns4.ClassroomMediator:1", "caller_meth": "sendMessage:1", "callee_obj": "mediatorpatterns4.StudentUser:2", "callee_meth": "receive:2"},
+    {"caller_obj": "mediatorpatterns4.MediatorDemo4", "caller_meth": "main:1", "callee_obj": "mediatorpatterns4.StudentUser:1", "callee_meth": "send:1"},
+    {"caller_obj": "mediatorpatterns4.StudentUser:1", "caller_meth": "send:1", "callee_obj": "mediatorpatterns4.ClassroomMediator:1", "callee_meth": "sendMessage:2"},
+    {"caller_obj": "mediatorpatterns4.ClassroomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns4.TeacherUser:1", "callee_meth": "receive:1"},
+    {"caller_obj": "mediatorpatterns4.ClassroomMediator:1", "caller_meth": "sendMessage:2", "callee_obj": "mediatorpatterns4.StudentUser:2", "callee_meth": "receive:3"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "mediatorpatterns4.ClassroomMediator:1", "contained_obj": "java.util.ArrayList (id=32)"},
+    {"container_obj": "mediatorpatterns4.User:1", "contained_obj": "mediatorpatterns4.ClassroomMediator:1"},
+    {"container_obj": "mediatorpatterns4.User:2", "contained_obj": "mediatorpatterns4.ClassroomMediator:1"},
+    {"container_obj": "mediatorpatterns4.User:3", "contained_obj": "mediatorpatterns4.ClassroomMediator:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "ClassroomMediator:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.User:1", "creator_meth": "mediatorpatterns4.User:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.TeacherUser:1", "creator_meth": "mediatorpatterns4.TeacherUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.User:2", "creator_meth": "mediatorpatterns4.User:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:1", "creator_meth": "mediatorpatterns4.StudentUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.User:3", "creator_meth": "mediatorpatterns4.User:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:2", "creator_meth": "mediatorpatterns4.StudentUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "registerUser:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "registerUser:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "registerUser:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:1", "creator_meth": "receive:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:2", "creator_meth": "receive:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "sendMessage:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.TeacherUser:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.TeacherUser:1", "creator_meth": "receive:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:2", "creator_meth": "receive:3", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.ClassroomMediator:1", "creator_meth": "sendMessage:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.StudentUser:1", "creator_meth": "send:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "mediatorpatterns4.MediatorDemo4", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "mediatorpatterns4.StudentUser", "right": "mediatorpatterns4.TeacherUser", "reason": "share_super:User"}
+  ]
+}

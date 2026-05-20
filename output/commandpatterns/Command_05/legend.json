@@ -1,0 +1,26 @@
+{
+  "classes": {
+    "0": "U",
+    "100": "V",
+    "120": "W",
+    "40": "X",
+    "60": "Y",
+    "<void>": "Z",
+    "commandpatterns5.BankAccount": "A",
+    "commandpatterns5.CommandDemo5": "B",
+    "commandpatterns5.DepositCommand": "C",
+    "commandpatterns5.TransactionInvoker": "D",
+    "commandpatterns5.WithdrawCommand": "E"
+  },
+  "interfaces": {
+    "Command": "∧F"
+  },
+  "objects": {
+    "commandpatterns5.BankAccount:1": "u",
+    "commandpatterns5.TransactionInvoker:1": "v",
+    "commandpatterns5.DepositCommand:1": "w",
+    "commandpatterns5.WithdrawCommand:1": "x",
+    "commandpatterns5.DepositCommand:2": "y"
+  },
+  "notes": "class symbols are uppercase (U,V,...). interface symbols prefixed with ∧. object symbols lowercase (u,v,...)."
+}

@@ -1,0 +1,8 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+singletonpatterns6.ServiceRegistry:1,singletonpatterns6.ServiceRegistry:1,<void>,1
+singletonpatterns6.ServiceRegistry,<clinit>:1,<void>,1
+singletonpatterns6.ServiceRegistry,getInstance:1,singletonpatterns6.ServiceRegistry:1,1
+singletonpatterns6.ServiceRegistry:1,register:1,<void>,1
+singletonpatterns6.ServiceRegistry,getInstance:2,singletonpatterns6.ServiceRegistry:1,1
+singletonpatterns6.ServiceRegistry:1,printService:1,<void>,1
+singletonpatterns6.SingletonDemo6,main:1,<void>,1

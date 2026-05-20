@@ -1,0 +1,40 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "TempExpr", "implementation": "interpreterpatterns9.CelsiusVar"},
+    {"interface": "TempExpr", "implementation": "interpreterpatterns9.CelsiusConstant"},
+    {"interface": "TempCond", "implementation": "interpreterpatterns9.GreaterThanCond"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "interpreterpatterns9.InterpreterDemo9", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "interpreterpatterns9.InterpreterDemo9", "callee_meth": "main:1"},
+    {"caller_obj": "interpreterpatterns9.InterpreterDemo9", "caller_meth": "main:1", "callee_obj": "interpreterpatterns9.CelsiusVar:1", "callee_meth": "interpreterpatterns9.CelsiusVar:1"},
+    {"caller_obj": "interpreterpatterns9.InterpreterDemo9", "caller_meth": "main:1", "callee_obj": "interpreterpatterns9.CelsiusConstant:1", "callee_meth": "interpreterpatterns9.CelsiusConstant:1"},
+    {"caller_obj": "interpreterpatterns9.InterpreterDemo9", "caller_meth": "main:1", "callee_obj": "interpreterpatterns9.GreaterThanCond:1", "callee_meth": "interpreterpatterns9.GreaterThanCond:1"},
+    {"caller_obj": "interpreterpatterns9.InterpreterDemo9", "caller_meth": "main:1", "callee_obj": "interpreterpatterns9.GreaterThanCond:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns9.GreaterThanCond:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns9.CelsiusVar:1", "callee_meth": "interpret:1"},
+    {"caller_obj": "interpreterpatterns9.GreaterThanCond:1", "caller_meth": "interpret:1", "callee_obj": "interpreterpatterns9.CelsiusConstant:1", "callee_meth": "interpret:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "interpreterpatterns9.CelsiusConstant:1", "contained_obj": "30.0"},
+    {"container_obj": "interpreterpatterns9.GreaterThanCond:1", "contained_obj": "interpreterpatterns9.CelsiusVar:1"},
+    {"container_obj": "interpreterpatterns9.GreaterThanCond:1", "contained_obj": "interpreterpatterns9.CelsiusConstant:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "interpreterpatterns9.CelsiusVar:1", "creator_meth": "interpreterpatterns9.CelsiusVar:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.CelsiusConstant:1", "creator_meth": "interpreterpatterns9.CelsiusConstant:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.GreaterThanCond:1", "creator_meth": "interpreterpatterns9.GreaterThanCond:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.CelsiusVar:1", "creator_meth": "interpret:1", "instance_obj": "32.0", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.CelsiusConstant:1", "creator_meth": "interpret:1", "instance_obj": "30.0", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.GreaterThanCond:1", "creator_meth": "interpret:1", "instance_obj": "true", "returned_flag": "1"},
+    {"creator_obj": "interpreterpatterns9.InterpreterDemo9", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "interpreterpatterns9.CelsiusConstant", "right": "interpreterpatterns9.CelsiusVar", "reason": "share_interface:TempExpr"}
+  ]
+}

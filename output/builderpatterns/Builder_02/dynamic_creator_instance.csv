@@ -1,0 +1,12 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns2.House:1,House:1,<void>,1
+builderpatterns2.WoodenHouseBuilder:1,WoodenHouseBuilder:1,<void>,1
+builderpatterns2.ConstructionEngineer:1,builderpatterns2.ConstructionEngineer:1,<void>,1
+builderpatterns2.House:1,setWalls:1,<void>,1
+builderpatterns2.WoodenHouseBuilder:1,buildWalls:1,<void>,1
+builderpatterns2.House:1,setRoof:1,<void>,1
+builderpatterns2.WoodenHouseBuilder:1,buildRoof:1,<void>,1
+builderpatterns2.ConstructionEngineer:1,constructHouse:1,<void>,1
+builderpatterns2.WoodenHouseBuilder:1,getResult:1,builderpatterns2.House:1,1
+builderpatterns2.House:1,describe:1,<void>,1
+builderpatterns2.BuilderDemo2,main:1,<void>,1

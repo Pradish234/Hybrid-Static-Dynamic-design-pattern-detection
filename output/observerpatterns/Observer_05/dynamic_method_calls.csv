@@ -1,0 +1,16 @@
+caller_obj,caller_meth,callee_obj,callee_meth
+SYSTEM,,observerpatterns5.ObserverDemo5,main:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,ConcreteSubject:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.DesktopClientObserver:1,DesktopClientObserver:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.TabletClientObserver:1,TabletClientObserver:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,registerObserver:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,registerObserver:2
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,notifyObservers:1
+observerpatterns5.ConcreteSubject:1,notifyObservers:1,observerpatterns5.DesktopClientObserver:1,update:1
+observerpatterns5.ConcreteSubject:1,notifyObservers:1,observerpatterns5.TabletClientObserver:1,update:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,notifyObservers:2
+observerpatterns5.ConcreteSubject:1,notifyObservers:2,observerpatterns5.DesktopClientObserver:1,update:2
+observerpatterns5.ConcreteSubject:1,notifyObservers:2,observerpatterns5.TabletClientObserver:1,update:2
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,removeObserver:1
+observerpatterns5.ObserverDemo5,main:1,observerpatterns5.ConcreteSubject:1,notifyObservers:3
+observerpatterns5.ConcreteSubject:1,notifyObservers:3,observerpatterns5.DesktopClientObserver:1,update:3

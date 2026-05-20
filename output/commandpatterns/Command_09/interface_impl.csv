@@ -1,0 +1,3 @@
+interface,implementation
+Command,commandpatterns9.EmailCommand
+Command,commandpatterns9.SmsCommand

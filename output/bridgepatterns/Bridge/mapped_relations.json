@@ -1,0 +1,764 @@
+{
+  "parent_child": [
+    {
+      "parent": "B",
+      "child": "C"
+    },
+    {
+      "parent": "B",
+      "child": "D"
+    }
+  ],
+  "interface_implementation": [
+    {
+      "interface": "∧K",
+      "implementation": "F"
+    },
+    {
+      "interface": "∧K",
+      "implementation": "H"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "E",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "E.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "bridgepatterns.BridgeDemo"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.Tv:1",
+      "callee_meth": "Tv:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "v.Radio:1",
+      "callee_meth": "Radio:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.bridgepatterns.BasicRemote:1",
+      "callee_meth": "bridgepatterns.BasicRemote:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.BasicRemote:1"
+      }
+    },
+    {
+      "caller_obj": "w.bridgepatterns.BasicRemote:1",
+      "caller_meth": "bridgepatterns.BasicRemote:1",
+      "callee_obj": "x.bridgepatterns.Remote:1",
+      "callee_meth": "bridgepatterns.Remote:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BasicRemote:1",
+        "callee_obj_raw": "bridgepatterns.Remote:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.bridgepatterns.AdvancedRemote:1",
+      "callee_meth": "bridgepatterns.AdvancedRemote:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.AdvancedRemote:1"
+      }
+    },
+    {
+      "caller_obj": "y.bridgepatterns.AdvancedRemote:1",
+      "caller_meth": "bridgepatterns.AdvancedRemote:1",
+      "callee_obj": "z.bridgepatterns.Remote:2",
+      "callee_meth": "bridgepatterns.Remote:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.AdvancedRemote:1",
+        "callee_obj_raw": "bridgepatterns.Remote:2"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.togglePower:1",
+      "callee_meth": "togglePower:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Remote:1"
+      }
+    },
+    {
+      "caller_obj": "x.togglePower:1",
+      "caller_meth": "togglePower:1",
+      "callee_obj": "u.isOn:1",
+      "callee_meth": "isOn:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "x.togglePower:1",
+      "caller_meth": "togglePower:1",
+      "callee_obj": "u.turnOn:1",
+      "callee_meth": "turnOn:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.volumeUp:1",
+      "callee_meth": "volumeUp:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.BasicRemote:1"
+      }
+    },
+    {
+      "caller_obj": "w.volumeUp:1",
+      "caller_meth": "volumeUp:1",
+      "callee_obj": "u.setVolume:1",
+      "callee_meth": "setVolume:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BasicRemote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.volumeDown:1",
+      "callee_meth": "volumeDown:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.BasicRemote:1"
+      }
+    },
+    {
+      "caller_obj": "w.volumeDown:1",
+      "caller_meth": "volumeDown:1",
+      "callee_obj": "u.setVolume:2",
+      "callee_meth": "setVolume:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BasicRemote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "x.togglePower:2",
+      "callee_meth": "togglePower:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Remote:1"
+      }
+    },
+    {
+      "caller_obj": "x.togglePower:2",
+      "caller_meth": "togglePower:2",
+      "callee_obj": "u.isOn:2",
+      "callee_meth": "isOn:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "x.togglePower:2",
+      "caller_meth": "togglePower:2",
+      "callee_obj": "u.turnOff:1",
+      "callee_meth": "turnOff:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:1",
+        "callee_obj_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.togglePower:3",
+      "callee_meth": "togglePower:3",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Remote:2"
+      }
+    },
+    {
+      "caller_obj": "z.togglePower:3",
+      "caller_meth": "togglePower:3",
+      "callee_obj": "v.isOn:1",
+      "callee_meth": "isOn:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:2",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "z.togglePower:3",
+      "caller_meth": "togglePower:3",
+      "callee_obj": "v.turnOn:1",
+      "callee_meth": "turnOn:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:2",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.volumeUp:1",
+      "callee_meth": "volumeUp:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.AdvancedRemote:1"
+      }
+    },
+    {
+      "caller_obj": "y.volumeUp:1",
+      "caller_meth": "volumeUp:1",
+      "callee_obj": "v.setVolume:1",
+      "callee_meth": "setVolume:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.AdvancedRemote:1",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.volumeDown:1",
+      "callee_meth": "volumeDown:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.AdvancedRemote:1"
+      }
+    },
+    {
+      "caller_obj": "y.volumeDown:1",
+      "caller_meth": "volumeDown:1",
+      "callee_obj": "v.setVolume:2",
+      "callee_meth": "setVolume:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.AdvancedRemote:1",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "y.mute:1",
+      "callee_meth": "mute:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.AdvancedRemote:1"
+      }
+    },
+    {
+      "caller_obj": "y.mute:1",
+      "caller_meth": "mute:1",
+      "callee_obj": "v.setVolume:3",
+      "callee_meth": "setVolume:3",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.AdvancedRemote:1",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "E.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "z.togglePower:4",
+      "callee_meth": "togglePower:4",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.BridgeDemo",
+        "callee_obj_raw": "bridgepatterns.Remote:2"
+      }
+    },
+    {
+      "caller_obj": "z.togglePower:4",
+      "caller_meth": "togglePower:4",
+      "callee_obj": "v.isOn:2",
+      "callee_meth": "isOn:2",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:2",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "caller_obj": "z.togglePower:4",
+      "caller_meth": "togglePower:4",
+      "callee_obj": "v.turnOff:1",
+      "callee_meth": "turnOff:1",
+      "_raw": {
+        "caller_obj_raw": "bridgepatterns.Remote:2",
+        "callee_obj_raw": "bridgepatterns.Radio:1"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "I",
+      "_raw": {
+        "container_raw": "bridgepatterns.Tv:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "bridgepatterns.Tv:1",
+        "contained_raw": "10"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "I",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "false"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Z",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "5"
+      }
+    },
+    {
+      "container_obj": "x",
+      "contained_obj": "u",
+      "_raw": {
+        "container_raw": "bridgepatterns.Remote:1",
+        "contained_raw": "bridgepatterns.Tv:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "V",
+      "_raw": {
+        "container_raw": "bridgepatterns.BasicRemote:1",
+        "contained_raw": "10"
+      }
+    },
+    {
+      "container_obj": "z",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "bridgepatterns.Remote:2",
+        "contained_raw": "bridgepatterns.Radio:1"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "bridgepatterns.AdvancedRemote:1",
+        "contained_raw": "15"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "J",
+      "_raw": {
+        "container_raw": "bridgepatterns.Tv:1",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "bridgepatterns.BasicRemote:1",
+        "contained_raw": "11"
+      }
+    },
+    {
+      "container_obj": "u",
+      "contained_obj": "W",
+      "_raw": {
+        "container_raw": "bridgepatterns.Tv:1",
+        "contained_raw": "11"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "J",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "true"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "bridgepatterns.AdvancedRemote:1",
+        "contained_raw": "20"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "Y",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "20"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "X",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "15"
+      }
+    },
+    {
+      "container_obj": "y",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "bridgepatterns.AdvancedRemote:1",
+        "contained_raw": "0"
+      }
+    },
+    {
+      "container_obj": "v",
+      "contained_obj": "U",
+      "_raw": {
+        "container_raw": "bridgepatterns.Radio:1",
+        "contained_raw": "0"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "u.Tv:1",
+      "creator_meth": "Tv:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.Radio:1",
+      "creator_meth": "Radio:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.bridgepatterns.Remote:1",
+      "creator_meth": "bridgepatterns.Remote:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.bridgepatterns.BasicRemote:1",
+      "creator_meth": "bridgepatterns.BasicRemote:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.BasicRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.bridgepatterns.Remote:2",
+      "creator_meth": "bridgepatterns.Remote:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.bridgepatterns.AdvancedRemote:1",
+      "creator_meth": "bridgepatterns.AdvancedRemote:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.AdvancedRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.isOn:1",
+      "creator_meth": "isOn:1",
+      "instance_obj": "I",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "u.turnOn:1",
+      "creator_meth": "turnOn:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.togglePower:1",
+      "creator_meth": "togglePower:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setVolume:1",
+      "creator_meth": "setVolume:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.volumeUp:1",
+      "creator_meth": "volumeUp:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.BasicRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.setVolume:2",
+      "creator_meth": "setVolume:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.volumeDown:1",
+      "creator_meth": "volumeDown:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.BasicRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.isOn:2",
+      "creator_meth": "isOn:2",
+      "instance_obj": "J",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "u.turnOff:1",
+      "creator_meth": "turnOff:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Tv:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.togglePower:2",
+      "creator_meth": "togglePower:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.isOn:1",
+      "creator_meth": "isOn:1",
+      "instance_obj": "I",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "false"
+      }
+    },
+    {
+      "creator_obj": "v.turnOn:1",
+      "creator_meth": "turnOn:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.togglePower:3",
+      "creator_meth": "togglePower:3",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setVolume:1",
+      "creator_meth": "setVolume:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.volumeUp:1",
+      "creator_meth": "volumeUp:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.AdvancedRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setVolume:2",
+      "creator_meth": "setVolume:2",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.volumeDown:1",
+      "creator_meth": "volumeDown:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.AdvancedRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.setVolume:3",
+      "creator_meth": "setVolume:3",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "y.mute:1",
+      "creator_meth": "mute:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.AdvancedRemote:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "v.isOn:2",
+      "creator_meth": "isOn:2",
+      "instance_obj": "J",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "true"
+      }
+    },
+    {
+      "creator_obj": "v.turnOff:1",
+      "creator_meth": "turnOff:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Radio:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "z.togglePower:4",
+      "creator_meth": "togglePower:4",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.Remote:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "E.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "A",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "bridgepatterns.BridgeDemo",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "F",
+      "right": "H",
+      "reason": "share_interface:Device"
+    },
+    {
+      "left": "C",
+      "right": "D",
+      "reason": "share_super:Remote"
+    }
+  ],
+  "_source_file": "output\\bridgepatterns\\Bridge\\relations.json"
+}

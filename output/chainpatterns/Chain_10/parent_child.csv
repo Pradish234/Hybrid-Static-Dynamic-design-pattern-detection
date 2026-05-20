@@ -1,0 +1,4 @@
+parent,child
+HelpDeskHandler,chainpatterns10.ITHandler
+HelpDeskHandler,chainpatterns10.HRHandler
+HelpDeskHandler,chainpatterns10.FacilitiesHandler

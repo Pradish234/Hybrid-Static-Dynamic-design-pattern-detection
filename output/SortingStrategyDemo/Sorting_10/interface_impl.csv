@@ -1,0 +1,3 @@
+interface,implementation
+TaxStrategy,SortingStrategyDemo10.NormalTaxStrategy
+TaxStrategy,SortingStrategyDemo10.ReducedTaxStrategy

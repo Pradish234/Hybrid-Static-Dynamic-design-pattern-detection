@@ -1,0 +1,4 @@
+container_obj,contained_obj
+statepatterns9.DoorContext:1,statepatterns9.ClosedState:1
+statepatterns9.DoorContext:1,statepatterns9.OpenState:1
+statepatterns9.DoorContext:1,statepatterns9.ClosedState:2

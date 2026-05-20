@@ -1,0 +1,2 @@
+left,right,reason
+proxypatterns9.CalculatorProxy,proxypatterns9.RealCalculator,share_interface:Calculator

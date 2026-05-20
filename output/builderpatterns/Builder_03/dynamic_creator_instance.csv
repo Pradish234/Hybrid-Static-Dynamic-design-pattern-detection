@@ -1,0 +1,14 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+builderpatterns3.Computer:1,Computer:1,<void>,1
+builderpatterns3.GamingComputerBuilder:1,GamingComputerBuilder:1,<void>,1
+builderpatterns3.ComputerDirector:1,builderpatterns3.ComputerDirector:1,<void>,1
+builderpatterns3.Computer:1,setCpu:1,<void>,1
+builderpatterns3.GamingComputerBuilder:1,buildCpu:1,<void>,1
+builderpatterns3.Computer:1,setRam:1,<void>,1
+builderpatterns3.GamingComputerBuilder:1,buildRam:1,<void>,1
+builderpatterns3.Computer:1,setStorage:1,<void>,1
+builderpatterns3.GamingComputerBuilder:1,buildStorage:1,<void>,1
+builderpatterns3.ComputerDirector:1,assembleComputer:1,<void>,1
+builderpatterns3.GamingComputerBuilder:1,getResult:1,builderpatterns3.Computer:1,1
+builderpatterns3.Computer:1,printConfig:1,<void>,1
+builderpatterns3.BuilderDemo3,main:1,<void>,1

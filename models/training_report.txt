@@ -1,0 +1,63 @@
+Training report
+scikit-learn version: 1.7.2
+Best model: RandomForest
+CV accuracy (best): 0.937007874015748
+
+--- RandomForest ---
+CV accuracy: 0.937007874015748
+classification_report:
+                         precision    recall  f1-score   support
+
+    SortingStrategyDemo     1.0000    0.9091    0.9524        11
+abstractfactorypatterns     1.0000    1.0000    1.0000        11
+        adapterpatterns     1.0000    0.9091    0.9524        11
+         bridgepatterns     0.9091    0.9091    0.9091        11
+        builderpatterns     0.8333    0.9091    0.8696        11
+          chainpatterns     0.9167    1.0000    0.9565        11
+        commandpatterns     0.8333    0.9091    0.8696        11
+      compositepatterns     0.9091    0.9091    0.9091        11
+      decoratorpatterns     1.0000    1.0000    1.0000        11
+         facadepatterns     1.0000    1.0000    1.0000        11
+  factorymethodpatterns     1.0000    0.9091    0.9524        11
+      flyweightpatterns     1.0000    0.9091    0.9524        11
+    interpreterpatterns     0.8000    0.7273    0.7619        11
+       iteratorpatterns     1.0000    1.0000    1.0000        11
+       mediatorpatterns     0.9167    1.0000    0.9565        11
+        mementopatterns     0.8462    1.0000    0.9167        11
+       observerpatterns     1.0000    0.9091    0.9524        11
+      prototypepatterns     1.0000    1.0000    1.0000        11
+          proxypatterns     0.8000    0.7273    0.7619        11
+      singletonpatterns     1.0000    1.0000    1.0000        11
+          statepatterns     1.0000    1.0000    1.0000        11
+ templatemethodpatterns     1.0000    0.9167    0.9565        12
+        visitorpatterns     0.8462    1.0000    0.9167        11
+
+               accuracy                         0.9370       254
+              macro avg     0.9396    0.9371    0.9368       254
+           weighted avg     0.9398    0.9370    0.9369       254
+
+confusion_matrix:
+[[10  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1]
+ [ 0 11  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0 10  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1  0  0  0  0]
+ [ 0  0  0 10  0  0  0  0  0  0  0  0  0  0  1  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0 10  1  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0 11  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  1  0 10  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0 10  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1]
+ [ 0  0  0  0  0  0  0  0 11  0  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0 11  0  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  1  0  0  0  0  0  0 10  0  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  1  0  0  0 10  0  0  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  2  0  0  0  0  0  8  0  0  0  0  0  1  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1 10  0  0  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0  0  0  0]
+ [ 0  0  0  0  1  0  0  0  0  0  0  0  2  0  0  0  0  0  8  0  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 11  0  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  1  0  0  0  0  0 11  0]
+ [ 0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 11]]
+

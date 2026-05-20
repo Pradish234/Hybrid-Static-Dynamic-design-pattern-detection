@@ -1,0 +1,3 @@
+interface,implementation
+Character,decoratorpatterns10.BasicWarrior
+Character,decoratorpatterns10.CharacterDecorator

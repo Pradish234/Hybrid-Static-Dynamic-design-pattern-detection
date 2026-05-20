@@ -1,0 +1,3 @@
+interface,implementation
+Coffee,decoratorpatterns2.BasicCoffee
+Coffee,decoratorpatterns2.CoffeeDecorator

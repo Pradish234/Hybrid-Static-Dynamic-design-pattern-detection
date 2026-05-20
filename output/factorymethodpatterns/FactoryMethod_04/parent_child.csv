@@ -1,0 +1,3 @@
+parent,child
+DocumentCreator,factorymethodpatterns4.PdfCreator
+DocumentCreator,factorymethodpatterns4.WordCreator

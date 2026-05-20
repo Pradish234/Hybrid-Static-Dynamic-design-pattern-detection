@@ -1,0 +1,42 @@
+{
+  "parent_child": [
+  ],
+  "interface_implementation": [
+    {"interface": "SortStrategy", "implementation": "SortingStrategyDemo1.BubbleSortStrategy"},
+    {"interface": "SortStrategy", "implementation": "SortingStrategyDemo1.QuickSortStrategy"}
+  ],
+  "interface_extends": [
+  ],
+  "static_methods": [
+    {"class": "SortingStrategyDemo1.SortingStrategyDemo1", "method": "main"}
+  ],
+  "dynamic_method_calls": [
+    {"caller_obj": "SYSTEM", "caller_meth": "", "callee_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "callee_meth": "main:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.BubbleSortStrategy:1", "callee_meth": "BubbleSortStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.SortContext:1", "callee_meth": "SortingStrategyDemo1.SortContext:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.SortContext:1", "callee_meth": "executeSort:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortContext:1", "caller_meth": "executeSort:1", "callee_obj": "SortingStrategyDemo1.BubbleSortStrategy:1", "callee_meth": "sort:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.QuickSortStrategy:1", "callee_meth": "QuickSortStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.SortContext:1", "callee_meth": "setStrategy:1"},
+    {"caller_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "caller_meth": "main:1", "callee_obj": "SortingStrategyDemo1.SortContext:1", "callee_meth": "executeSort:2"},
+    {"caller_obj": "SortingStrategyDemo1.SortContext:1", "caller_meth": "executeSort:2", "callee_obj": "SortingStrategyDemo1.QuickSortStrategy:1", "callee_meth": "sort:1"}
+  ],
+  "dynamic_field_writes": [
+    {"container_obj": "SortingStrategyDemo1.SortContext:1", "contained_obj": "SortingStrategyDemo1.BubbleSortStrategy:1"},
+    {"container_obj": "SortingStrategyDemo1.SortContext:1", "contained_obj": "SortingStrategyDemo1.QuickSortStrategy:1"}
+  ],
+  "dynamic_creator_instance": [
+    {"creator_obj": "SortingStrategyDemo1.BubbleSortStrategy:1", "creator_meth": "BubbleSortStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.SortContext:1", "creator_meth": "SortingStrategyDemo1.SortContext:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.BubbleSortStrategy:1", "creator_meth": "sort:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.SortContext:1", "creator_meth": "executeSort:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.QuickSortStrategy:1", "creator_meth": "QuickSortStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.SortContext:1", "creator_meth": "setStrategy:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.QuickSortStrategy:1", "creator_meth": "sort:1", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.SortContext:1", "creator_meth": "executeSort:2", "instance_obj": "<void>", "returned_flag": "1"},
+    {"creator_obj": "SortingStrategyDemo1.SortingStrategyDemo1", "creator_meth": "main:1", "instance_obj": "<void>", "returned_flag": "1"}
+  ],
+  "class_equal": [
+    {"left": "SortingStrategyDemo1.BubbleSortStrategy", "right": "SortingStrategyDemo1.QuickSortStrategy", "reason": "share_interface:SortStrategy"}
+  ]
+}

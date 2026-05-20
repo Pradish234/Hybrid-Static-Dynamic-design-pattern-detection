@@ -1,0 +1,2 @@
+left,right,reason
+commandpatterns5.DepositCommand,commandpatterns5.WithdrawCommand,share_interface:Command

@@ -1,0 +1,3 @@
+interface,implementation
+DiscountStrategy,SortingStrategyDemo7.PercentageDiscountStrategy
+DiscountStrategy,SortingStrategyDemo7.FlatDiscountStrategy

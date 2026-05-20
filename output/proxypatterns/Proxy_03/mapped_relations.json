@@ -1,0 +1,210 @@
+{
+  "parent_child": [],
+  "interface_implementation": [
+    {
+      "interface": "∧Y",
+      "implementation": "W"
+    },
+    {
+      "interface": "∧Y",
+      "implementation": "X"
+    }
+  ],
+  "interface_extends": [],
+  "static_methods": [
+    {
+      "class": "V",
+      "method": "main"
+    }
+  ],
+  "dynamic_method_calls": [
+    {
+      "caller_obj": "SYSTEM",
+      "caller_meth": "",
+      "callee_obj": "V.main:1",
+      "callee_meth": "main:1",
+      "_raw": {
+        "caller_obj_raw": "SYSTEM",
+        "callee_obj_raw": "proxypatterns3.ProxyDemo3"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.proxypatterns3.SecureProxy:1",
+      "callee_meth": "proxypatterns3.SecureProxy:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.ProxyDemo3",
+        "callee_obj_raw": "proxypatterns3.SecureProxy:1"
+      }
+    },
+    {
+      "caller_obj": "u.proxypatterns3.SecureProxy:1",
+      "caller_meth": "proxypatterns3.SecureProxy:1",
+      "callee_obj": "v.RealService:1",
+      "callee_meth": "RealService:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.SecureProxy:1",
+        "callee_obj_raw": "proxypatterns3.RealService:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "u.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.ProxyDemo3",
+        "callee_obj_raw": "proxypatterns3.SecureProxy:1"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.proxypatterns3.SecureProxy:2",
+      "callee_meth": "proxypatterns3.SecureProxy:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.ProxyDemo3",
+        "callee_obj_raw": "proxypatterns3.SecureProxy:2"
+      }
+    },
+    {
+      "caller_obj": "w.proxypatterns3.SecureProxy:2",
+      "caller_meth": "proxypatterns3.SecureProxy:2",
+      "callee_obj": "x.RealService:2",
+      "callee_meth": "RealService:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.SecureProxy:2",
+        "callee_obj_raw": "proxypatterns3.RealService:2"
+      }
+    },
+    {
+      "caller_obj": "V.main:1",
+      "caller_meth": "main:1",
+      "callee_obj": "w.execute:2",
+      "callee_meth": "execute:2",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.ProxyDemo3",
+        "callee_obj_raw": "proxypatterns3.SecureProxy:2"
+      }
+    },
+    {
+      "caller_obj": "w.execute:2",
+      "caller_meth": "execute:2",
+      "callee_obj": "x.execute:1",
+      "callee_meth": "execute:1",
+      "_raw": {
+        "caller_obj_raw": "proxypatterns3.SecureProxy:2",
+        "callee_obj_raw": "proxypatterns3.RealService:2"
+      }
+    }
+  ],
+  "dynamic_field_writes": [
+    {
+      "container_obj": "u",
+      "contained_obj": "v",
+      "_raw": {
+        "container_raw": "proxypatterns3.SecureProxy:1",
+        "contained_raw": "proxypatterns3.RealService:1"
+      }
+    },
+    {
+      "container_obj": "w",
+      "contained_obj": "x",
+      "_raw": {
+        "container_raw": "proxypatterns3.SecureProxy:2",
+        "contained_raw": "proxypatterns3.RealService:2"
+      }
+    }
+  ],
+  "dynamic_creator_instance": [
+    {
+      "creator_obj": "v.RealService:1",
+      "creator_meth": "RealService:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.RealService:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.proxypatterns3.SecureProxy:1",
+      "creator_meth": "proxypatterns3.SecureProxy:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.SecureProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "u.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.SecureProxy:1",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.RealService:2",
+      "creator_meth": "RealService:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.RealService:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.proxypatterns3.SecureProxy:2",
+      "creator_meth": "proxypatterns3.SecureProxy:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.SecureProxy:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "x.execute:1",
+      "creator_meth": "execute:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.RealService:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "w.execute:2",
+      "creator_meth": "execute:2",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.SecureProxy:2",
+        "instance_raw": "<void>"
+      }
+    },
+    {
+      "creator_obj": "V.main:1",
+      "creator_meth": "main:1",
+      "instance_obj": "U",
+      "returned_flag": "1",
+      "_raw": {
+        "creator_raw": "proxypatterns3.ProxyDemo3",
+        "instance_raw": "<void>"
+      }
+    }
+  ],
+  "class_equal": [
+    {
+      "left": "W",
+      "right": "X",
+      "reason": "share_interface:Service"
+    }
+  ],
+  "_source_file": "output\\proxypatterns\\Proxy_03\\relations.json"
+}

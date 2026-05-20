@@ -1,0 +1,16 @@
+creator_obj,creator_meth,instance_obj,returned_flag
+observerpatterns10.ConcreteSubject:1,ConcreteSubject:1,<void>,1
+observerpatterns10.DeveloperObserver:1,DeveloperObserver:1,<void>,1
+observerpatterns10.TesterObserver:1,TesterObserver:1,<void>,1
+observerpatterns10.ConcreteSubject:1,registerObserver:1,<void>,1
+observerpatterns10.ConcreteSubject:1,registerObserver:2,<void>,1
+observerpatterns10.DeveloperObserver:1,update:1,<void>,1
+observerpatterns10.TesterObserver:1,update:1,<void>,1
+observerpatterns10.ConcreteSubject:1,notifyObservers:1,<void>,1
+observerpatterns10.DeveloperObserver:1,update:2,<void>,1
+observerpatterns10.TesterObserver:1,update:2,<void>,1
+observerpatterns10.ConcreteSubject:1,notifyObservers:2,<void>,1
+observerpatterns10.ConcreteSubject:1,removeObserver:1,<void>,1
+observerpatterns10.TesterObserver:1,update:3,<void>,1
+observerpatterns10.ConcreteSubject:1,notifyObservers:3,<void>,1
+observerpatterns10.ObserverDemo10,main:1,<void>,1

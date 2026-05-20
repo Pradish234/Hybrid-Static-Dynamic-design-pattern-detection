@@ -1,0 +1,4 @@
+interface,implementation
+ISubject,observerpatterns7.ConcreteSubject
+IObserver,observerpatterns7.SirenObserver
+IObserver,observerpatterns7.LightObserver
