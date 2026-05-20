@@ -1,0 +1,1 @@
+# Hybrid-Static-Dynamic-design-pattern-detection
